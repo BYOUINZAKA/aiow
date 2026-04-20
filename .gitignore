@@ -139,3 +139,5 @@ cython_debug/
 
 # Temp dir
 temp/
+# Claude Code local settings
+.claude/settings.local.json

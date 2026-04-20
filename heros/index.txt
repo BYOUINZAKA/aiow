@@ -1,2 +1,44 @@
 Index: https://overwatch.fandom.com/wiki/Heroes
+D.Va: https://overwatch.fandom.com/wiki/D.Va
+Doomfist: https://overwatch.fandom.com/wiki/Doomfist
+Hazard: https://overwatch.fandom.com/wiki/Hazard
+Junker Queen: https://overwatch.fandom.com/wiki/Junker_Queen
+Mauga: https://overwatch.fandom.com/wiki/Mauga
+Orisa: https://overwatch.fandom.com/wiki/Orisa
+Ramattra: https://overwatch.fandom.com/wiki/Ramattra
+Reinhardt: https://overwatch.fandom.com/wiki/Reinhardt
+Roadhog: https://overwatch.fandom.com/wiki/Roadhog
+Sigma: https://overwatch.fandom.com/wiki/Sigma
+Winston: https://overwatch.fandom.com/wiki/Winston
+Wrecking Ball: https://overwatch.fandom.com/wiki/Wrecking_Ball
+Zarya: https://overwatch.fandom.com/wiki/Zarya
+Ashe: https://overwatch.fandom.com/wiki/Ashe
+Bastion: https://overwatch.fandom.com/wiki/Bastion
+Cassidy: https://overwatch.fandom.com/wiki/Cassidy
+Echo: https://overwatch.fandom.com/wiki/Echo
+Freja: https://overwatch.fandom.com/wiki/Freja
+Genji: https://overwatch.fandom.com/wiki/Genji
+Hanzo: https://overwatch.fandom.com/wiki/Hanzo
+Junkrat: https://overwatch.fandom.com/wiki/Junkrat
+Mei: https://overwatch.fandom.com/wiki/Mei
+Pharah: https://overwatch.fandom.com/wiki/Pharah
+Reaper: https://overwatch.fandom.com/wiki/Reaper
+Soldier: 76: https://overwatch.fandom.com/wiki/Soldier:_76
+Sojourn: https://overwatch.fandom.com/wiki/Sojourn
+Sombra: https://overwatch.fandom.com/wiki/Sombra
+Symmetra: https://overwatch.fandom.com/wiki/Symmetra
+Torbjörn: https://overwatch.fandom.com/wiki/Torbjörn
 Tracer: https://overwatch.fandom.com/wiki/Tracer
+Venture: https://overwatch.fandom.com/wiki/Venture
+Widowmaker: https://overwatch.fandom.com/wiki/Widowmaker
+Ana: https://overwatch.fandom.com/wiki/Ana
+Baptiste: https://overwatch.fandom.com/wiki/Baptiste
+Brigitte: https://overwatch.fandom.com/wiki/Brigitte
+Illari: https://overwatch.fandom.com/wiki/Illari
+Juno: https://overwatch.fandom.com/wiki/Juno
+Kiriko: https://overwatch.fandom.com/wiki/Kiriko
+Lifeweaver: https://overwatch.fandom.com/wiki/Lifeweaver
+Lúcio: https://overwatch.fandom.com/wiki/Lúcio
+Mercy: https://overwatch.fandom.com/wiki/Mercy
+Moira: https://overwatch.fandom.com/wiki/Moira
+Zenyatta: https://overwatch.fandom.com/wiki/Zenyatta
