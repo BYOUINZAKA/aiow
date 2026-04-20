@@ -1,0 +1,49 @@
+# CLAUDE.md
+
+This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+
+## Project Overview
+
+AIOW (AI Based Overwatch) is a workspace for developing and analyzing Overwatch Workshop (地图工坊) mods. It is in early stages: most tooling is planned but not yet implemented.
+
+## Directory Structure & Conventions
+
+- `projects/` — Overwatch Workshop projects. Each project contains:
+  - `app.ow` — The single-file script that can be imported directly into Overwatch. This is the "executable" output.
+  - `src/` — Source files (planned). Eventually compiled into `app.ow`.
+  - `include/` — Shared logic modules (planned). Also compiled into `app.ow`.
+  - `docs/`, `data/`, `tasks/` — Project docs, data, and AI prompts.
+
+- `heros/` — Raw hero data scraped from `overwatch.fandom.com/wiki`. `index.txt` maps hero names to wiki URLs. Each hero is a directory (e.g., `Tracer/`) containing standard files:
+  - `info.md` — Base stats, abilities, perks.
+  - `changelog.md` — Hero change history.
+  - `strategy.md` — Usage strategy and value.
+  - `map_strategies.md` — Map suitability.
+  - `synergy.md` — Team / enemy matchups.
+  - `reference.md` — Reference links.
+
+- `lang/` — Workshop language documentation.
+  - `docs/` — Reference docs.
+  - `repo` — Points to `https://github.com/xhanl/overwatch-workshop.git`, the VS Code plugin for Workshop syntax. Use it as the authoritative source for Workshop grammar and keywords.
+
+- `tasks/` — Global AI task prompts.
+- `scripts/` — Build tools and utilities (currently empty; intended for compilers, linters, etc.).
+- `temp/` — Temporary files.
+
+## Language & Syntax
+
+Workshop scripts (`.ow`) are written in Chinese keywords. Example:
+
+```
+规则("Hello World")
+{
+    事件 { 持续 - 全局; }
+    动作 { 小字体信息(所有玩家(所有队伍), 自定义字符串("Hello World!")); }
+}
+```
+
+When editing or generating `.ow` files, use the Chinese keyword syntax unless the user specifies otherwise.
+
+## Build / Test / Development
+
+No build system, test runner, or package manager is configured yet. The project is not yet at the stage where commands like `npm install`, `make`, or `pytest` apply. If the user asks for build/test commands, note that they need to be created first (typically in `scripts/`).
