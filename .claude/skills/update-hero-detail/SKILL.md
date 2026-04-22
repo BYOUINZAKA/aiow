@@ -3,7 +3,7 @@ name: update-hero-detail
 description: >
   Fetch detailed hero information from overwatch.fandom.com and populate the
   local heros/<Hero>/ files (info.md, strategy.md, synergy.md,
-  map_strategies.md, changelog.md). Use this skill when the user asks to update,
+  changelog.md). Use this skill when the user asks to update,
   refresh, sync, or fetch a specific hero's details, abilities, perks, strategy,
   matchups, or changelog. Also trigger when hero data files contain TODO
   placeholders and need to be filled from the wiki.
@@ -39,44 +39,140 @@ hero (e.g., `https://overwatch.fandom.com/wiki/D.Va`).
 
 Use the `web-access` skill's CDP browser to open the hero URL in a new tab.
 
-### 3. Extract sections
+### 3. Extract and write sections one at a time
 
 **One section at a time.** Do NOT attempt to extract all sections in a single
 `/eval` call. Fandom pages are large; a single eval returning multiple sections
 will hit output limits and silently truncate data.
 
-For each target section, run a dedicated `/eval` that locates the H2 heading by
-`textContent.trim().includes(sectionName)`, then collects all sibling elements
-until the next H2. Skip pure-whitespace nodes and Fandom ad wrappers.
+**Write immediately after extraction.** Do NOT cache all extracted sections in
+memory and write them at the end. As soon as a section's data is successfully
+extracted, format and write it to its target file before moving to the next
+section. This minimizes data loss if a later extraction fails or the session
+is interrupted.
 
-#### Handling oversized sections
+**Save temporary files to `temp/`.** Any extraction scripts, intermediate text
+files, or debug outputs created during the process must be placed in the
+project's `temp/` directory. Do not pollute the repository root or the skill
+folder with one-off files.
 
-Some sections exceed the CDP eval return limit (~30–50 KB). When this happens,
-the proxy may persist the output to a temporary file. Preferred workaround:
-instead of `return`-ing the text from eval, write it directly to a local file in
-`temp/` using `fs.writeFileSync` (via Node.js injected in the eval), then read
-that file afterward. Example eval snippet:
+#### Page architecture notes
 
-```javascript
-const text = extractSectionText(); // your extraction logic
-require('fs').writeFileSync('temp/<hero>_<section>.txt', text);
-"written"
+The Fandom page has **two separate content areas**; do not confuse them:
+
+1. **Portable Infobox** — the right-hand sidebar (`<aside class="portable-infobox">`).
+   Its H2 headings ("Game info", "Background") are *not* part of the article body.
+   Base stats (Role, Health, Shields) live here in `.pi-data` elements.
+2. **Article body** — `<div class="mw-parser-output">`. This contains the real
+   sections: "Overview", "Abilities", "Perks", "Strategy",
+   "Match-Ups and Team Synergy", "Balance Change Logs", etc.
+   Always scope section searches to `.mw-parser-output > h2` (or
+   `.mw-parser-output > section > h2`).
+
+#### Script injection best practice
+
+CDP `/eval` executes inside the browser page; there is **no Node.js `require`**
+available. Do not attempt `require('fs').writeFileSync(...)`.
+
+Large eval payloads should be written to a local file first and then piped into
+the curl `-d` body. Do **not** paste multi-line JavaScript directly on the
+command line; shell quoting breaks on single quotes, parentheses, and `$(...)`.
+
+Preferred pattern:
+
+```bash
+# 1. Write the extraction script to a file
+cat > temp/<hero>_extract_info.js <<'JSEOF'
+(() => { /* extraction logic */ return markdownString; })()
+JSEOF
+
+# 2. Send it to CDP eval
+curl -s -X POST "http://localhost:3456/eval?target=<ID>" \
+  -d "$(cat temp/<hero>_extract_info.js)"
 ```
 
-#### Section-specific rules
+If the returned payload exceeds ~30–50 KB, the proxy will persist it to a
+`.claude/projects/.../tool-results/...txt` file and return a preview with a path.
+Read that persisted-output file to obtain the full markdown string.
+
+#### Reusable script templates
+
+The skill provides pre-built, hero-agnostic extraction scripts in
+`.claude/skills/update-hero-detail/scripts/`:
+
+- `extract-info.js` — Portable infobox + ability boxes + perks → `info.md`
+- `extract-synergy.js` — Match-Ups wikitable → `synergy.md`
+- `extract-changelog.js` — Balance Change Log tabber → `changelog.md`
+
+These scripts read the hero name automatically from the page H1, so they work
+for any hero without modification. Before use, copy the needed template(s) into
+`temp/` and execute via the standard CDP eval pattern shown above.
+
+For `strategy.md` the DOM structure is simple (siblings after the H2); an inline
+`/eval` query is usually sufficient and does not need a template.
+
+#### Content cleaning rules
+
+All extracted text must be cleaned before formatting:
+
+- Strip citation markers: `replace(/
++/g, ' ')` on the whole text, then remove
+  `\[\d+\]` references.
+- Remove Fandom UI artifacts: "Collapse", "Expand", "Example video".
+- Remove URLs that start with `https://` (these are usually image or video links).
+- Remove `data:image` base64 blobs.
+- Normalize whitespace: collapse multiple newlines/tabs into single spaces, then
+  re-add intentional line breaks for markdown lists.
+
+#### Section-specific extraction guide
+
+For the three complex sections (info/abilities/perks, synergy, changelog), use
+the reusable script templates listed above rather than writing ad-hoc eval
+scripts from scratch.
 
 | Section | Target File | Extraction Notes |
 |---|---|---|
-| `Game info` + `Abilities` + `Perks` | `info.md` | Combine base stats, abilities, and perks. Parse ability boxes for type, damage, cooldown, etc. |
-| `Strategy` | `strategy.md` | Includes Weapons & Abilities and General Strategies subsections. |
-| `Match-Ups and Team Synergy` | `synergy.md` | **Must be fully extracted.** Contains match-ups for all heroes. Split each hero into Match-Up and Team Synergy paragraphs. Do not truncate. |
-| `Map Strategies` | `map_strategies.md` | **Expand the full skeleton.** Wiki often lists every map/sub-area even if strategy text is "TBA" or "missing". Preserve the complete map list with all sub-areas; do not collapse to a single "TODO". |
-| `Balance Change Log` | `changelog.md` | Wiki splits this into sub-sections: `Overwatch PvP`, `Overwatch 6v6`, `Overwatch Stadium`, `Overwatch 1`. **Default behavior**: keep `Overwatch PvP` and `Overwatch Stadium`; skip `Overwatch 6v6` and `Overwatch 1` unless the user explicitly asks for them. Parse each patch as a dated entry. |
+| `Game info` | `info.md` (Base Stats) | Read from the **portable infobox** (`<aside class="portable-infobox">`). Query all `.pi-data` items. Map `.pi-data-label` → `.pi-data-value`. Keep: Role, Sub-Role, Health, Armor, Shields, Perk level up. Skip: Voice, Cosmetics, Quotes. |
+| `Abilities` | `info.md` (Abilities) | Abilities are rendered in `.ability-box` divs inside `.mw-parser-output`. Each box contains: `.header` (name, may include `.ability-key-main` for keybind), `.type-block` (Type, Effect Type), `.interaction-panel` (ignore-barrier icons — captions in `figcaption`), `.summary-description i` (short effect), `.stats .data-row` (Damage, Cooldown, etc.), `.keyword-section .keyword-title` (keywords), `.bottom-section .bottom-description i` (flavor text). Notes for each ability live in the same `.ability-details` container, inside `.notes-wrapper`. **Critical**: notes use a tabber component (`.tabber` → `.wds-tabs__tab` + `.wds-tab__content`). Some older passive notes still use `.mw-collapsible`. The parser must handle **both**. Skip tabs named "Example video" and "Keywords". |
+| `Perks` | `info.md` (Perks) | Perks are also `.ability-box` divs. Filter by `Type` containing "Minor Perk" or "Major Perk". Ignore perks marked as "Removed" (e.g., removed in a past season). |
+| `Strategy` | `strategy.md` | Extract all siblings after the `.mw-parser-output > h2` with text "Strategy" up to the next H2. Preserve H3 sub-headings ("Weapons & Abilities", "General Strategies"). |
+| `Match-Ups and Team Synergy` | `synergy.md` | This section is a **table** (`<table class="wikitable">`). It is grouped by H3 role headings: "Tank", "Damage", "Support". For each table, iterate `<tr>` rows (skip header). Each row has 3 `<td>` cells: hero name, Match-Up paragraph, Team Synergy paragraph. Format as `#### HeroName` under `### Role`, with `**Match-Up**:` and `**Team Synergy**:` labels. This section is ~30 KB; expect proxy-persisted output. |
+| `Balance Change Log` | `changelog.md` | This section contains a **tabber** with tabs: `Overwatch PvP`, `Overwatch 6v6`, `Overwatch Stadium`, `Overwatch Co-op`, `Overwatch 1`. **Default behavior**: keep `Overwatch PvP` and `Overwatch Stadium`; skip the rest unless the user asks. In each tab panel, find `<div class="updatetablebody">`. Its children are `<div id="entry">` rows. Each row has `<div id="patch">` (date, e.g. "10 Feb 2026") and `<div id="description">` (patch notes, may contain `<blockquote>` for developer comments and `<ul>` for bullet changes). |
 
-### 4. Format and write files
+#### Ability-box parser checklist
 
-Write each extracted section into the corresponding file under
-`heros/<Hero>/`. Follow these formatting rules:
+When building the info.md ability section, iterate `document.querySelectorAll('.ability-box')` and collect for each:
+
+1. **Name** — `.header` first text node (strip trailing whitespace).
+2. **Key** — `.ability-key-main` textContent if present.
+3. **Type blocks** — `.type-block` children; map `.type-header` → combined remaining text.
+4. **Interactions** — `.interaction-panel .image-wrapper figcaption` texts.
+5. **Effect** — `.summary-description i` textContent.
+6. **Stats** — `.stats .data-row`; map `.data-row-header` → `.data-row-value`.
+7. **Keywords** — `.keyword-section .keyword-title` texts.
+8. **Flavor** — `.bottom-section .bottom-description i` textContent.
+9. **Notes** — from the same `.ability-details` `.notes-wrapper`:
+   - If a `.tabber` exists: iterate `.wds-tabs__tab` / `.wds-tab__content` pairs.
+     Skip tabs named "Example video" or "Keywords". Collect bullet items from
+     `<li>` or `<p>` inside each active panel.
+   - Else: iterate `.mw-collapsible` sections. The first `<li>` is often the
+     section title; skip titles that match "Additional details" / "Co-op" /
+     "6v6 details" / "Keywords" / "Example video". Collect remaining `<li>` items.
+
+Group abilities by Type into markdown sub-sections:
+- `### Passive Abilities` — Type contains "Passive"
+- `### Weapons` — Type contains "Weapon"
+- `### Special Abilities` — Type equals "Ability"
+- `### Ultimate Ability` — Type contains "Ultimate"
+
+Perks group into:
+- `### Minor Perks` — Type contains "Minor"
+- `### Major Perks` — Type contains "Major"
+
+### 4. Formatting rules
+
+When writing each extracted section into its target file under `heros/<Hero>/`,
+follow these formatting rules:
 
 - Use the existing file headers (e.g., `# D.Va - Info`).
 - Replace `(TODO: ...)` placeholders with the extracted content.
@@ -86,9 +182,6 @@ Write each extracted section into the corresponding file under
   - `## Perks` — from Perks section (Minor at level 2, Major at level 3).
 - For `synergy.md`, group by role (`### Tank`, `### Damage`, `### Support`) and
   each hero as `#### HeroName` with `**Match-Up**:` and `**Team Synergy**:`.
-- For `map_strategies.md`, group by game mode (`### Control`, `### Escort`, etc.)
-  and list every map. Use tables or bullet lists. If wiki text is "TBA" or
-  "missing", keep the map entry and note "暂无策略详情" (or equivalent).
 - For `changelog.md`, group by sub-section (`## Overwatch PvP`, `## Overwatch
   Stadium`). Each patch is a dated entry (`### 10 Mar 2026`) with developer
   comments and ability changes.
@@ -105,7 +198,7 @@ Tell the user:
 - Which hero was updated.
 - Which files were written / modified.
 - A brief summary of what data was found (e.g., "5 abilities, 4 perks, 15
-  changelog entries, 43 match-ups, 32 map entries").
+  changelog entries, 43 match-ups").
 
 ## Error handling
 
@@ -115,5 +208,6 @@ Tell the user:
   unchanged (or keep the TODO placeholder) and note the omission in the report.
 - If the CDP browser is unavailable, report the dependency error.
 - If a section is known to be large (synergy, changelog) and the eval output
-  appears truncated (much smaller than expected, ends mid-sentence), retry by
-  writing to `temp/` instead of returning the text.
+  appears truncated (much smaller than expected, ends mid-sentence), retry with
+  a more targeted extraction script or accept the proxy-persisted output file
+  path and read it to obtain the full data.
