@@ -1,0 +1,3 @@
+[submodule "lang/overwatch-workshop"]
+	path = lang/overwatch-workshop
+	url = https://github.com/xhanl/overwatch-workshop.git
