@@ -15,9 +15,10 @@
       } else if (current.matches("table")) {
         const rows = Array.from(current.querySelectorAll("tr")).slice(1);
         for (const row of rows) {
-          const cells = Array.from(row.querySelectorAll("td"));
+          const cells = Array.from(row.querySelectorAll("th, td"));
           if (cells.length >= 3) {
             const heroName = cells[0].textContent.trim();
+            if (heroName.toLowerCase() === "hero" || heroName.toLowerCase() === "match-up") continue;
             const matchUp = cells[1].textContent.trim().replace(/\n+/g, "\n").replace(/\t+/g, " ").replace(/\s+/g, " ").trim();
             const synergy = cells[2].textContent.trim().replace(/\n+/g, "\n").replace(/\t+/g, " ").replace(/\s+/g, " ").trim();
             result.push({ role: currentRole, hero: heroName, matchUp, synergy });
