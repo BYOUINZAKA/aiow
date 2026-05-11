@@ -1,5 +1,9 @@
 # Kiriko - Reference
 
-## Reference Links
+## Official Links
 
-- https://overwatch.fandom.com/wiki/Kiriko
+- [Overwatch Wiki - Kiriko](https://overwatch.fandom.com/wiki/Kiriko)
+
+## Related Resources
+
+(To be added)
