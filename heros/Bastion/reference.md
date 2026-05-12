@@ -1,5 +1,3 @@
 # Bastion - Reference
 
-## Reference Links
-
-- https://overwatch.fandom.com/wiki/Bastion
+- [Overwatch Wiki - Bastion](https://overwatch.fandom.com/wiki/Bastion)

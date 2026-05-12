@@ -52,7 +52,7 @@
 #### Rocket Launcher
 - **Type**: Weapon
 - **Effect Type**: Projectile Area of effect
-- **Damage**: 40 (direct hit)80 – 24.6 (splash, enemy)20 – 6.15 (splash, self)
+- **Damage**: 40 (direct hit) 80 – 24.6 (splash, enemy) 20 – 6.15 (splash, self)
 - **Headshot**: ✕
 - **Rate of fire**: 1.25 shots/second
 - **Ammo**: 6
