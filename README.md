@@ -1,37 +1,111 @@
-# aiow
+# AIOW — AI Based Overwatch
 
-#### 介绍
-AI Based Overwatch
+AIOW 是一个面向《守望先锋》地图工坊（Workshop）的 AI 辅助开发工作区，旨在通过结构化数据、语法参考与 AI 能力，降低地图工坊项目的分析、理解与开发门槛。
 
-#### 软件架构
-软件架构说明
+> **核心前提：地图工坊的改动默认是叠加在官方机制之上的，而非替换。**
+>
+> 分析任何代码时，必须先确认官方行为是否被保留，再评估 Workshop 附加层效果。
 
+## 项目状态
 
-#### 安装教程
+本项目处于早期建设阶段。基础数据目录与语法文档已就绪，编译工具链和代码检查工具尚未实现。
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
+## 目录结构
 
-#### 使用说明
+```
+aiow/
+├── projects/          # 地图工坊项目
+│   ├── hello_world/   # Hello World 示例
+│   └── NGOW/          # 一个实际的地图工坊项目
+│       ├── app.ow     # 可直接导入游戏的可执行脚本（单文件）
+│       ├── src/       # 项目源码（计划支持多文件编译为 app.ow）
+│       ├── include/   # 公共逻辑模块
+│       ├── docs/      # 项目文档
+│       ├── data/      # 项目数据
+│       └── tasks/     # 项目级 AI 提示归档
+│
+├── heros/             # 英雄原始数据（来自 Overwatch Wiki）
+│   ├── index.txt      # 英雄列表与 Wiki 链接索引
+│   └── Tracer/        # 示例：猎空
+│       ├── info.md           # 基础属性、技能、威能
+│       ├── changelog.md      # 英雄改动历史
+│       ├── strategy.md       # 使用策略与价值
+│       ├── map_strategies.md # 地图适配性
+│       ├── synergy.md        # 队友/敌方相性
+│       └── reference.md      # 参考资料
+│
+├── lang/              # 地图工坊语言文档
+│   ├── docs/          # 语法、动作、条件、常量等参考文档
+│   └── overwatch-workshop/  # VS Code Workshop 插件源码（子项目，语法权威来源）
+│
+├── tasks/             # 全局 AI 任务提示归档
+├── scripts/           # 构建工具与脚本（待建设）
+└── temp/              # 临时文件
+```
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
+## 快速开始
 
-#### 参与贡献
+### 查看项目
 
-1.  Fork 本仓库
-2.  新建 Feat_xxx 分支
-3.  提交代码
-4.  新建 Pull Request
+```bash
+# 查看所有 Workshop 项目
+ls projects/
 
+# 查看示例项目代码
+cat projects/hello_world/app.ow
+```
 
-#### 特技
+### 查看英雄数据
 
-1.  使用 Readme\_XXX.md 来支持不同的语言，例如 Readme\_en.md, Readme\_zh.md
-2.  Gitee 官方博客 [blog.gitee.com](https://blog.gitee.com)
-3.  你可以 [https://gitee.com/explore](https://gitee.com/explore) 这个地址来了解 Gitee 上的优秀开源项目
-4.  [GVP](https://gitee.com/gvp) 全称是 Gitee 最有价值开源项目，是综合评定出的优秀开源项目
-5.  Gitee 官方提供的使用手册 [https://gitee.com/help](https://gitee.com/help)
-6.  Gitee 封面人物是一档用来展示 Gitee 会员风采的栏目 [https://gitee.com/gitee-stars/](https://gitee.com/gitee-stars/)
+```bash
+# 查看英雄索引
+cat heros/index.txt
+
+# 查看具体英雄信息
+cat heros/Tracer/info.md
+```
+
+### 查看语法参考
+
+```bash
+# 地图工坊语言规范
+cat lang/docs/language-specification.md
+
+# 动作与条件速查
+cat lang/docs/actions-reference.md
+cat lang/docs/conditions-reference.md
+```
+
+## Claude Code Skills
+
+本项目为 [Claude Code](https://claude.ai/code) 配置了以下专用 Skill，可在对话中直接调用：
+
+| Skill | 用途 | 调用示例 |
+|---|---|---|
+| `load-project` | 阅读、分析、修改 `projects/` 下的 Workshop 项目 | `/load-project NGOW 分析艾什的被动机制` |
+| `workshop-coding` | 分析、编写、优化、审查 `.ow` 代码 | `/workshop-coding 帮我写一条持续伤害规则` |
+| `update-hero-list` | 从 Fandom Wiki 同步最新英雄列表与目录结构 | `/update-hero-list` |
+| `update-hero-detail` | 抓取指定英雄的详细数据（技能、威能、策略、改动） | `/update-hero-detail Tracer` |
+| `web-access` | 联网搜索、网页抓取、浏览器操作（通常被其他 Skill 依赖） | `/web-access 搜索最新的守望先锋补丁说明` |
+
+Skill 定义文件位于 `.claude/skills/` 目录下，包含完整的工作流程与规范。你可以随时查看或修改它们。
+
+## 核心设计原则
+
+1. **叠加而非替换**：Workshop 规则默认在官方机制之上附加效果。除非显式禁用默认技能或清除官方弹道，否则原版行为完整保留。
+2. **单文件可执行**：每个项目的 `app.ow` 是可直接复制到游戏中使用的完整脚本。
+3. **源码可拆分**：`src/` 与 `include/` 目录用于存放可维护的多文件源码，未来通过编译工具合并为 `app.ow`。
+
+## 计划中的功能
+
+- [ ] **编译工具链**：将 `src/` 与 `include/` 中的多文件源码编译为单文件 `app.ow`
+- [ ] **代码检查工具**：静态检查 Workshop 脚本中的常见错误
+- [ ] **版本分析助手**：从竞技性与娱乐性角度分析地图工坊项目的改动价值
+
+## 参与贡献
+
+欢迎提交 Issue 或 Pull Request。在新增英雄数据时，请遵循 `heros/` 目录下的文件命名与格式规范。
+
+## 许可证
+
+[LICENSE](LICENSE)
