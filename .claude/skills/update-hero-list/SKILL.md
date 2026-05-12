@@ -21,18 +21,6 @@ update the project's `heros/index.txt` and directory structure accordingly.
 - The `web-access` skill must be available for browser-based page fetching.
 - This project uses the `heros/` directory layout documented in `CLAUDE.md`.
 
-## Non-playable heroes to filter out
-
-The Fandom navbox includes some non-playable or unreleased heroes that must be
-excluded from the final list:
-
-- Anran
-- Domina
-- Emre
-- Jetpack Cat
-- Sierra
-- Vendetta
-
 ## Workflow
 
 ### 1. Fetch the Heroes page
@@ -79,7 +67,6 @@ Use a JavaScript eval like:
 
 ### 3. Filter and deduplicate
 
-- Remove the non-playable heroes listed above.
 - Deduplicate by hero name.
 - Preserve the exact display name (including `Soldier: 76`).
 

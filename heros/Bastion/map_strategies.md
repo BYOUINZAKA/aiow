@@ -1,5 +1,3 @@
 # Bastion - Map Strategies
 
-## Map Suitability
-
-(TODO: Fill in map suitability)
+(TODO: Add map-specific strategies for Bastion)

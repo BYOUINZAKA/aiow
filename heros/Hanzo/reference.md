@@ -1,5 +1,3 @@
 # Hanzo - Reference
 
-## Reference Links
-
-- https://overwatch.fandom.com/wiki/Hanzo
+- [Hanzo on Overwatch Wiki](https://overwatch.fandom.com/wiki/Hanzo)

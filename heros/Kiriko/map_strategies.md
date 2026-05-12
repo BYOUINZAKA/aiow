@@ -1,5 +1,13 @@
 # Kiriko - Map Strategies
 
-## Map Suitability
+## Overview
 
-(TODO: Fill in map suitability)
+(To be added)
+
+## Good Maps
+
+(To be added)
+
+## Bad Maps
+
+(To be added)
