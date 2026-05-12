@@ -1,0 +1,23 @@
+{
+  "skill_name": "load-project",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "/load-project NGOW 查找艾什的被动技能霰弹狙是在哪条规则里实现的，并解释它的触发逻辑和动作细节",
+      "expected_output": "定位到艾什被动相关的规则（规则名包含艾什或霰弹狙等关键词），解释其事件、条件、动作，特别是创建弹道的逻辑",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "/load-project NGOW 分析源氏在这个项目里有哪些技能改动，和官方机制相比有什么区别",
+      "expected_output": "读取 heros/Genji/ 下的官方数据，在 app.ow 中找到源氏相关规则，对比列出改动点（如新增被动、技能数值调整、机制变化等）",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "/load-project NGOW 帮我整理一下 app.ow 中 HUD 系统的实现逻辑，写成一份说明文档",
+      "expected_output": "找到 HUD 相关的规则（如小字体信息、地图文本、状态显示等），整理为结构化的说明文档，包含规则位置、触发逻辑和显示内容",
+      "files": []
+    }
+  ]
+}
