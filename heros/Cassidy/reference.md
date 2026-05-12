@@ -1,5 +1,3 @@
 # Cassidy - Reference
 
-## Reference Links
-
-- https://overwatch.fandom.com/wiki/Cassidy
+- Fandom Wiki: https://overwatch.fandom.com/wiki/Cassidy

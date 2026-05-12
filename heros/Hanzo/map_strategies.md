@@ -1,5 +1,21 @@
 # Hanzo - Map Strategies
 
-## Map Suitability
+## Control
 
-(TODO: Fill in map suitability)
+(TODO: Add map strategies)
+
+## Escort
+
+(TODO: Add map strategies)
+
+## Hybrid
+
+(TODO: Add map strategies)
+
+## Push
+
+(TODO: Add map strategies)
+
+## Flashpoint
+
+(TODO: Add map strategies)

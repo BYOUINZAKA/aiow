@@ -1,5 +1,12 @@
 # Mauga - Map Strategies
 
-## Map Suitability
+### Control
 
-(TODO: Fill in map suitability)
+### Escort
+
+### Hybrid
+
+### Push
+
+### Flashpoint
+

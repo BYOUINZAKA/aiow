@@ -1,5 +1,3 @@
 # Junker Queen - Reference
 
-## Reference Links
-
-- https://overwatch.fandom.com/wiki/Junker_Queen
+- [Overwatch Wiki - Junker Queen](https://overwatch.fandom.com/wiki/Junker_Queen)
