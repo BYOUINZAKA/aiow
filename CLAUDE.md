@@ -44,6 +44,16 @@ Workshop scripts (`.ow`) are written in Chinese keywords. Example:
 
 When editing or generating `.ow` files, use the Chinese keyword syntax unless the user specifies otherwise.
 
+## Workshop Core Principle (Critical)
+
+Workshop modifications are **overlays on top of official mechanics**, not replacements.
+
+- Unless a rule explicitly disables a default ability, clears default projectiles, or overwrites an official property, the live-server hero mechanics remain fully intact.
+- Actions like `创建弹道` (Create Projectile), `伤害` (Damage), and `设置玩家属性` (Set Player Property) typically mean **something extra happens in addition to** the official behavior.
+- When analyzing or designing hero changes, always verify whether the official mechanism is preserved before evaluating the Workshop附加 layer.
+
+Example: In NGOW Ashe, the rule `艾什-被动:霰弹狙` creates Roadhog scrap-gun projectiles while Ashe is using her primary weapon. Her official Viper shots still fire normally; the scrap-gun pellets are an extra damage layer on top.
+
 ## Build / Test / Development
 
 No build system, test runner, or package manager is configured yet. The project is not yet at the stage where commands like `npm install`, `make`, or `pytest` apply. If the user asks for build/test commands, note that they need to be created first (typically in `scripts/`).
