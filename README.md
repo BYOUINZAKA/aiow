@@ -68,13 +68,23 @@ cat heros/Tracer/info.md
 ### 查看语法参考
 
 ```bash
-# 地图工坊语言规范
+# 地图工坊语言规范（词法、语法、运算符优先级）
 cat lang/docs/language-specification.md
 
-# 动作与条件速查
+# 引擎执行原理（边沿触发、等待语义、重新赋值、类型系统）
+cat lang/docs/engine-principles.md
+
+# 动作指令参考 — 每个动作包含：描述、签名、参数表格（名称/类型/默认值/描述）
 cat lang/docs/actions-reference.md
+
+# 条件函数参考 — 每个条件包含：描述、返回类型、签名、参数表格
 cat lang/docs/conditions-reference.md
+
+# 预定义常量速查（英雄、地图、颜色、按钮、状态等）
+cat lang/docs/constants-reference.md
 ```
+
+> **文档格式说明**：`actions-reference.md` 与 `conditions-reference.md` 均按功能分类，条目使用 `### 名称` 作为标题。直接用编辑器搜索目标名称即可快速定位完整定义。例如搜索 `### 伤害` 可直达「伤害」动作的参数说明与交互语义注意事项。
 
 ## Claude Code Skills
 
