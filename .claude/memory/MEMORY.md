@@ -1,1 +1,3 @@
 - [地图工坊叠加原则](workshop-overlay-principle.md) — Workshop 改动默认叠加在官方机制之上，分析英雄时必须先确认官方行为是否被保留，再评估附加层效果。
+- [工具完备性原则](feedback_tool-completeness.md) — 搜索实体时尝试多种命名形式，交叉验证，不凭单次搜索下结论
+- [上下文理解原则](feedback_context-first-reading.md) — 分析系统级变量前先读架构文档，理解设计意图再读代码
