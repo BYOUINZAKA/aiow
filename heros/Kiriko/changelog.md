@@ -2,13 +2,17 @@
 
 ## Overwatch PvP
 
+### 12 May 2026
+
+Protection Suzu offers strong defensive utility across many scenarios. Removing the additional healing on cleanse lowers its burst healing potential. Protection Suzu Additional healing after negative status cleanse removed (was 30).
+
 ### 14 Apr 2026
 
 Kiriko's mobility has been reduced to limit her ability to escape from long distances and require her to play closer to her teammates. To help offset this change, we're increasing the cadence of Healing Ofuda to support her overall effectiveness despite the mobility reduction. Swift Step Teleport range reduced from 35 to 30 meters. Healing Ofuda Fire rate increased from 5 to 7 per second.
 
 ### 10 Feb 2026
 
-Kiriko's healing can feel inconsistent for allies at range or moving quickly. Increasing Healing Ofuda's projectile speed improves reliability while retaining its identity. Swift Step previously gave Kiriko multiple self-cleansing options, making her difficult to eliminate. Removing the cleanse on Swift Step preserves its mobility value while improving counterplay. Healing Ofuda Projectile speed increased from 18 to 24. Swift Step No longer cleanses on use. Foxtrot - Major Perk Removed increased cooldown recovery buff Movement speed buff duration increased from 2 to 4 seconds
+Kiriko's healing can feel inconsistent for allies at range or moving quickly. Increasing Healing Ofuda's projectile speed improves reliability while retaining its identity. Swift Step previously gave Kiriko multiple self-cleansing options, making her difficult to eliminate. Removing the cleanse on Swift Step preserves its mobility value while improving counterplay. Healing Ofuda Projectile speed increased from 18 to 24. Swift Step No longer cleanses on use. Foxtrot – Major Perk Removed increased cooldown recovery buff Movement speed buff duration increased from 2 to 4 seconds
 
 ### 9 Dec 2025
 
@@ -20,7 +24,7 @@ Kiriko's Ultimate remains one of the most powerful in the game because of its la
 
 ### 14 Oct 2025
 
-Foxtrot - Major Perk Duration reduced from 3 seconds to 2 seconds. Ready Step - Major Perk Duration increased from 2 to 3 seconds.
+Foxtrot – Major Perk Duration reduced from 3 seconds to 2 seconds. Ready Step – Major Perk Duration increased from 2 to 3 seconds.
 
 ### 26 Aug 2025
 
@@ -127,4 +131,3 @@ Developer Comments: Kiriko was consistently earning a bit too much Cash from dam
 ### 22 Apr 2025
 
 Introducing Stadium Tank Heroes: D.Va, Junker Queen, Orisa, Reinhardt, and Zarya. Damage Heroes: Ashe, Cassidy, Genji Mei, Reaper, and Soldier: 76. Support Heroes: Ana, Juno, Kiriko, Lucio, Mercy, and Moira.
-

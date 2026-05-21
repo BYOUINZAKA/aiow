@@ -2,13 +2,17 @@
 
 ## Overwatch PvP
 
+### 12 May 2026
+
+Pharah's recent damage-focused perks have improved her kill potential, but their combined consistency has pushed her burst damage too high and are being reduced. Concussive Force - Minor Perk Damage reduced from 50 to 30. Rocket Salvo - Major Perk Damage reduced per rocket from 40 to 30.
+
 ### 14 Apr 2026
 
-Drift Thrusters' functionality has been added to Pharah's Barrage, allowing limited movement during the ultimate to reduce friction when using it. Barrage damage has been slightly reduced to offset the added flexibility. Hover Jets Bonus movement speed reduced from 40% to 30%. Barrage Pharah can now move while using Barrage. Explosion damage reduced from 30 to 25. Drift Thrusters – Minor Perk Removed. Concussive Force – Minor Perk Added. Concussive Blast deals up to 50 explosion damage.
+Drift Thrusters' functionality has been added to Pharah's Barrage, allowing limited movement during the ultimate to reduce friction when using it. Barrage damage has been slightly reduced to offset the added flexibility. Hover Jets Bonus movement speed reduced from 40% to 30%. Barrage Pharah can now move while using Barrage. Explosion damage reduced from 30 to 25. Drift Thrusters - Minor Perk Removed. Concussive Force - Minor Perk Added. Concussive Blast deals up to 50 explosion damage.
 
 ### 10 Feb 2026
 
-Sky Spy – Major Perk Removed. Rocket Salvo – Major Perk After using a movement ability, the next primary fire shoots two spiraling mini-rockets, each dealing 40 damage.
+Sky Spy - Major Perk Removed. Rocket Salvo - Major Perk After using a movement ability, the next primary fire shoots two spiraling mini-rockets, each dealing 40 damage.
 
 ### 26 Aug 2025
 

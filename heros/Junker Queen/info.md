@@ -2,7 +2,7 @@
 
 ## Base Stats
 
-- **Real name**: Odessa Stone
+- **Real name**: Odessa Stone[1]
 - **Aliases**: Dez
 - **Status**: Active
 - **Birth**: June 14th
@@ -11,7 +11,7 @@
 - **Occupation**: Gladiator champion (formerly)Ruler of Junkertown
 - **Base**: Junkertown, Australia
 - **Affiliation**: Wastelanders (temporarily)Junkers
-- **Relations**: Stone (father), unnamed mother, 5 siblings
+- **Relations**: Stone (father), unnamed mother5 siblings[2]
 - **Role**: Tank
 - **Sub-Role**: Stalwart
 - **Health**: 375 (Open queue)525 (Role queue)450 (6v6)
@@ -43,7 +43,7 @@
 
 #### Adrenaline Rush
 - **Type**: Passive Ability
-- **Healing**: 225% of wound damage dealt
+- **Healing**: 250% of wound damage dealt
 - **Effect**: Heal from all damage over time dealt by wounds.
 - **Additional details:** 
   - Self-healing is not reduced by the global healing reduction passive.
@@ -55,7 +55,7 @@
   - Each enemy can have one wound per ability. Reapplying a wound with the same ability refreshes its duration. The wounds from return impact and quick melee of Jagged Blade are considered the same ability, but the wound from the direct impact is considered separate.
   - The wounds from return impact and quick melee of Jagged Blade are considered the same ability, but the wound from the direct impact is considered separate.
 - **6v6 details:** 
-  - Self-healing from wounds damage scalar reduced from 2.25x to 1.75x.
+  - Self-healing from wounds damage scalar reduced from 2.5x to 1.75x.
 
 ### Weapons
 
@@ -86,7 +86,7 @@
 - **Effect Type**: Melee Arcing projectile
 - **Damage**: 65 (thrown hit)30 over 3 seconds (wound, thrown hit)15 over 3 seconds (wound, return hit & melee)
 - **Headshot**: ✕
-- **Healing**: 67.5 over 3 seconds (direct hit)33.75 over 3 seconds (recall/melee)
+- **Healing**: 75 over 3 seconds (direct hit)37.5 over 3 seconds (recall/melee)
 - **Cast time**: 0.13 + 0.24 seconds
 - **Duration**: 3 seconds
 - **Max. range**: 60 meters
@@ -134,7 +134,7 @@
 - **Effect Type**: Melee
 - **Damage**: 105 (impact)40 over 3 seconds (wound)
 - **Headshot**: ✕
-- **Healing**: 90 over 3 seconds
+- **Healing**: 100 over 3 seconds
 - **Cast time**: 1 + 0.26 seconds
 - **Duration**: 3 seconds (wound)0.144 seconds (hitbox active)
 - **Max. range**: 4.5 meters
@@ -153,14 +153,14 @@
 - **Effect Type**: Area of effect Movement
 - **Damage**: 40 impact 90 over 4.5 seconds
 - **Headshot**: ✕
-- **Healing**: 202.5 over 4.5 seconds
+- **Healing**: 225 over 4.5 seconds
 - **Healing modification**: -100% received
 - **Cast time**: 0.5 + 0 seconds
 - **Duration**: 4.5 seconds (DoT)0.7 seconds (dash)
 - **Max. range**: 25 meters
 - **Radius**: 5 meters
 - **Mov. speed buff**: +500%
-- **Effect**: Charge foward. Wound enemies, dealing damage over time and preventing them from being healed.
+- **Effect**: Charge foward. Wounds enemies, dealing damage over time and preventing them from being healed.
 - **Interactions**: Ignores barriers., Ignores Defense Matrix/Kinetic Grasp., Ignores Deflect/Javelin Spin., Ignores damage boosts., Ignores Amplification Matrix.
 - **Keywords**: area of effect, armor piercing✱, channeled, cleansable, evasive, movement, reloads, wound
 - **Additional details:** 
@@ -186,6 +186,13 @@ A Minor Perk can be chosen at level 2.
 - **Type**: Minor Perk
 - **Effect**: Commanding Shout fully reloads Scatter Gun and increases allied reload speed by 50%.
 
+#### Rending Recall
+- **Type**: Minor Perk
+- **Effect**: Recalling Jagged Blade from a stuck target refreshes its wound.
+- **Additional details:** 
+  - Removed in Season 18.
+  - Also applies to the automatic recall of the blade.
+
 ### Major Perks
 
 A Major Perk can be chosen at level 3.
@@ -206,3 +213,10 @@ A Major Perk can be chosen at level 3.
 - **Additional details:** 
   - Unlike Adrenaline Rush, the initial burst healing is affected by the global healing reduction passive.
   - Initial burst healing is not given if Carnage is deflected by Deflect, Javelin Spin or Warding Stance.
+
+#### Deep Wounds
+- **Type**: Major Perk
+- **Effect**: Scattergun hits extend your wound durations on those enemies by 0.5 seconds.
+- **Additional details:** 
+  - Removed in Season 18.
+  - Can only trigger once per shot per enemy. Multiple pellets from the same shot hitting does not grant more duration increase.

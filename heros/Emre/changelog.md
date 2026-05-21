@@ -2,6 +2,10 @@
 
 ## Overwatch PvP
 
+### 12 May 2026
+
+Emre's ability to sustain while applying consistent close-range pressure was exceeding intended levels. Reducing Siphon Blaster's healing conversion lowers survivability. Cyber Frag's minimum radius has also been reduced to require greater precision to get maximum value. Siphon Blaster Healing conversion reduced from 80% to 60%. Cyber Frag Radius of maximum explosion damage reduced from 2 to 1.5 meters.
+
 ### 14 Apr 2026
 
 Siphon Blaster Added an accessibility option which allows players to hold Secondary Fire to automatically fire Siphon Blaster at a reduced fire rate. Heat Sink – Major Perk Heat generated from direct hits reduced from 100% to 60%.

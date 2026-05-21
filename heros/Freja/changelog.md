@@ -2,6 +2,10 @@
 
 ## Overwatch PvP
 
+### 12 May 2026
+
+Reducing Updraft's cooldown and removing Rising Winds' height penalty improves Freja's mobility and positioning. Increasing Bounty Hunting's Ultimate charge bonus rewards players for securing final blows with more frequent access to Bola Shot. Rising Winds – Major Perk No longer reduces the height gained from Updraft. Updraft Cooldown reduced from 12 to 10 seconds. Bounty Hunting Bonus Ultimate charge increased from 25% to 33%.
+
 ### 10 Feb 2026
 
 Hunters Instinct - Minor Perk Removed. Relentless Barrage - Minor Perk Moved from Major to Minor. Rising Winds - Major Perk New Major Perk. Updraft gains an additional charge but has 20% reduced height.
@@ -16,7 +20,7 @@ Revdraw Crossbow Damage increased from 25 to 30. Take Aim Direct Hit damage redu
 
 ### 14 Oct 2025
 
-Relentless Barrage - Major Perk Ammo refunded increased from 4 to 8.
+Relentless Barrage – Major Perk Ammo refunded increased from 4 to 8.
 
 ### 26 Aug 2025
 
@@ -48,6 +52,10 @@ Early Trial Damage Role Not available in Competitive Play during the Hero Trial 
 
 ## Overwatch Stadium
 
+### 12 May 2026
+
+To Me, My Friends has been overperforming, granting too much output for how easy to use and consistent it is. We're tuning down the effectiveness to better match its execution burden. To Me, My Friends - Power Barrier Healing per 1s decreased to 3% of Max Life (Down from 5%).
+
 ### 14 Apr 2026
 
 Machine Gun Freja builds continue to overperform so we're trimming some power off the supporting pieces. Deep Pockets - Power Max Ammo restore reduced to 30% (Down from 40%). Forager - Power Max Life Healing reduced to 6% (Down from 8%).
@@ -74,11 +82,11 @@ Developer Comments: Freja's Bola Build has been underperforming, especially when
 
 ### 24 Jun 2025
 
-Developer Comments: Freja has been struggling in Stadium since her nerfs in the core game combined with the Stadium hotfix nerfs. We're increasing her cash gain to help her be more on par with other DPS in Stadium, and buffing Hunter's Mark to make it a more reliable option when behind. We're dialing back the visual noise of Lille Fælde to further reduce the frustration surrounding the power, while increasing the damage to make it a more viable option. Increased cash income from damage and healing by 13.3%. Lille Fælde - Power Increased damage to 50% reduced damage (up from 60% reduced damage). Added 25% reduced radius on Bola Shot fired by Lille Fælde. VFX reduced to reduce visual noise of Bola Shot fired by Lille Fælde. Updated tooltip to reflect earlier changes. Hunter's Mark - Rare Survival Hero Item Added 5% Weapon Power. Bonus Cash on Eliminating a target with a Bounty of 750 or more increased to 350 (up from 250).
+Developer Comments: Freja has been struggling in Stadium since her nerfs in the core game combined with the Stadium hotfix nerfs. We're increasing her cash gain to help her be more on par with other DPS in Stadium, and buffing Hunter's Mark to make it a more reliable option when when behind. We're dialing back the visual noise of Lille Fælde to further reduce the frustration surrounding the power, while increasing the damage to make it a more viable option. Increased cash income from damage and healing by 13.3%. Lille Fælde - Power Increased damage to 50% reduced damage (up from 60% reduced damage). Added 25% reduced radius on Bola Shot fired by Lille Fælde. VFX reduced to reduce visual noise of Bola Shot fired by Lille Fælde. Updated tooltip to reflect earlier changes. Hunter's Mark - Rare Survival Hero Item Added 5% Weapon Power. Bonus Cash on Eliminating a target with a Bounty of 750 or more increased to 350 (up from 250).
 
 ### 29 May 2025
 
-Lille Fælde - Power Re-enabled. Bola from Lille Fælde slow is decreased by 60%. Bola from Lille Fælde no longer pulls enemies upon direct hit. These will be reflected in the tooltip in a future update. So Cooked - Power Decreased increased damaging zone damage to 30% (down from 50%). Decreased increased damaging zone duration to 2 second (down from 3 second). Deep Pockets - Power Max Ammo restored from using an ability reduced to 25% (down from 50%). Forager - Power Max Life heal per hit increased to 4% (up from 3%). Portable Zipline - Epic Weapon Hero Item Decreased Weapon Power to 5% (down from 15%). Volley a Deux - Power Increased damage to 33% reduced damage on additional bolts (up from 50% reduced). Magnetic Maelstrom - Epic Ability Hero Item Disabled.
+Lille Fælde - Power Re-enabled. Bola from Lille Fælde slow is decreased by 60%. Bola from Lille Fælde no longer pulls enemies upon direct hit. These will be reflected in the tooltip in a future update. So Cooked - Power Decreased increased damaging zone damage to 30% (down from 50%). Decreased increased damaging zone duration to 2 second (down from 3 second). Deep Pockets - Power Max Ammo restored from using an ability reduced to 25% (down from 50%). Forager - Power Max Life heal per hit increased to 4% (up from 3%). Portable Zipline – Epic Weapon Hero Item Decreased Weapon Power to 5% (down from 15%). Volley a Deux - Power Increased damage to 33% reduced damage on additional bolts (up from 50% reduced). Magnetic Maelstrom – Epic Ability Hero Item Disabled.
 
 ### 23 May 2025
 

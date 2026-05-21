@@ -2,6 +2,10 @@
 
 ## Overwatch PvP
 
+### 12 May 2026
+
+Sound Barrier remains one of the most impactful defensive ultimates when timed well. Reducing both its overhealth and duration shortens the mitigation window and places greater emphasis on timing. Sound Barrier Overhealth granted reduced from 750 to 625. Duration reduced from 6 to 5 seconds.
+
 ### 14 Apr 2026
 
 Accelerando – Major Perk Changed. Gain 15% attack speed while Lucio's Speed Song is active, tripled during Amp It Up. Soundwave Rider – Minor Perk Can no longer be charged before a round begins.

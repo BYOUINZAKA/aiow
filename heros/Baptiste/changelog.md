@@ -2,6 +2,10 @@
 
 ## Overwatch PvP
 
+### 12 May 2026
+
+Regenerative Burst's long cooldown limited its availability during fights. Reducing the cooldown and increasing its healing output allows Baptiste to more reliably support himself and his team during engagements. Regenerative Burst Instant healing increased from 40 to 50. Healing over time increased from 40 to 50. Cooldown reduced from 14 to 12 seconds.
+
 ### 10 Feb 2026
 
 Assault Burst – Minor Perk Moved from Major to Minor. Attack speed reduced from 25% to 20%. Biotic Reloader – Minor Perk Removed. Expanded Field – Minor Perk Immortality Field radius increased by 30%. Automated Healing – Major Perk Moved from Minor to Major. Healing per shot increased from 25 to 40.

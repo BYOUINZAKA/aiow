@@ -52,7 +52,7 @@
 #### Rocket Launcher
 - **Type**: Weapon
 - **Effect Type**: Projectile Area of effect
-- **Damage**: 40 (direct hit) 80 – 24.6 (splash, enemy) 20 – 6.15 (splash, self)
+- **Damage**: 40 (direct hit)80 – 24.6 (splash, enemy)20 – 6.15 (splash, self)
 - **Headshot**: ✕
 - **Rate of fire**: 1.25 shots/second
 - **Ammo**: 6
@@ -173,7 +173,7 @@ A Minor Perk can be chosen at level 2.
 
 #### Concussive Force
 - **Type**: Minor Perk
-- **Effect**: Concussive Blast deals up to 50 explosion damage.
+- **Effect**: Concussive Blast deals up to 30 explosion damage.
 
 #### Helix Shields
 - **Type**: Minor Perk
@@ -198,9 +198,9 @@ A Major Perk can be chosen at level 3.
 
 #### Rocket Salvo
 - **Type**: Major Perk
-- **Damage**: 40 (per rocket)200 (direct hit if all rockets land)
+- **Damage**: 30 (per rocket)180 (direct hit if all rockets land)
 - **Headshot**: ✕
-- **Effect**: After using a movement ability, the next primary fire shoots two spiraling mini-rockets, each dealing 40 damage.
+- **Effect**: After using a movement ability, the next primary fire shoots two spiraling mini-rockets, each dealing 30 damage.
 
 #### Concussive Implosion
 - **Type**: Major Perk
@@ -211,18 +211,17 @@ A Major Perk can be chosen at level 3.
 - **Knockback speed**: 15 m/s
 - **Projectile speed**: 60 m/s
 - **Projectile radius**: 0.225 meters
-- **Effect**: Concussive Blast’s knockback is inverted to a pull in.
+- **Effect**: Concussive Blast's knockback is inverted to a pull in.
 - **Additional details:** 
   - Removed in Season 18.
   - Pull can affect Pharah as well.
 
 #### Sky Spy
 - **Type**: Major Perk
-- **Damage**: 120 → 156 (direct hit on marked heroes)
+- **Damage**: 120 -> 156 (direct hit on marked heroes)
 - **Headshot**: ✕
 - **Duration**: 3 seconds
 - **Effect**: Concussive Blast reveals targets to Pharah for 3 seconds. During this, the next direct Rocket Launcher hit per target deals 30% extra damage.
 - **Additional details:** 
   - Removed in Reign of Talon Season 1
   - Heroes remain revealed until the end of the duration even if the mark is triggered.
-

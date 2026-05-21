@@ -8,10 +8,10 @@
 - **Birth**: November 11
 - **Age**: 24
 - **Nationality**: Scottish
-- **Occupation**: Soldier (formerly)Punk rocker
+- **Occupation**: Soldier (formerly)Punk rocker[1]
 - **Base**: Glasgow, Scotland (formerly)Unknown
 - **Affiliation**: British military (formerly)Phreaks
-- **Relations**: Susannah (partner)
+- **Relations**: Susannah (partner)[2]
 - **Role**: Tank
 - **Sub-Role**: Initiator
 - **Health**: 275 (Open queue)425 (Role queue)
@@ -36,14 +36,18 @@
 
 #### Sub-Role: Initiator
 - **Type**: Passive Ability
-- **Healing**: 60
+- **Healing**: 50
 - **Duration**: 1 second
-- **Effect**: Staying airborne lightly heals you.
+- **Effect**: Gain a heal over time after using a specified movement ability.
 - **Additional details:** 
-  - The hero must be airborne for minimum 0.8 seconds to trigger the passive.
+  - Triggers when using certain movement abilities: Winston: Jump Pack D.Va: Boosters Hazard: Violent Leap Wrecking Ball: Grappling Claw (with fireball) Doomfist: Rocket Punch
+  - Winston: Jump Pack
+  - D.Va: Boosters
+  - Hazard: Violent Leap
+  - Wrecking Ball: Grappling Claw (with fireball)
+  - Doomfist: Rocket Punch
   - Lasts for 1 second with a 5 second cooldown.
-  - Touching the ground is required between activations.
-  - Once triggered, all 60 healing will be granted, even if the hero touches the ground or takes damage mid-heal.
+  - Once triggered, all 50 healing will be granted, even if the hero takes damage mid-heal.
   - The passive doesn't activate if the hero is full health.
 
 #### Vault
@@ -229,12 +233,12 @@ A Minor Perk can be chosen at level 2.
 
 #### Deep Leap
 - **Type**: Minor Perk
-- **Effect**: Violent Leap’s range is increased by 15%.
+- **Effect**: Violent Leap's range is increased by 15%.
 
 #### Anarchic Zeal
 - **Type**: Minor Perk
 - **Healing**: 30% of damage dealt
-- **Effect**: Spike Guard’s spikes gain 30% Lifesteal.
+- **Effect**: Spike Guard's spikes gain 30% Lifesteal.
 - **Additional details:** 
   - Self-healing is not reduced by the global healing reduction passive.
 
@@ -242,7 +246,7 @@ A Minor Perk can be chosen at level 2.
 - **Type**: Minor Perk
 - **Damage**: 120
 - **Headshot**: ✕
-- **Effect**: Violent Leap’s Slash deals 50% more damage to enemies above 250 health.
+- **Effect**: Violent Leap's Slash deals 50% more damage to enemies above 250 health.
 - **Additional details:** 
   - Removed in Season 18.
   - HP threshold is of the target's current total hit points. Heroes exactly at 250 HP do not take bonus damage.

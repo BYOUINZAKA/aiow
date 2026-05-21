@@ -2,13 +2,17 @@
 
 ## Overwatch PvP
 
+### 12 May 2026
+
+Seismic Slam's shockwave is now more tightly synchronized with its visual impact, preventing cases where the effect could appear misplaced. This also ensures the camera lock occurs at the moment of impact, rather than triggering early if the camera is adjusted during the slam. Seismic Slam Camera lock and shockwave effects now trigger later to better align with the animation. Empowered Punch Added new visual and sound effects that play when Empowered Punch is about to time out.
+
 ### 8 Jan 2026
 
 Empowered Punch can be held indefinitely, creating situations with limited counterplay. Adding a duration sets clearer expectations while maintaining its intended impact. The Power Matrix adjustment aligns its effective area more closely with Doomfist's model for gameplay clarity. Rocket Punch Empowered punch now deteriorates after 20 seconds. Power Matrix perk Projectile absorption area scaled down to more closely match the size of Doomfist's model.
 
 ### 14 Oct 2025
 
-Developer Comment: Power Block can make Doomfist difficult to punish in certain situations. This change reduces its damage reduction slightly, giving opponents more opportunity to overwhelm his block with damage while preserving the flow of Doomfist's gameplay. Power Block - Ability 2 Damage reduction reduced from 80% to 75%. Aftershock - Major Perk Slow duration increased from 1.5 to 2 seconds. Slow amount increased from 30% to 40%.
+Developer Comment: Power Block can make Doomfist difficult to punish in certain situations. This change reduces its damage reduction slightly, giving opponents more opportunity to overwhelm his block with damage while preserving the flow of Doomfist's gameplay. Power Block – Ability 2 Damage reduction reduced from 80% to 75%. Aftershock – Major Perk Slow duration increased from 1.5 to 2 seconds. Slow amount increased from 30% to 40%.
 
 ### 26 Aug 2025
 
@@ -83,6 +87,10 @@ Seismic Slam No longer slows enemies Power Block Damage reduction reduced from 9
 Moved from Damage to Tank role Base health increased from 250 to 450 Rising Uppercut Ability removed Hand Cannon Damage reduced from 6 to 5 per pellet Ammo regeneration rate increased from once every 0.65 seconds to 0.4 seconds Rocket Punch Impact damage range reduced from 50 - 100 to 15 - 30 damage Wall slam damage range reduced from 50 - 150 to 20 - 40 damage Maximum charge up time reduced from 1.4 to 1.0 seconds Impacting a target now causes a secondary larger cone area check to grab extra targets to potentially knock them back as well Power Block New Ability 2 Enter a blocking stance, reducing damage taken from the front by 90% Blocking at least 100 damage causes Doomfist's gauntlet to become supercharged, empowering the next Rocket Punch in the following ways: Increases damage by 50% Travels 50% faster and further The area-of-effect blast that knocks back additional targets is twice as large Targets impacting a wall will be stunned for an additional 0.5 to 1.0 seconds, depending on charge amount Seismic Slam Moved from Ability 2 to Ability 1 Now launches Doomfist into the air in the direction the player is aiming Creates a wide arc shockwave upon landing, dealing 50 damage and slowing enemy movement speed by 30% No longer has different behavior between being activated in the air or on the ground No longer pulls in enemies Can be canceled by pressing the ability key again Meteor Strike Damage range reduced from 15 - 200 to 15 - 100 Impact damage at the center 1 meter radius unchanged from 300 damage Knockback removed Now additionally slows the movement speed of all enemies hit by 50% for 2 seconds Cast time reduced from 1.0 to 0.5 seconds
 
 ## Overwatch Stadium
+
+### 12 May 2026
+
+Doomfist has been struggling in Stadium, so we're improving the damage and survivability of some of his core powers and some underutilized options. We're also treating his Passive similarly to many non-scaling Barriers, where they will naturally scale over time from currency. [The Best Defense] now scales proportionally with the Passive Health Gain from Currency. Asteroid Smash - Power Cooldown reduced to 8s (Down from 10s). Block Party - Power Ally Healing increased to 20% (Up from 15%). Helping Hand - Power Overhealth Max Life Scaling increased to 10% (Up from 8%). Overpowered - Power Level 3 Punch Bonus Damage increased to 50% (Up from 25%). Rising Uppercut - Power Bonus damage increased to 20 (Up from 10).
 
 ### 10 Feb 2026
 

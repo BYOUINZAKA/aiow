@@ -87,7 +87,7 @@
 - **Effect Type**: Projectile Area of effect
 - **Damage**: 10 (direct hit)15 - 5 (area of effect)
 - **Headshot**: ✕
-- **Healing**: 80% of damage dealt
+- **Healing**: 60% of damage dealt
 - **Cast time**: 0.24 + 0.4 seconds
 - **Duration**: 5 seconds
 - **Radius**: 0.5 - 2.3 meters
@@ -115,7 +115,7 @@
 - **Headshot**: ✕
 - **Cast time**: 0 + 0.2 seconds
 - **Duration**: 0.6 seconds (explosion delay)
-- **Radius**: 2 - 4 meters
+- **Radius**: 1.5 - 4 meters
 - **Knockback speed**: 3.2 m/s (enemy)12.3 m/s (bonus self-knockback)6 m/s (bonus with Siphon Blaster)
 - **Projectile speed**: 35 m/s
 - **Projectile radius**: 0.16 meters

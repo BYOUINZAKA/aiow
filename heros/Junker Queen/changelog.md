@@ -2,6 +2,10 @@
 
 ## Overwatch PvP
 
+### 12 May 2026
+
+With limited defensive mitigation, Junker Queen struggles to sustain during extended engagements. This adjustment increases the reward for successfully applying Wounds and reinforces her aggressive playstyle. Adrenaline Rush (5v5 only) Wound damage self-healing multiplier increased from 2.25x to 2.5x.
+
 ### 9 Dec 2025
 
 Carnage's uptime is high due to its cooldown refund on individual or multiple hits. Increasing the base cooldown reduces this while preserving its rewarding potential. Carnage Cooldown increased from 8 to 9 seconds.

@@ -34,14 +34,18 @@
 
 #### Sub-Role: Initiator
 - **Type**: Passive Ability
-- **Healing**: 60
+- **Healing**: 50
 - **Duration**: 1 second
-- **Effect**: Staying airborne lightly heals you.
+- **Effect**: Gain a heal over time after using a specified movement ability.
 - **Additional details:** 
-  - The hero must be airborne for minimum 0.8 seconds to trigger the passive.
+  - Triggers when using certain movement abilities: Winston: Jump Pack D.Va: Boosters Hazard: Violent Leap Wrecking Ball: Grappling Claw (with fireball) Doomfist: Rocket Punch
+  - Winston: Jump Pack
+  - D.Va: Boosters
+  - Hazard: Violent Leap
+  - Wrecking Ball: Grappling Claw (with fireball)
+  - Doomfist: Rocket Punch
   - Lasts for 1 second with a 5 second cooldown.
-  - Touching the ground is required between activations.
-  - Once triggered, all 60 healing will be granted, even if the hero touches the ground or takes damage mid-heal.
+  - Once triggered, all 50 healing will be granted, even if the hero takes damage mid-heal.
   - The passive doesn't activate if the hero is full health.
 
 #### The Best Defense...
@@ -134,7 +138,7 @@
   - Rocket Punch briefly stuns enemies on initial impact and again for 0.15 seconds if the enemy is knocked against a wall.
   - Rocket Punch can be empowered by Power Block: An empowered Rocket Punch deals +50% damage, has +50% speed/distance, greatly increased blastback area, and the wall slam stuns the target for 0.15 - 0.6 seconds based on charge.
   - An empowered Rocket Punch deals +50% damage, has +50% speed/distance, greatly increased blastback area, and the wall slam stuns the target for 0.15 - 0.6 seconds based on charge.
-  - Rocket Punch has natural power limiters in the form of what is known as ‘Sliders’ & ‘Bouncers’. Both are intentional parts of controlling how often and easily punched targets will impact a surface and will only activate if specific conditions are met. A Slider will trigger if a punched target impacts a surface at an angle greater than 55° relative to their knockback trajectory. A Bouncer will trigger if a punched target impacts an obstacle in their trajectory path with less than 50% of their hitbox vertically. Bouncers tend to occur less often as they depend heavily on the shape of nearby geometry.
+  - Rocket Punch has natural power limiters in the form of what is known as 'Sliders' & 'Bouncers'. Both are intentional parts of controlling how often and easily punched targets will impact a surface and will only activate if specific conditions are met. A Slider will trigger if a punched target impacts a surface at an angle greater than 55° relative to their knockback trajectory. A Bouncer will trigger if a punched target impacts an obstacle in their trajectory path with less than 50% of their hitbox vertically. Bouncers tend to occur less often as they depend heavily on the shape of nearby geometry.
   - A Slider will trigger if a punched target impacts a surface at an angle greater than 55° relative to their knockback trajectory.
   - A Bouncer will trigger if a punched target impacts an obstacle in their trajectory path with less than 50% of their hitbox vertically. Bouncers tend to occur less often as they depend heavily on the shape of nearby geometry.
   - If Rocket Punch collides with another ability with Collide property ( Charge, Shield Bash, a charging B.O.B., or another Rocket Punch) both participants get knocked down for 1.7 seconds. This is also called 'The Stalemate Mechanic'. The Blastback effect of Rocket Punch will ignore and override the Stalemate mechanic where applicable.
@@ -276,7 +280,7 @@
   - While in Meteor Strike, Doomfist regenerates health and his ability cooldown rates are accelerated by 100%.
   - While in Meteor Strike, Doomfist is untargetable and invisible to by both allies and enemies and and cannot contest objectives while in Meteor Strike. He also becomes phased out, cleansing most negative effects and stuck projectiles, such as Tracer's Pulse Bomb.
   - While targeting, the "Zoom Out" option on secondary fire allows moving to the highest elevation level as opposed to staying on current level.
-  - Contrary to Meteor Strike’s display reticle, the Ultimate's area of effect is not a 2-D circle on the floor, but is actually a 3-D sphere. The display reticle is a cross section of the central point of the Ultimate.
+  - Contrary to Meteor Strike's display reticle, the Ultimate's area of effect is not a 2-D circle on the floor, but is actually a 3-D sphere. The display reticle is a cross section of the central point of the Ultimate.
   - If Doomfist selects his landing zone in a void/death pit, he will be instantly eliminated and will lose the Ultimate.
   - If there is a Tree of Life at the landing location, Doomfist will slide to its side upon landing.
   - Meteor Strike's speed buff while targeting does not count towards global speed buff cap.

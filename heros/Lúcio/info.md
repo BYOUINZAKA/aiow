@@ -97,7 +97,7 @@
 - **Key**: LSHIFT
 - **Type**: Ability
 - **Effect Type**: Area of effect
-- **Healing**: 20 per second (allies)14.4 per second (self)
+- **Healing**: 20 per second (allies)12 per second (self)
 - **Cast time**: None
 - **Duration**: 0.4 seconds (swap delay)
 - **Radius**: 12 meters
@@ -147,14 +147,14 @@
 - **Key**: Q
 - **Type**: Ultimate Ability
 - **Effect Type**: Area of effect
-- **Overhealth**: 750
+- **Overhealth**: 625
 - **Cast time**: 0.7 + 0.8 seconds
-- **Duration**: 6 seconds
+- **Duration**: 5 seconds
 - **Radius**: 30 meters
 - **Effect**: Create temporary extra health for nearby allies.
 - **Interactions**: Ignores barriers., Ignores Defense Matrix/Kinetic Grasp., Ignores Deflect/Javelin Spin., Ignores damage boosts., Ignores Amplification Matrix.
 - **Keywords**: area of effect✱, overhealth
-- **Description**: Protective waves radiate out from Lúcio’s Sonic Amplifier, briefly providing him and nearby allies with overhealth.
+- **Description**: Protective waves radiate out from Lúcio's Sonic Amplifier, briefly providing him and nearby allies with overhealth.
 - **Additional details:** 
   - If Lúcio is or becomes airborne while casting Sound Barrier, the cast will not finish until he lands on a walkable surface, unless he is suspended in air by Graviton Surge or Gravitic Flux, in which case the cast will go through mid-air. Lúcio's gravity is increased to 240% while casting Sound Barrier, causing him to fall faster. Lúcio does a small leap upon activation. This increases the cast time by ~0.06 seconds if Lúcio, under normal conditions, lands on the same level of elevation.
   - Lúcio's gravity is increased to 240% while casting Sound Barrier, causing him to fall faster.

@@ -2,6 +2,12 @@
 
 ## Overwatch PvP
 
+### 12 May 2026
+
+While Illari remains a strong offensive support, Solar Rifle's base projectile size was too large relative to the damage output. Removing the additional base projectile size better aligns the weapon's accuracy with other hitscan heroes.
+
+- Solar Rifle: Base projectile size reduced from 0.05 to 0. Hitscan Global Projectile Size Bonus still applies (0.07).
+
 ### 10 Mar 2026
 
 Illari has been delivering strong healing alongside high offensive pressure. Reducing her secondary fire uptime and tuning down specific perks lowers her overall performance while maintaining her identity.

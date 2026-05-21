@@ -39,7 +39,7 @@
 - **Ammo**: 14
 - **Reload time**: 1.5 seconds
 - **Duration**: 0.65 seconds (charge time), 0.25 seconds (recovery)
-- **Projectile radius**: 0.12 meters
+- **Projectile radius**: 0.07 meters
 - **Spread**: None
 - **Effect**: Long-range auto charging rifle.
 - **Interactions**: Ignores barriers, Ignores Defense Matrix/Kinetic Grasp, Ignores Deflect/Javelin Spin, Ignores damage boosts, Ignores Amplification Matrix
@@ -162,7 +162,7 @@
   - After the launch, the player has 4 seconds to fire the solar energy ball. The ball is automatically fired at the end of the timer.
   - Projectile passes through enemies (but not shields) and explodes only upon contact with a shield, terrain or terrain-like object, like Ice Wall, or if it has travelled for 10 seconds.
   - Any enemy heroes, including B.O.B., damaged by the direct hit or splash of the solar energy ball are marked and slowed for 6 seconds. Slow slowly decays over the duration.
-  - If a marked enemy receives total of 90 damage after reductions or is killed, they will become "SUNSTRUCK", causing the mark to explode after 0.8 seconds dealing damage in an area. Damage from the direct hit and splash from Captive Sun does not count toward this, but the damage from Sunstruck explosion does.
+  - If a marked enemy receives total of 90 damage after reductions or is killed, they will become "SUNSTRUCK", causing the mark to explode after 0.8 seconds dealing damage in an area. Damage from the direct hit and splash from Captive Sun does not count toward this, but the damage from another player's Sunstruck explosion does.
   - Only one mark can be active at a time. For example, if an allied Echo duplicates Illari and hits the same target with Captive Sun.
   - If the target is hit with another Captive Sun before Sunstruck is triggered, the duration of the mark is refreshed.
   - If the target is hit with another Captive Sun during Sunstruck explosion delay, a new mark will not be applied.
@@ -215,3 +215,9 @@ A Major Perk can be chosen at level 3.
 - **Effect**: Outburst ignites enemies, dealing an additional 50 damage over 3 seconds.
 - **Additional details:**
   - Sunburn counts as a damage over time effect; it ignores armor and it can be cleansed.
+
+#### Solar Power
+- **Type**: Major Perk
+- **Effect**: Fully charged Solar Rifle hits grant 12.5% of your maximum solar energy, overfilling up to 50%.
+- **Additional details:**
+  - Removed in Season 18.
