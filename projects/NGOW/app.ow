@@ -738,11 +738,11 @@
 		// a_sys_timers[23]: 骇灾相关倒计时
 		// a_sys_timers[24]: 死怨技能倒计时
 		While(真);
-			For 玩家变量(事件玩家, i_sys_timer_loop, 0, 数量(事件玩家.a_sys_timers) - 1, 1);
-				If(事件玩家.a_sys_timers[i_sys_timer_loop] > 0);
-					事件玩家.a_sys_timers[i_sys_timer_loop] -= 全局.args_system[3];
+			For 玩家变量(事件玩家, i_sys_timer_loop, 0, 数量(事件玩家.a_sys_timers), 1);
+				If(事件玩家.a_sys_timers[事件玩家.i_sys_timer_loop] > 0);
+					事件玩家.a_sys_timers[事件玩家.i_sys_timer_loop] -= 全局.args_system[3];
 				Else;
-					事件玩家.a_sys_timers[i_sys_timer_loop] = 0.0;
+					事件玩家.a_sys_timers[事件玩家.i_sys_timer_loop] = 0.0;
 				End;
 			End;
 			等待(全局.args_system[3], 无视条件);
