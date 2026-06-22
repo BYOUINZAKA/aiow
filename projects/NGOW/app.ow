@@ -141,21 +141,18 @@
 		1: i_sys_pre_speed
 		2: i_sys_speed
 		3: a_sys_flags
-		4: d_sys_ability_timer
+		4: i_sys_timer_loop
 		5: tracer_energy
 		6: vars_hazard
-		7: brigitte_healflag
 		8: mercy_q
 		9: echo_target
 		10: reinhardt_shield
 		11: sys_main_tank
 		12: brigitte_q_index
-		13: doomfist_count
 		14: kiriko_heal_target
 		15: mei_s_timer
 		16: mei_Q_center
 		17: mei_Q_vec
-		18: zarya_hurt
 		19: hanzo_focus
 		20: buligita_players
 		21: roadhog_mates_flag
@@ -163,7 +160,6 @@
 		23: mei_ice_pos
 		24: mei_e_pos
 		25: mei_freeze
-		26: mei_e_timer
 		27: mei_Q_overheal
 		28: sys_hp_percent
 		29: sys_global_hp_pos
@@ -186,11 +182,10 @@
 		46: cassidy_demage
 		47: pharah_timer
 		48: roadhog_index
-		49: doomfistr_only
 		50: wrecking_ball_dec
 		51: wrecking_ball_players
 		52: wrecking_ball_dec_id
-        53: sys_no_effect_cnt
+		53: sys_no_effect_cnt
 		55: ramattra_turret
 		56: ana_ring
 		57: freja_attack
@@ -205,7 +200,6 @@
 		67: sigma_battery_target
 		68: zarya_e_target
 		69: junkrat_args
-		70: baptiste_shift_hp
 		71: zenyata_target
 		72: ramattra_absorb
 		73: reaper_q_begin
@@ -245,7 +239,7 @@
 		107: sys_default_status_pool_i
 		109: sys_softirq
 		110: junkerqueen_effect
-		111: junkerqueen_timer
+		111: a_sys_timers
 		112: junkerqueen_players
 		113: junkerqueen_flag
 		114: sys_is_ai
@@ -255,7 +249,6 @@
 		118: sys_temp
 		119: sys_button_list
 		120: widowmaker_hp_pool
-		121: widowmaker_hp_pool_timer
 }
 
 子程序
@@ -716,111 +709,43 @@
 		全部;
 	}
 
-	// 条件
-	// {
-	// 	(
-	// 		(事件玩家.a_sys_user_status[全局.t_enum_escape] > 0) || 
-	// 		(事件玩家.junkerqueen_timer > 0) ||
-	// 		(事件玩家.widowmaker_hp_pool_timer > 0) ||
-	// 		(事件玩家.reinhardt_shield != 空 && 事件玩家.reinhardt_shield[0] > 0) ||
-	// 		(事件玩家.pharah_timer > 0) ||
-	// 		(事件玩家.doomfist_count > 0) ||
-	// 		(事件玩家.doomfistr_only > 0) ||
-	// 		(事件玩家.zarya_hurt > 0) ||
-	// 		(事件玩家.mauga_flag[2] > 0) ||
-	// 		(事件玩家.mei_freeze[1] > 0) ||
-	// 		(事件玩家.freja_attack[0] > 0) ||
-	// 		(事件玩家.baptiste_shift_hp > 0) ||
-	// 		(事件玩家.winston_block[3] > 0)
-	// 	) == 真;
-	// }
-
 	动作
 	{
+		// 定时器数组索引说明：
+		// a_sys_timers[0]: 大招计时
+		// a_sys_timers[1]: 逃脱状态剩余时间
+		// a_sys_timers[2]: 渣客女王流血倒计时
+		// a_sys_timers[3]: 黑百合生命池倒计时
+		// a_sys_timers[4]: 莱因哈特守护回复倒计时
+		// a_sys_timers[5]: 法老之鹰增幅倒计时
+		// a_sys_timers[6]: 末日铁拳被动标记倒计时
+		// a_sys_timers[7]: 末日铁拳 only 标记倒计时
+		// a_sys_timers[8]: 查莉娅易伤倒计时
+		// a_sys_timers[9]: 毛加燃烧倒计时
+		// a_sys_timers[10]: 美冰冻倒计时
+		// a_sys_timers[11]: 芙蕾雅攻击倒计时
+		// a_sys_timers[12]: 巴蒂斯特位移回血倒计时
+		// a_sys_timers[13]: 温斯顿阻挡倒计时
+		// a_sys_timers[14]: 探奇技能记录倒计时
+		// a_sys_timers[15]: 朱诺火星增幅倒计时
+		// a_sys_timers[16]: 查莉娅能量衰减倒计时
+		// a_sys_timers[17]: 预留
+		// a_sys_timers[18]: 索杰恩Q伤害计数倒计时
+		// a_sys_timers[19]: 秩序之光E倒计时
+		// a_sys_timers[20]: 安燃被动倒计时
+		// a_sys_timers[21]: D.Va护甲恢复倒计时
+		// a_sys_timers[22]: 狂鼠被动倒计时
+		// a_sys_timers[23]: 骇灾相关倒计时
+		// a_sys_timers[24]: 死怨技能倒计时
 		While(真);
-			If(事件玩家.d_sys_ability_timer > 0);
-				事件玩家.d_sys_ability_timer -= 全局.args_system[3];
+			For 玩家变量(事件玩家, i_sys_timer_loop, 0, 数量(事件玩家.a_sys_timers) - 1, 1);
+				If(事件玩家.a_sys_timers[i_sys_timer_loop] > 0);
+					事件玩家.a_sys_timers[i_sys_timer_loop] -= 全局.args_system[3];
+				Else;
+					事件玩家.a_sys_timers[i_sys_timer_loop] = 0.0;
+				End;
 			End;
-
-			If(事件玩家.a_sys_user_status[全局.t_enum_escape] > 0);
-				事件玩家.a_sys_user_status[全局.t_enum_escape] -= 全局.args_system[3];
-			End;
-			If(事件玩家.junkerqueen_timer > 0);
-				事件玩家.junkerqueen_timer -= 全局.args_system[3];
-			End;
-			If(事件玩家.widowmaker_hp_pool_timer > 0);
-				事件玩家.widowmaker_hp_pool_timer -= 全局.args_system[3];
-			End;
-			If(事件玩家.reinhardt_shield != 空 && 事件玩家.reinhardt_shield[0] > 0);
-				事件玩家.reinhardt_shield[0] -= 全局.args_system[3];
-			End;
-			If(事件玩家.pharah_timer[0] > 0);
-				事件玩家.pharah_timer[0] -= 全局.args_system[3];
-			End;
-			If(事件玩家.doomfist_count > 0);
-				事件玩家.doomfist_count -= 全局.args_system[3];
-			End;
-			If(事件玩家.doomfistr_only > 0);
-				事件玩家.doomfistr_only -= 全局.args_system[3];
-			End;
-			If(事件玩家.zarya_hurt > 0);
-				事件玩家.zarya_hurt -= 全局.args_system[3];
-			End;
-			If(事件玩家.mauga_flag[2] > 0);
-				事件玩家.mauga_flag[2] -= 全局.args_system[3];
-			End;
-			If(事件玩家.mei_freeze[1] > 0);
-				事件玩家.mei_freeze[1] -= 全局.args_system[3];
-			End;
-			If(事件玩家.freja_attack[0] > 0);
-				事件玩家.freja_attack[0] = 事件玩家.freja_attack[0] - 全局.args_system[3];
-			End;
-			If(事件玩家.baptiste_shift_hp > 0);
-				事件玩家.baptiste_shift_hp -= 全局.args_system[3];
-			End;
-			If(事件玩家.winston_block[3] > 0);
-				事件玩家.winston_block[3] -= 全局.args_system[3];
-			End;
-			If(事件玩家.venture_skill_record > 0);
-				事件玩家.venture_skill_record -= 全局.args_system[3];
-			End;
-			If(事件玩家.juno_count[1] > 0);
-				事件玩家.juno_count[1] -= 全局.args_system[3];
-			End;
-			If(事件玩家.zarya_energy[1] > 0);
-				事件玩家.zarya_energy[1] -= 全局.args_system[3];
-			End;
-			If(事件玩家.tracer_energy[4] > 0);
-				事件玩家.tracer_energy[4] -= 全局.args_system[3];
-			End;
-			If(事件玩家.sojourn_Q_demage_count[0] > 0);
-				事件玩家.sojourn_Q_demage_count[0] -= 全局.args_system[3];
-			End;
-			If(事件玩家.brigitte_healflag[1] > 0);
-				事件玩家.brigitte_healflag[1] -= 全局.args_system[3];
-			End;
-			If(事件玩家.symmetra_demage[2] > 0);
-				事件玩家.symmetra_demage[2] -= 全局.args_system[3];
-			End;
-			If(事件玩家.anran_args[0] > 0);
-				事件玩家.anran_args[0] -= 全局.args_system[3];
-			End;
-			If(事件玩家.dva_armor_recover[3] > 0);
-				事件玩家.dva_armor_recover[3] -= 全局.args_system[3];
-			End;
-			If(事件玩家.junkrat_args[1] > 0);
-				事件玩家.junkrat_args[1] -= 全局.args_system[3];
-			End;
-			If(事件玩家.vars_hazard[0] > 0);
-				事件玩家.vars_hazard[0] -= 全局.args_system[3];
-			End;
-			If(事件玩家.shion_args[0] > 0);
-				事件玩家.shion_args[0] -= 全局.args_system[3];
-			End;
-			// If(事件玩家.illari_i[2] > 0);
-			// 	事件玩家.illari_i[2] -= 全局.args_system[3];
-			// End;
-			等待(全局.args_system[3], 当为“假”时中止);
+			等待(全局.args_system[3], 无视条件);
 		End;
 	}
 }
@@ -887,7 +812,8 @@
 
 	动作
 	{
-		事件玩家.d_sys_ability_timer = 30;
+		// 大招计时
+		事件玩家.a_sys_timers[0] = 30;
 	}
 }
 
@@ -1054,7 +980,8 @@
 
 	动作
 	{
-		事件玩家.a_sys_user_status[全局.t_enum_escape] = 7;
+		// 逃脱状态剩余时间
+		事件玩家.a_sys_timers[1] = 7;
 		等待(1.0, 无视条件);
 	}
 }
@@ -1637,7 +1564,7 @@
 			事件玩家.sys_ultra_reasons = 数组(事件玩家.sys_ultra_score[1], 事件玩家.sys_ultra_score[2]);
 			If(
 				正在使用终极技能(事件玩家) || 正在人格复制(事件玩家) ||
-				(事件玩家.sys_ultra_score[7] > 0 && 事件玩家.d_sys_ability_timer >= 事件玩家.sys_ultra_score[7])
+				(事件玩家.sys_ultra_score[7] > 0 && 事件玩家.a_sys_timers[0] >= 事件玩家.sys_ultra_score[7])
 			);
 				事件玩家.sys_ultra_reasons[0] += 事件玩家.sys_ultra_score[3];
 				事件玩家.sys_ultra_reasons[1] += 事件玩家.sys_ultra_score[4];
@@ -2141,9 +2068,6 @@
 
 	动作
 	{
-		创建HUD文本(事件玩家, 空, 单次赋值(所用英雄(事件玩家)), 空, 顶部, 0, 颜色(白色), 颜色(白色), 颜色(白色), 全部禁用, 默认可见度);
-		事件玩家.sys_default_status_pool[数量(事件玩家.sys_default_status_pool)] = 数组(全局.t_enum_uhd_text, 上一个文本ID, 总计消耗时间, -1, 所用英雄(事件玩家), 自定义字符串("INIT"));
-
 		If(所用英雄(事件玩家) == 英雄(美));
 			事件玩家.sys_button_list[数组值的索引(全局.a_sys_all_buttons, 按钮(技能2))] += 1;
 			事件玩家.sys_default_status_pool[数量(事件玩家.sys_default_status_pool)] = 数组(全局.t_enum_disable_button, 数组(事件玩家, 按钮(技能2)), 总计消耗时间, -1, 英雄(美), 自定义字符串("INIT"));
@@ -2289,12 +2213,12 @@
 		End;
 
 		If(所用英雄(事件玩家) == 英雄(法老之鹰));
-			创建效果((事件玩家.pharah_timer[0] > 1 && 存活(事件玩家)) ? 所有玩家(所有队伍) : 空, 治疗目标激活效果, 所在队伍(事件玩家), 事件玩家, 0, 可见，位置和半径);
+			创建效果((事件玩家.a_sys_timers[5] > 1 && 存活(事件玩家)) ? 所有玩家(所有队伍) : 空, 治疗目标激活效果, 所在队伍(事件玩家), 事件玩家, 0, 可见，位置和半径);
 			事件玩家.sys_default_status_pool[数量(事件玩家.sys_default_status_pool)] = 数组(全局.t_enum_effect, 最后创建的实体, 总计消耗时间, -1, 英雄(法老之鹰), 自定义字符串("INIT"));
-			创建效果((事件玩家.pharah_timer[0] <= 1 && 存活(事件玩家)) ? 所有玩家(所有队伍) : 空, “天使”伤害强化效果, 所在队伍(事件玩家), 事件玩家, 0, 可见，位置和半径);
+			创建效果((事件玩家.a_sys_timers[5] <= 1 && 存活(事件玩家)) ? 所有玩家(所有队伍) : 空, “天使”伤害强化效果, 所在队伍(事件玩家), 事件玩家, 0, 可见，位置和半径);
 			事件玩家.sys_default_status_pool[数量(事件玩家.sys_default_status_pool)] = 数组(全局.t_enum_effect, 最后创建的实体, 总计消耗时间, -1, 英雄(法老之鹰), 自定义字符串("INIT"));
 
-			开始伤害调整(所有玩家(所有队伍), 事件玩家.pharah_timer[0] <= 1 ? 事件玩家 : 空, 130, 受伤害者，伤害者及伤害百分比);
+			开始伤害调整(所有玩家(所有队伍), 事件玩家.a_sys_timers[5] <= 1 ? 事件玩家 : 空, 130, 受伤害者，伤害者及伤害百分比);
 			事件玩家.sys_default_status_pool[数量(事件玩家.sys_default_status_pool)] = 数组(全局.t_enum_damage_adjust, 上一个伤害调整ID, 总计消耗时间, -1, 英雄(法老之鹰), 自定义字符串("INIT"));
 		End;
 
@@ -2348,7 +2272,7 @@
 			事件玩家.sys_default_status_pool[数量(事件玩家.sys_default_status_pool)] = 数组(全局.t_enum_damage_adjust, 上一个伤害调整ID, 总计消耗时间, -1, 英雄(骇灾), 自定义字符串("INIT"));
 			开始伤害调整(事件玩家, 所有玩家(所有队伍), 100 - 较小((1.0 - 标准化生命值(事件玩家)) * 50, 30), 受伤害者，伤害者及伤害百分比);
 			事件玩家.sys_default_status_pool[数量(事件玩家.sys_default_status_pool)] = 数组(全局.t_enum_damage_adjust, 上一个伤害调整ID, 总计消耗时间, -1, 英雄(骇灾), 自定义字符串("INIT"));
-			开始治疗调整(事件玩家, 所有玩家(所有队伍), 事件玩家.vars_hazard[0] > 0 ? 117 : 100, 受治疗者，治疗者及治疗百分比);
+			开始治疗调整(事件玩家, 所有玩家(所有队伍), 事件玩家.a_sys_timers[23] > 0 ? 117 : 100, 受治疗者，治疗者及治疗百分比);
 			事件玩家.sys_default_status_pool[数量(事件玩家.sys_default_status_pool)] = 数组(全局.t_enum_heal_adjust, 上一个伤害调整ID, 总计消耗时间, -1, 英雄(骇灾), 自定义字符串("INIT"));
 		End;
 
@@ -2662,8 +2586,8 @@
 				停止按下按钮(事件玩家, 按钮(终极技能));
 			Else If(
 				正在使用终极技能(事件玩家) &&
-				事件玩家.d_sys_ability_timer > 26 &&
-				数量(已过滤的数组(范围内玩家(眼睛位置(事件玩家), 8.5, 对方队伍(所在队伍(事件玩家)), 表面), 存活(当前数组元素) && 生命值(当前数组元素) * 随机实数(0.8, 1.05) <= (30.0 - 事件玩家.d_sys_ability_timer) * 125)) > 随机实数(0, 3)
+				事件玩家.a_sys_timers[0] > 26 &&
+				数量(已过滤的数组(范围内玩家(眼睛位置(事件玩家), 8.5, 对方队伍(所在队伍(事件玩家)), 表面), 存活(当前数组元素) && 生命值(当前数组元素) * 随机实数(0.8, 1.05) <= (30.0 - 事件玩家.a_sys_timers[0]) * 125)) > 随机实数(0, 3)
 			);
 				开始按下按钮(事件玩家, 按钮(终极技能));
 				等待(0.05, 无视条件);
@@ -2844,7 +2768,7 @@
 				停止按下按钮(事件玩家, 按钮(终极技能));
 			Else If(
 				事件玩家.sys_ultra_lock[0] != 真 &&
-				数量(已过滤的数组(所有存活玩家(所在队伍(事件玩家)), 在视野内(事件玩家, 当前数组元素, 40) && 相距距离(事件玩家, 当前数组元素) <= 随机实数(10, 20) && (生命值(当前数组元素) / 当前数组元素.sys_static_max_hp) < 随机实数(0.3, 0.6) && 当前数组元素.a_sys_user_status[全局.t_enum_escape] > 3)) > 0
+				数量(已过滤的数组(所有存活玩家(所在队伍(事件玩家)), 在视野内(事件玩家, 当前数组元素, 40) && 相距距离(事件玩家, 当前数组元素) <= 随机实数(10, 20) && (生命值(当前数组元素) / 当前数组元素.sys_static_max_hp) < 随机实数(0.3, 0.6) && 当前数组元素.a_sys_timers[1] > 3)) > 0
 			);
 				开始按下按钮(事件玩家, 按钮(终极技能));
 				等待(0.1, 无视条件);
@@ -3159,7 +3083,9 @@
 		If(事件玩家.mei_s_timer[1] == 空 || (总计消耗时间 - 事件玩家.mei_s_timer[1]) >= 1.5);
 			伤害(事件玩家, 事件玩家.mei_s_timer[0], 50);
 			治疗(事件玩家.mei_s_timer[0], 事件玩家.mei_s_timer[0], 10);
-			事件玩家.mei_freeze = 数组(事件玩家.mei_freeze[0]+5, 1.0, 事件玩家.mei_s_timer[0]);
+			事件玩家.mei_freeze = 数组(事件玩家.mei_freeze[0]+5, 事件玩家.mei_s_timer[0]);
+				// 美冰冻倒计时
+				事件玩家.a_sys_timers[10] = 1.0;
 			事件玩家.mei_s_timer[1] = 总计消耗时间;
 			If(技能冷却时间(事件玩家.mei_s_timer[0], 按钮(技能1)) > 0);
 				设置技能冷却(事件玩家.mei_s_timer[0], 按钮(技能1), 技能冷却时间(事件玩家.mei_s_timer[0], 按钮(技能1)) - 1.0);
@@ -3336,7 +3262,9 @@
 		End;
 
 		If(事件玩家.sys_softirq[8][3] > 0);
-			事件玩家.mei_freeze = 数组(事件玩家.mei_freeze[0]+事件玩家.sys_softirq[8][3], 1.0, 事件玩家.sys_softirq[8][0]);
+			事件玩家.mei_freeze = 数组(事件玩家.mei_freeze[0]+事件玩家.sys_softirq[8][3], 事件玩家.sys_softirq[8][0]);
+				// 美冰冻倒计时
+				事件玩家.a_sys_timers[10] = 1.0;
 		End;
 
 		事件玩家.sys_softirq[8] = 空;
@@ -3359,7 +3287,9 @@
 
 	动作
 	{
-		被攻击方.mei_freeze = 数组(被攻击方.mei_freeze[0]+1.25, 2.0, 攻击方);
+		被攻击方.mei_freeze = 数组(被攻击方.mei_freeze[0]+1.25, 攻击方);
+			// 美冰冻倒计时
+			被攻击方.a_sys_timers[10] = 2.0;
 	}
 }
 
@@ -3376,12 +3306,12 @@
 	{
 		(数组包含(全局.sys_tank, 所用英雄(事件玩家)) ? (事件玩家.mei_freeze[0] >= 46) : (事件玩家.mei_freeze[0] >= 21)) == 真;
 		事件玩家.a_sys_user_status[全局.t_enum_status_immunity] <= 0;
-		实体存在(事件玩家.mei_freeze[2]) == 真;
+		实体存在(事件玩家.mei_freeze[1]) == 真;
 	}
 
 	动作
 	{
-		设置状态(事件玩家, 事件玩家.mei_freeze[2], 冰冻, 数组包含(全局.sys_tank, 所用英雄(事件玩家)) ? 1.5 : 2);
+		设置状态(事件玩家, 事件玩家.mei_freeze[1], 冰冻, 数组包含(全局.sys_tank, 所用英雄(事件玩家)) ? 1.5 : 2);
 		事件玩家.mei_freeze = 空;
 	}
 }
@@ -3398,7 +3328,7 @@
 	条件
 	{
 		事件玩家.mei_freeze[0] > 0;
-		事件玩家.mei_freeze[1] <= 0;
+		事件玩家.a_sys_timers[10] <= 0;
 	}
 
 	动作
@@ -3442,7 +3372,7 @@
 	{
 		存活(事件玩家) == 真;
 		事件玩家.sys_is_ai == 真;
-		数量(已过滤的数组(范围内玩家(眼睛位置(事件玩家), 20, 所在队伍(事件玩家), 关闭), 当前数组元素 != 事件玩家 && 存活(当前数组元素) && (生命值(当前数组元素) / 当前数组元素.sys_static_max_hp) < 0.5 && 当前数组元素.a_sys_user_status[全局.t_enum_escape] > 0)) > 0;
+		数量(已过滤的数组(范围内玩家(眼睛位置(事件玩家), 20, 所在队伍(事件玩家), 关闭), 当前数组元素 != 事件玩家 && 存活(当前数组元素) && (生命值(当前数组元素) / 当前数组元素.sys_static_max_hp) < 0.5 && 当前数组元素.a_sys_timers[1] > 0)) > 0;
 		技能冷却时间(事件玩家, 按钮(技能1)) <= 0;
 	}
 
@@ -4347,7 +4277,7 @@
 	条件
 	{
 		实体存在(选择英雄的玩家(英雄(布丽吉塔), 所在队伍(事件玩家))) == 真;
-		((事件玩家.a_sys_user_status[全局.t_enum_escape] <= 0) || 在重生室中(事件玩家)) == 真;
+		((事件玩家.a_sys_timers[1] <= 0) || 在重生室中(事件玩家)) == 真;
 	}
 
 	动作
@@ -5335,7 +5265,8 @@
 	动作
 	{
 		等待直到(!正在使用技能 1(事件玩家), 6.0);
-		事件玩家.dva_armor_recover[3] = 1.0;
+		// 狂鼠被动倒计时
+		事件玩家.a_sys_timers[22] = 1.0;
 	}
 }
 
@@ -5363,7 +5294,7 @@
 		);
 			开始治疗调整(被攻击方, 所有玩家(所有队伍), 数组包含(全局.sys_tank, 所用英雄(被攻击方)) ? 87.5 : 75, 全部禁用);
 			被攻击方.sys_default_status_pool[数量(被攻击方.sys_default_status_pool)] = 数组(全局.t_enum_heal_adjust, 上一个治疗调整ID, 总计消耗时间, 3, 空, 自定义字符串("DVA Debuff"));
-		Else If(事件技能 == 按钮(近身攻击) && (正在使用技能 1(攻击方) || 攻击方.dva_armor_recover[3] > 0));
+		Else If(事件技能 == 按钮(近身攻击) && (正在使用技能 1(攻击方) || 攻击方.a_sys_timers[22] > 0));
 			伤害(被攻击方, 攻击方, 生命值(攻击方) * 0.1);
 			播放效果(所有玩家(所有队伍), 有害爆炸, 所在队伍(攻击方), 被攻击方, 3.0);
 		End;
@@ -5399,6 +5330,8 @@
 			事件玩家.sys_default_status_pool[数量(事件玩家.sys_default_status_pool)] = 数组(全局.t_enum_hp_pool, 最后创建的生命池, 总计消耗时间, 5, 英雄(D.Va), 自定义字符串("DvaArmor{0}", 事件玩家.dva_armor_recover[2]));
 		End;
 		事件玩家.dva_armor_recover[2] = (事件玩家.dva_armor_recover[2] + 1) % 10;
+		// D.Va护甲恢复倒计时
+		事件玩家.a_sys_timers[21] = 1.0;
 	}
 }
 
@@ -5521,7 +5454,8 @@
 
 	动作
 	{
-		事件玩家.baptiste_shift_hp = 3.0;
+		// 巴蒂斯特位移回血倒计时
+		事件玩家.a_sys_timers[12] = 3.0;
 		设置状态(事件玩家, 事件玩家.sys_softirq[20][0], 无法杀死, 3.0);
 
 		事件玩家.sys_softirq[20] = 空;
@@ -5568,7 +5502,7 @@
 
 	条件
 	{
-		事件玩家.baptiste_shift_hp > 0;
+		事件玩家.a_sys_timers[12] > 0;
 		具有状态(事件玩家, 无法杀死) == 真;
 		存活(事件玩家) == 真;
 		生命值(事件玩家) <= 1;
@@ -5577,7 +5511,8 @@
 	动作
 	{
 		等待(0.25, 无视条件);
-		事件玩家.baptiste_shift_hp = 0;
+		// 巴蒂斯特位移回血倒计时
+		事件玩家.a_sys_timers[12] = 0;
 		清除状态(事件玩家, 无法杀死);
 	}
 }
@@ -6500,20 +6435,24 @@
 	{
 		全局.args_system[4] == 真;
 		事件技能 == 按钮(辅助攻击模式);
-		(攻击方.doomfistr_only <= 0 || 被攻击方.doomfist_count > 0) == 真;
+		(攻击方.a_sys_timers[7] <= 0 || 被攻击方.a_sys_timers[6] > 0) == 真;
 	}
 
 	动作
 	{
-		If(被攻击方.doomfist_count <= 0);
+		If(被攻击方.a_sys_timers[6] <= 0);
 			伤害(被攻击方, 攻击方, 45);
-			攻击方.doomfistr_only = 1.0;
+			// 末日铁拳 only 标记倒计时
+			攻击方.a_sys_timers[7] = 1.0;
 			If(被攻击方.a_sys_user_status[全局.t_enum_status_immunity] <= 0.0);
-				被攻击方.doomfist_count = 1.0;
+				// 末日铁拳被动标记倒计时
+				被攻击方.a_sys_timers[6] = 1.0;
 			End;
 		Else;
-			被攻击方.doomfist_count = 0;
-			攻击方.doomfistr_only = 0;
+			// 末日铁拳被动标记倒计时
+			被攻击方.a_sys_timers[6] = 0;
+			// 末日铁拳 only 标记倒计时
+			攻击方.a_sys_timers[7] = 0;
 			If(被攻击方.a_sys_user_status[全局.t_enum_status_immunity] <= 0.0);
 				伤害(被攻击方, 攻击方, 较大(60, 较小(事件伤害 * 2.25, 90)));
 			End;
@@ -6539,13 +6478,15 @@
 
 	动作
 	{
-		If(被攻击方.doomfist_count <= 0);
+		If(被攻击方.a_sys_timers[6] <= 0);
 			伤害(被攻击方, 攻击方, 较小(75-事件伤害, 50));
 			If(被攻击方.a_sys_user_status[全局.t_enum_status_immunity] <= 0.0);
-				被攻击方.doomfist_count = 1.0;
+				// 末日铁拳被动标记倒计时
+				被攻击方.a_sys_timers[6] = 1.0;
 			End;
 		Else;
-			被攻击方.doomfist_count = 0;
+			// 末日铁拳被动标记倒计时
+			被攻击方.a_sys_timers[6] = 0;
 			If(被攻击方.a_sys_user_status[全局.t_enum_status_immunity] <= 0.0);
 				伤害(被攻击方, 攻击方, 较小(40-事件伤害, 30));
 				设置弹药(攻击方, 0, 6);
@@ -7195,7 +7136,7 @@
 	{
 		While(真);
 			等待(0.0625, 当为“假”时中止);
-			事件玩家.sojourn_Q_demage_count[1] += 1;
+			事件玩家.sojourn_Q_demage_count[0] += 1;
 		End;
 	}
 }
@@ -7216,8 +7157,9 @@
 
 	动作
 	{
-		事件玩家.sojourn_Q_demage_count[0] = 正在使用终极技能(事件玩家) ? 随机实数(0.75, 1.0) : 随机实数(1.0, 2.5);
-		事件玩家.sojourn_Q_demage_count[1] = 0;
+		// 索杰恩Q伤害计数倒计时
+		事件玩家.a_sys_timers[18] = 正在使用终极技能(事件玩家) ? 随机实数(0.75, 1.0) : 随机实数(1.0, 2.5);
+		事件玩家.sojourn_Q_demage_count[0] = 0;
 	}
 }
 
@@ -7235,12 +7177,12 @@
 		事件玩家.sys_is_ai == 真;
 		存活(事件玩家) == 真;
 		射线命中玩家(眼睛位置(事件玩家), 眼睛位置(事件玩家) + 面朝方向(事件玩家) * 50, 所有存活玩家(对方队伍(所在队伍(事件玩家))), 空, 假) != 空;
-		事件玩家.sojourn_Q_demage_count[0] <= 0;
+		事件玩家.a_sys_timers[18] <= 0;
 	}
 
 	动作
 	{
-		If(正在使用终极技能(事件玩家) || (事件玩家.sojourn_Q_demage_count[1] >= 随机实数(80, 110) * 标准化生命值(事件玩家)));
+		If(正在使用终极技能(事件玩家) || (事件玩家.sojourn_Q_demage_count[0] >= 随机实数(80, 110) * 标准化生命值(事件玩家)));
 			开始按下按钮(事件玩家, 按钮(辅助攻击模式));
 			等待(0.1, 无视条件);
 			停止按下按钮(事件玩家, 按钮(辅助攻击模式));
@@ -7269,7 +7211,7 @@
 			播放效果(所有玩家(所有队伍), 有害爆炸, 所在队伍(攻击方), 被攻击方, 较小(事件伤害 / 180 * 3.0, 3.0));
 		Else If(事件技能 == 按钮(主要攻击模式) && !正在使用终极技能(攻击方) && 攻击方.sojourn_bullet_count < 全局.args_sojourn[0]);
 			攻击方.sojourn_bullet_count += 1;
-			攻击方.sojourn_Q_demage_count[1] += 事件暴击 ? 9 : 4;
+			攻击方.sojourn_Q_demage_count[0] += 事件暴击 ? 9 : 4;
 		Else If(事件技能 == 按钮(技能2) && 被攻击方.a_sys_user_status[全局.t_enum_status_immunity] <= 0 && 数量(已过滤的数组(被攻击方.sys_default_status_pool, 当前数组元素[5] == 自定义字符串("SojournSpeed Debuff"))) <= 0);
 			被攻击方.i_sys_speed -= 25;
 			被攻击方.sys_default_status_pool[数量(被攻击方.sys_default_status_pool)] = 数组(全局.t_enum_speed, 数组(被攻击方, -25), 总计消耗时间, 0.5, 空, 自定义字符串("SojournSpeed Debuff"));
@@ -7408,10 +7350,10 @@
 			// 		数量(已过滤的数组(视角中的玩家(事件玩家, 对方队伍(所在队伍(事件玩家)), 15), 存活(当前数组元素) && 相距距离(事件玩家, 当前数组元素) <= 随机实数(15, 20) && 在视线内(眼睛位置(事件玩家), 所选位置(当前数组元素), 屏障不会阻挡视线))) > 0
 			// 	);
 			// 		事件玩家.winston_power[6] = (1-事件玩家.winston_power[0])*35 + (1-事件玩家.winston_power[5])*30 + (1-事件玩家.winston_power[4])*25 + 事件玩家.winston_power[2]*10;
-			// 		事件玩家.winston_power[7] = (终极技能充能百分比(事件玩家)>=100&&正在使用终极技能(事件玩家))?1.5:(事件玩家.winston_block[3]>=0.5?0.6:1.0);
+			// 		事件玩家.winston_power[7] = (终极技能充能百分比(事件玩家)>=100&&正在使用终极技能(事件玩家))?1.5:(事件玩家.a_sys_timers[13]>=0.5?0.6:1.0);
 			// 	Else;
 			// 		事件玩家.winston_power[6] = 事件玩家.winston_power[0]*35 + 事件玩家.winston_power[5]*30 + 事件玩家.winston_power[4]*25 + (1-事件玩家.winston_power[2])*10;
-			// 		事件玩家.winston_power[7] = (终极技能充能百分比(事件玩家)>=100&&正在使用终极技能(事件玩家))?0.2:(事件玩家.winston_block[3]>=0.5?0.6:1.0);
+			// 		事件玩家.winston_power[7] = (终极技能充能百分比(事件玩家)>=100&&正在使用终极技能(事件玩家))?0.2:(事件玩家.a_sys_timers[13]>=0.5?0.6:1.0);
 			// 	End;
 
 			// 	If(随机实数(20, 100) < 事件玩家.winston_power[6]*事件玩家.winston_power[7]);
@@ -7663,10 +7605,11 @@
 		事件玩家.winston_block[2] = 总计消耗时间;
 		事件玩家.winston_block[0] = (玩家英雄数据(事件玩家, 英雄(温斯顿), 阻挡伤害量) != 空数组) ? 玩家英雄数据(事件玩家, 英雄(温斯顿), 阻挡伤害量) : 0;
 
-		创建效果(事件玩家.winston_block[3] > 0 ? 所有玩家(所有队伍) : 空, 云, 颜色(黄色), 射线命中位置(事件玩家.winston_block[1], 事件玩家.winston_block[1] + 下 * 5 * (0.13+总计消耗时间-事件玩家.winston_block[2])^2, 空, 空, 假), 8.5, 可见，位置和半径);
+		创建效果(事件玩家.a_sys_timers[13] > 0 ? 所有玩家(所有队伍) : 空, 云, 颜色(黄色), 射线命中位置(事件玩家.winston_block[1], 事件玩家.winston_block[1] + 下 * 5 * (0.13+总计消耗时间-事件玩家.winston_block[2])^2, 空, 空, 假), 8.5, 可见，位置和半径);
 		事件玩家.sys_default_status_pool[数量(事件玩家.sys_default_status_pool)] = 数组(全局.t_enum_effect, 最后创建的实体, 总计消耗时间, 8.0, 英雄(温斯顿), 自定义字符串("Winston Heal"));
 
-		事件玩家.winston_block[3] = 8.0;
+		// 温斯顿阻挡倒计时
+		事件玩家.a_sys_timers[13] = 8.0;
 	}
 }
 
@@ -7681,12 +7624,12 @@
 
 	条件
 	{
-		事件玩家.winston_block[3] > 0;
+		事件玩家.a_sys_timers[13] > 0;
 	}
 
 	动作
 	{
-		While(事件玩家.winston_block[3] > 0);
+		While(事件玩家.a_sys_timers[13] > 0);
 			事件玩家.winston_block[4] = 射线命中位置(事件玩家.winston_block[1], 事件玩家.winston_block[1] + 下 * 5 * (0.13+总计消耗时间-事件玩家.winston_block[2])^2, 空, 空, 假);
 			事件玩家.winston_block[5] = (650 - 较大(0, 较小(650, (玩家英雄数据(事件玩家, 英雄(温斯顿), 阻挡伤害量) - 事件玩家.winston_block[0])))) / 650;
 			范围内玩家(事件玩家.winston_block[4], 5.5, 所在队伍(事件玩家), 关闭).sys_softirq[26] = 数组(事件玩家, 事件玩家.winston_block[5]);
@@ -7772,13 +7715,14 @@
 
 	条件
 	{
-		事件玩家.winston_block[3] > 0;
+		事件玩家.a_sys_timers[13] > 0;
 		玩家英雄数据(事件玩家, 英雄(温斯顿), 阻挡伤害量) - 事件玩家.winston_block[0] > 645;
 	}
 
 	动作
 	{
-		事件玩家.winston_block[3] = 0.0;
+		// 温斯顿阻挡倒计时
+		事件玩家.a_sys_timers[13] = 0.0;
 		// 事件玩家.sys_default_status_pool = 映射的数组(事件玩家.sys_default_status_pool, 当前数组元素[5] == 自定义字符串("Winston Heal") ? 数组分割(当前数组元素, 0, 2) : 当前数组元素);
 	}
 }
@@ -7947,10 +7891,11 @@
 	动作
 	{
 		If(数量(已过滤的数组(被攻击方.sys_default_status_pool, 当前数组元素[5] == 自定义字符串("Zarya Graviton Surge Debuff"))) <= 0);
-			开始伤害调整(被攻击方, 所有玩家(所在队伍(攻击方)), 被攻击方.zarya_hurt > 0 ? 125 : 100, 受伤害者，伤害者及伤害百分比);
+			开始伤害调整(被攻击方, 所有玩家(所在队伍(攻击方)), 被攻击方.a_sys_timers[8] > 0 ? 125 : 100, 受伤害者，伤害者及伤害百分比);
 			被攻击方.sys_default_status_pool[数量(被攻击方.sys_default_status_pool)] = 数组(全局.t_enum_damage_adjust, 上一个伤害调整ID, 总计消耗时间, 3.0, 空, 自定义字符串("Zarya Graviton Surge Debuff"));
 		End;
-		被攻击方.zarya_hurt = 0.6;
+		// 查莉娅易伤倒计时
+		被攻击方.a_sys_timers[8] = 0.6;
 		等待(0.4, 无视条件);
 	}
 }
@@ -8147,7 +8092,8 @@
 	{
 		治疗(事件玩家, 事件玩家, (玩家英雄数据(事件玩家, 英雄(查莉娅), 阻挡伤害量) - 事件玩家.zarya_energy[2])/2.5);
 		事件玩家.zarya_energy[0] = 较小(100, 事件玩家.zarya_energy[0]+(玩家英雄数据(事件玩家, 英雄(查莉娅), 阻挡伤害量) - 事件玩家.zarya_energy[2])/5.0);
-		事件玩家.zarya_energy[1] = 2.0;
+		// 查莉娅能量衰减倒计时
+		事件玩家.a_sys_timers[16] = 2.0;
 		事件玩家.zarya_energy[2] = 玩家英雄数据(事件玩家, 英雄(查莉娅), 阻挡伤害量);
 	}
 }
@@ -8170,7 +8116,8 @@
 	动作
 	{
 		事件玩家.zarya_energy[0] = 0;
-		事件玩家.zarya_energy[1] = 0;
+		// 查莉娅能量衰减倒计时
+		事件玩家.a_sys_timers[16] = 0;
 		事件玩家.zarya_energy[2] = 玩家英雄数据(事件玩家, 英雄(查莉娅), 阻挡伤害量);
 	}
 }
@@ -8187,7 +8134,7 @@
 	条件
 	{
 		事件玩家.zarya_energy[0] > 0;
-		事件玩家.zarya_energy[1] <= 0;
+		事件玩家.a_sys_timers[16] <= 0;
 	}
 
 	动作
@@ -8254,7 +8201,8 @@
 		开始持续治疗(事件玩家.symmetra_demage[5], 事件玩家, 6, 30);
 		事件玩家.sys_default_status_pool[数量(事件玩家.sys_default_status_pool)] = 数组(全局.t_enum_heal_continued, 上一个持续治疗效果ID, 总计消耗时间, 6.0, 英雄(秩序之光), 自定义字符串("SymmetraE"));
 
-		事件玩家.symmetra_demage[2] = 6.0;
+		// 秩序之光E倒计时
+		事件玩家.a_sys_timers[19] = 6.0;
 	}
 }
 
@@ -8270,12 +8218,13 @@
 	条件
 	{
 		正在使用技能 2(事件玩家) != 真;
-		(事件玩家.symmetra_demage[2] > 0 || 数量(已过滤的数组(事件玩家.sys_default_status_pool, 当前数组元素[5] == 自定义字符串("SymmetraE"))) > 0) == 真;
+		(事件玩家.a_sys_timers[19] > 0 || 数量(已过滤的数组(事件玩家.sys_default_status_pool, 当前数组元素[5] == 自定义字符串("SymmetraE"))) > 0) == 真;
 	}
 
 	动作
 	{
-		事件玩家.symmetra_demage[2] = 0;
+		// 秩序之光E倒计时
+		事件玩家.a_sys_timers[19] = 0;
 		事件玩家.sys_default_status_pool = 映射的数组(事件玩家.sys_default_status_pool, 字符串包含(当前数组元素[5], 自定义字符串("SymmetraE")) ? 数组分割(当前数组元素, 0, 2) : 当前数组元素);
 	}
 }
@@ -8518,7 +8467,7 @@
 
 	动作
 	{
-		已过滤的数组(范围内玩家(眼睛位置(事件玩家), (事件玩家.symmetra_demage[2] > 0 ? 10 : 5), 所在队伍(事件玩家), 表面及敌方屏障), 存活(当前数组元素)).sys_softirq[1] = (
+		已过滤的数组(范围内玩家(眼睛位置(事件玩家), (事件玩家.a_sys_timers[19] > 0 ? 10 : 5), 所在队伍(事件玩家), 表面及敌方屏障), 存活(当前数组元素)).sys_softirq[1] = (
 			(玩家英雄数据(事件玩家, 英雄(秩序之光), 对英雄造成伤害量)-事件玩家.symmetra_demage[0])*0.15+(玩家英雄数据(事件玩家, 英雄(秩序之光), 对屏障造成伤害量)-事件玩家.symmetra_demage[1])*0.10
 		) * (事件玩家.symmetra_demage[1] > 0 ? 2.0 : 1.0);
 		事件玩家.symmetra_demage[0] = 玩家英雄数据(事件玩家, 英雄(秩序之光), 对英雄造成伤害量);
@@ -8577,7 +8526,8 @@
 
 	动作
 	{
-		被攻击方.junkerqueen_timer = 0.400;
+		// 渣客女王流血倒计时
+		被攻击方.a_sys_timers[2] = 0.400;
 		If(被攻击方.junkerqueen_effect != 空 && 攻击方 != 被攻击方.junkerqueen_effect[0]);
 			停止伤害调整(事件玩家.junkerqueen_effect[1]);
 			停止治疗调整(事件玩家.junkerqueen_effect[2]);
@@ -8604,7 +8554,7 @@
 
 	条件
 	{
-		((事件玩家.junkerqueen_timer <= 0) || (事件玩家.a_sys_user_status[全局.t_enum_status_immunity] > 0) || 具有状态(事件玩家, 相移) || 具有状态(事件玩家, 无敌)) == 真;
+		((事件玩家.a_sys_timers[2] <= 0) || (事件玩家.a_sys_user_status[全局.t_enum_status_immunity] > 0) || 具有状态(事件玩家, 相移) || 具有状态(事件玩家, 无敌)) == 真;
 		事件玩家.junkerqueen_effect != 空;
 	}
 
@@ -8772,7 +8722,7 @@
 	{
 		正在使用辅助武器(事件玩家) == 真;
 		数量(已过滤的数组(事件玩家.sys_default_status_pool, 当前数组元素[5] == 自定义字符串("Widowmaker HP"))) <= 0;
-		事件玩家.widowmaker_hp_pool_timer <= 0;
+		事件玩家.a_sys_timers[3] <= 0;
 	}
 
 	动作
@@ -8806,7 +8756,8 @@
 		等待(0.300, 当为“假”时中止);
 		播放效果(攻击方, 状态爆炸声音, 颜色(白色), 攻击方, 9999);
 		播放效果(被攻击方, 状态爆炸声音, 颜色(白色), 被攻击方, 9999);
-		事件玩家.widowmaker_hp_pool_timer = 正在使用终极技能(事件玩家) ? 2 : 6;
+		// 黑百合生命池倒计时
+		事件玩家.a_sys_timers[3] = 正在使用终极技能(事件玩家) ? 2 : 6;
 	}
 }
 
@@ -8822,7 +8773,7 @@
 	条件
 	{
 		数量(已过滤的数组(事件玩家.sys_default_status_pool, 当前数组元素[5] == 自定义字符串("Widowmaker HP"))) > 0;
-		(所用英雄(事件玩家) != 英雄(黑百合) || 正在使用辅助武器(事件玩家) != 真 || 事件玩家.widowmaker_hp_pool_timer > 0) == 真;
+		(所用英雄(事件玩家) != 英雄(黑百合) || 正在使用辅助武器(事件玩家) != 真 || 事件玩家.a_sys_timers[3] > 0) == 真;
 	}
 
 	动作
@@ -9560,7 +9511,9 @@
 	动作
 	{
 		If(被攻击方.reinhardt_shield[1] + 事件伤害 > 生命值(被攻击方) * 0.300);
-			被攻击方.reinhardt_shield = 数组(0, 0);
+			被攻击方.reinhardt_shield = 数组(空, 0);
+			// 莱因哈特守护回复倒计时
+			被攻击方.a_sys_timers[4] = 0;
 
 			事件玩家.i_sys_speed += 30;
 			事件玩家.sys_default_status_pool[数量(事件玩家.sys_default_status_pool)] = 数组(全局.t_enum_speed, 数组(事件玩家, 30), 总计消耗时间, 5.00, 英雄(莱因哈特), 空);
@@ -9580,7 +9533,9 @@
 
 			等待(10, 当为“假”时中止);
 		End;
-			被攻击方.reinhardt_shield = 数组(3, 被攻击方.reinhardt_shield[1] + 事件伤害);
+			被攻击方.reinhardt_shield = 数组(空, 被攻击方.reinhardt_shield[1] + 事件伤害);
+			// 莱因哈特守护回复倒计时
+			被攻击方.a_sys_timers[4] = 3;
 		Else;
 	}
 }
@@ -9598,12 +9553,14 @@
 	{
 		事件玩家.reinhardt_shield != 空;
 		事件玩家.reinhardt_shield[1] > 0;
-		事件玩家.reinhardt_shield[0] <= 0;
+		事件玩家.a_sys_timers[4] <= 0;
 	}
 
 	动作
 	{
-		事件玩家.reinhardt_shield = 数组(0, 0);
+		事件玩家.reinhardt_shield = 数组(空, 0);
+			// 莱因哈特守护回复倒计时
+			事件玩家.a_sys_timers[4] = 0;
 	}
 }
 
@@ -10220,7 +10177,8 @@
 		事件玩家.mauga_range[2] = 已过滤的数组(范围内玩家(眼睛位置(事件玩家), 35, 对方队伍(所在队伍(事件玩家)), 表面及全部屏障), 存活(当前数组元素));
 		事件玩家.mauga_range[2].mauga_flag[0] += 10;
 		事件玩家.mauga_range[2].mauga_flag[1] = 事件玩家;
-		事件玩家.mauga_range[2].mauga_flag[2] = 3.0;
+		// 毛加燃烧倒计时
+		事件玩家.mauga_range[2].a_sys_timers[9] = 3.0;
 
 		开始伤害调整(已过滤的数组(范围内玩家(眼睛位置(事件玩家), 10.5, 所在队伍(事件玩家), 表面及敌方屏障), 存活(当前数组元素) && 事件玩家 != 当前数组元素), 所有玩家(所有队伍), 70, 受伤害者和伤害者);
 		事件玩家.sys_default_status_pool[数量(事件玩家.sys_default_status_pool)] = 数组(全局.t_enum_damage_adjust, 上一个伤害调整ID, 总计消耗时间, 3, 英雄(毛加), 自定义字符串("Mauga Cardiac Overdrive Heal"));
@@ -10319,7 +10277,8 @@
 			事件玩家.mauga_range[0] = 已过滤的数组(范围内玩家(眼睛位置(事件玩家), 7.5, 对方队伍(所在队伍(事件玩家)), 表面及敌方屏障), 存活(当前数组元素));
 			事件玩家.mauga_range[0].mauga_flag[0] += 2;
 			事件玩家.mauga_range[0].mauga_flag[1] = 事件玩家;
-			事件玩家.mauga_range[0].mauga_flag[2] = 3.0;
+			// 毛加燃烧倒计时
+			事件玩家.mauga_range[0].a_sys_timers[9] = 3.0;
 			等待(1.0, 当为“假”时中止);
 			// 等待直到((数量(已过滤的数组(范围内玩家(眼睛位置(事件玩家), 10.5, 对方队伍(所在队伍(事件玩家)), 表面), 存活(当前数组元素))) > 0) || (!存活(事件玩家)), 99999);
 		End;
@@ -10347,7 +10306,8 @@
 			If(实体存在(事件玩家.mauga_range[1]));
 				事件玩家.mauga_range[1].mauga_flag[0] += 2;
 				事件玩家.mauga_range[1].mauga_flag[1] = 事件玩家;
-				事件玩家.mauga_range[1].mauga_flag[2] = 3.0;
+				// 毛加燃烧倒计时
+				事件玩家.mauga_range[1].a_sys_timers[9] = 3.0;
 				// If(!具有状态(事件玩家.mauga_range[1], 燃烧));
 				// 	伤害(事件玩家.mauga_range[1], 事件玩家, 5);
 				// End;
@@ -10376,9 +10336,10 @@
 	{
 		被攻击方.mauga_flag[0] += 10;
 		被攻击方.mauga_flag[1] = 攻击方;
-		被攻击方.mauga_flag[2] = 3.0;
+		// 毛加燃烧倒计时
+		被攻击方.a_sys_timers[9] = 3.0;
 		If(事件暴击);
-			被攻击方.mauga_flag[5] = 真;
+			被攻击方.mauga_flag[4] = 真;
 		End;
 	}
 }
@@ -10403,20 +10364,20 @@
 	动作
 	{
 		While(真);
-			If(事件玩家.mauga_flag[3] == 空 || 事件玩家.mauga_flag[4] == 空 || (总计消耗时间 - 事件玩家.mauga_flag[4] >= 4) || !具有状态(事件玩家, 燃烧) || 正在使用技能 2(事件玩家.mauga_flag[1]) || 正在使用终极技能(事件玩家.mauga_flag[1]) || 事件玩家.mauga_flag[5] == 真);
+			If(事件玩家.mauga_flag[2] == 空 || 事件玩家.mauga_flag[3] == 空 || (总计消耗时间 - 事件玩家.mauga_flag[3] >= 4) || !具有状态(事件玩家, 燃烧) || 正在使用技能 2(事件玩家.mauga_flag[1]) || 正在使用终极技能(事件玩家.mauga_flag[1]) || 事件玩家.mauga_flag[4] == 真);
 				设置状态(事件玩家, 事件玩家.mauga_flag[1], 燃烧, 4);
-				停止持续伤害(事件玩家.mauga_flag[3]);
-				开始持续伤害(事件玩家, 事件玩家.mauga_flag[1], 4, (正在使用技能 2(事件玩家.mauga_flag[1]) || 正在使用终极技能(事件玩家.mauga_flag[1]) || 事件玩家.mauga_flag[5] == 真) ? 20 : 15);
-				事件玩家.mauga_flag[3] = 上一个持续伤害效果ID;
-				事件玩家.mauga_flag[4] = 总计消耗时间;
-				事件玩家.mauga_flag[5] = 空;
-				If(正在使用技能 2(事件玩家.mauga_flag[1]) || 正在使用终极技能(事件玩家.mauga_flag[1]) || 事件玩家.mauga_flag[5] == 真);
+				停止持续伤害(事件玩家.mauga_flag[2]);
+				开始持续伤害(事件玩家, 事件玩家.mauga_flag[1], 4, (正在使用技能 2(事件玩家.mauga_flag[1]) || 正在使用终极技能(事件玩家.mauga_flag[1]) || 事件玩家.mauga_flag[4] == 真) ? 20 : 15);
+				事件玩家.mauga_flag[2] = 上一个持续伤害效果ID;
+				事件玩家.mauga_flag[3] = 总计消耗时间;
+				事件玩家.mauga_flag[4] = 空;
+				If(正在使用技能 2(事件玩家.mauga_flag[1]) || 正在使用终极技能(事件玩家.mauga_flag[1]) || 事件玩家.mauga_flag[4] == 真);
 					等待(1.0, 当为“假”时中止);
                 Else;
                     等待(0.25, 当为“假”时中止);
 				End;
 			End;
-			等待直到(事件玩家.mauga_flag[3] == 空 || 事件玩家.mauga_flag[4] == 空 || (总计消耗时间 - 事件玩家.mauga_flag[4] >= 4) || !具有状态(事件玩家, 燃烧) || 正在使用技能 2(事件玩家.mauga_flag[1]) || 正在使用终极技能(事件玩家.mauga_flag[1]) || 事件玩家.mauga_flag[5] == 真, 99999);
+			等待直到(事件玩家.mauga_flag[2] == 空 || 事件玩家.mauga_flag[3] == 空 || (总计消耗时间 - 事件玩家.mauga_flag[3] >= 4) || !具有状态(事件玩家, 燃烧) || 正在使用技能 2(事件玩家.mauga_flag[1]) || 正在使用终极技能(事件玩家.mauga_flag[1]) || 事件玩家.mauga_flag[4] == 真, 99999);
             等待(0.0, 当为“假”时中止);
 		End;
 	}
@@ -10455,20 +10416,21 @@
 	条件
 	{
 		事件玩家.mauga_flag != 空;
+		事件玩家.mauga_flag[2] != 空;
 		事件玩家.mauga_flag[3] != 空;
-		事件玩家.mauga_flag[4] != 空;
 		(!具有状态(事件玩家, 燃烧) || 事件玩家.a_sys_user_status[全局.t_enum_status_immunity] > 0 || !存活(事件玩家)) == 真;
 	}
 
 	动作
 	{
         If(事件玩家.a_sys_user_status[全局.t_enum_status_immunity] > 0 || !存活(事件玩家));
-            事件玩家.mauga_flag[2] = 0;
+            // 毛加燃烧倒计时
+            事件玩家.a_sys_timers[9] = 0;
         End;
         清除状态(事件玩家, 燃烧);
-		停止持续伤害(事件玩家.mauga_flag[3]);
+		停止持续伤害(事件玩家.mauga_flag[2]);
+		事件玩家.mauga_flag[2] = 空;
 		事件玩家.mauga_flag[3] = 空;
-		事件玩家.mauga_flag[4] = 空;
 	}
 }
 
@@ -10485,18 +10447,19 @@
 	{
         事件为急救包 == 真;
 		事件玩家.mauga_flag != 空;
+		事件玩家.mauga_flag[2] != 空;
 		事件玩家.mauga_flag[3] != 空;
-		事件玩家.mauga_flag[4] != 空;
         具有状态(事件玩家, 燃烧) == 真;
 	}
 
 	动作
 	{
-        事件玩家.mauga_flag[2] = 0;
+        // 毛加燃烧倒计时
+        事件玩家.a_sys_timers[9] = 0;
         清除状态(事件玩家, 燃烧);
-		停止持续伤害(事件玩家.mauga_flag[3]);
+		停止持续伤害(事件玩家.mauga_flag[2]);
+		事件玩家.mauga_flag[2] = 空;
 		事件玩家.mauga_flag[3] = 空;
-		事件玩家.mauga_flag[4] = 空;
 	}
 }
 
@@ -10511,7 +10474,7 @@
 
 	条件
 	{
-		事件玩家.mauga_flag[2] <= 0;
+		事件玩家.a_sys_timers[9] <= 0;
 		事件玩家.mauga_flag[0] > 0;
 	}
 
@@ -10519,7 +10482,8 @@
 	{
 		事件玩家.mauga_flag[0] = 0;
 		事件玩家.mauga_flag[1] = 空;
-		事件玩家.mauga_flag[2] = 0;
+		// 毛加燃烧倒计时
+		事件玩家.a_sys_timers[9] = 0;
 	}
 }
 
@@ -10654,12 +10618,13 @@
 
 	条件
 	{
-		事件玩家.pharah_timer[0] <= 0;
+		事件玩家.a_sys_timers[5] <= 0;
 	}
 
 	动作
 	{
-		事件玩家.pharah_timer[0] = 2;
+		// 法老之鹰增幅倒计时
+		事件玩家.a_sys_timers[5] = 2;
 		开始持续治疗(事件玩家, 事件玩家, 1.0, 55);
 	}
 }
@@ -10871,7 +10836,8 @@
 
 	动作
 	{
-		事件玩家.vars_hazard[0] = 3.0;
+		// Hazard相关倒计时
+		事件玩家.a_sys_timers[23] = 3.0;
 	}
 }
 
@@ -10912,7 +10878,8 @@
 
 	动作
 	{
-		事件玩家.freja_attack[0] = 1.5;
+		// 芙蕾雅攻击倒计时
+		事件玩家.a_sys_timers[11] = 1.5;
 	}
 }
 
@@ -10929,12 +10896,13 @@
 	{
 		(事件技能 == 按钮(主要攻击模式) || 事件技能 == 按钮(辅助攻击模式)) == 真;
 		被攻击方.a_sys_user_status[全局.t_enum_status_immunity] <= 0;
-		攻击方.freja_attack[0] > 0;
+		攻击方.a_sys_timers[11] > 0;
 	}
 
 	动作
 	{
-		攻击方.freja_attack[0] = 0.0;
+		// 芙蕾雅攻击倒计时
+		攻击方.a_sys_timers[11] = 0.0;
 		被攻击方.i_sys_speed -= 25;
 		被攻击方.sys_default_status_pool[数量(被攻击方.sys_default_status_pool)] = 数组(全局.t_enum_speed, 数组(被攻击方, -25), 总计消耗时间, 3, 空, 自定义字符串("FrejaSpeed Debuff"));
 
@@ -11099,7 +11067,8 @@
 
 	动作
 	{
-		事件玩家.venture_skill_record[0] = 5.0;
+		// 探奇技能记录倒计时
+		事件玩家.a_sys_timers[14] = 5.0;
 	}
 }
 
@@ -11115,13 +11084,14 @@
 	条件
 	{
 		正在使用主要武器(事件玩家) == 真;
-		事件玩家.venture_skill_record[0] > 0;
+		事件玩家.a_sys_timers[14] > 0;
 	}
 
 	动作
 	{
 		// 等待(0.08, 无视条件);
-		事件玩家.venture_skill_record[0] = 0;
+		// 探奇技能记录倒计时
+		事件玩家.a_sys_timers[14] = 0;
 		创建弹道(“秩序之光”光子发射器, 事件玩家, 眼睛位置(事件玩家) + 下 * 0.15 + 右 * 0.10, 空, 至地图, 伤害, 对方队伍(所在队伍(事件玩家)), 75, 0.627, 2, 有益爆炸, 爆炸声音, 0.015, 50, 正在使用技能 2(事件玩家) ? 0.64 : 0.32, 1.5, 0, 0);
 	}
 }
@@ -11190,7 +11160,9 @@
 	{
 		创建弹道(“天使”天使冲击枪, 治疗者, 所选位置(受治疗者), 上, 至地图, 治疗, 所在队伍(治疗者), 最大生命值(受治疗者) * 0.012 * (数组包含(全局.sys_tank, 所用英雄(受治疗者)) ? 全局.args_system[5] : 1.0), 1, 0, 有益爆炸, 爆炸声音, 1, 1000, 0.2, 0, 0, 0);
 
-		受治疗者.juno_count = 数组(较小(25, 受治疗者.juno_count+0.5), 5.0);
+		受治疗者.juno_count = 数组(较小(25, 受治疗者.juno_count+0.5), 空);
+			// 朱诺火星增幅倒计时
+			受治疗者.a_sys_timers[15] = 5.0;
 	}
 }
 
@@ -11211,7 +11183,9 @@
 
 	动作
 	{
-		受治疗者.juno_count = 数组(较小(25, 受治疗者.juno_count+5), 5.0);
+		受治疗者.juno_count = 数组(较小(25, 受治疗者.juno_count+5), 空);
+			// 朱诺火星增幅倒计时
+			受治疗者.a_sys_timers[15] = 5.0;
 		等待(3.0, 无视条件);
 	}
 }
@@ -11251,7 +11225,7 @@
 
 	条件
 	{
-		(事件玩家.juno_count[0] <= 0 || 事件玩家.juno_count[1] <= 0) == 真;
+		(事件玩家.juno_count[0] <= 0 || 事件玩家.a_sys_timers[15] <= 0) == 真;
 		数量(已过滤的数组(事件玩家.sys_default_status_pool, 当前数组元素[5] == 自定义字符串("Juno Inc"))) > 0;
 	}
 
@@ -11282,7 +11256,8 @@
 		开始持续治疗(事件玩家, 事件玩家, 4.0, 30);
 
 		While(正在使用技能 1(事件玩家));
-			事件玩家.a_sys_user_status[全局.t_enum_escape] = 0.0;
+			// 逃脱状态剩余时间
+			事件玩家.a_sys_timers[1] = 0.0;
 			等待(1.0, 无视条件);
 		End;
 	}
@@ -11919,12 +11894,12 @@
 	条件
 	{
 		玩家英雄数据(事件玩家, 英雄(安燃), 所有造成伤害量) != 空数组;
-		(玩家英雄数据(事件玩家, 英雄(安燃), 所有造成伤害量) - 事件玩家.anran_args[1]) * 0.08 * (事件玩家.anran_args[0] + 1) >= 5.0;
+		(玩家英雄数据(事件玩家, 英雄(安燃), 所有造成伤害量) - 事件玩家.anran_args[1]) * 0.08 * (事件玩家.a_sys_timers[20] + 1) >= 5.0;
 	}
 
 	动作
 	{
-		事件玩家.anran_args[2] = (玩家英雄数据(事件玩家, 英雄(安燃), 所有造成伤害量) - 事件玩家.anran_args[1]) * 0.08 * (事件玩家.anran_args[0] + 1);
+		事件玩家.anran_args[2] = (玩家英雄数据(事件玩家, 英雄(安燃), 所有造成伤害量) - 事件玩家.anran_args[1]) * 0.08 * (事件玩家.a_sys_timers[20] + 1);
 		事件玩家.anran_args[1] = 玩家英雄数据(事件玩家, 英雄(安燃), 所有造成伤害量);
 		If(标准化生命值(事件玩家) >= 1.0);
 			If(数量(已过滤的数组(事件玩家.sys_default_status_pool, 当前数组元素[5] == 自定义字符串("Anran{0}", 事件玩家.anran_args[3]))) == 1);
@@ -11960,13 +11935,13 @@
 	{
 		While(正在使用技能 1(事件玩家) || 正在使用技能 2(事件玩家) || 正在使用终极技能(事件玩家));
 			If(正在使用技能 1(事件玩家));
-				事件玩家.anran_args[0] += 2.5;
+				事件玩家.a_sys_timers[20] += 2.5;
 				等待直到(!正在使用技能 1(事件玩家), 30);
 			Else If(正在使用技能 2(事件玩家));
-				事件玩家.anran_args[0] += 2.5;
+				事件玩家.a_sys_timers[20] += 2.5;
 				等待直到(!正在使用技能 2(事件玩家), 30);
 			Else If(正在使用终极技能(事件玩家));
-				事件玩家.anran_args[0] += 6.0;
+				事件玩家.a_sys_timers[20] += 6.0;
 				等待直到(!正在使用终极技能(事件玩家), 30);
 			Else;
 				等待(0.0, 无视条件);
@@ -12066,7 +12041,9 @@
 			事件玩家.i_sys_speed += 30;
 			事件玩家.sys_default_status_pool[数量(事件玩家.sys_default_status_pool)] = 数组(全局.t_enum_speed, 数组(事件玩家, 30), 总计消耗时间, -1, 英雄(死怨), 自定义字符串("ShionMark"));
 
-			事件玩家.shion_args = 数组(3.0, 3, 1, 0, 0);
+			事件玩家.shion_args = 数组(空, 3, 1, 0, 0);
+				// 诗音技能倒计时
+				事件玩家.a_sys_timers[24] = 3.0;
 		End;
 
 		事件玩家.shion_args[3] = 正在使用技能 1(事件玩家);
@@ -12085,16 +12062,17 @@
 
 	条件
 	{
-		(事件玩家.shion_args[2] <= 0 || 事件玩家.shion_args[0] <= 0) == 真;
+		(事件玩家.shion_args[2] <= 0 || 事件玩家.a_sys_timers[24] <= 0) == 真;
 	}
 
 	动作
 	{
-		事件玩家.shion_args[0] = 0;
+		// 诗音技能倒计时
+		事件玩家.a_sys_timers[24] = 0;
 		事件玩家.shion_args[2] = 0;
 
 		等待(0.5, 无视条件);
-		If(事件玩家.shion_args[2] <= 0 || 事件玩家.shion_args[0] <= 0);
+		If(事件玩家.shion_args[2] <= 0 || 事件玩家.a_sys_timers[24] <= 0);
 			事件玩家.sys_default_status_pool = 映射的数组(事件玩家.sys_default_status_pool, 当前数组元素[5] == 自定义字符串("ShionMark") ? 数组分割(当前数组元素, 0, 2) : 当前数组元素);
 		End;
 	}
@@ -12119,7 +12097,8 @@
 	{
 		If(攻击方.shion_args[2] > 0);
 			攻击方.shion_args[2] = 0;
-			攻击方.shion_args[0] = 0;
+			// 诗音技能倒计时
+			攻击方.a_sys_timers[24] = 0;
 		End;
 
 		伤害(被攻击方, 攻击方, 10 * 攻击方.shion_args[1]);
