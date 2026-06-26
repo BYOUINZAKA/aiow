@@ -115,6 +115,8 @@
 		41: t_enum_uhd_text
 		42: t_enum_drain
 		90: a_sys_ai_name
+		91: a_sys_args_strings
+		92: s_string_delimiter
 		96: a_sys_init_count
 		97: a_sys_move_skills
 		98: a_sys_notices
@@ -254,6 +256,7 @@
 	2: do_clean_debuff
 	3: do_refresh_status_pool
 	4: do_projectile_land
+	5: string_concat
 	10: cb_ramattra_overheal
 }
 
@@ -488,23 +491,42 @@
 			英雄(美), 英雄(猎空), 英雄(源氏), 英雄(布丽吉塔), 英雄(死神), 英雄(西格玛), 英雄(安娜), 英雄(禅雅塔), 英雄(索杰恩), 英雄(温斯顿), 英雄(查莉娅), 英雄(路霸), 英雄(拉玛刹), 英雄(雾子), 英雄(毛加), 英雄(法老之鹰), 英雄(无漾), 英雄(斩仇), 英雄(瑞稀), 英雄(金驭), 英雄(狂鼠), 英雄(骇灾)
 		);
 
-		全局.a_sys_ai_name = 字符串分割(自定义字符串("{0};{1};{2}",
-			自定义字符串("{0};{1};{2}",
-				自定义字符串("奥丽莎|Guxue|Junbin|Hanbin|Smurf;拉玛刹|SOMEONE|Junbin|MAX|Guxue;末日铁拳|Donghak|Guxue|Junbin;查莉娅|Hanbin|Sunzo|TVNT|Ziyad"),
-				自定义字符串("毛加|Hanbin|Guxue|MAX;渣客女王|Hanbin|Void;温斯顿|Guxue|Fearless|Smurf;莱因哈特|Mag|Hadi|Guxue|Junbin"),
-				自定义字符串("西格玛|Sunzo|MAX|Vestola;路霸|TVNT|Guxue;半藏|Leave|Shy|ANS;卡西迪|Quartz|Stalk3r|LIP|Kevster|MER1T")
-			),
-			自定义字符串("{0};{1};{2}",
-				自定义字符串("堡垒|MER1T|Proper|Stalk3r|Kevster;士兵：76|Proper|Stalk3r|LIP;托比昂|Checkmate|HeeSang"),
-				自定义字符串("死神|Striker|Proper|LIP;源氏|Proper|HeeSang|WhoRU;狂鼠|Checkmate|Proper;美|Proper|Checkmate"),
-				自定义字符串("猎空|Proper|JaeWoo|HeeSang|Leave;秩序之光|Checkmate|Youbi|HeeSang;索杰恩|Quartz|Proud|MER1T|Shy|LIP")
-			),
-			自定义字符串("{0};{1};{2}",
-				自定义字符串("艾什|Quartz|Proud|MN3|Shy|LIP;黑影|LIP|Proper|Stalk3r;黑百合|ANS|Quartz|MN3|Shy|LIP"),
-				自定义字符串("卢西奥|ChiYo|CH0R0NG|Funnyastro;天使|Mewtwo|LeeSooMin|CH0R0NG;安娜|Shu|Fielder|Twilight|Izayaki;巴蒂斯特|Fielder|Shu|Landon"),
-				自定义字符串("布丽吉塔|Viol2t|CH0R0NG|Lengsa;禅雅塔|Viol2t|Shu|JJoNak;莫伊拉|Simple|LeeSooMin|Maka;雾子|Simple|Shu|vigilante|Fielder")
-			)
-		), 自定义字符串(";"));
+		全局.s_string_delimiter = 自定义字符串(";");
+		全局.a_sys_args_strings = 数组(
+			自定义字符串("奥丽莎|Guxue|Junbin|Hanbin|Smurf;拉玛刹|SOMEONE|Junbin|MAX|Guxue;末日铁拳|Donghak|Guxue|Junbin;查莉娅|Hanbin|Sunzo|TVNT|Ziyad"),
+			自定义字符串("毛加|Hanbin|Guxue|MAX;渣客女王|Hanbin|Void;温斯顿|Guxue|Fearless|Smurf;莱因哈特|Mag|Hadi|Guxue|Junbin"),
+			自定义字符串("西格玛|Sunzo|MAX|Vestola;路霸|TVNT|Guxue;半藏|Leave|Shy|ANS;卡西迪|Quartz|Stalk3r|LIP|Kevster|MER1T"),
+			自定义字符串("堡垒|MER1T|Proper|Stalk3r|Kevster;士兵：76|Proper|Stalk3r|LIP;托比昂|Checkmate|HeeSang"),
+			自定义字符串("死神|Striker|Proper|LIP;源氏|Proper|HeeSang|WhoRU;狂鼠|Checkmate|Proper;美|Proper|Checkmate"),
+			自定义字符串("猎空|Proper|JaeWoo|HeeSang|Leave;秩序之光|Checkmate|Youbi|HeeSang;索杰恩|Quartz|Proud|MER1T|Shy|LIP"),
+			自定义字符串("艾什|Quartz|Proud|MN3|Shy|LIP;黑影|LIP|Proper|Stalk3r;黑百合|ANS|Quartz|MN3|Shy|LIP"),
+			自定义字符串("卢西奥|ChiYo|CH0R0NG|Funnyastro;天使|Mewtwo|LeeSooMin|CH0R0NG;安娜|Shu|Fielder|Twilight|Izayaki;巴蒂斯特|Fielder|Shu|Landon"),
+			自定义字符串("布丽吉塔|Viol2t|CH0R0NG|Lengsa;禅雅塔|Viol2t|Shu|JJoNak;莫伊拉|Simple|LeeSooMin|Maka;雾子|Simple|Shu|vigilante|Fielder")
+		);
+		调用子程序(string_concat);
+
+		全局.a_sys_ai_name = 字符串分割(全局.a_sys_args_strings, 全局.s_string_delimiter);
+	}
+}
+
+规则("字符串拼接")
+{
+	事件
+	{
+		子程序;
+		string_concat;
+	}
+
+	动作
+	{
+		全局.a_sys_args_strings[1] = 全局.a_sys_args_strings;
+
+		While(数量(全局.a_sys_args_strings[1]) > 0);
+			全局.a_sys_args_strings[0] = 自定义字符串("{0}{1}{2}", 全局.a_sys_args_strings[0], 全局.s_string_delimiter, 首个(全局.a_sys_args_strings[1]));
+			全局.a_sys_args_strings[1] = 数组分割(全局.a_sys_args_strings[1], 1, 数量(全局.a_sys_args_strings[1])-1);
+		End;
+
+		全局.a_sys_args_strings = 全局.a_sys_args_strings[0];
 	}
 }
 
@@ -738,13 +760,10 @@
 		// a_sys_timers[23]: 骇灾受击状态计时
 		// a_sys_timers[24]: 死怨三相之力技能窗口
 		While(真);
-			For 玩家变量(事件玩家, i_sys_timer_loop, 0, 数量(事件玩家.a_sys_timers), 1);
-				If(事件玩家.a_sys_timers[事件玩家.i_sys_timer_loop] > 0);
-					事件玩家.a_sys_timers[事件玩家.i_sys_timer_loop] -= 全局.args_system[3];
-				Else;
-					事件玩家.a_sys_timers[事件玩家.i_sys_timer_loop] = 0.0;
-				End;
-			End;
+			事件玩家.a_sys_timers = 映射的数组(
+				事件玩家.a_sys_timers,
+				当前数组元素 > 0.0 ? 当前数组元素 - 全局.args_system[3] : 0.0
+			);
 			等待(全局.args_system[3], 无视条件);
 		End;
 	}
@@ -12163,11 +12182,11 @@
 			// 生成机器人(英雄(埃姆雷), 队伍1, -1, 事件玩家, 矢量(0, 0, 0));
 			生成机器人(英雄(雾子), 队伍1, -1, 事件玩家, 矢量(0, 0, 0));
 
-			生成机器人(英雄(莱因哈特), 队伍2, -1, 事件玩家, 矢量(0, 0, 0));
-			生成机器人(英雄(卢西奥), 队伍2, -1, 事件玩家, 矢量(0, 0, 0));
+			生成机器人(英雄(查莉娅), 队伍2, -1, 事件玩家, 矢量(0, 0, 0));
+			生成机器人(英雄(巴蒂斯特), 队伍2, -1, 事件玩家, 矢量(0, 0, 0));
 			生成机器人(英雄(雾子), 队伍2, -1, 事件玩家, 矢量(0, 0, 0));
-			生成机器人(英雄(源氏), 队伍2, -1, 事件玩家, 矢量(0, 0, 0));
-			生成机器人(英雄(埃姆雷), 队伍2, -1, 事件玩家, 矢量(0, 0, 0));
+			生成机器人(英雄(黑百合), 队伍2, -1, 事件玩家, 矢量(0, 0, 0));
+			生成机器人(英雄(卡西迪), 队伍2, -1, 事件玩家, 矢量(0, 0, 0));
 			// 开始持续伤害(所有玩家(所在队伍(事件玩家)), 此栏位的玩家(0, 对方队伍(所在队伍(事件玩家))), 9999, 20);
 		Else;
 			传送(所有玩家(所有队伍), 事件玩家);
