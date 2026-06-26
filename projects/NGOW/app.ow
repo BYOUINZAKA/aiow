@@ -181,7 +181,7 @@
 		50: wrecking_ball_dec
 		51: wrecking_ball_players
 		52: wrecking_ball_dec_id
-		53: kiriko_args
+		53: projectile_args
 		55: ramattra_turret
 		56: ana_ring
 		57: freja_attack
@@ -253,6 +253,7 @@
 	1: do_energy_hp_loop
 	2: do_clean_debuff
 	3: do_refresh_status_pool
+	4: do_projectile_land
 	10: cb_ramattra_overheal
 }
 
@@ -1805,6 +1806,52 @@
 		);
 
 		事件玩家.a_sys_pool_args = 空;
+	}
+}
+
+// 模拟投掷物抛物线轨迹，返回落点坐标。传参变量 projectile_args (槽位53)，仅供本子程序使用：
+//   projectile_args[0] 弹道速度(官方 m/s)：子程序内换算为仿真单位
+//   projectile_args[1] 弹道半径(米)：起点前移量与撞面判定阈值
+//   projectile_args[2] 超时(秒)：模拟最长时间，防止无限循环
+//   projectile_args[3] 射线包括的玩家：命中检测时视为障碍的玩家(组)
+//   projectile_args[4] 射线排除的玩家：命中检测时忽略的玩家(通常为投掷者自身)
+//   projectile_args[5..7] 内部临时：[5]位置 [6]速度(仿真单位) [7]起始时间
+// 返回：计算完毕后 projectile_args 整体被覆盖为落点坐标(矢量)
+// 引擎常数：步进0.158 重力0.055 帧步长0.032(秒)；官方m/s→仿真倍率 = 0.032/0.158
+// 注：前摇与施法取消检测由调用方自行维护，本子程序进入即采样当前朝向并开始模拟
+规则("系统-投掷物落点模拟")
+{
+	事件
+	{
+		子程序;
+		do_projectile_land;
+	}
+
+	动作
+	{
+		事件玩家.projectile_args[5] = 眼睛位置(事件玩家) + 事件玩家.projectile_args[1] * 面朝方向(事件玩家);
+		事件玩家.projectile_args[6] = (事件玩家.projectile_args[0] * 0.032 / 0.158) * (垂直朝向角度(事件玩家) < -89 ? 上 : (垂直朝向角度(事件玩家) > 89 ? 下 : 面朝方向(事件玩家)));
+		事件玩家.projectile_args[7] = 总计消耗时间;
+
+		While(
+			总计消耗时间 - 事件玩家.projectile_args[7] <= 事件玩家.projectile_args[2] &&
+			相距距离(
+				事件玩家.projectile_args[5],
+				射线命中位置(
+					事件玩家.projectile_args[5] - 归一化(事件玩家.projectile_args[6]),
+					事件玩家.projectile_args[5] + 5 * 归一化(事件玩家.projectile_args[6]),
+					事件玩家.projectile_args[3], 事件玩家.projectile_args[4], 真
+				)
+			) >= 事件玩家.projectile_args[1]
+		);
+			事件玩家.projectile_args[5] = 射线命中位置(
+				事件玩家.projectile_args[5], 事件玩家.projectile_args[5] + 事件玩家.projectile_args[6] * 0.158, 事件玩家.projectile_args[3], 事件玩家.projectile_args[4], 真
+			);
+			事件玩家.projectile_args[6] -= 上 * 0.055;
+			等待(0.032, 无视条件);
+		End;
+
+		事件玩家.projectile_args = 事件玩家.projectile_args[5];
 	}
 }
 
@@ -5835,26 +5882,32 @@
 	}
 }
 
-规则("安娜-被动:治疗护盾")
+规则("安娜-E-禁疗瓶落点")
 {
 	事件
 	{
-		玩家造成治疗;
+		持续 - 每名玩家;
 		双方;
 		安娜;
 	}
 
 	条件
 	{
-		事件技能 == 按钮(技能2);
+		正在使用技能 2(事件玩家) == 真;
 	}
 
 	动作
 	{
-		// 为玩家添加生命池(受治疗者, 生命值, 全局.args_ana[5], 假, 假);
-		// 受治疗者.sys_default_status_pool[数量(受治疗者.sys_default_status_pool)] = 数组(全局.t_enum_hp_pool, 最后创建的生命池, 总计消耗时间, 5.00, 空);
+		事件玩家.projectile_args = 数组(30, 0.275, 7, 所有玩家(所有队伍), 空);
+		调用子程序(do_projectile_land);
 
-		开始持续治疗(受治疗者, 治疗者, 3.0, 35);
+		播放效果(所有玩家(所有队伍), 有害爆炸, 所在队伍(事件玩家), 事件玩家.projectile_args, 4.0);
+		开始持续治疗(
+			已过滤的数组(
+				范围内玩家(事件玩家.projectile_args, 4.0, 所在队伍(事件玩家), 表面及敌方屏障), 存活(当前数组元素)
+			),
+			事件玩家, 3.0, 35
+		);
 	}
 }
 
@@ -9636,23 +9689,11 @@
 		等待直到 (!正在使用技能 2(事件玩家), 0.1);
 		根据条件中止(!正在使用技能 2(事件玩家));
 
-		事件玩家.kiriko_args[0] = 眼睛位置(事件玩家) + 0.200 * 面朝方向(事件玩家);
-		事件玩家.kiriko_args[1] = 垂直朝向角度(事件玩家) < -89 ? 上 * 8 : (垂直朝向角度(事件玩家) > 89 ? 下 * 8 : 面朝方向(事件玩家) * 8);
-		事件玩家.kiriko_args[2] = 总计消耗时间;
+		事件玩家.projectile_args = 数组(37, 0.2, 7, 所有玩家(所在队伍(事件玩家)), 事件玩家);
+		调用子程序(do_projectile_land);
 
-		While(
-			总计消耗时间 - 事件玩家.kiriko_args[2] <= 7 &&
-			相距距离(
-				事件玩家.kiriko_args[0], 射线命中位置(事件玩家.kiriko_args[0] - 归一化(事件玩家.kiriko_args[1]), 事件玩家.kiriko_args[0] + 5 * 归一化(事件玩家.kiriko_args[1]), 所有玩家(所在队伍(事件玩家)), 事件玩家, 真)
-			) > 0.300
-		);
-			事件玩家.kiriko_args[0] = 射线命中位置(事件玩家.kiriko_args[0], 事件玩家.kiriko_args[0] + 事件玩家.kiriko_args[1] * 0.158, 所有玩家(所在队伍(事件玩家)), 事件玩家, 真);
-			事件玩家.kiriko_args[1] -= 上 * 0.055;
-			等待(0.032, 无视条件);
-		End;
-
-		播放效果(所有玩家(所有队伍), 有益爆炸, 颜色(白色), 事件玩家.kiriko_args[0], 5.0);
-		范围内玩家(事件玩家.kiriko_args[0], 5.5, 所在队伍(事件玩家), 表面).sys_softirq[19] += 1;
+		播放效果(所有玩家(所有队伍), 有益爆炸, 颜色(白色), 事件玩家.projectile_args, 5.0);
+		范围内玩家(事件玩家.projectile_args, 5.5, 所在队伍(事件玩家), 表面).sys_softirq[19] += 1;
 	}
 }
 
