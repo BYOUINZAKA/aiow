@@ -519,7 +519,7 @@
 
 	动作
 	{
-		全局.a_sys_args_strings[1] = 全局.a_sys_args_strings;
+		全局.a_sys_args_strings[1] = 数组分割(全局.a_sys_args_strings, 1, 数量(全局.a_sys_args_strings)-1);
 
 		While(数量(全局.a_sys_args_strings[1]) > 0);
 			全局.a_sys_args_strings[0] = 自定义字符串("{0}{1}{2}", 全局.a_sys_args_strings[0], 全局.s_string_delimiter, 首个(全局.a_sys_args_strings[1]));
