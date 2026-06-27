@@ -764,7 +764,7 @@
 		// a_sys_timers[14]: 探奇二连炮技能窗口
 		// a_sys_timers[15]: 朱诺火星增幅计时
 		// a_sys_timers[16]: 查莉娅能量衰减延迟
-		// a_sys_timers[17]: 预留
+		// a_sys_timers[17]: 末日铁拳大招后格挡充能窗口
 		// a_sys_timers[18]: 索杰恩电磁炮 Q 计数窗口
 		// a_sys_timers[19]: 秩序之光 E 技能计时
 		// a_sys_timers[20]: 安燃被动过热计时
@@ -6612,21 +6612,19 @@
 
 	动作
 	{
-		事件玩家.doomfist_timer[1] = (
-			数量(已过滤的数组(事件玩家.sys_default_status_pool, 当前数组元素[5] == 自定义字符串("DoomfistQ"))) > 0
-		);
 		If(全局.args_system[4]);
 			事件玩家.doomfist_timer[0] = 总计消耗时间;
-			为玩家添加生命池(事件玩家, 护盾, 较大(0, 125 + (事件玩家.doomfist_timer[1] ? 33.75 : 0.0) - 50 * (总计消耗时间 - 事件玩家.doomfist_timer[0])), 真, 真);
+			为玩家添加生命池(事件玩家, 护盾, 较大(0, 125 + (事件玩家.a_sys_timers[17] > 0 ? 33.75 : 0.0) - 50 * (总计消耗时间 - 事件玩家.doomfist_timer[0])), 真, 真);
 			事件玩家.sys_default_status_pool[数量(事件玩家.sys_default_status_pool)] = 数组(全局.t_enum_hp_pool, 最后创建的生命池, 总计消耗时间, 2.0, 英雄(末日铁拳), 自定义字符串(
 				"Doomfist Power Block"));
 		Else;
-			为玩家添加生命池(事件玩家, 生命值, 250 + (事件玩家.doomfist_timer[1] ? 33.75 : 0.0), 假, 假);
+			为玩家添加生命池(事件玩家, 生命值, 250 + (事件玩家.a_sys_timers[17] > 0 ? 33.75 : 0.0), 假, 假);
 			事件玩家.sys_default_status_pool[数量(事件玩家.sys_default_status_pool)] = 数组(全局.t_enum_hp_pool, 最后创建的生命池, 总计消耗时间, 5.0, 英雄(末日铁拳), 自定义字符串("Doomfist Power Block"));
 		End;
 
-		If(事件玩家.doomfist_timer[1]);
+		If(事件玩家.a_sys_timers[17] > 0);
 			创建弹道(“天使”天使冲击枪, 空, 眼睛位置(事件玩家) + 面朝方向(事件玩家) * 0.1, 矢量(0, 0, 0) - 面朝方向(事件玩家), 至地图, 伤害, 所在队伍(事件玩家), 135, 0, 0, 有益爆炸, 爆炸声音, 1000, 1.0, 0, 0, 0, 0);
+			事件玩家.a_sys_timers[17] = 0;
 		End;
 
 		等待直到 (正在使用技能 2(事件玩家) != 真, 全局.args_system[4] ? 2.0 : 5.0);
@@ -6695,6 +6693,8 @@
 		End;
 
 		设置启用终极技能(事件玩家, 假);
+
+		事件玩家.a_sys_timers[17] = 10.0;
 
 		If(全局.args_system[4]);
 			为玩家添加生命池(事件玩家, 护盾, 500, 真, 真);
