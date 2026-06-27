@@ -5,11 +5,13 @@ a_sys_ai_name 生成工具
 
 读取 app.ow 中的 sys_hero_hp 数组，建立 "英雄名 -> 索引" 映射，
 再把 pro_players.txt（玩家名: 英雄池）转换为 Workshop 可直接粘贴的
-    全局.a_sys_args_strings = 数组( 自定义字符串("玩家名:idx|idx|..."), ... );
+    全局.a_sys_args_strings = 数组( 自定义字符串("..."), ... );
 
 输出格式与 规则("系统-职业选手") 的匹配逻辑严格对齐：
-  - 每个玩家一条记录： 玩家名:i1|i2|...|   （行尾保留 | ，使每个索引都被 : / | 双边界包裹）
-  - 多条记录用 ; 分隔，按 --max-len 贪心装箱拆分到多个 自定义字符串
+  - 每个玩家一条记录： 玩家名|i1|i2|...|   （行尾保留 | ，使每个索引都被 | 双边界包裹）
+  - 多条记录用 ; 分隔
+  - 整个拼接后的长字符串按 --max-len 直接截断成多个 自定义字符串，
+    允许在任意位置切断（包括数字中间），由 string_concat 在运行时直接拼接还原
 
 用法:
     python gen_ai_name.py                      # 用默认路径，输出到 stdout
@@ -109,21 +111,15 @@ def build_entries(players, hero_index):
 
 
 def pack(entries, max_len):
-    """贪心装箱：用 ';' 拼接 entries，单个 自定义字符串 内容不超过 max_len。"""
-    lines = []
-    cur = ""
-    for e in entries:
-        if len(e) > max_len:
-            print(f"[告警] 单条记录长度 {len(e)} 超过 max-len {max_len}，将单独成行: {e}", file=sys.stderr)
-        cand = e if not cur else cur + ";" + e
-        if cur and len(cand) > max_len:
-            lines.append(cur)
-            cur = e
-        else:
-            cur = cand
-    if cur:
-        lines.append(cur)
-    return lines
+    """先把 entries 用 ';' 拼成完整字符串，再按 max_len 直接截断。
+
+    与旧版不同：截断位置可以是任意字符（包括玩家名、索引数字、甚至 '|' 或 ';' 的任意位置），
+    因为运行时 string_concat 会直接按顺序拼接这些 自定义字符串，不需要保留完整的单条记录。
+    """
+    full = ";".join(entries)
+    if not full:
+        return []
+    return [full[i : i + max_len] for i in range(0, len(full), max_len)]
 
 
 def render(lines, var_name):
