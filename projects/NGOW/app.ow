@@ -6511,7 +6511,7 @@
 			// 末日铁拳 only 标记倒计时
 			攻击方.a_sys_timers[7] = 0;
 			If(被攻击方.a_sys_user_status[全局.t_enum_status_immunity] <= 0.0);
-				伤害(被攻击方, 攻击方, 较大(55, 较小(事件伤害 * 2.25, 110)));
+				伤害(被攻击方, 攻击方, 50 + 40 * 较小(1, (较小(30, 较大(0, 事件伤害 - 10)) / 30) ^ 5) + 较大(0, 事件伤害 - 40));
 			End;
 		End;
 	}
@@ -6612,7 +6612,9 @@
 
 	动作
 	{
-		事件玩家.doomfist_timer[1] = (数量(已过滤的数组(事件玩家.sys_default_status_pool, 当前数组元素[5] == 自定义字符串("DoomfistQ"))) > 0);
+		事件玩家.doomfist_timer[1] = (
+			数量(已过滤的数组(事件玩家.sys_default_status_pool, 当前数组元素[5] == 自定义字符串("DoomfistQ"))) > 0
+		);
 		If(全局.args_system[4]);
 			事件玩家.doomfist_timer[0] = 总计消耗时间;
 			为玩家添加生命池(事件玩家, 护盾, 较大(0, 125 + (事件玩家.doomfist_timer[1] ? 33.75 : 0.0) - 50 * (总计消耗时间 - 事件玩家.doomfist_timer[0])), 真, 真);
