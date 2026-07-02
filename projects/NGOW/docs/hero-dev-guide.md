@@ -19,10 +19,10 @@
 
 #### 1.1 声明全局参数数组
 
-在 `变量 { 全局: ... }` 中找一个未占用的编号（推荐 33~39、43~95 之间的空位），声明：
+在 `变量 { 全局: ... }` 中找一个未占用的编号（推荐 34~39、43~95 之间的空位；注意 33 已被 `t_enum_object_damage` 占用），声明：
 
 ```ow
-33: args_foo
+34: args_foo
 ```
 
 #### 1.2 声明玩家变量
@@ -217,21 +217,30 @@ End;
     数组(类型枚举, 实体ID, 开始时间, 持续时间, 英雄过滤, 标签);
 ```
 
-**类型枚举对照**：
+**类型枚举对照**（按索引排序）：
 
-| 效果类型 | 枚举 | ID 来源 |
+| 效果类型 | 枚举 | ID / 值来源 |
 |---|---|---|
-| 生命池 | `t_enum_hp_pool` 或 `t_enum_real_hp_pool` | `最后创建的生命池` |
+| 额外生命池 | `t_enum_hp_pool` | `最后创建的生命池` |
+| 真实生命池（护甲/护盾） | `t_enum_real_hp_pool` | `最后创建的生命池` |
 | 伤害调整 | `t_enum_damage_adjust` | `上一个伤害调整ID` |
 | 治疗调整 | `t_enum_heal_adjust` | `上一个治疗调整ID` |
 | 视觉/实体效果 | `t_enum_effect` | `最后创建的实体` |
+| 移动速度修正 | `t_enum_speed` | `数组(目标玩家, 修正百分比)` |
+| 位移技能冷却修正 | `t_enum_move_cd` | `数组(目标玩家, 修正百分比)` |
 | 地图文本 | `t_enum_map_text` | `上一个文本ID` |
+| 助攻 | `t_enum_assists` | `上一个助攻ID` |
+| 按钮禁用 | `t_enum_disable_button` | `数组(玩家, 按钮)` |
+| 持续治疗 | `t_enum_heal_continued` | `上一个持续治疗ID` |
+| 生命百分比加成 | `t_enum_hp_percent` | `数组(目标玩家, 百分比偏移)` |
+| 弹道速度修正 | `t_enum_projectile_speed` | `数组(目标玩家, 修正百分比)` |
+| 对物（屏障/建造物）伤害加成 | `t_enum_object_damage` | `数组(目标玩家, 百分比偏移)` |
 | 进度条地图文本 | `t_enum_map_line_text` | `上一个文本ID` |
 | HUD 文本 | `t_enum_uhd_text` | `上一个文本ID` |
-| 助攻 | `t_enum_assists` | `上一个助攻ID` |
-| 持续治疗 | `t_enum_heal_continued` | `上一个持续治疗ID` |
-| 按钮禁用 | `t_enum_disable_button` | `数组(玩家, 按钮)` |
-| 荆棘/金甲/免控/复苏 | `t_enum_status_thorns` 等 | `数组(玩家, 层数)` |
+| 生命汲取层数 | `t_enum_drain` | `数组(目标玩家, 层数)` |
+| 荆棘/金甲/免控/复苏 | `t_enum_status_thorns` 等 | `数组(目标玩家, 层数)` |
+
+> 完整枚举定义见 `variable-reference.md`。`t_enum_escape = 0` 为特殊值，表示"无类型/通用清理"。
 
 **特殊情况**：
 - 如果效果没有实体 ID（如速度修正、状态层数），`[1]` 可以是一个数组 `数组(目标玩家, 修正值)`。
@@ -336,7 +345,7 @@ End;
 ```ow
 // ========== 1. 变量声明（在 变量 { ... } 中） ==========
 全局:
-    33: args_foo        // 参数数组
+    34: args_foo        // 参数数组（注意 33 已被 t_enum_object_damage 占用）
 玩家:
     122: foo_energy     // 当前能量
     123: foo_shield_cd  // 护盾冷却
