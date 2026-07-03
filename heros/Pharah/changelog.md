@@ -4,15 +4,15 @@
 
 ### 12 May 2026
 
-Pharah's recent damage-focused perks have improved her kill potential, but their combined consistency has pushed her burst damage too high and are being reduced. Concussive Force - Minor Perk Damage reduced from 50 to 30. Rocket Salvo - Major Perk Damage reduced per rocket from 40 to 30.
+Pharah’s recent damage‑focused perks have improved her kill potential, but their combined consistency has pushed her burst damage too high and are being reduced. Concussive Force – Minor Perk Damage reduced from 50 to 30. Rocket Salvo – Major Perk Damage reduced per rocket from 40 to 30.
 
 ### 14 Apr 2026
 
-Drift Thrusters' functionality has been added to Pharah's Barrage, allowing limited movement during the ultimate to reduce friction when using it. Barrage damage has been slightly reduced to offset the added flexibility. Hover Jets Bonus movement speed reduced from 40% to 30%. Barrage Pharah can now move while using Barrage. Explosion damage reduced from 30 to 25. Drift Thrusters - Minor Perk Removed. Concussive Force - Minor Perk Added. Concussive Blast deals up to 50 explosion damage.
+Drift Thrusters’ functionality has been added to Pharah’s Barrage, allowing limited movement during the ultimate to reduce friction when using it. Barrage damage has been slightly reduced to offset the added flexibility. Hover Jets Bonus movement speed reduced from 40% to 30%. Barrage Pharah can now move while using Barrage. Explosion damage reduced from 30 to 25. Drift Thrusters – Minor Perk Removed. Concussive Force – Minor Perk Added. Concussive Blast deals up to 50 explosion damage.
 
 ### 10 Feb 2026
 
-Sky Spy - Major Perk Removed. Rocket Salvo - Major Perk After using a movement ability, the next primary fire shoots two spiraling mini-rockets, each dealing 40 damage.
+Sky Spy – Major Perk Removed. Rocket Salvo – Major Perk After using a movement ability, the next primary fire shoots two spiraling mini-rockets, each dealing 40 damage.
 
 ### 26 Aug 2025
 
@@ -28,7 +28,7 @@ Developer comments: Drift Thrusters and Concussive Implosion have been too consi
 
 ### 18 Mar 2025
 
-Developer Comments: We are increasing the amount of converted shields to enhance Pharah's self-sufficiency when Helix Shields is selected. Helix Shields Converted Shields increased from 75 to 125.
+Developer Comments: We are increasing the amount of converted shields to enhance Pharah’s self-sufficiency when Helix Shields is selected. Helix Shields Converted Shields increased from 75 to 125.
 
 ### 18 Feb 2025
 
@@ -68,10 +68,15 @@ Rocket Launcher Reload starts 0.25 seconds sooner when out of ammo Concussive Bl
 
 ## Overwatch Stadium
 
+### 16 Jun 2026
+
+Pharah has had 3 distinct viable options for most of her Stadium lifetime, so we're doing a lighter touch here by reworking a couple of her least picked Powers and Items. Fuel Conversion - Power Removed. Nosedive - Power New "Ability: While Airborne, use [Crouch] to dash towards the ground and restore 50% fuel. (6s Cooldown)." Ana's Aim-Assist - Epic Hero Survival Item Removed. Rocket Propellant - Epic Hero Survival Item 10% Weapon Power 10% Ability Power 90% Reduced Rocket Launcher Self Damage "After using an ability, gain 75% Rocket Launcher Self Knockback for 3s." 11000 Cost.
+
 ### 4 Sep 2025
 
-Developer Comments: Pharah's mini barrage build has been raining down a little too much fire, melting teams before they knew what hit them. This is the first step in dialing back that bursty damage while keeping the build exciting, with more tuning planned in future updates. Recursion Battery - Power Lifesteal decreased to 25% (Down from 50%). Blitz Barrage - Power Rocket number reduction increased to 75% (Up from 60%). Overcharged Ordnance - Rare Ability Hero Item Cost increased to 5500 (Up from 4000).
+Developer Comments: Pharah’s mini barrage build has been raining down a little too much fire, melting teams before they knew what hit them. This is the first step in dialing back that bursty damage while keeping the build exciting, with more tuning planned in future updates. Recursion Battery - Power Lifesteal decreased to 25% (Down from 50%). Blitz Barrage - Power Rocket number reduction increased to 75% (Up from 60%). Overcharged Ordnance - Rare Ability Hero Item Cost increased to 5500 (Up from 4000).
 
 ### 26 Aug 2025
 
 Added to the Stadium Hero roster. Evasive Maneuvers - Power After using Jump Jet, Concussive Blast gains homing and hinders enemies for 1.5 seconds on direct hit. Extra Charge - Power Concussive Blast gains 1 extra charge. Launch Vector - Power Whenever you knockback an enemy with Concussive Blast, fire 3 homing mini-rockets at them. Blitz Barrage - Power Gain 40% Move Speed during Barrage. After using Jet Dash, fire a Barrage with 60% fewer Mini-Rockets. Carpet Bomb - Power Gain 40% Move Speed during Barrage. Barrage has 50% increased duration. Recursion Battery - Power Mini-Rockets gain 50% Ability Lifesteal. Cyclic Salvo - Power Rocket Launcher direct hits grant 10 fuel and reduce your cooldowns by 1 second. Fuel Depot - Power Rocket Launcher direct hits permanently increase your maximum fuel by 2, stacking up to 25 times. Triple Volley - Power After using an ability, your next Primary Fire fires 3 rockets that each deal 40% damage. Fuel Conversion - Power Jet Dash gains 50% cooldown reduction but now costs 65 fuel. Heat Seekers - Power After using Jet Dash, your next Primary Fire locks onto enemies. Speed Kills - Power Dealing Weapon Damage grants 5% Move Speed and 3% Attack Speed for 3 seconds, stacking up to 6 times. Direct hits grant double stacks. Blast Enhancer - Epic Weapon Hero Item 15% Weapon Power. 25% Rocket Launcher Explosion Radius. Cost: 11,000 Precision Targeting - Epic Weapon Hero Item 20% Weapon Power. Rocket Launcher direct hits restore 1 ammo. Cost: 13,500. Cairo Coolant - Rare Ability Hero Item 25 Health. 5% Cooldown Reduction. When you knock yourself back with Concussive Blast, gain 20% Movement Speed for 3 seconds. Cost: 4,000. Overcharged Ordnance - Rare Ability Hero Item 10% Ability Power. 25% Mini Rocket Explosion Radius. Cost: 4,000. Helix Inhibitor - Epic Ability Hero Item 20% Ability Power. Concussive Blast slows affected enemies by 20% for 2 seconds. Cost: 11,000. Flight Plan - Rare Survival Hero Item 25 Health. After using Jump Jet or Jet Dash, gain 25 Overhealth for 3 seconds. Cost: 4,500. Tuned Turbines - Rare Survival Hero Item 25 Health. Hover Jets consume 20% less fuel. Cost: 4,500. Forward Shielding - Epic Survival Hero Item 25 Health. 10% Ability Power. When you use Barrage, gain 25% of your Max Life as Overhealth for 3 seconds. Cost: 11,000. Ana's Aim Assist - Epic Survival Hero Item 50 Health Rocket Launcher direct hits heal 15% of your maximum health over 3 seconds. Cost: 12,000.
+

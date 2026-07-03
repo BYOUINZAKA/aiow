@@ -8,7 +8,7 @@ Sigma's abilities can give off the perception that he is stronger than he is, wh
 
 - Keeping the right distance from enemy heroes is key to playing Sigma, as he has longer effective range compared to most other tanks. Being able to pull back as necessary and utilizing walls to bounce your Hyperspheres will prove more useful than a front-on fight.
 - Sigma excels at covering weak points in the team's defenses and pressuring enemies from a distance. Use your shield to allow Sigma and potentially a friendly damage dealer to safely shoot from an off-angle, and then use kinetic grasp to help yourself survive when the enemy team attempts to deal with you.
-- Barrier management is the core of Sigma's kit. It's recommended to play around his cooldowns, using Experimental Barrier to protect yourself until Kinetic grasp is ready. Then, you drop your barrier and absorb all incoming damage, which will allow you to be much more aggressive.
+- Barrier management is the core of Sigma’s kit. It’s recommended to play around his cooldowns, using Experimental Barrier to protect yourself until Kinetic grasp is ready. Then, you drop your barrier and absorb all incoming damage, which will allow you to be much more aggressive.
 
 ## Weapons & Abilities
 
@@ -19,15 +19,15 @@ Hyperspheres: Sigma's primary fire. Utilizes a two-round burst projectile fire w
 - The minor gravitational effect can be utilized to slow down quick heroes such as Lucio, Soldier: 76, and Genji.
 - Though their range is limited, their moderate damage can be used to whittle away at enemy barriers without exposing yourself.
 - If Quick Melee is used correctly after the second projectile, the recovery of the melee will end before another burst of Hyperspheres' can be fired. As such, weaving in melee attacks inbetween shots greatly increases your DPS up close.
-- Although Hyperspheres are arcing projectiles, like Junkrat's grenade launcher and Torbjörn's rivet gun, Sigma's Hyperspheres' downward movement is very minimal and aiming them does not require you to account for their downward movement unless enemies are near their maximum range.
+- Although Hyperspheres are arcing projectiles, like Junkrat’s grenade launcher and Torbjörn’s rivet gun, Sigma’s Hyperspheres’ downward movement is very minimal and aiming them does not require you to account for their downward movement unless enemies are near their maximum range.
 
 Experimental Barrier: A sizable barrier which can be deployed and retracted at will, and can be deployed at any area within Sigma's line of sight.
 
 - The barrier is most of the time best used selfishly to allow Sigma cross dangerous areas and block burst and important abilities coming his way. If the situation requires, it can be used to provide cover for your team, but it should primarily be used for your own survivability.
 - Avoid overusing your barrier while engaging in a poke war with the enemy. You should instead use terrain as cover whenever possible to avoid taking unnecessary damage, so that your barrier is not out of juice when you need to engage or disengage with the enemy.
-- Experimental Barrier is able to be used in a multitude of situations to save yourself and your team, and will rely heavily on your ability to respond quickly to the situation at hand, for example: You can advance through choke-points quickly and relocate your barrier after passing through it. You can block or zone out various ultimate abilities, such as Tactical Visor, Barrage, Death Blossom, Earthshatter, Deadeye, B.O.B., Configuration: Artillery, Whole Hog, and Self-destruct. This can potentially deny a game-changing enemy play, and it can help contest the objective by delaying/neutralizing an enemy's ability to use their Ultimate. The barrier can be deployed to protect your own teammate from crowd control and damage while using their ultimate.
+- Experimental Barrier is able to be used in a multitude of situations to save yourself and your team, and will rely heavily on your ability to respond quickly to the situation at hand, for example: You can advance through choke-points quickly and relocate your barrier after passing through it. You can block or zone out various ultimate abilities, such as Tactical Visor, Barrage, Death Blossom, Earthshatter, Deadeye, B.O.B., Configuration: Artillery, Whole Hog, and Self-Destruct. This can potentially deny a game-changing enemy play, and it can help contest the objective by delaying/neutralizing an enemy's ability to use their Ultimate. The barrier can be deployed to protect your own teammate from crowd control and damage while using their ultimate.
 - You can advance through choke-points quickly and relocate your barrier after passing through it.
-- You can block or zone out various ultimate abilities, such as Tactical Visor, Barrage, Death Blossom, Earthshatter, Deadeye, B.O.B., Configuration: Artillery, Whole Hog, and Self-destruct. This can potentially deny a game-changing enemy play, and it can help contest the objective by delaying/neutralizing an enemy's ability to use their Ultimate.
+- You can block or zone out various ultimate abilities, such as Tactical Visor, Barrage, Death Blossom, Earthshatter, Deadeye, B.O.B., Configuration: Artillery, Whole Hog, and Self-Destruct. This can potentially deny a game-changing enemy play, and it can help contest the objective by delaying/neutralizing an enemy's ability to use their Ultimate.
 - The barrier can be deployed to protect your own teammate from crowd control and damage while using their ultimate.
 - The barrier can also be used offensively to block off heals to the enemy by placing it between them and their support.
 
@@ -65,3 +65,4 @@ Gravitic Flux: A powerful ability that can be used to disrupt an enemy team that
 - Pushing Experimental Barrier close to enemies who use explosive weapons (e.g. Pharah's Barrage or Echo's Sticky Bombs) can potentially be used to kill them with self-damage. This is, however, rather situational and usually at the cost of the barrier.
 - The Experimental Barrier can be used to mass clear mines from Wrecking Ball's ultimate ability.
 - Gravitic Flux can lift enemies above objectives' contesting area. If Overtime has been active very long, the recontest timer becomes shorter than the suspension, allowing you to force players off the objective with it.
+

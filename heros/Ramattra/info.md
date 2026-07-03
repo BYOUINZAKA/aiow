@@ -1,5 +1,7 @@
 # Ramattra - Info
 
+> 资料更新时间：2026-07-03
+
 ## Base Stats
 
 - **Role**: Tank
@@ -13,6 +15,7 @@
 ### Passive Abilities
 
 #### Role: Tank
+
 - **Type**: Passive Ability
 - **Effect**: Less ultimate given by healing and damage received. Increases base health in Role Queue game modes.
 - **Health**: +150
@@ -46,11 +49,36 @@
 - **Projectile speed**: 80 m/s
 - **Projectile radius**: 0.15 meters
 - **Spread**: None
+- **Interactions**: Ignores barriers, Ignores Defense Matrix/Kinetic Grasp, Ignores Deflect/Javelin Spin, Ignores damage boosts, Ignores Amplification Matrix
 - **Keywords**: critical, travel time
 - **Additional details**:
   - Damage per second: 125 (100 overall w/ reload)
   - Exclusive to Omnic form.
   - No damage fall-off.
+
+#### Pummel
+- **Key**: LMB (Nemesis Form)
+- **Type**: Weapon (Nemesis Form)
+- **Effect Type**: Melee Projectile
+- **Effect**: Punch, creating a wave of piercing energy with every swing.
+- **Damage**: 65
+- **Headshot**: ✕
+- **Rate of fire**: 1.67 shots/s
+- **Ammo**: ∞
+- **Max. range**: 10 meters
+- **Projectile speed**: 105 m/s
+- **Projectile radius**: 0.575 meters
+- **Spread**: None
+- **Interactions**: Ignores barriers, Ignores Defense Matrix/Kinetic Grasp, Ignores Deflect/Javelin Spin, Ignores damage boosts, Ignores Amplification Matrix
+- **Keywords**: melee, piercing, strong projectile
+- **Additional details**:
+  - Damage per second: 108.33
+  - Exclusive to Nemesis form.
+  - Punches pierce enemies and barriers. Also damages the barriers when passing through them.
+  - Damages enemies behind Zarya's Particle Barrier and Projected Barrier, but not the enemy affected by it.
+  - Pummel is not reflected when blocked by Deflect.
+  - Does not damage enemies through terrain or terrain-like objects, like Mei's Ice Wall or Tree of Life.
+  - Quick Melee cancels the recovery animation of Pummel.
 
 ### Special Abilities
 
@@ -90,6 +118,7 @@
 - **Movement speed**: 12 m/s (gravity)
 - **Movement slow**: -40%
 - **Projectile speed**: 30 m/s
+- **Interactions**: Ignores barriers, Ignores Defense Matrix/Kinetic Grasp, Ignores Deflect/Javelin Spin, Ignores damage boosts, Ignores Amplification Matrix
 - **Keywords**: area of effect, armor piercing, barrier collide, travel time
 - **Additional details**:
   - Available to both forms.
@@ -118,29 +147,6 @@
   - Nemesis Form's movement speed buff does not count towards global movement speed buff cap.
 - **6v6 details**:
   - Bonus armor reduced from 275 to 225.
-
-#### Pummel
-- **Key**: LMB (Nemesis Form)
-- **Type**: Weapon (Nemesis Form)
-- **Effect Type**: Melee Projectile
-- **Effect**: Punch, creating a wave of piercing energy with every swing.
-- **Damage**: 65
-- **Headshot**: ✕
-- **Rate of fire**: 1.67 shots/s
-- **Ammo**: ∞
-- **Max. range**: 10 meters
-- **Projectile speed**: 105 m/s
-- **Projectile radius**: 0.575 meters
-- **Spread**: None
-- **Keywords**: melee, piercing, strong projectile
-- **Additional details**:
-  - Damage per second: 108.33
-  - Exclusive to Nemesis form.
-  - Punches pierce enemies and barriers. Also damages the barriers when passing through them.
-  - Damages enemies behind Zarya's Particle Barrier and Projected Barrier, but not the enemy affected by it.
-  - Pummel is not reflected when blocked by Deflect.
-  - Does not damage enemies through terrain or terrain-like objects, like Mei's Ice Wall or Tree of Life.
-  - Quick Melee cancels the recovery animation of Pummel.
 
 #### Block
 - **Key**: RMB (Nemesis Form)
@@ -176,13 +182,14 @@
 - **Key**: Q
 - **Cost**: 2300 points
 - **Type**: Ultimate Ability
-- **Effect Type**: Area of effect
+- **Effect Type**: Area of effect Beam
 - **Effect**: Enter Nemesis Form and create a deadly swarm that lashes out at nearby enemies, persisting longer when damaging enemies.
 - **Damage**: 35 per second
 - **Headshot**: ✕
 - **Cast time**: 0 + 0.5 seconds (Omnic form) / None (Nemesis form)
 - **Duration**: 3 - 20 seconds
 - **Radius**: 13 meters
+- **Interactions**: Ignores barriers, Ignores Defense Matrix/Kinetic Grasp, Ignores Deflect/Javelin Spin, Ignores damage boosts, Ignores Amplification Matrix
 - **Keywords**: area of effect, beam, reloads, transformation
 - **Additional details**:
   - Transforms into Nemesis form until the Ultimate ends.
@@ -208,14 +215,14 @@ A Minor Perk is unlocked at level 2.
 
 #### Relentless Form
 - **Type**: Minor Perk
-- **Effect**: While Nemesis Form is active, eliminations extend the duration by 1 second.
+- **Effect**: While Nemesis Form is active, eliminations extend the duration by 2 seconds. Half duration gained during Annihilation.
 
 #### Prolonged Barrier
 - **Type**: Minor Perk
 - **Effect**: Void Barrier's duration and size is increased by 25%.
 - **Duration**: 5 seconds
 - **Additional details**:
-  - Removed in Season 18.
+  - Removed in Season 18, re-added in Reign of Talon Season 2: Summit.
 
 ### Major Perks
 
@@ -228,15 +235,19 @@ A Major Perk is unlocked at level 3.
 
 #### Void Surge
 - **Type**: Major Perk
+- **Effect Type**: Shotgun (projectile)
 - **Effect**: Void Accelerator periodically releases a burst of 6 additional projectiles during continuous fire.
 - **Damage**: 5 (per pellet) / 30 (per burst)
-- **Headshot**: ✕
+- **Headshot**: ✓ (x2)
 - **Shots per volley**: 6
+- **Projectile radius**: 0.15 meters
 - **Spread**: 2.2 degrees
+- **Interactions**: Ignores barriers, Ignores Defense Matrix/Kinetic Grasp, Ignores Deflect/Javelin Spin, Ignores damage boosts, Ignores Amplification Matrix
+- **Keywords**: critical, travel time
 - **Additional details**:
-  - Damage per second: 162.5
+  - Damage per second: 175 (140 overall w/ reload)
   - Activates every 15 shots.
-  - Increases damage from a full clip of ammo from 500 to 650.
+  - Increases damage from a full clip of ammo from 500 to 700.
 
 #### Vengeful Vortex
 - **Type**: Major Perk

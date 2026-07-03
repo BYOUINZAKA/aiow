@@ -57,3 +57,4 @@ Photon Projector (Secondary Fire) Charge time reduced from 1.2 seconds to 1 seco
 ### 28 Jun 2022(beta)
 
 Photon Projector (Primary Fire) Maximum ammo increased from 70 to 100 No longer generates ammo when damaging barriers Photon Projector (Secondary Fire) Projectile speed increased from 25 to 50 Max damage reduced from 120 to 90 (45 impact, 45 explosion) Max charge projectile size reduced from 0.5 to 0.4 Ammo cost increased from 7 to 10 Charge time increased from 1 to 1.2 seconds Teleporter Build time reduced from 2 to 1 second Now has a maximum lifetime of 10 seconds Cooldown increased from 10 to 16 seconds Cooldown starts when Teleporter is placed Health reduced from 300 to 200 (50 health, 150 shields) Sentry Turret Travel speed increased from 15 to 20 Movement speed reduction on targets reduced from 20% per turret to 15% per turret
+

@@ -120,7 +120,7 @@
 
 #### Soldier: 76
 
-**Match-Up**: Soldier: 76's Helix Rockets can make quick work of a Sentry Turret or a cluster grouped close together, though their long recharge means he'll have to rely on his Heavy Pulse Rifle to deal with any remaining turrets. Due to the thin effective range of your Photon Projector, a jumpy Soldier: 76 may be able to avoid your attacks while hitting you with his own, making a one on one fight dangerous. If he attempts to Sprint away, only try to follow him and finish him off if he's near death; if he gains too great of a distance or still has substantial health, let him go and deal with him later. Be certain not to leave your Turrets or Teleporter out in the open, or else he can pelt them with Helix Rockets without breaking a sweat. If possible, try to trick Soldier: 76 into fleeing to an area where you have turrets set up; in the time it takes him to react to him, you should be able to catch up and finish him off. Photon Barrier can help protect your team when Soldier: 76 activates his Tactical Visor.
+**Match-Up**: Soldier: 76's Helix Rockets can make quick work of a Sentry Turret or a cluster grouped close together, though their long recharge means he'll have to rely on his Heavy Pulse Rifle to deal with any remaining turrets. Due to the thin effective range of your Photon Projector, a jumpy Soldier: 76 may be able to avoid your attacks while hitting you with his own, making a one on one fight dangerous. If he attempts to Sprint away, only try to follow him and finish him off if he's near death; if he gains too great of a distance or still has substantial health, let him go and deal with him later. Be certain not to leave your Turrets or Teleporter out in the open, or else he can pelt them with his Helix Rockets without breaking a sweat. If possible, try to trick Soldier: 76 into fleeing to an area where you have turrets set up; in the time it takes him to react to him, you should be able to catch up and finish him off. Photon Barrier can help protect your team when Soldier: 76 activates his Tactical Visor.
 
 **Team Synergy**: (To be added)
 
@@ -197,3 +197,4 @@
 **Match-Up**: Zenyatta is easy enough to take down at close range, but at mid to long range, he has you beat. He can hit you with an Orb of Discord and swiftly take you out with a couple of shots. Use your Teleporter to close the gap or take him by surprise, and you should have little difficulty eliminating him. Otherwise, try to lure him into a Sentry Turret nest where he'll be brought to a crawl and can be easily disposed of.
 
 **Team Synergy**: (To be added)
+

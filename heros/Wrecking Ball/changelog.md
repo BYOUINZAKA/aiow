@@ -56,7 +56,7 @@ General updates Most damage-dealing projectile sizes have been increased by a ne
 
 ### 10 Oct 2023
 
-Developer Comments: This change lets Wrecking Ball finish off enemies a bit more reliably when he's outside of point-blank range and makes him less reliant on his Piledriver combos. Quad Cannons Number of shots to reach max spread increased from 20 to 30.
+Developer Comments: This change lets Wrecking Ball finish off enemies a bit more reliably when he’s outside of point-blank range and makes him less reliant on his Piledriver combos. Quad Cannons Number of shots to reach max spread increased from 20 to 30.
 
 ### 11 Jul 2023
 
@@ -76,10 +76,9 @@ Developer Comments: Wrecking Ball received some of the fewest changes in the tra
 
 ### 5 May 2022(beta)
 
-Developer Comment: We are reverting Roll's knockback to the original value from when Wrecking Ball was launched. We wanted to give Wrecking Ball a more unique role as a dive tank that can split up enemy teams. We made this change with the Tank passive of 30% knockback resistance in mind. Roll Knockback increased by 36%
+Developer Comment: We are reverting Roll’s knockback to the original value from when Wrecking Ball was launched. We wanted to give Wrecking Ball a more unique role as a dive tank that can split up enemy teams. We made this change with the Tank passive of 30% knockback resistance in mind. Roll Knockback increased by 36%
 
 ### 26 Apr 2022(beta)
 
 Base armor increased from 100 to 150 Base health increased from 500 to 550 Adaptive Shield Radius increased from 8 to 10 meters Health gained per target increased from 75 to 100 health
-
 

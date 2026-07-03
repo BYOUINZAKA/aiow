@@ -136,7 +136,7 @@
 
 **Team Synergy**: Sombra has no notable team synergy with Symmetra.
 
-#### Torbjorn
+#### Torbjörn
 
 **Match-Up**: You can hack Torbjorn's turrets, but they must be focused on an enemy to do so (or you must hack from around a corner so it can't hit you), which is often easier said that done in a firefight. As for Torbjorn himself, all hacking will do is negate his ability to deploy a new Turret or activate Overload or Molten Core. That being said, if Torbjorn is without his turret and doesn't have Overload active, you can generally handle him in a one-on-one bout. If you're having difficulty with his Turret, EMP will completely shut it down for a brief period of time for your team to move in.
 
@@ -182,7 +182,7 @@
 
 #### Lúcio
 
-**Match-Up**: Hacking a Lúcio turns off his auras and wallride, leaving him a sitting duck with only his primary fire. Regardless, in a 1 on 1 battle, unless Lúcio knocks you into a pit when you have no translocator down, you should be able to handle yourself fairly against him. A well-timed EMP will immediately nullify Luro's Sound Barrier, which can be imperative if your teammates use an Ultimate such as Gravitic Flux.
+**Match-Up**: Hacking a Lúcio turns off his auras and wallride, leaving him a sitting duck with only his primary fire. Regardless, in a 1 on 1 battle, unless Lúcio knocks you into a pit when you have no translocator down, you should be able to handle yourself fairly against him. A well-timed EMP will immediately nullify Lúcio's Sound Barrier, which can be imperative if your teammates use an Ultimate such as Gravitic Flux.
 
 **Team Synergy**: Sombra has no notable team synergy with Lúcio.
 
@@ -203,3 +203,4 @@
 **Match-Up**: Hacking Zenyatta will remove his ability to send out his Harmony or Discord orbs, though if they're already on a target they will remain so until they are returned automatically. This will reduce Zenyatta's viability, but it won't make him harmless. Even without his Discord Orb, a Zenyatta with good aim is still an even match for you. He has more advantage at a range, so try to keep the fight in close quarters, running around him and disorienting him. Zenyatta should be one of your top priority target to eliminate after activating EMP because he only left with a measly 50 Health if caught inside your Ultimate. Also, if your team is preparing a team-killing ultimate such as Graviton Flux or Graviton Surge, it's crucial to hack Zenyatta or use EMP near him so he won't be able to protect his team with Transcendence.
 
 **Team Synergy**: With your ability to see enemies with low health, you can call out targets for a friendly Zenyatta to hit with a Discord Orb, which will help you and your team quickly finish weakened enemies off.
+

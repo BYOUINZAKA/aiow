@@ -1,5 +1,7 @@
 # Orisa - Info
 
+> 资料更新时间：2026-07-03
+
 ## Base Stats
 
 - **Status**: Active
@@ -12,8 +14,8 @@
 - **Relations**: Efi Oladele (creator)
 - **Role**: Tank
 - **Sub-Role**: Bruiser
-- **Health**: 150(Open queue) 300(Role queue) 250(6v6)
-- **Armor**: 300 250(6v6)
+- **Health**: 150 (Open queue)300 (Role queue)250 (6v6)
+- **Armor**: 300250 (6v6)
 - **Perk level up**: 1,830 XP (Minor) 4,570 XP (Major)
 - **Stadium**: Stadium page
 
@@ -36,12 +38,12 @@
 - **Type**: Passive Ability
 - **Dmg. reduction**: -25% taken
 - **Mov. speed buff**: +20%
-- **Effect**: Reduces critical damage received. While at critical health, gain movement speed
+- **Effect**: Gain resistance to critical hits. Move faster while below half health.
 - **Additional details:** 
-  - Critical Health is considered 50% or below.
-  - Weapons with a lower 1.5x headshot modifier ignore this damage reduction completely.
-  - The effectiveness on abilities that deal critical damage through other means than headshots is ambiguous: Earthshatter and Overrun are affected by the damage reduction, but Virus and Volatile Chaingun's forced critical hits against burning targets are not.
+  - Weapons with a lesser 1.5x headshot modifier ignore this damage reduction completely.
+  - The effectiveness on ability criticals is ambiguous: Earthshatter and Overrun are affected by the damage reduction, but Virus and Volatile Chaingun's forced critical hits against burning targets are not.
   - The reduction stacks additively with other modifiers affecting damage taken.
+  - Move speed bonus does not ignore the global speed cap.
 
 ### Weapons
 
@@ -90,7 +92,7 @@
 #### Energy Javelin
 - **Type**: Ability
 - **Effect Type**: Arcing projectile
-- **Damage**: 70 (direct impact), 40 (wall collision)
+- **Damage**: 70 (direct impact)40 (wall collision)
 - **Headshot**: ✕
 - **Cast time**: 0.3 + 0.4 seconds
 - **Duration**: 0.45 seconds (impact stun)0.4 seconds (wall stun)
@@ -246,6 +248,7 @@
   - Initial pull, periodic damage and final damage all pierce enemy barriers, but are line of sight blocked by terrain and terrain-like objects, such as Ice Wall.
   - Orisa can be lifted by Petal Platform (either allied or enemy) during Terra Surge.
   - Life Grip cannot be used on Orisa while channeling Terra Surge. Activating Terra Surge will also interrupt an active pull.
+  - Orisa does gains ultimate charge with environmental kill, but require her suicide moment first. (Ilios's well is the best possible way to do so.)
 
 #### Supercharger
 - **Key**: Q
@@ -305,10 +308,12 @@ A Major Perk can be chosen at level 3.
 
 #### Charged Javelin
 - **Type**: Major Perk
+- **Effect Type**: Arcing projectile
 - **Cast time**: 0.3 seconds (to min charge)1 second (to max charge)0.64 seconds (recovery)
 - **Knockback speed**: 22.25 m/s (min charge)27.5 m/s (max charge)
 - **Projectile speed**: 72 m/s (min charge)140 m/s (max charge)
 - **Effect**: Energy Javelin can be charged to increase projectile speed and knockback. Pierces enemies at full power.
+- **Interactions**: Ignores barriers., Ignores Defense Matrix/Kinetic Grasp., Ignores Deflect/Javelin Spin., Ignores damage boosts., Ignores Amplification Matrix.
 - **Additional details:** 
   - The javelin is automatically fired 1.1 seconds after reaching maximum charge.
 

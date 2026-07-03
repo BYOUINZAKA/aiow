@@ -2,13 +2,21 @@
 
 ## Overwatch PvP
 
+### 16 Jun 2026
+
+Whiplash – Major Perk Damage increased from 50 to 60.
+
+### 12 May 2026
+
+UI Updates Inspire Added a custom UI element showing how many allies are currently being healed by Inspire. This UI element can be toggled on/off in Brigitte's Hero Options.
+
 ### 14 Apr 2026
 
-Brigitte's survivability can feel low despite needing to operate in close range to be effective. Increasing Barrier Shield health gives her more flexibility and better supports her defensive role. Barrier Shield Health increased from 250 to 300. Combat Medic - Minor Perk Cooldown refunded increased from 0.5 to 0.75 seconds.
+Brigitte’s survivability can feel low despite needing to operate in close range to be effective. Increasing Barrier Shield health gives her more flexibility and better supports her defensive role. Barrier Shield Health increased from 250 to 300. Combat Medic – Minor Perk Cooldown refunded increased from 0.5 to 0.75 seconds.
 
 ### 11 Nov 2025
 
-Brigitte's healing output can sometimes feel limited compared to other supports. Reducing Repair Pack's cooldown provides more consistent healing across all situations. Repair Pack Cooldown reduced from 5.5 to 5 seconds
+Brigitte’s healing output can sometimes feel limited compared to other supports. Reducing Repair Pack’s cooldown provides more consistent healing across all situations. Repair Pack Cooldown reduced from 5.5 to 5 seconds
 
 ### 16 Sep 2025
 
@@ -60,7 +68,7 @@ Developer Comment: This change increases her proficiency at protecting her allie
 
 ### 10 Aug 2023
 
-Developer Comment: Brigitte's overall effectiveness and survivability have been high relative to other heroes, so we are reducing the Barrier Shield health. We're also slightly adjusting the ultimate cost of Rally, as it has become more effective after its rework. Barrier Shield Barrier Shield health reduced from 300 to 250. Rally Ultimate cost increased 6%.
+Developer Comment: Brigitte's overall effectiveness and survivability have been high relative to other heroes, so we are reducing the Barrier Shield health. We’re also slightly adjusting the ultimate cost of Rally, as it has become more effective after its rework. Barrier Shield Barrier Shield health reduced from 300 to 250. Rally Ultimate cost increased 6%.
 
 ### 11 Apr 2023
 
@@ -76,17 +84,21 @@ Barrier Shield Health increased from 250 to 300
 
 ### 4 Oct 2022
 
-Inspire Duration reduced from 6 to 5 seconds Developer Comment: Even with the removal of stun from her Shield Bash, Brigitte continues to be very strong in 5v5, especially in team compositions that take full advantage of the passive healing provided by Inspire. This change doesn't affect Brigitte's raw healing per second, however it should make her overall effectiveness less generous in situations where she's unable to reapply Inspire.
+Inspire Duration reduced from 6 to 5 seconds Developer Comment: Even with the removal of stun from her Shield Bash, Brigitte continues to be very strong in 5v5, especially in team compositions that take full advantage of the passive healing provided by Inspire. This change doesn’t affect Brigitte’s raw healing per second, however it should make her overall effectiveness less generous in situations where she’s unable to reapply Inspire.
 
 ### 5 May 2022(beta)
 
-Developer Comment: It's difficult to tell when Brigitte lands a Shield Bash because the impact of that ability was not easily noticeable. This is a subtle change that will make the ability feel more satisfying. Shield Bash Knockback doubled
+Developer Comment: It’s difficult to tell when Brigitte lands a Shield Bash because the impact of that ability was not easily noticeable. This is a subtle change that will make the ability feel more satisfying. Shield Bash Knockback doubled
 
 ### 26 Apr 2022(beta)
 
 Shield Bash No longer stuns enemies Cooldown reduced from 7 to 5 seconds Distance travelled increased from 7 to 12 meters Movement is no longer stopped when impacting barriers Damage increased from 1 to 50 Inspire Now also triggers from Shield Bash damage
 
 ## Overwatch Stadium
+
+### 16 Jun 2026
+
+Brigitte has been consistently very strong in Stadium since her launch. We're tuning down her survivability in her Powers and buffing up some of her weaker options. Aura Farming - Power Overhealth reduced to 4% (Down from 5%). Burst Aid - Power Reworked from "Ability: Using [Reload] consumes all [Repair Pack] charges. For each charge consumed, heal 25% of Max Life and 10% Attack Speed for 3s. (10s Cooldown)" to "Ability: Use [Reload] to consume 1 [Repair Pack] charge and heal for 20% of Max Life and gain a burst of 50% Move Speed. (3s Cooldown)". Optimizer - Power Self Heal reduced to 4% (Down from 5%). God Ray - Power Damage per meter increased to 5% (Up from 4%). Nullifier Neuroworks - Epic Hero Weapon Item Category changed to Weapon (from Survival). Added 10% Attack Speed. Scavenged Steel - Epic Hero Survival Item Cost increased to 11000 (Up from 9500).
 
 ### 23 Apr 2026
 

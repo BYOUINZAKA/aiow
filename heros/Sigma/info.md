@@ -1,5 +1,7 @@
 # Sigma - Info
 
+> 资料更新时间：2026-07-03
+
 ## Base Stats
 
 - **Real name**: Siebren de Kuiper
@@ -12,8 +14,8 @@
 - **Affiliation**: Talon
 - **Role**: Tank
 - **Sub-Role**: Stalwart
-- **Health**: 200(Open queue) 350(Role queue)
-- **Shields**: 275 250(6v6)
+- **Health**: 200 (Open queue)350 (Role queue)
+- **Shields**: 275250 (6v6)
 - **Perk level up**: 1,955 XP (Minor) 4,890 XP (Major)
 - **Stadium**: Stadium page
 
@@ -36,7 +38,7 @@
 - **Type**: Passive Ability
 - **Movement slow**: -40% received
 - **Knockback Mod.**: -40% received
-- **Effect**: Reduces knockbacks and slows received.
+- **Effect**: Gain knockback and slow resistance.
 - **Additional details:** 
   - Reduces the speed of knockback and the effectiveness of slowdown effects received by 40%.
 
@@ -44,7 +46,7 @@
 
 #### Hyperspheres
 - **Type**: Weapon
-- **Effect Type**: Arcing projectile Area of effect
+- **Effect Type**: Projectile Area of effect
 - **Damage**: 20 (direct hit bonus)40 – 12 (splash, enemy)
 - **Headshot**: ✕
 - **Rate of fire**: 0.67 shots/s
@@ -65,13 +67,14 @@
   - Bounces off walls, floors, and ceilings. Hitting a hero or an object causes the charges to implode.
   - The charges automatically implode after travelling 22 meters along the trajectory. However, the maximum reach of Hyperspheres is slightly less than 22 meters due to the fact that the charges also travel downwards.
   - Enemies hurt by the implosion will be slightly pulled towards the center. This effect counts as a knockback.
-  - Projectiles can be blocked by Defense Matrix, Kinetic Grasp, Power Matrix, Javelin Spin and Deflect before they implode. The implosion itself is unaffected.
+  - Projectiles can be blocked by Defense Matrix, Kinetic Grasp, Power Matrix, Javelin Spin, Kekkai Sanctuary, Deflect before they implode. The implosion itself is unaffected.
   - Amplification Matrix affects all damage dealt, if the projectile passes through it. Splash damage alone going through is not amplified.
 
 ### Special Abilities
 
 #### Experimental Barrier
 - **Type**: Ability
+- **Effect Type**: Projectile
 - **Barrier health**: 650
 - **Cast time**: 0.03 + 0 seconds
 - **Duration**: Until recalled or destroyed
@@ -80,11 +83,12 @@
 - **Width**: 5 meters (poles)6.5 meters (middle)
 - **Projectile speed**: 20 m/s
 - **Effect**: Hold to propel a floating barrier; release to stop. Press again to recall the barrier to you.
+- **Interactions**: Ignores barriers., Ignores Defense Matrix/Kinetic Grasp., Ignores Deflect/Javelin Spin., Ignores damage boosts., Ignores Amplification Matrix.
 - **Keywords**: barrier, deployable, hackable ability
 - **Description**: Sigma propels a floating barrier to a location of his choosing. He can retrieve the barrier at any time.
 - **Additional details:** 
   - On default settings, the barrier moves forward by holding down the ability key and stops when released.
-  - Barrier health starts to regenerate at a rate of 85.4 per second after being recalled for 2 seconds.
+  - Barrier health starts to regenerate at a rate of 79.3 per second after being recalled for 2 seconds.
   - Deploying the barrier is a channeled action; use of fire and abilities is limited, and being stunned or knocked down or hacked, including their subsidiary effects, interrupts the cast. Sigma cannot use his primary fire or normal abilities while deploying the barrier. Gravitic Flux can be used, which will upon activation stop the barrier at its current location. Being stunned or knocked down stops the barrier at its current location, but will not cause an active barrier to be retracted.
   - Sigma cannot use his primary fire or normal abilities while deploying the barrier. Gravitic Flux can be used, which will upon activation stop the barrier at its current location.
   - Being stunned or knocked down stops the barrier at its current location, but will not cause an active barrier to be retracted.
@@ -115,11 +119,11 @@
   - No shields will be gained if Kinetic Grasp is interrupted or cancelled.
   - Incoming projectiles are negated from any direction as long as they intersect with the ability's hitbox. The hitbox is rectangular, positioned in front of Sigma and moves with his view. The width and depth roughly match the swirly area, but heightwise it extends downwards to the level of Sigma's feet.
   - The hitbox is rectangular, positioned in front of Sigma and moves with his view. The width and depth roughly match the swirly area, but heightwise it extends downwards to the level of Sigma's feet.
-  - Cannot block Beam, Melee, Extended Melee or AoE attacks or Strong Projectiles. Abilities that create an AoE or leave a deployable, but travel as a projectile can generally be blocked before they land. (Includes ultimate abilities such as Graviton Surge, Blizzard, Dragonstrike (the arrow), etc.) Following attacks count as strong projectiles: Chain Hook, Pummel, Accretion, Grappling Claw, Minefield, Steel Trap, Translocator, Sentry Turret, Deploy Turret, Petal Platform, Immortality Field, Healing Pylon and Whip Shot.
+  - Cannot block Beam, Melee, Extended Melee or AoE attacks or Strong Projectiles. Abilities that create an AoE or leave a deployable, but travel as a projectile can generally be blocked before they land. (Includes ultimate abilities such as Graviton Surge, Blizzard, Dragonstrike (the arrow), etc.) Following attacks count as strong projectiles: Chain Hook, Pummel, Accretion, Grappling Claw, Minefield, Steel Trap, Translocator, Sentry Turret, Deploy Turret, Petal Platform, Immortality Field, Healing Pylon, Whip Shot, Soaring Slice, Fan the Flames, Binding Chain and Anchor Drone.
   - Abilities that create an AoE or leave a deployable, but travel as a projectile can generally be blocked before they land. (Includes ultimate abilities such as Graviton Surge, Blizzard, Dragonstrike (the arrow), etc.)
-  - Following attacks count as strong projectiles: Chain Hook, Pummel, Accretion, Grappling Claw, Minefield, Steel Trap, Translocator, Sentry Turret, Deploy Turret, Petal Platform, Immortality Field, Healing Pylon and Whip Shot.
-  - Some abilities are given assigned values due their unorthodox nature.[1] For example, the damage Biotic Orb is credited as 100 damage.
-  - Kinetic Grasp can absorb certain enemy healing projectiles (e.g. Baptiste's alt fire), but the absorption grants 0 overhealth.[2]
+  - Following attacks count as strong projectiles: Chain Hook, Pummel, Accretion, Grappling Claw, Minefield, Steel Trap, Translocator, Sentry Turret, Deploy Turret, Petal Platform, Immortality Field, Healing Pylon, Whip Shot, Soaring Slice, Fan the Flames, Binding Chain and Anchor Drone.
+  - Some abilities are given assigned values due their unorthodox nature. For example, the damage Biotic Orb is credited as 100 damage.
+  - Kinetic Grasp can absorb certain enemy healing projectiles (e.g. Baptiste's alt fire), but the absorption grants 0 overhealth.
 
 #### Accretion
 - **Key**: E
@@ -143,7 +147,7 @@
   - Experimental Barrier can be retracted without interrupting the ability.
   - Sigma cannot use primary fire or any other ability while casting Accretion.
   - Sigma cannot crouch while casting Accretion.
-  - Sigma can damage himself with the splash damage if he is too close to the rock's impact point.[3]
+  - Sigma can damage himself with the splash damage if he is too close to the rock's impact point.
   - Hitbox for wall explosions is smaller. The stone can visually touch the wall, but not explode and fly past it.
   - Enemy heroes hit by the rock directly are knocked down and knocked back. Enemies hit by the splash are only knocked back.
   - Amplification Matrix affects all damage dealt, if the projectile passes through it. Splash damage alone going through is not amplified.
@@ -172,8 +176,8 @@
   - Gravitic Flux's targeting area is cylindrical: Its bottom is a flat 8m radius circle situated 5.5m below the targeted (ground) location and the upper limit of the area is defined by a 15.5m radius sphere centered on this point at the bottom, resulting in ~8-10m upward range from the ground level.
   - Targeting is based off line-of-sight from the dark center circle of the selected area. Any enemies who can block line of sight from the center, such as by hiding behind a wall, will not be affected by the initial lift. Gravitic Flux will target enemies through barriers.
   - Gravitic Flux will target enemies through barriers.
-  - The selected area is visible to the enemy team briefly before the effect activates. Gravitic Flux's Area of Effect is slightly larger than the marker indicates, so enemies within 0.5-1 meter of the edge of the indicator will also be affected.
-  - Gravitic Flux's Area of Effect is slightly larger than the marker indicates, so enemies within 0.5-1 meter of the edge of the indicator will also be affected.
+  - The selected area is visible to the enemy team briefly before the effect activates. Gravitic Flux’s Area of Effect is slightly larger than the marker indicates, so enemies within 0.5-1 meter of the edge of the indicator will also be affected.
+  - Gravitic Flux’s Area of Effect is slightly larger than the marker indicates, so enemies within 0.5-1 meter of the edge of the indicator will also be affected.
   - Does not affect deployed objects, such as turrets or D.Va's mech during Self-Destruct, or the map objective.
   - If no enemies are lifted the effect ends immediately. However, if all lifted enemies escape the suspension or are eliminated, the ability will continue until the end.
   - Affected enemies are rooted, disabling all movement abilities.
@@ -257,3 +261,4 @@ A Major Perk can be chosen at level 3.
   - Jump can be just held to start levitating. Double jumping may marginally increase or decrease levitation height depending on timing.
   - Double jumping may marginally increase or decrease levitation height depending on timing.
   - Levitation ends if the player releases the button and it cannot be used again until Sigma has landed.
+

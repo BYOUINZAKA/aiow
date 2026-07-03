@@ -1,5 +1,7 @@
 # Echo - Info
 
+> 资料更新时间：2026-07-03
+
 ## Base Stats
 
 - **Real name**: Echo
@@ -23,7 +25,7 @@
 #### Sub-Role: Recon
 - **Type**: Passive Ability
 - **Duration**: 3.5 seconds
-- **Effect**: You detect enemies below half health through walls after damaging them.
+- **Effect**: Damaging enemies below half health reveals them.
 - **Additional details:** 
   - The duration starts from the last instance of damage you dealt to them, so long as they are below half health.
 
@@ -81,7 +83,7 @@
 - **Description**: Echo fires a volley of sticky bombs that detonate after a delay.
 - **Additional details:** 
   - Deals up to 180 single target damage if all bombs are stuck.
-  - The projectile can be destroyed while in air by Defense Matrix, Kinetic Grasp and Javelin Spin and reflected by Deflect, but a stuck bomb and the explosion are unaffected.
+  - The projectile can be destroyed while in air by Defense Matrix, Kinetic Grasp, Javelin Spin, Power Matrix and Kekkai Sanctuary and reflected by Deflect, but a stuck bomb and the explosion are unaffected.
   - Amplification Matrix affects all damage dealt, if the projectile passes through it. Splash damage alone going through is not amplified.
 
 #### Flight
@@ -111,7 +113,7 @@
 #### Focusing Beam
 - **Key**: E
 - **Type**: Ability
-- **Effect Type**: Beam (hitscan)
+- **Effect Type**: Beam
 - **Damage**: 75 per second175 per second (target <50% hp)
 - **Headshot**: ✕
 - **Cast time**: 0.14 + 0.26 seconds
@@ -123,7 +125,7 @@
 - **Keywords**: beam, channeled
 - **Description**: Echo channels a beam for a few seconds, dealing very high damage to targets with less than half health.
 - **Additional details:** 
-  - Deals 3.5 times more damage if she is targeting an enemy whose HP is 50% of their maximum or lower. Also triggers against objects. Overhealth on the target counts as current HP but not as maximum HP. As such, gaining overhealth can put the hero above the threshold if their base HP was just below, preventing the damage bonus from applying.
+  - Deals 2.33 times more damage if she is targeting an enemy whose HP is 50% of their maximum or lower. Also triggers against objects. Overhealth on the target counts as current HP but not as maximum HP. As such, gaining overhealth can put the hero above the threshold if their base HP was just below, preventing the damage bonus from applying.
   - Also triggers against objects.
   - Overhealth on the target counts as current HP but not as maximum HP. As such, gaining overhealth can put the hero above the threshold if their base HP was just below, preventing the damage bonus from applying.
   - Can be manually cancelled by pressing the ability key again.
@@ -151,7 +153,9 @@
   - Cannot target another Echo (even if that Echo is duplicating another hero) or non-playable characters, like B.O.B. or Training Bots.
   - If Echo targets a D.Va pilot, Echo will still duplicate the mech.
   - Echo's HP instantly becomes the full base HP of her target, however this caps at 350 combined health.
-  - Echo's target cannot switch heroes for the duration of the ability.
+  - Echo's target cannot switch heroes for 20 seconds.
+  - Echo gains access to her target's hero-specific Pings for the duration, such as those for a slept enemy or deployables such as Teleporter. Most of these will not trigger a voice line. Echo cannot use these pings after Duplicate ends, even if the debuff or deployable is still active.
+  - Echo cannot use these pings after Duplicate ends, even if the debuff or deployable is still active.
   - Duplicate does not gain any of the target's Perks.
   - Echo is phased out while transforming (cast recovery and reverting), becoming immune to damage and most negative status effects. Sierra's Tracking Shot will not be removed when transforming, and will continue to lock onto Echo after she finishes.
   - Sierra's Tracking Shot will not be removed when transforming, and will continue to lock onto Echo after she finishes.
@@ -159,16 +163,18 @@
   - The patch notes are poorly worded with regard to the charge generated. Echo's ultimate generation is increased by an additional 450%, not multiplied by 4.5 times, for a total of 550%.
   - When the duration ends, or if Echo's HP is reduced to 0, Echo reverts back to normal. Her HP returns back to what it was before, or 50% of her max HP if it was lower than that. If Echo falls off the map while Duplicated, she will be instantly eliminated.
   - If Echo falls off the map while Duplicated, she will be instantly eliminated.
-  - Reverting back to Echo interrupts whatever ability she was using. Most deployed abilities, buffs, and debuffs disappear after 3 seconds. Projectiles, turrets and damage or healing over time effects usually continue dealing damage or healing during this time, and in some cases will generate ultimate charge for Echo. Some projectiles, turrets, or damage over time effects fail to attribute their damage or kill credit to Echo after Duplicate has finished. This is also reflected on the kill feed, as while the ability and eliminated player will generally be correctly displayed, no player will be shown as responsible for the elimination. Affected abilities include: Junker Queen's Rampage; Hazard's Jagged Wall; Mauga's Incendiary Chaingun; Sierra's Helix Rifle and Tremor Charge; Sojourn's Disruptor Shot; Soldier: 76's Helix Rockets; Ana's Biotic Rifle; and Moira's Biotic Orb and Coalescence, among others. Biotic Orb eliminations will instead be displayed as being caused by Deflect, except on Practice Range bots.
+  - Reverting back to Echo interrupts whatever ability she was using. Most deployed abilities, buffs, and debuffs disappear after 3 seconds. Projectiles, turrets and damage or healing over time effects usually continue dealing damage or healing during this time, and in some cases will generate ultimate charge for Echo. Overhealth from Wrecking Ball's Adaptive Shield and Lifeweaver's Tree of Life persists even after 3 seconds have passed since Duplicate ended, and is instead removed as the ability normally would. Some projectiles, turrets, or damage over time effects fail to attribute their damage or kill credit to Echo after Duplicate has finished. This is also reflected on the kill feed, as while the ability and eliminated player will generally be correctly displayed, no player will be shown as responsible for the elimination. Affected abilities include: Junker Queen's Rampage, Hazard's Jagged Wall, Mauga's Incendiary Chaingun, Sigma's Hyperspheres and Accretion, Sierra's Helix Rifle and Tremor Charge, Sojourn's Disruptor Shot, Soldier: 76's Helix Rockets, Ana's Biotic Rifle, and Moira's Biotic Orb and Coalescence, among others. Biotic Orb eliminations will instead be displayed as being caused by Deflect, except on Practice Range bots. Mauga's Cage Fight, Sigma's Experimental Barrier, Cassidy's Flashbang hinder, Ana's Nano Boost, Brigitte's Rally overhealth, Lifeweaver's Life Grip, Lúcio's Sound Barrier, and Mizuki's Binding Chain end immediately. Junkrat's Concussion Mine and RIP-Tire detonate immediately. Projectiles deflected with Genji's Deflect disappear immediately. Ramattra's Ravenous Vortex, Freja's Bola Shot, and Hanzo's Dragonstrike remain present but cease dealing damage. If Ravenous Vortex is in flight, it will not detonate or create its damaging zone upon landing. Kiriko's Kitsune Rush remains present but ceases buffing players. Baptiste's Amplification Matrix and Mizuki's Kekkai Sanctuary remain present and functional, but will play their outro sound effects at the time they would have disappeared normally, even if they disappear early due to Duplicate ending. Anran's Ignition and Torbjörn's Molten Core continue burning enemies, but do not deal any damage. Moira's Biotic Orb ceases moving. Junkrat's Total Mayhem will trigger if Duplicate ends due to HP being reduced to 0, but not if it ends due to maximum duration or falling off the map.
   - Projectiles, turrets and damage or healing over time effects usually continue dealing damage or healing during this time, and in some cases will generate ultimate charge for Echo.
-  - Some projectiles, turrets, or damage over time effects fail to attribute their damage or kill credit to Echo after Duplicate has finished. This is also reflected on the kill feed, as while the ability and eliminated player will generally be correctly displayed, no player will be shown as responsible for the elimination. Affected abilities include: Junker Queen's Rampage; Hazard's Jagged Wall; Mauga's Incendiary Chaingun; Sierra's Helix Rifle and Tremor Charge; Sojourn's Disruptor Shot; Soldier: 76's Helix Rockets; Ana's Biotic Rifle; and Moira's Biotic Orb and Coalescence, among others. Biotic Orb eliminations will instead be displayed as being caused by Deflect, except on Practice Range bots.
-  - Affected abilities include: Junker Queen's Rampage; Hazard's Jagged Wall; Mauga's Incendiary Chaingun; Sierra's Helix Rifle and Tremor Charge; Sojourn's Disruptor Shot; Soldier: 76's Helix Rockets; Ana's Biotic Rifle; and Moira's Biotic Orb and Coalescence, among others. Biotic Orb eliminations will instead be displayed as being caused by Deflect, except on Practice Range bots.
+  - Overhealth from Wrecking Ball's Adaptive Shield and Lifeweaver's Tree of Life persists even after 3 seconds have passed since Duplicate ended, and is instead removed as the ability normally would.
+  - Some projectiles, turrets, or damage over time effects fail to attribute their damage or kill credit to Echo after Duplicate has finished. This is also reflected on the kill feed, as while the ability and eliminated player will generally be correctly displayed, no player will be shown as responsible for the elimination. Affected abilities include: Junker Queen's Rampage, Hazard's Jagged Wall, Mauga's Incendiary Chaingun, Sigma's Hyperspheres and Accretion, Sierra's Helix Rifle and Tremor Charge, Sojourn's Disruptor Shot, Soldier: 76's Helix Rockets, Ana's Biotic Rifle, and Moira's Biotic Orb and Coalescence, among others. Biotic Orb eliminations will instead be displayed as being caused by Deflect, except on Practice Range bots.
+  - Affected abilities include: Junker Queen's Rampage, Hazard's Jagged Wall, Mauga's Incendiary Chaingun, Sigma's Hyperspheres and Accretion, Sierra's Helix Rifle and Tremor Charge, Sojourn's Disruptor Shot, Soldier: 76's Helix Rockets, Ana's Biotic Rifle, and Moira's Biotic Orb and Coalescence, among others. Biotic Orb eliminations will instead be displayed as being caused by Deflect, except on Practice Range bots.
   - Biotic Orb eliminations will instead be displayed as being caused by Deflect, except on Practice Range bots.
-  - Mauga's Cage Fight, Sigma's Experimental Barrier, Ana's Nano Boost, Brigitte's Rally overhealth, and Lúcio's Sound Barrier end immediately. Junkrat's Concussion Mine and RIP-Tire detonate immediately.
+  - Mauga's Cage Fight, Sigma's Experimental Barrier, Cassidy's Flashbang hinder, Ana's Nano Boost, Brigitte's Rally overhealth, Lifeweaver's Life Grip, Lúcio's Sound Barrier, and Mizuki's Binding Chain end immediately. Junkrat's Concussion Mine and RIP-Tire detonate immediately. Projectiles deflected with Genji's Deflect disappear immediately.
   - Ramattra's Ravenous Vortex, Freja's Bola Shot, and Hanzo's Dragonstrike remain present but cease dealing damage. If Ravenous Vortex is in flight, it will not detonate or create its damaging zone upon landing. Kiriko's Kitsune Rush remains present but ceases buffing players.
-  - Baptiste's Amplification Matrix remains present, but will play its outro sound effect at the time it would have disappeared normally, even if it disappears early due to Duplicate ending.
+  - Baptiste's Amplification Matrix and Mizuki's Kekkai Sanctuary remain present and functional, but will play their outro sound effects at the time they would have disappeared normally, even if they disappear early due to Duplicate ending.
   - Anran's Ignition and Torbjörn's Molten Core continue burning enemies, but do not deal any damage.
   - Moira's Biotic Orb ceases moving.
+  - Junkrat's Total Mayhem will trigger if Duplicate ends due to HP being reduced to 0, but not if it ends due to maximum duration or falling off the map.
   - Echo can still use her own equipped voicelines and sprays while transformed, but not her or her target's emotes.
   - Echo will use the user's key bindings, options and crosshair for the targeted hero while transformed.
   - Echo copies the target's currently equipped skin.
@@ -188,13 +194,15 @@ A Minor Perk can be chosen at level 2.
 
 #### Focused Rush
 - **Type**: Minor Perk
+- **Effect Type**: Beam
 - **Max. range**: 16 → 22 meters
 - **Mov. speed buff**: +20%
 - **Effect**: Focused Beam's range is increase by 6 meters and movement speed is increase by 20% when active.
+- **Interactions**: Ignores barriers., Ignores Defense Matrix/Kinetic Grasp., Ignores Deflect/Javelin Spin., Ignores damage boosts., Ignores Amplification Matrix.
 
 #### Partial Scan
 - **Type**: Minor Perk
-- **Effect**: Duplicate starts with 50% of its ultimate charge.
+- **Effect**: Duplicate starts with 30% of its ultimate charge.
 
 #### Friendly Imaging
 - **Type**: Minor Perk
@@ -214,12 +222,13 @@ A Major Perk can be chosen at level 3.
 
 #### Full Salvo
 - **Type**: Major Perk
-- **Shots per volley**: 6 → 9
-- **Effect**: Sticky Bombs fires 50% more projectiles.
+- **Effect Type**: Projectile Area of effect
+- **Shots per volley**: 6 → 8
+- **Effect**: Sticky Bombs fires 2 additional projectiles.
+- **Interactions**: Ignores barriers., Ignores Defense Matrix/Kinetic Grasp., Ignores Deflect/Javelin Spin., Ignores damage boosts., Ignores Amplification Matrix.
 - **Additional details:** 
-  - A full salvo can now do up to 270 damage (up from 180).
+  - A full salvo can now do up to 240 damage (up from 180).
 
 #### High Beams
 - **Type**: Major Perk
 - **Effect**: Focusing Beam eliminations reset Flight's cooldown.
-

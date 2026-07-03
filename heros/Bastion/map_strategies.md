@@ -1,3 +1,3 @@
 # Bastion - Map Strategies
 
-(TODO: Add map-specific strategies for Bastion)
+(TODO: Summarize map suitability and positioning for Bastion.)

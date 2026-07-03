@@ -1,5 +1,7 @@
 # Wrecking Ball - Info
 
+> 资料更新时间：2026-07-03
+
 ## Base Stats
 
 - **Real name**: Hammond
@@ -9,7 +11,7 @@
 - **Occupation**: Test subject (formerly)Mech pilot, mechanicBodyguard
 - **Base**: Horizon Lunar Colony (formerly)Junkertown
 - **Affiliation**: Lucheng Interstellar (formerly)Junkers
-- **Relations**: Unnamed motherNumerous siblings[1]
+- **Relations**: Unnamed motherNumerous siblings
 - **Role**: Tank
 - **Sub-Role**: Initiator
 - **Health**: 300 (Open queue)450 (Role queue)450 (6v6)
@@ -44,7 +46,7 @@
   - Hazard: Violent Leap
   - Wrecking Ball: Grappling Claw (with fireball)
   - Doomfist: Rocket Punch
-  - Lasts for 1 second with a 5 second cooldown.
+  - Lasts for 1 second with a 5 second cooldown. This is seperate from the cooldown of the ability.
   - Once triggered, all 50 healing will be granted, even if the hero takes damage mid-heal.
   - The passive doesn't activate if the hero is full health.
 
@@ -64,7 +66,7 @@
 - **Effect**: Automatic assault weapons.
 - **Interactions**: Ignores barriers., Ignores Defense Matrix/Kinetic Grasp., Ignores Deflect/Javelin Spin., Ignores damage boosts., Ignores Amplification Matrix.
 - **Keywords**: critical, hitscan
-- **Description**: Wrecking Ball's automatic assault cannons tear apart threats at medium range.
+- **Description**: Wrecking Ball’s automatic assault cannons tear apart threats at medium range.
 - **Additional details:** 
   - Damage per second: 125 while firing (83.33 overall w/reload)
   - There is a 0.16 seconds delay after releasing the fire button before it can be used again.
@@ -86,13 +88,13 @@
 - **Effect**: Launch a grappling claw to rapidly swing around the area. Enables high speed collisions to damage and knockback enemies.
 - **Interactions**: Ignores barriers., Ignores Defense Matrix/Kinetic Grasp., Ignores Deflect/Javelin Spin., Ignores damage boosts., Ignores Amplification Matrix.
 - **Keywords**: evasive, movement
-- **Description**: Wrecking Ball launches a grappling claw, enabling him to anchor to an area and swing from it. If he strikes an enemy with a powered-up swing, they're damaged and knocked back.
+- **Description**: Wrecking Ball launches a grappling claw, enabling him to anchor to an area and swing from it. If he strikes an enemy with a powered-up swing, they’re damaged and knocked back.
 - **Additional details:** 
   - Wrecking Ball automatically enters Roll when Grappling Hook is fired and will remain in it while and after grappling.
   - Wrecking Ball can manually retract the line by holding the Jump button.
   - If the line is more than 6 meters long and Wrecking Ball moves closer to the claw, the line retracts and stays retracted.
   - Wrecking Ball respawns with this ability on cooldown.
-  - The duration time limit only activates when fireball is activated. [3] If the duration ends, Wrecking Ball releases grapple or activates Minefield, he will remain in Roll mode. Any actions and abilities that would transform Wrecking Ball back to default mode from Roll will do so and end Grappling Hook.
+  - The duration time limit only activates when fireball is activated.  If the duration ends, Wrecking Ball releases grapple or activates Minefield, he will remain in Roll mode. Any actions and abilities that would transform Wrecking Ball back to default mode from Roll will do so and end Grappling Hook.
   - If the duration ends, Wrecking Ball releases grapple or activates Minefield, he will remain in Roll mode.
   - Any actions and abilities that would transform Wrecking Ball back to default mode from Roll will do so and end Grappling Hook.
   - Grappling Hook is a channeled movement ability; being stunned, knocked down, hacked or mobility locked, immediately ends the ability, putting it on cooldown.
@@ -117,7 +119,7 @@
 - **Cast time**: 0.4 seconds (transform into default form)
 - **Movement speed**: 10 m/s
 - **Effect**: Transform into a ball and increase maximum movement speed.
-- **Keywords**: channeled, reloads
+- **Keywords**: channeled, swap reloads
 - **Description**: Wrecking Ball transforms into a ball, increasing his maximum movement speed.
 - **Additional details:** 
   - Can be cast while in midair.
@@ -204,7 +206,6 @@
   - Mines emit a high-pitched noise to nearby enemies.
   - Wrecking Ball can regain ult charge while Minefield is deployed. However, damage from the mines does not count.
 
-
 ## Perks
 
 ### Minor Perks
@@ -222,11 +223,9 @@ A Minor Perk can be chosen at level 2.
 
 #### Multi-Ball
 - **Type**: Minor Perk
+- **Effect Type**: Arcing projectile
 - **Effect**: Press Ultimate within 5 seconds after using Minefield to deploy 7 additional mines.
-
-#### Pack Rat
-- **Type**: Minor Perk
-- **Effect**: Health Packs heal an additional 100 health.
+- **Interactions**: Ignores barriers., Ignores Defense Matrix/Kinetic Grasp., Ignores Deflect/Javelin Spin., Ignores damage boosts., Ignores Amplification Matrix.
 
 ### Major Perks
 
@@ -246,11 +245,6 @@ A Major Perk can be chosen at level 3.
 - **Duration**: 1.5 seconds
 - **Radius**: Approx. 1.5 meters
 - **Effect**: Adaptive Shield generates a 1.5 second barrier on activation.
-
-#### Transfer Efficiency
-- **Type**: Major Perk
-- **Effect**: Reactivating Adaptive Shield reduces its cooldown by 1.5 seconds per ally affected and the transfer cost is reduced by 50%.
 - **Additional details:** 
-  - Removed in Season 18.
-  - Reduces the amount of overhealth Wrecking Ball loses from 1 to 0.5 for every 1.5 points of overhealth granted to an ally. In other words, for an ally to gain 75 overhealth Wrecking Ball only loses 25.
-  - In other words, for an ally to gain 75 overhealth Wrecking Ball only loses 25.
+  - This ability is similar to Particle Barrier and Projected Barrier.
+

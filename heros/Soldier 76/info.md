@@ -1,15 +1,17 @@
 # Soldier: 76 - Info
 
+> 资料更新时间：2026-07-03
+
 ## Base Stats
 
-- **Real name**: John Francis "Jack" Morrison[1][2]
+- **Real name**: John Francis "Jack" Morrison
 - **Birth**: January 27th
 - **Age**: 58 (Overwatch 2)56 (Overwatch)
 - **Nationality**: American
 - **Occupation**: Soldier (formerly)Overwatch commander (formerly)Vigilante
-- **Base**: Bloomington, Indiana, United States (birth place)[3] (formerly)Overwatch HQ (formerly)Unknown
-- **Affiliation**: United States Army (formerly)[4]Soldier Enhancement Program (formerly)Overwatch (formerly)
-- **Relations**: Various family members, including a great-aunt, grandfather, uncle, father, and mother[4] Vincent (ex-boyfriend)
+- **Base**: Bloomington, Indiana, United States (birth place) (formerly)Overwatch HQ (formerly)Unknown
+- **Affiliation**: United States Army (formerly)Soldier Enhancement Program (formerly)Overwatch (formerly)
+- **Relations**: Various family members, including a great-aunt, grandfather, uncle, father, and mother Vincent (ex-boyfriend)
 - **Role**: Damage
 - **Sub-Role**: Specialist
 - **Health**: 250
@@ -57,7 +59,7 @@
 - **Effect Type**: Projectile Area of effect
 - **Damage**: 40 (direct hit bonus)80 - 40 (splash, enemy)40 - 20 (splash, self)
 - **Headshot**: ✕
-- **Cast time**: 0 + 0.5 seconds
+- **Cast time**: 0.1 + 0.4 seconds
 - **Radius**: 1 - 3 meters (falloff start - max)
 - **Knockback speed**: 7.2 m/s (max)
 - **Projectile speed**: 50 m/s
@@ -69,7 +71,7 @@
 - **Additional details:**
   - The explosion also applies a knockback.
   - Soldier: 76 takes 50% of the splash damage and will be affected by the knockback, if caught in the explosion.
-  - The projectile can be destroyed while in air by Defense Matrix, Kinetic Grasp and Javelin Spin and reflected by Deflect, but the explosion is unaffected.
+  - The projectile can be destroyed while in air by Defense Matrix, Kinetic Grasp, Javelin Spin, Power Matrix and Kekkai Sanctuary and reflected by Deflect, but the explosion is unaffected.
   - Amplification Matrix affects all damage dealt, if the projectile passes through it. Splash damage alone going through is not amplified.
 
 #### Sprint

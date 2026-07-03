@@ -1,7 +1,5 @@
 # Brigitte - Synergy
 
-## Team Matchups
-
 ### Tank
 
 #### D.Va

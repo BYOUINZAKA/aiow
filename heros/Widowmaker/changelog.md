@@ -8,7 +8,7 @@ Perk Costs Minor Perk cost reduced by 6%. Major Perk cost reduced by 4%.
 
 ### 10 Feb 2026
 
-Seeker Mine – Major Perk Damage increased from 50 to 75 over its duration. Escape Plan – Major Perk Removed. Widow's Bite – Major Perk Scoped shots can charge up to 125%, piercing enemies when fully charged.
+Seeker Mine – Major Perk Damage increased from 50 to 75 over its duration. Escape Plan – Major Perk Removed. Widow’s Bite – Major Perk Scoped shots can charge up to 125%, piercing enemies when fully charged.
 
 ### 14 Oct 2025
 
@@ -36,7 +36,7 @@ Base health increased from 200 to 225 HP.
 
 ### 18 Feb 2025
 
-Hero Perks Scoped Efficiency Scoped shots cost 3 ammo instead of 5. Focused Aim Scoped shots charge 50% faster during Infra-sight. Escape Plan Scoped shot hits reduce Grappling Hook's cooldown by up to 4 seconds. Deadly Deux Venom Mine gains 50% increased damage and a second charge, enabling 2 active mines at a time.
+Hero Perks Scoped Efficiency Scoped shots cost 3 ammo instead of 5. Focused Aim Scoped shots charge 50% faster during Infra-sight. Escape Plan Scoped shot hits reduce Grappling Hook’s cooldown by up to 4 seconds. Deadly Deux Venom Mine gains 50% increased damage and a second charge, enabling 2 active mines at a time.
 
 ### 10 Dec 2024
 
@@ -69,3 +69,4 @@ Developer Comment: We experimented with Widowmaker at 200 health for a while due
 ### 26 Apr 2022(beta)
 
 Base health increased from 175 to 200
+

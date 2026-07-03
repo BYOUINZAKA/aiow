@@ -1,313 +1,320 @@
 # Venture - Synergy
 
-## Tank
+### Tank
 
-### D.Va
+#### D.Va
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for D.Va are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: Matchup details for D.Va are currently missing. 
 
-**Team Synergy**: TBA SYNERGY Team synergy details with D.Va are currently missing. You can help the Overwatch Wiki by adding them!
+**Team Synergy**: Team synergy details with D.Va are currently missing. 
 
-### Domina
+#### Domina
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Domina are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: Matchup details for Domina are currently missing. 
 
-**Team Synergy**: TBA SYNERGY Team synergy details with Domina are currently missing. You can help the Overwatch Wiki by adding them!
+**Team Synergy**: Team synergy details with Domina are currently missing. 
 
-### Doomfist
+#### Doomfist
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Doomfist are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: Matchup details for Doomfist are currently missing. 
 
-**Team Synergy**: TBA SYNERGY Team synergy details with Doomfist are currently missing. You can help the Overwatch Wiki by adding them!
+**Team Synergy**: Team synergy details with Doomfist are currently missing. 
 
-### Hazard
+#### Hazard
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Hazard are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: Matchup details for Hazard are currently missing. 
 
-**Team Synergy**: TBA SYNERGY Team synergy details with Hazard are currently missing. You can help the Overwatch Wiki by adding them!
+**Team Synergy**: Team synergy details with Hazard are currently missing. 
 
-### Junker Queen
+#### Junker Queen
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Junker Queen are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: Matchup details for Junker Queen are currently missing. 
 
-**Team Synergy**: TBA SYNERGY Team synergy details with Junker Queen are currently missing. You can help the Overwatch Wiki by adding them!
+**Team Synergy**: Team synergy details with Junker Queen are currently missing. 
 
-### Mauga
+#### Mauga
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Mauga are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: Matchup details for Mauga are currently missing. 
 
-**Team Synergy**: TBA SYNERGY Team synergy details with Mauga are currently missing. You can help the Overwatch Wiki by adding them!
+**Team Synergy**: Team synergy details with Mauga are currently missing. 
 
-### Orisa
+#### Orisa
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Orisa are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: Matchup details for Orisa are currently missing. 
 
-**Team Synergy**: TBA SYNERGY Team synergy details with Orisa are currently missing. You can help the Overwatch Wiki by adding them!
+**Team Synergy**: Team synergy details with Orisa are currently missing. 
 
-### Ramattra
+#### Ramattra
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Ramattra are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: Matchup details for Ramattra are currently missing. 
 
-**Team Synergy**: TBA SYNERGY Team synergy details with Ramattra are currently missing. You can help the Overwatch Wiki by adding them!
+**Team Synergy**: Team synergy details with Ramattra are currently missing. 
 
-### Reinhardt
+#### Reinhardt
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Reinhardt are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: Matchup details for Reinhardt are currently missing. 
 
-**Team Synergy**: TBA SYNERGY Team synergy details with Reinhardt are currently missing. You can help the Overwatch Wiki by adding them!
+**Team Synergy**: Team synergy details with Reinhardt are currently missing. 
 
-### Roadhog
+#### Roadhog
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Roadhog are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: Matchup details for Roadhog are currently missing. 
 
-**Team Synergy**: TBA SYNERGY Team synergy details with Roadhog are currently missing. You can help the Overwatch Wiki by adding them!
+**Team Synergy**: Team synergy details with Roadhog are currently missing. 
 
-### Sigma
+#### Sigma
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Sigma are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: Matchup details for Sigma are currently missing. 
 
-**Team Synergy**: TBA SYNERGY Team synergy details with Sigma are currently missing. You can help the Overwatch Wiki by adding them!
+**Team Synergy**: Team synergy details with Sigma are currently missing. 
 
-### Winston
+#### Winston
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Winston are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: Matchup details for Winston are currently missing. 
 
-**Team Synergy**: TBA SYNERGY Team synergy details with Winston are currently missing. You can help the Overwatch Wiki by adding them!
+**Team Synergy**: Team synergy details with Winston are currently missing. 
 
-### Wrecking Ball
+#### Wrecking Ball
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Wrecking Ball are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: Matchup details for Wrecking Ball are currently missing. 
 
-**Team Synergy**: TBA SYNERGY Team synergy details with Wrecking Ball are currently missing. You can help the Overwatch Wiki by adding them!
+**Team Synergy**: Team synergy details with Wrecking Ball are currently missing. 
 
-### Zarya
+#### Zarya
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Zarya are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: Matchup details for Zarya are currently missing. 
 
-**Team Synergy**: TBA SYNERGY Team synergy details with Zarya are currently missing. You can help the Overwatch Wiki by adding them!
+**Team Synergy**: Team synergy details with Zarya are currently missing. 
 
-## Damage
+### Damage
 
-### Anran
+#### Anran
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Anran are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: Matchup details for Anran are currently missing. 
 
-**Team Synergy**: TBA SYNERGY Team synergy details with Anran are currently missing. You can help the Overwatch Wiki by adding them!
+**Team Synergy**: Team synergy details with Anran are currently missing. 
 
-### Ashe
+#### Ashe
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Ashe are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: Matchup details for Ashe are currently missing. 
 
-**Team Synergy**: TBA SYNERGY Team synergy details with Ashe are currently missing. You can help the Overwatch Wiki by adding them!
+**Team Synergy**: Team synergy details with Ashe are currently missing. 
 
-### Bastion
+#### Bastion
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Bastion are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: Matchup details for Bastion are currently missing. 
 
-**Team Synergy**: TBA SYNERGY Team synergy details with Bastion are currently missing. You can help the Overwatch Wiki by adding them!
+**Team Synergy**: Team synergy details with Bastion are currently missing. 
 
-### Cassidy
+#### Cassidy
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Cassidy are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: Matchup details for Cassidy are currently missing. 
 
-**Team Synergy**: TBA SYNERGY Team synergy details with Cassidy are currently missing. You can help the Overwatch Wiki by adding them!
+**Team Synergy**: Team synergy details with Cassidy are currently missing. 
 
-### Echo
+#### Echo
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Echo are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: Matchup details for Echo are currently missing. 
 
-**Team Synergy**: TBA SYNERGY Team synergy details with Echo are currently missing. You can help the Overwatch Wiki by adding them!
+**Team Synergy**: Team synergy details with Echo are currently missing. 
 
-### Emre
+#### Emre
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Emre are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: Matchup details for Emre are currently missing. 
 
-**Team Synergy**: TBA SYNERGY Team synergy details with Emre are currently missing. You can help the Overwatch Wiki by adding them!
+**Team Synergy**: Team synergy details with Emre are currently missing. 
 
-### Freja
+#### Freja
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Freja are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: Matchup details for Freja are currently missing. 
 
-**Team Synergy**: TBA SYNERGY Team synergy details with Freja are currently missing. You can help the Overwatch Wiki by adding them!
+**Team Synergy**: Team synergy details with Freja are currently missing. 
 
-### Genji
+#### Genji
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Genji are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: Matchup details for Genji are currently missing. 
 
-**Team Synergy**: TBA SYNERGY Team synergy details with Genji are currently missing. You can help the Overwatch Wiki by adding them!
+**Team Synergy**: Team synergy details with Genji are currently missing. 
 
-### Hanzo
+#### Hanzo
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Hanzo are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: Matchup details for Hanzo are currently missing. 
 
-**Team Synergy**: TBA SYNERGY Team synergy details with Hanzo are currently missing. You can help the Overwatch Wiki by adding them!
+**Team Synergy**: Team synergy details with Hanzo are currently missing. 
 
-### Junkrat
+#### Junkrat
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Junkrat are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: Matchup details for Junkrat are currently missing. 
 
-**Team Synergy**: TBA SYNERGY Team synergy details with Junkrat are currently missing. You can help the Overwatch Wiki by adding them!
+**Team Synergy**: Team synergy details with Junkrat are currently missing. 
 
-### Mei
+#### Mei
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Mei are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: Matchup details for Mei are currently missing. 
 
-**Team Synergy**: TBA SYNERGY Team synergy details with Mei are currently missing. You can help the Overwatch Wiki by adding them!
+**Team Synergy**: Team synergy details with Mei are currently missing. 
 
-### Pharah
+#### Pharah
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Pharah are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: Matchup details for Pharah are currently missing. 
 
-**Team Synergy**: TBA SYNERGY Team synergy details with Pharah are currently missing. You can help the Overwatch Wiki by adding them!
+**Team Synergy**: Team synergy details with Pharah are currently missing. 
 
-### Reaper
+#### Reaper
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Reaper are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: Matchup details for Reaper are currently missing. 
 
-**Team Synergy**: TBA SYNERGY Team synergy details with Reaper are currently missing. You can help the Overwatch Wiki by adding them!
+**Team Synergy**: Team synergy details with Reaper are currently missing. 
 
-### Sierra
+#### File:Icon-shion.pngShion
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Sierra are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: Matchup details for Shion are currently missing. 
 
-**Team Synergy**: TBA SYNERGY Team synergy details with Sierra are currently missing. You can help the Overwatch Wiki by adding them!
+**Team Synergy**: Team synergy details with Shion are currently missing. 
 
-### Sojourn
+#### Sierra
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Sojourn are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: Matchup details for Sierra are currently missing. 
 
-**Team Synergy**: TBA SYNERGY Team synergy details with Sojourn are currently missing. You can help the Overwatch Wiki by adding them!
+**Team Synergy**: Team synergy details with Sierra are currently missing. 
 
-### Soldier: 76
+#### Sojourn
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Soldier: 76 are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: Matchup details for Sojourn are currently missing. 
 
-**Team Synergy**: TBA SYNERGY Team synergy details with Soldier: 76 are currently missing. You can help the Overwatch Wiki by adding them!
+**Team Synergy**: Team synergy details with Sojourn are currently missing. 
 
-### Sombra
+#### Soldier: 76
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Sombra are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: Matchup details for Soldier: 76 are currently missing. 
 
-**Team Synergy**: TBA SYNERGY Team synergy details with Sombra are currently missing. You can help the Overwatch Wiki by adding them!
+**Team Synergy**: Team synergy details with Soldier: 76 are currently missing. 
 
-### Symmetra
+#### Sombra
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Symmetra are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: Matchup details for Sombra are currently missing. 
 
-**Team Synergy**: TBA SYNERGY Team synergy details with Symmetra are currently missing. You can help the Overwatch Wiki by adding them!
+**Team Synergy**: Team synergy details with Sombra are currently missing. 
 
-### Torbjörn
+#### Symmetra
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Torbjörn are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: Matchup details for Symmetra are currently missing. 
 
-**Team Synergy**: TBA SYNERGY Team synergy details with Torbjörn are currently missing. You can help the Overwatch Wiki by adding them!
+**Team Synergy**: Team synergy details with Symmetra are currently missing. 
 
-### Tracer
+#### Torbjörn
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Tracer are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: Matchup details for Torbjörn are currently missing. 
 
-**Team Synergy**: TBA SYNERGY Team synergy details with Tracer are currently missing. You can help the Overwatch Wiki by adding them!
+**Team Synergy**: Team synergy details with Torbjörn are currently missing. 
 
-### Vendetta
+#### Tracer
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Vendetta are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: Matchup details for Tracer are currently missing. 
 
-**Team Synergy**: TBA SYNERGY Team synergy details with Vendetta are currently missing. You can help the Overwatch Wiki by adding them!
+**Team Synergy**: Team synergy details with Tracer are currently missing. 
 
-### Venture
+#### Vendetta
 
-**Match-Up**: MIRROR MATCHUP | TBA RISK Matchup details for Venture are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: Matchup details for Vendetta are currently missing. 
 
-**Team Synergy**: MIRROR SYNERGY Team synergy details with Venture are currently missing. You can help the Overwatch Wiki by adding them!
+**Team Synergy**: Team synergy details with Vendetta are currently missing. 
 
-### Widowmaker
+#### Venture
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Widowmaker are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: MIRROR MATCHUP | TBA RISK Matchup details for Venture are currently missing. 
 
-**Team Synergy**: TBA SYNERGY Team synergy details with Widowmaker are currently missing. You can help the Overwatch Wiki by adding them!
+**Team Synergy**: MIRROR SYNERGY Team synergy details with Venture are currently missing. 
 
-## Support
+#### Widowmaker
 
-### Ana
+**Match-Up**: Matchup details for Widowmaker are currently missing. 
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Ana are currently missing. You can help the Overwatch Wiki by adding them!
+**Team Synergy**: Team synergy details with Widowmaker are currently missing. 
 
-**Team Synergy**: TBA SYNERGY Team synergy details with Ana are currently missing. You can help the Overwatch Wiki by adding them!
+### Support
 
-### Baptiste
+#### Ana
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Baptiste are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: Matchup details for Ana are currently missing. 
 
-**Team Synergy**: TBA SYNERGY Team synergy details with Baptiste are currently missing. You can help the Overwatch Wiki by adding them!
+**Team Synergy**: Team synergy details with Ana are currently missing. 
 
-### Brigitte
+#### Baptiste
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Brigitte are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: Matchup details for Baptiste are currently missing. 
 
-**Team Synergy**: TBA SYNERGY Team synergy details with Brigitte are currently missing. You can help the Overwatch Wiki by adding them!
+**Team Synergy**: Team synergy details with Baptiste are currently missing. 
 
-### Illari
+#### Brigitte
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Illari are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: Matchup details for Brigitte are currently missing. 
 
-**Team Synergy**: TBA SYNERGY Team synergy details with Illari are currently missing. You can help the Overwatch Wiki by adding them!
+**Team Synergy**: Team synergy details with Brigitte are currently missing. 
 
-### Jetpack Cat
+#### Illari
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Jetpack Cat are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: Matchup details for Illari are currently missing. 
 
-**Team Synergy**: TBA SYNERGY Team synergy details with Jetpack Cat are currently missing. You can help the Overwatch Wiki by adding them!
+**Team Synergy**: Team synergy details with Illari are currently missing. 
 
-### Juno
+#### Jetpack Cat
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Juno are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: Matchup details for Jetpack Cat are currently missing. 
 
-**Team Synergy**: TBA SYNERGY Team synergy details with Juno are currently missing. You can help the Overwatch Wiki by adding them!
+**Team Synergy**: Team synergy details with Jetpack Cat are currently missing. 
 
-### Kiriko
+#### Juno
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Kiriko are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: Matchup details for Juno are currently missing. 
 
-**Team Synergy**: TBA SYNERGY Team synergy details with Kiriko are currently missing. You can help the Overwatch Wiki by adding them!
+**Team Synergy**: Team synergy details with Juno are currently missing. 
 
-### Lifeweaver
+#### Kiriko
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Lifeweaver are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: Matchup details for Kiriko are currently missing. 
 
-**Team Synergy**: TBA SYNERGY Team synergy details with Lifeweaver are currently missing. You can help the Overwatch Wiki by adding them!
+**Team Synergy**: Team synergy details with Kiriko are currently missing. 
 
-### Lúcio
+#### Lifeweaver
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Lúcio are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: Matchup details for Lifeweaver are currently missing. 
 
-**Team Synergy**: TBA SYNERGY Team synergy details with Lúcio are currently missing. You can help the Overwatch Wiki by adding them!
+**Team Synergy**: Team synergy details with Lifeweaver are currently missing. 
 
-### Mercy
+#### Lúcio
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Mercy are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: Matchup details for Lúcio are currently missing. 
 
-**Team Synergy**: TBA SYNERGY Team synergy details with Mercy are currently missing. You can help the Overwatch Wiki by adding them!
+**Team Synergy**: Team synergy details with Lúcio are currently missing. 
 
-### Mizuki
+#### Mercy
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Mizuki are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: Matchup details for Mercy are currently missing. 
 
-**Team Synergy**: TBA SYNERGY Team synergy details with Mizuki are currently missing. You can help the Overwatch Wiki by adding them!
+**Team Synergy**: Team synergy details with Mercy are currently missing. 
 
-### Moira
+#### Mizuki
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Moira are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: Matchup details for Mizuki are currently missing. 
 
-**Team Synergy**: TBA SYNERGY Team synergy details with Moira are currently missing. You can help the Overwatch Wiki by adding them!
+**Team Synergy**: Team synergy details with Mizuki are currently missing. 
 
-### Wuyang
+#### Moira
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Wuyang are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: Matchup details for Moira are currently missing. 
 
-**Team Synergy**: TBA SYNERGY Team synergy details with Wuyang are currently missing. You can help the Overwatch Wiki by adding them!
+**Team Synergy**: Team synergy details with Moira are currently missing. 
 
-### Zenyatta
+#### Wuyang
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Zenyatta are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: Matchup details for Wuyang are currently missing. 
 
-**Team Synergy**: TBA SYNERGY Team synergy details with Zenyatta are currently missing. You can help the Overwatch Wiki by adding them!
+**Team Synergy**: Team synergy details with Wuyang are currently missing. 
+
+#### Zenyatta
+
+**Match-Up**: Matchup details for Zenyatta are currently missing. 
+
+**Team Synergy**: Team synergy details with Zenyatta are currently missing. 
+

@@ -1,5 +1,7 @@
 # Winston - Info
 
+> 资料更新时间：2026-07-03
+
 ## Base Stats
 
 - **Real name**: Winston
@@ -43,7 +45,7 @@
   - Hazard: Violent Leap
   - Wrecking Ball: Grappling Claw (with fireball)
   - Doomfist: Rocket Punch
-  - Lasts for 1 second with a 5 second cooldown.
+  - Lasts for 1 second with a 5 second cooldown. This is seperate from the cooldown of the ability.
   - Once triggered, all 50 healing will be granted, even if the hero takes damage mid-heal.
   - The passive doesn't activate if the hero is full health.
 
@@ -63,7 +65,7 @@
 - **Effect**: Electric frontal-cone weapon.
 - **Interactions**: Ignores barriers., Ignores Defense Matrix/Kinetic Grasp., Ignores Deflect/Javelin Spin., Ignores damage boosts., Ignores Amplification Matrix.
 - **Keywords**: armor piercing, barrier piercing, beam
-- **Description**: Winston's weapon fires a short-range electric barrage for as long as he holds down the trigger.
+- **Description**: Winston’s weapon fires a short-range electric barrage for as long as he holds down the trigger.
 - **Additional details:** 
   - Damage per second: 70 while firing (52.24 overall w/reload)
   - Barrier Projector and Jump Pack can be used without interrupting fire.
@@ -137,7 +139,7 @@
 - **Radius**: 5 meters
 - **Effect**: Deploy a protective energy dome.
 - **Keywords**: barrier, deployable✱
-- **Description**: Winston's barrier projector extends a bubble-shaped field that absorbs damage until it's destroyed. Allies protected by the barrier can return fire from within it.
+- **Description**: Winston’s barrier projector extends a bubble-shaped field that absorbs damage until it's destroyed. Allies protected by the barrier can return fire from within it.
 - **Additional details:** 
   - Cooldown starts immediately after activation.
   - Barrier becomes active after a 0.13 second delay.
@@ -200,21 +202,6 @@ A Minor Perk can be chosen at level 2.
   - If Primal Rage is activated while already using Jump Pack, the damage increase starts accumulating from that moment onward.
   - If Primal Rage ends while Winston is airborne, the landing does not gain the bonuses.
 
-#### Short Circuit
-- **Type**: Minor Perk
-- **Effect**: Tesla Cannon deals 100% more damage to deployable objects, such as turrets and barriers.
-- **Additional details:** 
-  - Removed in Season 18, integrated into base kit in Reign of Talon Season 2.
-  - Affects all objects that can be damaged, including all barriers.
-  - Does not affect B.O.B..
-  - The hit markers will glow in yellow when damaging an object.
-
-#### Barrier Toss
-- **Type**: Minor Perk
-- **Effect**: Winston now throws his barrier forward when used.
-- **Additional details:** 
-  - Removed in Reign of Talon Season 1
-
 ### Major Perks
 
 A Major Perk can be chosen at level 3.
@@ -240,3 +227,4 @@ A Major Perk can be chosen at level 3.
 - **Healing**: 30 per second
 - **Effect**: Barrier Projector heals allies within it for 30 health per second.
 - **Interactions**: Ignores barriers., Ignores Defense Matrix/Kinetic Grasp., Ignores Deflect/Javelin Spin., Ignores damage boosts., Ignores Amplification Matrix.
+

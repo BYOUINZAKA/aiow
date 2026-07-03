@@ -2,6 +2,10 @@
 
 ## Overwatch PvP
 
+### 16 Jun 2026
+
+Partial Scan – Minor Perk Ultimate charge gained reduced from 50% to 30%. Full Salvo – Major Perk Number of additional projectiles reduced from 3 to 2.
+
 ### 14 Apr 2026
 
 Allowing Echo to duplicate allied heroes opens up new strategic options and enables more creative ultimate combinations for coordinated teams. Duplicate Can now duplicate allied heroes. Focused Rush – Minor Perk Range increased from 4 to 6 meters.
@@ -56,9 +60,8 @@ General updates Most damage-dealing projectile sizes have been increased by a ne
 
 ### 9 May 2023
 
-Developer Comments: The following changes increase the flexibility of Echo’s Duplicate ultimate and shift some of its focus away from the allure of building multiple copied ultimates in a single use. This puts more of an emphasis on choosing a Duplicate target based on the hero's overall utility for a given situation, with the benefit of increased survivability due to transforming. Echo will get her ultimate more frequently but it will be more difficult to generate the copied hero’s ultimate. Duplicate Ultimate cost reduced 25% Ultimate generation decreased from 5.5x to 4x while Duplicate is active
+Developer Comments: The following changes increase the flexibility of Echo’s Duplicate ultimate and shift some of its focus away from the allure of building multiple copied ultimates in a single use. This puts more of an emphasis on choosing a Duplicate target based on the hero's overall utility for a given situation, with the benefit of increased survivability due transforming. Echo will get her ultimate more frequently but it will be more difficult to generate the copied hero’s ultimate. Duplicate Ultimate cost reduced 25% Ultimate generation decreased from 5.5x to 4x while Duplicate is active
 
 ### 26 Apr 2022(beta)
 
 Focusing Beam Maximum damage-per-second reduced from 200 to 175 Duplicate Echo copies the target’s combined health value including health, armor, and shields up to total of 300 health E.g., A duplicated Tracer will have 150 health and a Reinhardt will have 300 health
-

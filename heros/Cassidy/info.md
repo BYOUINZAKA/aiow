@@ -1,5 +1,7 @@
 # Cassidy - Info
 
+> 资料更新时间：2026-07-03
+
 ## Base Stats
 
 - **Real name**: Cole Cassidy
@@ -107,9 +109,9 @@
 - **Keywords**: area of effect✱, cleansable, hinder, travel time
 - **Additional details:** 
   - Flashbang explodes immediately upon hitting an enemy or terrain or upon reaching its maximum range, applying its effects to all enemies in radius.
-  - Enemy heroes hit by the explosion take damage and become "hindered", interrupting and preventing movement abilities and crouching for the duration and slowing them. See Movement speed#Movement abilities for a list of affected abilities.
+  - Enemy heroes hit by the explosion take damage and become "hindered", interrupting and preventing movement abilities and crouching for the duration and slowing them. See Movement abilities for a list of affected abilities.
   - The hindered status can be removed by effects that grant phased out status, such as Protection Suzu.
-  - The projectile can be destroyed while in air by Defense Matrix, Kinetic Grasp and Javelin Spin and reflected by Deflect, but the splash is unaffected.
+  - The projectile can be destroyed while in air by Defense Matrix, Kinetic Grasp, Javelin Spin, Power Matrix and Kekkai Sanctuary and reflected by Deflect, but the splash is unaffected.
   - Amplification Matrix affects all damage dealt, if the projectile passes through it. Splash damage alone going through is not amplified.
 
 #### Flashbang (old)
@@ -196,7 +198,7 @@
 - **Effect**: Face off against your enemies. Press Q to lock on, then Q or  to fire.
 - **Interactions**: Ignores barriers., Ignores Defense Matrix/Kinetic Grasp., Ignores Deflect/Javelin Spin., Ignores damage boosts., Ignores Amplification Matrix.
 - **Keywords**: channeled, hitscan, reloads
-- **Description**: Focus. Mark. Draw. Cassidy takes a few precious moments to aim; when he's ready to fire, he shoots every enemy in his line of sight. The weaker his targets are, the faster he'll line up a killshot.
+- **Description**: Focus. Mark. Draw. Cassidy takes a few precious moments to aim; when he’s ready to fire, he shoots every enemy in his line of sight. The weaker his targets are, the faster he'll line up a killshot.
 - **Additional details:** 
   - Activating Deadeye instantly replenishes Peacekeeper's ammo.
   - Deadeye can be canceled using Secondary Fire ().
@@ -233,17 +235,19 @@ A Minor Perk can be chosen at level 2.
 
 #### Bang Bang
 - **Type**: Minor Perk
+- **Effect Type**: Arcing projectile Area of effect
 - **Damage**: 75 → 45
 - **Headshot**: ✕
 - **Shots per volley**: 1 → 2
 - **Max. range**: 10 meters (2nd grenade)
 - **Effect**: Cassidy throws a second Flashbang that travels farther, but both Flashbangs deal 40% reduced damage.
+- **Interactions**: Ignores barriers., Ignores Defense Matrix/Kinetic Grasp., Ignores Deflect/Javelin Spin., Ignores damage boosts., Ignores Amplification Matrix.
 - **Additional details:** 
   - The second grenade explodes 0.1 seconds after the first.
 
 #### Even the Odds
 - **Type**: Minor Perk
-- **Healing**: 30/s per target
+- **Healing**: 40/s per target
 - **Effect**: Regenerate 30 health per second for each enemy targeted by Deadeye.
 - **Additional details:** 
   - Targets must be in view and fulfill the conditions for accumulating damage to also count for healing.
@@ -278,10 +282,11 @@ A Major Perk can be chosen at level 3.
 #### Silver Bullet
 - **Type**: Major Perk
 - **Effect Type**: Hitscan
-- **Damage**: 70 - 21 (base)70 (bleed)
+- **Damage**: 70 - 21 (base)50 (bleed)
 - **Falloff range**: 25 - 35 meters
 - **Headshot**: ✓ (x2)
-- **Duration**: 2.5 seconds (bleed)
+- **Duration**: 1.5 seconds (bleed)
+- **Projectile radius**: 0.17 meters
 - **Effect**: Peacekeeper's secondary fire is replaced with a piercing shot that inflicts bleeding. Combat Roll and Deadeye reset its cooldown.
 - **Interactions**: Ignores barriers., Ignores Defense Matrix/Kinetic Grasp., Ignores Deflect/Javelin Spin., Ignores damage boosts., Ignores Amplification Matrix.
 - **Additional details:** 
@@ -294,3 +299,4 @@ A Major Perk can be chosen at level 3.
 #### Gun Slingin'
 - **Type**: Major Perk
 - **Effect**: Critical hits with Primary Fire reduce the cooldown of Combat Roll by 3 seconds.
+

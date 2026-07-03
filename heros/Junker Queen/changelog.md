@@ -8,7 +8,7 @@ With limited defensive mitigation, Junker Queen struggles to sustain during exte
 
 ### 9 Dec 2025
 
-Carnage's uptime is high due to its cooldown refund on individual or multiple hits. Increasing the base cooldown reduces this while preserving its rewarding potential. Carnage Cooldown increased from 8 to 9 seconds.
+Carnage’s uptime is high due to its cooldown refund on individual or multiple hits. Increasing the base cooldown reduces this while preserving its rewarding potential. Carnage Cooldown increased from 8 to 9 seconds.
 
 ### 14 Oct 2025
 
@@ -20,11 +20,11 @@ Rending Recall - Minor Perk Removed. Rampant Charge - Minor Perk New Minor Perk.
 
 ### 24 Jun 2025
 
-Developer Comments: Commanding Shout has been updated to provide stronger team utility and improve its overall impact. The adjustments reward well-timed use by increasing survivability for both Junker Queen and her allies. The reduced duration for Junker Queen is a double-edged sword—she doesn't have the speed boost for as long, but the cooldown rotation is quicker since the cooldown begins once the effect ends. Commanding Shout - Ability 1 Junker Queen overhealth increased from 175 to 200. Allied overhealth increased from 50 to 75. Duration for self-reduced from 5 to 4 seconds. Allied duration increased from 3 to 4 seconds.
+Developer Comments: Commanding Shout has been updated to provide stronger team utility and improve its overall impact. The adjustments reward well-timed use by increasing survivability for both Junker Queen and her allies. The reduced duration for Junker Queen is a double-edged sword—she doesn’t have the speed boost for as long, but the cooldown rotation is quicker since the cooldown begins once the effect ends. Commanding Shout - Ability 1 Junker Queen overhealth increased from 175 to 200. Allied overhealth increased from 50 to 75. Duration for self-reduced from 5 to 4 seconds. Allied duration increased from 3 to 4 seconds.
 
 ### 18 Mar 2025
 
-Developer Comments: Increasing the duration of Deep Wounds to ensure that Junker Queen can maintain wounds even longer on enemies she's actively targeting. Deep Wounds Extended wound duration increased from 0.25 to 0.5 seconds.
+Developer Comments: Increasing the duration of Deep Wounds to ensure that Junker Queen can maintain wounds even longer on enemies she’s actively targeting. Deep Wounds Extended wound duration increased from 0.25 to 0.5 seconds.
 
 ### 18 Feb 2025
 
@@ -36,7 +36,7 @@ Global Projectile Size Bonus Hitscan radius small reduced from 0.05 to 0.04 mete
 
 ### 12 Nov 2024
 
-Developer Comments: Although she's not the most played, Junker Queen is the top performing tank at the moment. These adjustments are aimed at tuning her down slightly by reducing her self-healing and making the knife throw require more accuracy. Jagged Blade Base projectile size reduced from 0.2 to 0.15 meters. Adrenaline Rush Wound damage self-healing multiplier reduced from 2.5 to 2.25x.
+Developer Comments: Although she’s not the most played, Junker Queen is the top performing tank at the moment. These adjustments are aimed at tuning her down slightly by reducing her self-healing and making the knife throw require more accuracy. Jagged Blade Base projectile size reduced from 0.2 to 0.15 meters. Adrenaline Rush Wound damage self-healing multiplier reduced from 2.5 to 2.25x.
 
 ### 9 Jul 2024
 
@@ -88,7 +88,7 @@ Commanding Shout is Junker Queen's primary tanking ability and utility, but the 
 
 ### 4 Oct 2022
 
-Based on data and feedback received from beta testing and (more recently) from observing professional play, we believe the temporary health granted by Junker Queen's Shout ability has proven too strong overall and enabled a dominating team composition at the very upper ranks of play. Reducing the health gain and duration while increasing the ability's cooldown are intended to reduce the overall power of this ability and make its use more deliberate and less forgiving. We'll continue to monitor Junker Queen's performance and win-rate, as well as broader player sentiment in the weeks following launch. Commanding Shout Allied health bonus reduced from 100 to 50 HP Allied duration reduced from 5 to 3 seconds Temporary health no longer decays over its duration Cooldown increased from 11 to 15 seconds
+Based on data and feedback received from beta testing and (more recently) from observing professional play, we believe the temporary health granted by Junker Queen’s Shout ability has proven too strong overall and enabled a dominating team composition at the very upper ranks of play. Reducing the health gain and duration while increasing the ability’s cooldown are intended to reduce the overall power of this ability and make its use more deliberate and less forgiving. We’ll continue to monitor Junker Queen’s performance and win-rate, as well as broader player sentiment in the weeks following launch. Commanding Shout Allied health bonus reduced from 100 to 50 HP Allied duration reduced from 5 to 3 seconds Temporary health no longer decays over its duration Cooldown increased from 11 to 15 seconds
 
 ### 28 Jun 2022(beta)
 
@@ -100,6 +100,10 @@ NEW HERO Scattergun (Primary Fire) Pump Action Shotgun Jagged Blade (Secondary F
 
 ## Overwatch Stadium
 
+### 16 Jun 2026
+
+We're improving Junker Queen's Jagged Blade oriented build and also buffing Bow Down to give Junker Queen a stronger option against some of her hard counters. Blade Parade - Power Can be held for 1s longer after fully charged. Bonus damage reduced to 75% (Down from 100%). Now also increases projectile speed based on time charged up to 200%. No longer knockbacks. Bow Down - Power Added "While casting [Rampage], become Unstoppable and reset all ability cooldowns." Knock Down duration increased to 2s (Up from 1.5s). Cut 'Em, Gracie! - Power Reworked from "Each enemy hit by [Jagged Blade] reduces its cooldown by 2s and slowed by 35% for 1s." to "Each enemy hit by [Jagged Blade] reduces its cooldown by 1s. When recalling [Jagged Blade] its radius is increased by 100% and deals 40 impact damage". Merciless Magnetism - Power Reworked from "Using [Commanding Shout] causes your [Jagged Blade] to home to a target within 25m" to "[Jagged Blade] can crit for 50% bonus damage. [Jagged Blade]'s pull strength is increased by 50%. When you crit, this bonus is doubled". Bigger Magnet Removed (undocumented). Tinker Tracksuit - Epic Hero Ability Item Cost increased to 10500 (Up from 9500). Added 50 Health. Removed 5% Cooldown Reduction. Reworked from "[Rampage] and [Carnage] hits grant 10% Attack Speed for 4s" to "[Jagged Blade], [Rampage] and [Carnage] hits grant 20% Ability Power for 5s". Thick Skull - Epic Hero Survival Item Cost reduced to 9000 (Down from 10000). Damage reduction now also triggers while casting Jagged Blade. Damage reduction reduced to 30% (Down from 75%).
+
 ### 23 Apr 2026
 
 Royal Bullets has enabled Junker Queen to be dominant for several seasons now, so we're tuning it down to bring her more in line with other tanks in Stadium. Royal Bullets Wound damage decreased from 40 to 25.
@@ -110,7 +114,7 @@ Developer Comments: Royal Bullets was winning duels a little too royally, poppin
 
 ### 26 Aug 2025
 
-Developer Comments: Time to sharpen the blade. Junker Queen's axe has been stealing the spotlight for a while now, but we want her knife and blade build to cut in on the action too. With more enemies taking to the skies this season, this buff gives her the edge she needs to bring them crashing back down. Merciless Magnetism - Power Increased distance to 25 meters (Up from 15 meters). Twist The Knife - Power Increased duration to 2 seconds (Up from 1 seconds). Blade Parade - Power Decreased charge time to 0.65 seconds (Down from 1 seconds). Cut 'Em, Gracie! - Power Added: Hit enemies are slowed by 35% for 1 seconds. Royal Bullets - Power Decreased duration to 2s. (Down from 3s). Removed distance condition. Thrill of Battle - Power Increased heal to 100% (Up from 50%). Bigger Magnet - Rare Ability Hero Item Now pulls downward if the enemy is airborne.
+Developer Comments: Time to sharpen the blade. Junker Queen’s axe has been stealing the spotlight for a while now, but we want her knife and blade build to cut in on the action too. With more enemies taking to the skies this season, this buff gives her the edge she needs to bring them crashing back down. Merciless Magnetism - Power Increased distance to 25 meters (Up from 15 meters). Twist the Knife - Power Increased duration to 2 seconds (Up from 1 seconds). Blade Parade - Power Decreased charge time to 0.65 seconds (Down from 1 seconds). Cut 'Em, Gracie! - Power Added: Hit enemies are slowed by 35% for 1 seconds. Royal Bullets - Power Decreased duration to 2s. (Down from 3s). Removed distance condition. Thrill of Battle - Power Increased heal to 100% (Up from 50%). Bigger Magnet - Rare Ability Hero Item Now pulls downward if the enemy is airborne.
 
 ### 24 Jun 2025
 
@@ -118,7 +122,7 @@ Developer Comments: Shout and Chop has proven to be a highly effective combo for
 
 ### 29 May 2025
 
-Developer Comments: Junker Queen's axe has been doing most of the heavy lifting lately, leaving her shotgun and knife feeling a bit neglected. This update gives both of those tools some much-needed love to round out her kit and encourage more varied playstyles. We're also adding a buff to Thick Skull to help her better withstand burst damage, giving her more staying power in fast-paced fights. Royal Bullets - Power Increased range to 15 meters (Up from 12 meters). Increased damage to 50 (Up from 30). Twist The Knife - Power Increased Wounds extension to 1 second (Up from 0.5 seconds). Blade Parade - Power Increased Damage to 100% (Up from 35%). Merciless Magnetism - Power Increased range to 15 meters (Up from 12 meters). Thick Skull – Epic Survival Hero Item Increased Damage Reduction to 75% (Up from 50%).
+Developer Comments: Junker Queen’s axe has been doing most of the heavy lifting lately, leaving her shotgun and knife feeling a bit neglected. This update gives both of those tools some much-needed love to round out her kit and encourage more varied playstyles. We’re also adding a buff to Thick Skull to help her better withstand burst damage, giving her more staying power in fast-paced fights. Royal Bullets - Power Increased range to 15 meters (Up from 12 meters). Increased damage to 50 (Up from 30). Twist the Knife - Power Increased Wounds extension to 1 second (Up from 0.5 seconds). Blade Parade - Power Increased Damage to 100% (Up from 35%). Merciless Magnetism - Power Increased range to 15 meters (Up from 12 meters). Thick Skull – Epic Survival Hero Item Increased Damage Reduction to 75% (Up from 50%).
 
 ### 8 May 2025
 
@@ -127,3 +131,4 @@ Developer Comments: Junker Queen thrives when she can close the distance and bra
 ### 22 Apr 2025
 
 Introducing Stadium Tank Heroes: D.Va, Junker Queen, Orisa, Reinhardt, and Zarya. Damage Heroes: Ashe, Cassidy, Genji, Mei, Reaper, and Soldier: 76. Support Heroes: Ana, Juno, Kiriko, Lucio, Mercy, and Moira.
+

@@ -166,6 +166,12 @@
 
 **Team Synergy**: TBA SYNERGY Team synergy details with Reaper are currently missing. You can help the Overwatch Wiki by adding them!
 
+#### Shion
+
+**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Shion are currently missing. You can help the Overwatch Wiki by adding them!
+
+**Team Synergy**: TBA SYNERGY Team synergy details with Shion are currently missing. You can help the Overwatch Wiki by adding them!
+
 #### Sierra
 
 **Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Sierra are currently missing. You can help the Overwatch Wiki by adding them!
@@ -311,3 +317,4 @@
 **Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Zenyatta are currently missing. You can help the Overwatch Wiki by adding them!
 
 **Team Synergy**: TBA SYNERGY Team synergy details with Zenyatta are currently missing. You can help the Overwatch Wiki by adding them!
+

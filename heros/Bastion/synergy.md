@@ -1,4 +1,4 @@
-"# Bastion - Synergy
+# Bastion - Synergy
 
 ### Tank
 
@@ -8,11 +8,47 @@
 
 **Team Synergy**: (To be added)
 
+#### Domina
+
+**Match-Up**: (To be added)
+
+**Team Synergy**: (To be added)
+
+#### Doomfist
+
+**Match-Up**: (To be added)
+
+**Team Synergy**: Throughout the duration of the match, Doomfist will be trying to go in deep, leaping into enemy ranks and wreaking as much havoc as he can. Because of his reliance on melee-oriented airstrike attacks, you should coordinate with a friendly Doomfist and cover his rush with your surveillance. Doomfist will be able to scare enemies out of cover, leaving them susceptible to your shots, and his spectacular mobility will more than likely be able to pick off foes that you weaken in Configuration: Assault.
+
+#### Hazard
+
+**Match-Up**: (To be added)
+
+**Team Synergy**: (To be added)
+
+#### Junker Queen
+
+**Match-Up**: (To be added)
+
+**Team Synergy**: (To be added)
+
+#### Mauga
+
+**Match-Up**: (To be added)
+
+**Team Synergy**: (To be added)
+
 #### Orisa
 
 **Match-Up**: Orisa is generally one of the easier targets to take down if her team is not continously backing her up. While her Fortify and Javelin Spin can buy her some time when fighting you, you will generally be able to kill her before she kills you when in Assault Configuration. Still, be wary of getting pinned by her Javelin Throw: this can allow her to get some free hits in on you while you can't attack back, which could allow her to win. Generally, harass her from a distance in Recon mode to scare her into using her defensive tools, then transform into Assault to quickly finish her off. If caught in her Terra Surge, launch a grenade at your feet to launch yourself upward and out of her damage radius to save yourself.
 
 **Team Synergy**: To be added
+
+#### Ramattra
+
+**Match-Up**: (To be added)
+
+**Team Synergy**: (To be added)
 
 #### Reinhardt
 
@@ -32,17 +68,17 @@
 
 **Team Synergy**: (To be added)
 
-#### Wrecking Ball
-
-**Match-Up**: Wrecking Ball is usually easy to take out due to the low power of his quad cannons and his large hitbox. Due to his high speed in ball form, you must be in an open area to take down his high health, if not you will only damage him and give him a chance to heal. On that note, your grenade's knockback can potentially disrupt his movement, giving you and your team more of a chance to shoot him. Keep in mind that when in turret form you are a sitting duck for his mines. To combat this, use your turret form on one end of a large open area, or quickly fire a grenade at your feet to clear the mines around you as well as launch yourself out of the field, potentially saving yourself.
-
-**Team Synergy**: Althrough Wrecking Ball does not provide barriers or shields of any sort to provide protection to you, you can still benefit a lot from the disarray caused from a friendly Wrecking Ball's onslaught. Wrecking Ball will be able to demolish ranks of enemies near solid walls or pillars where his hook can latch unto, meaning that the enemy will try to move towards flat, open ground to catch him in advantageous territory. Do not allow this, and keep your view on said terrain in Configuration: Assault, as to allow Wrecking Ball to continue attacking.
-
 #### Winston
 
 **Match-Up**: Winston low, steady damage output, lack of critical hit capability, large hitbox, and necessity to attack at close ranges makes him an incredibly easy foe for you to kill. The best he can do is Jump Pack away out of your field of view; if he tries to approach you, even with his Barrier Projector up, you can quickly destroy it and then destroy him in turn. Even when he activates Primal Rage, his knockback won't work on you if you're in Assault Configuration, and if he's brave enough to stay in your field of view, you can rip him apart within a few seconds of continuous fire.
 
 **Team Synergy**: The bubble-shaped barrier that Winston places down is a perfect place to change configurations safely, as it is better off being used as an expendable barrier rather than a frontline bulwark. Inside of the protective bubble, you are fully covered in all directions, allowing you to focus your fire unto the opposition's barriers on the frontline, or at any enemies looking to flank you.
+
+#### Wrecking Ball
+
+**Match-Up**: Wrecking Ball is usually easy to take out due to the low power of his quad cannons and his large hitbox. Due to his high speed in ball form, you must be in an open area to take down his high health, if not you will only damage him and give him a chance to heal. On that note, your grenade's knockback can potentially disrupt his movement, giving you and your team more of a chance to shoot him. Keep in mind that when in turret form you are a sitting duck for his mines. To combat this, use your turret form on one end of a large open area, or quickly fire a grenade at your feet to clear the mines around you as well as launch yourself out of the field, potentially saving yourself.
+
+**Team Synergy**: Althrough Wrecking Ball does not provide barriers or shields of any sort to provide protection to you, you can still benefit a lot from the disarray caused from a friendly Wrecking Ball's onslaught. Wrecking Ball will be able to demolish ranks of enemies near solid walls or pillars where his hook can latch unto, meaning that the enemy will try to move towards flat, open ground to catch him in advantageous territory. Do not allow this, and keep your view on said terrain in Configuration: Assault, as to allow Wrecking Ball to continue attacking.
 
 #### Zarya
 
@@ -51,6 +87,12 @@
 **Team Synergy**: (To be added)
 
 ### Damage
+
+#### Anran
+
+**Match-Up**: (To be added)
+
+**Team Synergy**: (To be added)
 
 #### Ashe
 
@@ -70,15 +112,21 @@
 
 **Team Synergy**: In the event of a team fallback, Cassidy will make use of his mid-range combat aptitude to pick off enemy combatants, and may find himself straying from his normal posts into your field of defense. Of course, this means that you should provide supporting fire to keep your Cassidy healthy. In return, Cassidy can pitch a stunning grenade to paralyze adversaries and leave them open to your gunfire. On top of that, a friendly Cassidy can count on you to cover him as he charges up his dangerous Deadeye, which can easily pick off hordes of enemies.
 
-#### Doomfist
-
-**Match-Up**: (To be added)
-
-**Team Synergy**: Throughout the duration of the match, Doomfist will be trying to go in deep, leaping into enemy ranks and wreaking as much havoc as he can. Because of his reliance on melee-oriented airstrike attacks, you should coordinate with a friendly Doomfist and cover his rush with your surveillance. Doomfist will be able to scare enemies out of cover, leaving them susceptible to your shots, and his spectacular mobility will more than likely be able to pick off foes that you weaken in Configuration: Assault.
-
 #### Echo
 
 **Match-Up**: As a flying character with a large hitbox, Echo is easy pickings for both of your hitscan weapons in Recon and Assault mode. Constantly poke at her when she shows her face to dissuade her from taking control of the skies, but do be wary: her beam and sticky bombs can deal hefty damage to you if she closes the distance.
+
+**Team Synergy**: (To be added)
+
+#### Emre
+
+**Match-Up**: (To be added)
+
+**Team Synergy**: (To be added)
+
+#### Freja
+
+**Match-Up**: (To be added)
 
 **Team Synergy**: (To be added)
 
@@ -118,6 +166,24 @@
 
 **Team Synergy**: You and Reaper operate on different zones of the map, so both of you will not be meeting much. However, since Reaper can move around easily, he is able to pick off hostile flankers with his substantial damage if he decides to help you. You can also assist a friendly Reaper with your considerable zoning abilities; being a threatening presence may cause enemies to group up to coordinate a push, leaving them very vulnerable to Reaper’s Death Blossom.
 
+#### Shion
+
+**Match-Up**: (To be added)
+
+**Team Synergy**: (To be added)
+
+#### Sierra
+
+**Match-Up**: (To be added)
+
+**Team Synergy**: (To be added)
+
+#### Sojourn
+
+**Match-Up**: (To be added)
+
+**Team Synergy**: (To be added)
+
 #### Soldier: 76
 
 **Match-Up**: Your biggest concerns against Soldier: 76 are his burst damage with his Helix Rockets and his impressive range. If you aren't behind the protection of a barrier, Soldier: 76 can be capable of catching you by surprise and shooting you down before you can retaliate and kill him. If he's peeking back and forth behind a wall, you should retreat or reposition. If he's coming at you with full force, though, attack back and hope you can shred through him before he shreds through you. If he runs away with Sprint, don't chase after him; you'll be much more vulnerable while in your Recon Configuration, and he'll have most likely either healed up or regrouped with his team.
@@ -148,6 +214,18 @@
 
 **Team Synergy**: Administering harassment and backline trouble is well within Tracer's field of expertise. As such, a friendly Tracer can rattle the enemy ranks with her high mobility, distracting and leaving them open to gunfire, especially yours. A team in disarray will be a team easily torn apart, so look out for opportunities where you can extend forward to positions you wouldn't normally go; opportunities made more frequent with a reliable Tracer on your side.
 
+#### Vendetta
+
+**Match-Up**: (To be added)
+
+**Team Synergy**: (To be added)
+
+#### Venture
+
+**Match-Up**: (To be added)
+
+**Team Synergy**: (To be added)
+
 #### Widowmaker
 
 **Match-Up**: Widowmaker's ability to peek around corners and kill you from a distance without exposing herself makes her a dire threat. While your high health and armor allows you to survive a headshot from her, you still shouldn't try to challenge her at long distance as your falloff will put you at a massive disadvantage. Try to position yourself behind cover or in areas where Widowmaker lacks long line of sight. If a Widowmaker has a bead on you, your low mobility makes it extremely difficult to escape her sight, making your best option to not be in her sight in the first place.
@@ -174,6 +252,36 @@
 
 **Team Synergy**: (To be added)
 
+#### Illari
+
+**Match-Up**: (To be added)
+
+**Team Synergy**: (To be added)
+
+#### Jetpack Cat
+
+**Match-Up**: (To be added)
+
+**Team Synergy**: A friendly Jetpack Cat can lift you into the air with her Lifeline, where you can then rain gunfire on your enemies. This is especially effective if you take Lindholm Explosives as your Major Perk.
+
+#### Juno
+
+**Match-Up**: (To be added)
+
+**Team Synergy**: (To be added)
+
+#### Kiriko
+
+**Match-Up**: (To be added)
+
+**Team Synergy**: (To be added)
+
+#### Lifeweaver
+
+**Match-Up**: (To be added)
+
+**Team Synergy**: (To be added)
+
 #### Lúcio
 
 **Match-Up**: Because Lúcio’s healing occurs over a long period of time, your burst damage can kill his teammates before he can heal them back to full health. Lúcio’s low damage can be shrugged off even if he's peeking around corners and heckling you with distant shots. Soundwave won't effect you in Assault Configuration, so you don't have to worry about Lúcio sending you flying off cliffs. While Sound Barrier's massive health boost will make it much more difficult for you to gun opponents down, slower and less well protected enemies are still vulnerable targets even with the health boost. Your only real concern is Lúcio's high mobility, which can make him a tricky target to kill; focus on his teammates in a team-fight, unless he tries to get up close and personal, in which case some point-blank fire should be able to quickly kill him before he can evade or flee. Using a grenade can also help, as its AoE can tag him even without perfect accuracy and can potentially disrupt his movement, giving you an easy shot.
@@ -186,9 +294,21 @@
 
 **Team Synergy**: Normally, it is best to play it safe by switching into Configuration: Assault behind cover, but Mercy, as a front-line healer, can give you the opportunity to perform the switch at a more risky spot with her healing. As well as this, Mercy can also provide a hefty damage boost to your already menacing firepower in Configuration: Assault, which can result in an especially dangerous sweep.
 
+#### Mizuki
+
+**Match-Up**: (To be added)
+
+**Team Synergy**: (To be added)
+
 #### Moira
 
 **Match-Up**: Moira's damage is pitiful against your above-average health and armor, and your weapons will shred her in an instant if given the chance. Still, with her high survivability, she can easily harass you and get away once you try firing back. Landing a grenade on her can deal just enough burst damage to open her up for a kill, even if she has Fade.
+
+**Team Synergy**: (To be added)
+
+#### Wuyang
+
+**Match-Up**: (To be added)
 
 **Team Synergy**: (To be added)
 

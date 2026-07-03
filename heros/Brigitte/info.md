@@ -1,5 +1,7 @@
 # Brigitte - Info
 
+> 资料更新时间：2026-07-03
+
 ## Base Stats
 
 - **Real name**: Brigitte Lindholm
@@ -9,7 +11,7 @@
 - **Occupation**: Mechanical engineerAdventurerSquire
 - **Base**: Gothenburg, Sweden (formerly)Watchpoint: Gibraltar
 - **Affiliation**: Overwatch
-- **Relations**: Torbjörn Lindholm (father) Ingrid Lindholm (mother) Reinhardt Wilhelm (godfather) Fika (pet)Various elder siblings[1]Various nieces and nephews,[1] including Astrid Lindholm, Alma Lindholm, Lucas, and Marta
+- **Relations**: Torbjörn Lindholm (father) Ingrid Lindholm (mother) Reinhardt Wilhelm (godfather) Fika (pet)Mitzi (pet)Various elder siblings[1]Various nieces and nephews,[1] including Astrid Lindholm, Alma Lindholm, Lucas, and Marta
 - **Role**: Support
 - **Sub-Role**: Survivor
 - **Health**: 200
@@ -23,7 +25,7 @@
 #### Sub-Role: Survivor
 - **Type**: Passive Ability
 - **Duration**: 0.25 seconds (minimum)
-- **Effect**: Using a movement ability activates passive health regeneration.
+- **Effect**: Movement abilities start passive health regeneration.
 - **Additional details:** 
   - After using a movement ability, the global passive regeneration immediately triggers
   - The global passive will last for a minimum of 0.25 seconds (assuming you're damaged after using the ability).
@@ -215,8 +217,11 @@ A Major Perk can be chosen at level 3.
 - **Additional details:** 
   - Shield Bash hits no longer reset the duration of an active Inspire when this perk is selected.
   - Only triggers once regardless of how many enemies were hit by Shield Bash during Rally.
+  - Heals 60 for allies within inspire's range
 
 #### Whiplash
 - **Type**: Major Perk
-- **Effect**: Whip Shot's knockback can slam enemies into walls, dealing 50 extra damage.
+- **Damage**: 70 → 130 (wall impact)
+- **Headshot**: ✕
+- **Effect**: Whip Shot's knockback can slam enemies into walls, dealing 60 extra damage.
 

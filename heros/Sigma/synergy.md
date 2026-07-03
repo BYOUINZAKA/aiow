@@ -22,7 +22,7 @@
 
 #### Orisa
 
-**Match-Up**: Even though you have a range advantage, Orisa is very capable of closing distance and becoming an extreme threat. You need to look to play angles and long sightlines, as this will force Orisa to use her abilities to survive, which will make her extremely vulnerable after they go on cooldown. Be careful to get to close into an Orisa, as she can Fortify to bodyblock you into a corner along with a Javelin Spin to push you into the corner. Try to make her use Energy Javelin early, as she is able to cancel your Gravitic Flux with it, fairly easily considering its high projectile speed. Terra Surge is also very difficult to deal with as your Experimental Barrier is static and has a cooldown, making it hard to block Annihilation.
+**Match-Up**: Even though you have a range advantage, Orisa is very capable of closing distance and becoming an extreme threat. You need to look to play angles and long sightlines, as this will force Orisa to use her abilities to survive, which will make her extremely vulnerable after they go on cooldown. Be careful to get to close into an Orisa, as she can Fortify to bodyblock you into a corner along with a Javelin Spin to push you into the corner. Try to make her use Energy Javelin early, as she is able to cancel your Gravitic Flux with it, fairly easily considering its high projectile speed. Terra Surge is completely unblockable as Sigma, so you need to play around corners when you know an enemy Orisa has it.
 
 **Team Synergy**: This is a very high damage composition. Orisa is able to displace enemy players and put them into your effective range, Terra Surge can be used to pull enemies together for Gravitic Flux, and the damage from Terra Surge can be used to finish off the enemy team after Gravitic Flux.
 
@@ -170,7 +170,7 @@
 
 **Match-Up**: If you spot an enemy Widowmaker trying to snipe your team, you can deploy your Experimental Barrier to block off her shots by covering her sniping location, which can prove to be very annoying. Just be aware that this is a temporary solution, as the Widowmaker can eventually relocate and this act is depriving your team of a shield. Only use this tactic until a friendly flanker can approach Widowmaker and take her out, or at least disrupt her long enough that you can focus on your team again. Kinetic Grasp can absorb her shots, but she's unlikely to fire more than once, instead waiting until your ability has worn off, so be sure to be behind cover as soon as you're on cooldown.
 
-**Team Synergy**: Sigma's ultimate can allow a friendly Widowmaker to get a few headshots while enemies are in the air.
+**Team Synergy**: Sigma’s ultimate can allow a friendly Widowmaker to get a few headshots while enemies are in the air.
 
 ### Support
 

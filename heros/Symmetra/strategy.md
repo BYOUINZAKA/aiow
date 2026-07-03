@@ -1,6 +1,6 @@
 # Symmetra - Strategy
 
-Symmetra's abilities provide both defensive and positional advantages to her team. She can cover chokepoints with her Sentry Turrents, deploy a Teleporter to provide teammates higher ground or ambush the enemy team, and split the map in half with her Ultimate. Her low health and mobility means that she must coordinate with her team in order to survive.
+Symmetra's abilities provide both defensive and positional advantages to her team. She can cover chokepoints with her Sentry Turrets, deploy a Teleporter to provide teammates higher ground or ambush the enemy team, and split the map in half with her Ultimate. Her low health and mobility means that she must coordinate with her team in order to survive.
 
 ### Weapons & Abilities
 

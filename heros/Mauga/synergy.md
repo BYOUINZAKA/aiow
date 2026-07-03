@@ -1,5 +1,7 @@
 # Mauga - Synergy
 
+> 资料更新时间：2026-07-03
+
 ### Tank
 
 #### D.Va
@@ -7,6 +9,12 @@
 **Match-Up**: Very Weak Vs. D.Va is one of Mauga's hardest match-ups. While D.Va herself has a very large and unobscured hitbox, her high mobility alongside her hefty HP pool and Defense Matrix make her a hard target to eliminate as Mauga. Her Defense Matrix completely denies the value of Mauga's Chainguns, furthermore limiting the effectiveness of Cardiac Overdrive. Her high damage can also make her quite a threat, as she has a considerable amount of burst damage capable of killing Mauga's backline rather quickly. The best way to deal with a D.Va is to force her Defense Matrix resources out early by focusing her in the early stages of a team fight, then either closing on her for the kill/to force her away, or to turn on her backline and kill them while she's helpless. D.Va is also a very poor isolated duelist against most tanks, due to her hitbox size, so taking her on individually won't be much of an issue as long as you don't use Overdrive early. Be careful while using Cage Fight against her, as her Self Destruct will likely force you to destroy your cage early, unless you have a piece of map geometry to hide behind. Their Perks - D.Va's minor perks don't do much against Mauga, but her Shield System perk can be a self-sustain nightmare for Mauga. Be careful not to feed her massive amounts of HP while she's using Defense Matrix. Your Perks - Pyromaniac can give you an edge against D.Va, giving you a little intial extra sustain if you meet her head on. Firewalker will also give you a huge amount of lifesteal using Cardiac Overdrive without needing to fire your Chainguns, giving you a chance to survive her Defense Matrix and shred her after.
 
 **Team Synergy**: (6v6 Exclusive Pairing - Exceptional Synergy) While D.Va is typically a massive threat to Mauga's self-sustainability, as a teammate, she can be a massive boon. Her Defense Matrix allows Mauga to survive far more damage than he normally could, prevent status effects such as Ashe's Dynamite, Ana's Biotic Grenade/Sleep Dart, or another Mauga's burn. Not only that, Cage Fight and Self Destruct can be a lethal pairing when used correctly, preventing the enemy team from escaping the devastating damage of the bomb.
+
+#### Domina
+
+**Match-Up**: TBA Vs.
+
+**Team Synergy**: 
 
 #### Doomfist
 
@@ -42,7 +50,7 @@
 
 **Match-Up**: Very Strong Vs. While Ramattra has team-damage mitigation with Void Barrier and good range with Void Accelerator, his only form of self-damage mitigation is using the Nemesis Form's block, slowing himself down and making him an extremely easy target for Mauga to farm Overdrive healing off of. Look to bait out Ramattra's Void Barrier early in the fight, then engage on him quickly to force his Nemesis Form. Don't look to kill him - but use him as a sustain tool. Your team will follow up on the enemy team. If you want to kill Ramattra while blocking, you can use the stun from Overrun to cancel and put his block on cooldown. Cage Fight will make Ramattra completely helpless if he is using Annihilation as he will be shredded without his Void Barrier. Their Perks - Void Surge can increase Ramattra's effective damage on you, but not by a lot. Just be careful not to take poke before closing distance. Nanite Repair can allow Ramattra to sustain himself against your damage in Nemesis Form, as well as slow you down. Vengeful Vortex can completely stop you from moving momentarily, making you an easier target for Ramattra and his team to shoot you. Your Perks - Kinetic Bandolier can be useful to continue shooting Ramattra if you decide to cancel his block with Overrun, but Pyromaniac can also give you an edge in the poke war. Similar to all other brawl tanks, if the enemy team is playing closely to their Ramattra, Firewalker is a great sustain tool option.
 
-**Team Synergy**: (6v6 Exclusive Pairing - Exceptional Synergy) Ramattra and Mauga is a match-up made in heaven. Ramattra's Void Barrier can allow Mauga to close distance without taking damage, and Mauga's Cardiac Overdrive can enable Ramattra to sustain far more effectively than he could alone. Be careful, though, as both are fairly squishy and characters such as D.Va and Zarya can mitigate a good amount of their damage outputs. Cage Fight is also great in combination with Ramattra's general kit, as he can protect you, slow the enemy, and gain lifesteal from Overdrive while the enemy can't escape. Annihilation can also be combined with Cardiac Overdrive to give Ramattra insane amounts of sustain from his Annihilation tendrils.
+**Team Synergy**: (6v6 Exclusive Pairing - Exceptional Synergy) Ramattra and Mauga is a match-up made in heaven. Ramattra's Void Barrier can allow Mauga to close distance without taking damage, and Mauga's Cardiac Overdrive can enable Ramattra to sustain far more effectively than he could alone. Be careful, though, as both are very vulnerable to CC and anti-heals due to their large hitboxes. Cage Fight is also great in combination with Ramattra's general kit, as he can protect you, slow the enemy, and gain lifesteal from Overdrive while the enemy can't escape. Annihilation can also be combined with Cardiac Overdrive to give Ramattra insane amounts of sustain from his Annihilation tendrils.
 
 #### Reinhardt
 
@@ -86,7 +94,7 @@
 
 **Match-Up**: TBA PRIORITY
 
-**Team Synergy**: Mauga and Anran are an excellent pair in a team comp, as igniting enemies with your Incendiary Chaingun will allow her to deal critical damage with Fan The Flames. Likewise, her Ignition passive will help to set enemies on fire faster, allowing you to do critical damage with your Volatile Chaingun and gain overhealth from your Berserker passive.
+**Team Synergy**: Mauga and Anran are an excellent pair in a team comp, as igniting enemies with your Incendiary Chaingun will allow her to deal critical damage with Fan the Flames. Likewise, her Ignition passive will help to set enemies on fire faster, allowing you to do critical damage with your Volatile Chaingun and gain overhealth from your Berserker passive.
 
 #### Ashe
 
@@ -98,7 +106,7 @@
 
 **Match-Up**: EXTREMELY HIGH RISK | HIGH PRIORITY Bastion is a great danger to you. Since you lack a barrier, Bastion can shred through you in its sentry form. Even with your Cardiac Overdrive, it may not provide enough protection against Bastion's damage.
 
-**Team Synergy**: Mauga and Bastion combo actually turns most of the unfavored tank matchup to your favor. Especially against Zarya, she will get shredded after she uses the first bubble. Mauga's Cage Fight pairs very well with Bastion's artillery, as the enemy will be unable to escape this massive fire.
+**Team Synergy**: Mauga and Bastion combo actually turns most of the unfavored tank matchup to your favor. Especially against Zarya, she will get shredded after she uses the first bubble. Mauga’s Cage Fight pairs very well with Bastion's artillery, as the enemy will be unable to escape this massive fire.
 
 #### Cassidy
 
@@ -106,7 +114,7 @@
 
 **Team Synergy**: TBA SYNERGY
 
-#### Echo
+#### Emre
 
 **Match-Up**: TBA PRIORITY
 
@@ -120,7 +128,7 @@
 
 #### Genji
 
-**Match-Up**: TBA PRIORITY
+**Match-Up**: HIGH RISK | HIGH PRIORITY
 
 **Team Synergy**: TBA SYNERGY
 
@@ -144,13 +152,25 @@
 
 #### Pharah
 
-**Match-Up**: TBA PRIORITY
+**Match-Up**: MEDIUM RISK | HIGH PRIORITY
 
 **Team Synergy**: TBA SYNERGY
 
 #### Reaper
 
 **Match-Up**: EXTREMELY HIGH RISK | HIGH PRIORITY
+
+**Team Synergy**: TBA SYNERGY
+
+#### Shion
+
+**Match-Up**: TBA PRIORITY
+
+**Team Synergy**: TBA SYNERGY
+
+#### Sierra
+
+**Match-Up**: TBA PRIORITY
 
 **Team Synergy**: TBA SYNERGY
 
@@ -185,6 +205,12 @@
 **Team Synergy**: TBA SYNERGY
 
 #### Tracer
+
+**Match-Up**: TBA PRIORITY
+
+**Team Synergy**: TBA SYNERGY
+
+#### Vendetta
 
 **Match-Up**: TBA PRIORITY
 
@@ -228,6 +254,12 @@
 
 **Team Synergy**: BAD SYNERGY Illari and Mauga don't really mix. They play different tempos and for different things. The only thing they really have going for them is the Cage Fight-Captive Sun combo, which is a guaranteed team wipe a lot of the time.
 
+#### Jetpack Cat
+
+**Match-Up**: TBA PRIORITY
+
+**Team Synergy**: TBA SYNERGY
+
 #### Juno
 
 **Match-Up**: LOW PRIORITY | LOW RISK Juno's mobility makes her incredibly hard to chase down and kill, but she doesn't have much damage or utility to be of threat. Look to poke her with your Incendiary Chaingun and focus on chasing her down when she doesn't have Hyper Ring or Glide Boost. Be careful when she has Orbital Ray, though, as if you slam into her team, even with Overdrive, the damage boost and healing from Orbital Ray can absolutely shut you down. Especially if you use Cage Fight, as you'll be a sitting duck. Pulsar Torpedoes can also be relatively annoying as they do good sustain and have high damage output without much risk for Juno. Their Perks - Locked On gives Juno a faster Torpedoes cooldown against Mauga, as he doesn't have any way to easily block the torpedoes. Faster Blaster can provide extra sustain and damage for Juno, making her a bit more difficult to deal with. Look to force her Glide Boost early if possible. Lift Off provides Juno a very easy escape to high ground, making it hard to pin her down. Your Perks - Kinetic Bandolier can be good if you're looking to chase her down constantly and need more ammo, but Pyromaniac can also be good if she constantly peeks you and you want some extra overhealth. Firewalker will generally be a good pick as most comps containing Juno play very stacked to get value out of Hyper Ring and Orbital Ray.
@@ -258,6 +290,12 @@
 
 **Team Synergy**: OK SYNERGY Mauga and Mercy don't really mix. Mercy wants to play slow and damage boost someone, and Mauga wants to be a violent brawler who attacks quickly. Mercy and allow Mauga to play more aggressive with her damage boost and potentially resurrect him if he goes for a hyper-aggressive play, but outside of that, not much gets done between the two.
 
+#### Mizuki
+
+**Match-Up**: TBA PRIORITY
+
+**Team Synergy**: TBA SYNERGY
+
 #### Moira
 
 **Match-Up**: MEDIUM PRIORITY | LOW RISK Fighting against a Moira is just annoying, but not really that bad. She has very high healing numbers and sustain that makes it hard to kill her or her teammates, so look to force her cooldowns out early and chase her down, as she cannot escape Mauga easily. If she has Coalescence, she will be able to deal massive amounts of healing and damage, giving her team massive momentum in a fight. You can potentially cancel it with Overrun, or trap her with cage and make her an easy target, but be careful as she heals while using it and can heal her team through your barrier. Their Perks - Destructions Divide can make it a bit harder to eliminate people if she focuses healing when you're fighting them. Phantom Step also gives her more potential to survive against your attacks, as she can use Fade to get onto high ground unlike before. Your Perks - Pyromaniac is good against her, as she cleanses burns with Fade, allowing you to get more Overhealth out of it. Kinetic Bandolier can also be good to chase her down as well. Firewalker is VERY good into Moira most of the time, as a lot of comps that involve her play very stacked and usually don't have many, if any means to cleanse burn effects.
@@ -269,3 +307,4 @@
 **Match-Up**: HIGH PRIORITY | EXTREMELY HIGH RISK Zenyatta is one of the highest damage dealing supports in the game. With his Orb of Discord, he can easily send giant Samoan body into the respawn room. If you have Discord applied to you, hide behind a corner and look to engage once it decays. Zenyatta suffers from very low mobility and a giant hitbox, making him an extremely good target for Mauga. Be aware that a lot of compositions involving Zenyatta do have a lot of damage mitigation or status effects, so don't just wildly run at him expecting to kill him. But, if he is alone on an angle, go and get him. Cage Fight is an easy way to isolate him, but if he has Transcendence, it will hard counter your Cage Fight. What you can do is Cage the Zenyatta alone, force his ultimate, and shoot his team outside the cage, as Transcendence's healing is blocked by barriers. Their Perks - Transcendent Condemnation can be very dangerous as Mauga, as it will permanently put Discord on your regardless of its cooldown. Look to survive against it instead of fight. Give space if you have to. Ascendance can make it a bit harder to kill Zenyatta, as he can traverse decently sized gaps by levitating across them. Focused Destruction can also make it a bit harder to survive against him, as he can do far more burst damage. Your Perks - Similar to other pokier supports, Pyromaniac will generally be better to sustain yourself against their poke. Firewalker is also a good choice, as it is likely teams will play around their Zenyatta to protect him, providing you a far more consistent amount of targets to ignite with it.
 
 **Team Synergy**: OK SYNERGY Zenyatta and Mauga are good at two things: Frontline pressure. Use Discord to gain a frontline advantage and potentially outbrawl the enemy team with your Overdrive. Cage Fight can also be used alongside Transcendence to create a very hard to destroy Mauga.
+

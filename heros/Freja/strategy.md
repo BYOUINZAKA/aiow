@@ -1,3 +1,3 @@
 # Freja - Strategy
 
-This section is a stub section. You can help by adding any available information to this section.
+(TODO: The Strategy section on the wiki is currently a stub. No detailed strategy content is available yet.)

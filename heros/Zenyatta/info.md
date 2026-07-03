@@ -1,5 +1,7 @@
 # Zenyatta - Info
 
+> 资料更新时间：2026-07-03
+
 ## Base Stats
 
 - **Real name**: Tekhartha Zenyatta
@@ -22,7 +24,7 @@
 
 #### Sub-Role: Tactician
 - **Type**: Passive Ability
-- **Effect**: You can gain excess ultimate charge, which carries over after using your ultimate ability.
+- **Effect**: Store excess ultimate charge.
 - **Additional details:** 
   - Tacticians can charge up to 25% of their next ultimate after reaching 100%.
   - This is visible from an orange bar above the ultimate icon in the bottom-middle of the screen.
@@ -52,7 +54,7 @@
 - **Effect Type**: Projectile
 - **Damage**: 50
 - **Headshot**: ✓ (x2)
-- **Rate of fire**: 1 shot every 0.4 second
+- **Rate of fire**: 2.5 shots/s
 - **Ammo**: 25
 - **Reload time**: 1.5 seconds animation
 - **Projectile speed**: 90 m/s

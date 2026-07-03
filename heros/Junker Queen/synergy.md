@@ -1,4 +1,4 @@
-"# Junker Queen - Synergy
+# Junker Queen - Synergy
 
 ### Tank
 
@@ -172,6 +172,12 @@
 
 **Team Synergy**: There is not much synergy going except commanding shout can give her more nimble.
 
+#### 
+
+**Match-Up**: 
+
+**Team Synergy**: 
+
 #### Widowmaker
 
 **Match-Up**: Widowmaker is medium to none threat, depending her distance and accuracy. Distance means she can avoid buckshot that won't even scratch her much and accuracy can finish off Junker Queen in two headshots, unless buffed by commanding shout. Closing the gap is best counter whilst if she is perched up, a thrown Gracie can drag her down leaving her vulnerable and one axe full of carnage will finish her off. Commanding shout can assist allies in flanking away her line of sight or save from execution with shields.
@@ -239,3 +245,4 @@
 **Match-Up**: Due to not having damage drop off and Discord Orb, Zenyatta can easily melt you even when using Commanding Shout, especially at range. If you get bleeds off or even anti him, his Transcendence will wipe those effects away. However, it doesn't remove those effects from his teammates. If you Rampage after he uses Transcendence, you can completely negate any value he might get from his Ultimate. Be careful of an up-close battle as well. Zen can easily get lots of damage off with Discord orb and his kick can keep you at range enough for Carnage to miss.
 
 **Team Synergy**: Zenyatta without his ultimate is more of an offensive utility hero than a healer. His healing orb buff is slow, so you have to rely on Commanding shout shield and Carnage heals to survive. He can harass opponents with his basic attack and use the discord orb for enemies to receive more damage from Junker Queen. Transcendence is a very good ability to use with timing, as Junker Queen can charge in at any moment and leave herself vulnerable unless Zenyatta can keep up with her and heal at the same time.
+

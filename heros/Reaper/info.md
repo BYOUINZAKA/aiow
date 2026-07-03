@@ -1,20 +1,22 @@
 # Reaper - Info
 
+> 资料更新时间：2026-07-03
+
 ## Base Stats
 
 - **Real name**: Gabriel Reyes
-- **Aliases**: Smokey (nickname)[1]
+- **Aliases**: Smokey (nickname)
 - **Birth**: December 14th
-- **Age**: 60 (Overwatch 2)58 (Overwatch)
+- **Age**: 60 (Overwatch 2) / 58 (Overwatch)
 - **Nationality**: American
-- **Occupation**: Police officer (formerly)Soldier (formerly)Strike commander (formerly)Blackwatch commander (formerly)Talon Field agent/council member (formerly)
-- **Base**: Los Angeles, United States (formerly)Rome, Italy (formerly)
-- **Affiliation**: Los Angeles Police Department (formerly)United States Army (formerly)Soldier Enhancement Program (formerly)Overwatch (formerly)Blackwatch (formerly)Talon (formerly)
-- **Relations**: Martina Reyes (wife)[2]Unnamed son[2]
+- **Occupation**: Police officer (formerly) / Soldier (formerly) / Strike commander (formerly) / Blackwatch commander (formerly) / Talon Field agent/council member (formerly)
+- **Base**: Los Angeles, United States (formerly) / Rome, Italy (formerly)
+- **Affiliation**: Los Angeles Police Department (formerly) / United States Army (formerly) / Soldier Enhancement Program (formerly) / Overwatch (formerly) / Blackwatch (formerly) / Talon (formerly)
+- **Relations**: Martina Reyes (wife) / Unnamed son
 - **Role**: Damage
 - **Sub-Role**: Flanker
-- **Health**: 300
-- **Perk level up**: 1,625 XP (Minor) 4,065 XP (Major)
+- **Health**: 275
+- **Perk level up**: 1,625 XP (Minor) / 4,065 XP (Major)
 - **Stadium**: Stadium page
 
 ## Abilities
@@ -24,11 +26,10 @@
 #### Sub-Role: Flanker
 - **Type**: Passive Ability
 - **Healing**: +75 from health packs
-- **Effect**: Health packs restore more health
+- **Effect**: Health packs restore more health.
 - **Additional details:** 
   - Small Health packs restore 150 Hit points, up from 75.
-  - Large Health packs restore 325 Hit points, up from 250. Only Reaper and Vendetta benefit from this increase from large health packs.
-  - Only Reaper and Vendetta benefit from this increase from large health packs.
+  - Large Health packs restore 325 Hit points, up from 250. Only Reaper, Venture (with Explorer's Resolve active) and Vendetta benefit from this increase from large health packs.
   - Anran, Genji, and Tracer additionally have a higher base movement speed of 6.0m/s, rather than the normal 5.5m/s.
 
 #### The Reaping
@@ -45,7 +46,7 @@
 #### Hellfire Shotguns
 - **Type**: Weapon
 - **Effect Type**: Shotgun (hitscan)
-- **Damage**: 5.75 – 1.725 per pellet115 – 34.5 per shot
+- **Damage**: 5.75 – 1.725 per pellet / 115 – 34.5 per shot
 - **Falloff range**: 10 – 20 meters
 - **Headshot**: ✓ (x2)
 - **Rate of fire**: 2 shots/s
@@ -56,7 +57,7 @@
 - **Projectile radius**: 0.04 meters
 - **Spread**: 6 degrees
 - **Effect**: Short-range spread weapons.
-- **Interactions**: Ignores barriers., Ignores Defense Matrix/Kinetic Grasp., Ignores Deflect/Javelin Spin., Ignores damage boosts., Ignores Amplification Matrix.
+- **Interactions**: Ignores barriers, Ignores Defense Matrix/Kinetic Grasp, Ignores Deflect/Javelin Spin, Ignores damage boosts, Ignores Amplification Matrix
 - **Keywords**: critical, hitscan
 - **Description**: Reaper tears enemies apart with twin shotguns.
 - **Additional details:** 
@@ -68,15 +69,17 @@
 #### Dire Triggers
 - **Type**: Ability
 - **Effect Type**: Shotgun (hitscan)
-- **Damage**: 3.45 - 1.035 (per pellet)69 - 20.7 (per blast)138 - 41.4 (both blasts)
+- **Damage**: 3.45 - 1.035 (per pellet) / 69 - 20.7 (per blast) / 138 - 41.4 (both blasts)
 - **Falloff range**: 25 - 35 meters
 - **Headshot**: ✓ (x2)
-- **Shots per volley**: 20 per blast2 blasts per shot
+- **Shots per volley**: 20 per blast / 2 blasts per shot
 - **Ammo consumption**: 2
 - **Cast time**: 0 + 0.5 seconds
+- **Projectile radius**: 0.04 meters
 - **Spread**: 3 degrees
 - **Effect**: Use (RMB) to fire a volley with long range accuracy from both Hellfire shotguns.
-- **Interactions**: Ignores barriers., Ignores Defense Matrix/Kinetic Grasp., Ignores Deflect/Javelin Spin., Ignores damage boosts., Ignores Amplification Matrix.
+- **Interactions**: Ignores barriers, Ignores Defense Matrix/Kinetic Grasp, Ignores Deflect/Javelin Spin, Ignores damage boosts, Ignores Amplification Matrix
+- **Keywords**: critical, hitscan
 - **Additional details:** 
   - Damage per pellet is equal to 60% of the base Hellfire Shotguns' damage.
   - Both shotguns will still fire even if there is only one shot left in the magazine.
@@ -86,7 +89,7 @@
 - **Type**: Ability
 - **Effect Type**: Movement
 - **Cast time**: 0.4 seconds recovery
-- **Duration**: 0.4 seconds (min)3 seconds (max)
+- **Duration**: 0.4 seconds (min) / 3 seconds (max)
 - **Max. range**: 23.1 meters
 - **Mov. speed buff**: +40%
 - **Effect**: Move faster and become invulnerable, but you cannot shoot.
@@ -95,7 +98,6 @@
 - **Additional details:** 
   - Wraith Form is a channeled ability; Reaper cannot fire or use other abilities while it's active.
   - Reaper becomes phased out, cleansing him of status effects and becoming immune to enemy damage and abilities. Reaper can still be hit by Graviton Surge, Gravitic Flux and Cage Fight while phased, however these will only lock his movement, and will not deal any damage or interrupt the ability.
-  - Reaper can still be hit by Graviton Surge, Gravitic Flux and Cage Fight while phased, however these will only lock his movement, and will not deal any damage or interrupt the ability.
   - Automatically reloads Hellfire Shotguns to full ammo.
   - Can be cancelled early by reactivating the ability.
   - Health Packs can be picked up while phased.
@@ -107,7 +109,7 @@
 - **Type**: Ability
 - **Effect Type**: Movement
 - **Cast time**: 1.15 + 0.13 seconds
-- **Duration**: 0.53 seconds (teleport)0.98 seconds (invulnerability)
+- **Duration**: 0.53 seconds (teleport) / 0.98 seconds (invulnerability)
 - **Max. range**: 35 meters
 - **Effect**: Teleport to a targeted location.
 - **Keywords**: invulnerable, phased, strong movement
@@ -133,19 +135,16 @@
 - **Radius**: 8 meters
 - **Mov. speed penalty**: -50%
 - **Effect**: Damage all nearby enemies.
-- **Interactions**: Ignores barriers., Ignores Defense Matrix/Kinetic Grasp., Ignores Deflect/Javelin Spin., Ignores damage boosts., Ignores Amplification Matrix.
+- **Interactions**: Ignores barriers, Ignores Defense Matrix/Kinetic Grasp, Ignores Deflect/Javelin Spin, Ignores damage boosts, Ignores Amplification Matrix
 - **Keywords**: area of effect✱, channeled, hitscan, reloads
 - **Description**: In a blur of motion, Reaper empties both Hellfire Shotguns at breakneck speed, dealing massive damage to all nearby enemies.
 - **Additional details:** 
   - Healing per second: 46.25 per enemy
   - Death Blossom locks on to all players and objects (barriers, turrets, traps, etc.) in its range that are within line of sight, and periodically fires toward each target at the same time. Targets can be hit by shots aimed at targets behind them, causing them to block it and take the damage instead. Barriers do not prevent line of sight for acquiring targets.
-  - Targets can be hit by shots aimed at targets behind them, causing them to block it and take the damage instead.
-  - Barriers do not prevent line of sight for acquiring targets.
   - Cannot be manually canceled.
   - Death Blossom is a channeled ability; Reaper cannot fire or use other abilities while it's active and it is interrupted if Reaper is stunned, knocked down, or hacked, including subsidiary effects.
   - Restores Hellfire Shotguns' ammo after the ability ends, provided it wasn't interrupted.
   - Destroys nearby fences and other breakables.
-
 
 ## Perks
 
@@ -155,7 +154,9 @@ A Minor Perk can be chosen at level 2.
 
 #### Lingering Wraith
 - **Type**: Minor Perk
-- **Effect**: Leaving Wraith Form grants 40% movement speed for 2 seconds.
+- **Duration**: 2 seconds
+- **Mov. speed buff**: +30%
+- **Effect**: Leaving Wraith Form grants 30% movement speed for 2 seconds.
 
 #### Soul Reaving
 - **Type**: Minor Perk
@@ -165,12 +166,6 @@ A Minor Perk can be chosen at level 2.
 - **Additional details:** 
   - A Soul Globe drops as long as Reaper receives an elimination credit from the kill.
 
-#### Death's Shadow
-- **Type**: Minor Perk
-- **Effect**: Shadow Step reloads hellfire shotguns and has 25% increased range.
-- **Additional details:** 
-  - Removed in Season 18.
-
 ### Major Perks
 
 A Major Perk can be chosen at level 3.
@@ -178,7 +173,7 @@ A Major Perk can be chosen at level 3.
 #### Shadow Blink
 - **Type**: Major Perk
 - **Cast time**: 1.15 + 0.13 seconds → 0.54 + 0.1 seconds
-- **Duration**: 0.5 → 0.8 seconds (teleportation)0.98 → 1.2 seconds (invulnerability)
+- **Duration**: 0.5 → 0.8 seconds (teleportation) / 0.98 → 1.2 seconds (invulnerability)
 - **Max. range**: 35 → 23.2 meters
 - **Effect**: Shadow Step's cast time and cooldown are 25% faster, but the range is reduced by 25%.
 - **Additional details:** 
@@ -189,8 +184,3 @@ A Major Perk can be chosen at level 3.
 - **Type**: Major Perk
 - **Effect**: Refresh Dire Triggers' cooldown whenever using an ability or reloading.
 
-#### Ravenous Wraith
-- **Type**: Major Perk
-- **Effect**: Leaving Wraith Form grants 40% additional lifesteal for 3 seconds.
-- **Additional details:** 
-  - Removed in Season 19.

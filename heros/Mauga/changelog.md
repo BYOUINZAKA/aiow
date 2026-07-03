@@ -1,10 +1,12 @@
 # Mauga - Changelog
 
+> 资料更新时间：2026-07-03
+
 ## Overwatch PvP
 
 ### 14 Oct 2025
 
-Developer Comments: Cage Fight is a powerful ultimate, but its charge rate has been a bit slow. We've slightly reduced its cost to help Mauga earn it more consistently, while keeping it balanced relative to its power. Ultimate cost reduced by 6%. Combat Fuel – Major Perk Maximum overhealth granted increased from 100 to 150. Critical hits amount of overhealth given increased from 2 to 3.
+Developer Comments: Cage Fight is a powerful ultimate, but its charge rate has been a bit slow. We’ve slightly reduced its cost to help Mauga earn it more consistently, while keeping it balanced relative to its power. Ultimate cost reduced by 6%. Combat Fuel – Major Perk Maximum overhealth granted increased from 100 to 150. Critical hits amount of overhealth given increased from 2 to 3.
 
 ### 26 Aug 2025
 
@@ -12,7 +14,7 @@ Two Hearts - Minor Perk Removed. Pyromaniac - Minor Perk Igniting enemies with I
 
 ### 24 Jun 2025
 
-Developer Comments: Berserker's overhealth conversion has been reverted to restore some of Mauga's durability to a more balanced state following previous changes. Berserker - Passive Overhealth conversion rate increased from 40% to 50%.
+Developer Comments: Berserker’s overhealth conversion has been reverted to restore some of Mauga’s durability to a more balanced state following previous changes. Berserker - Passive Overhealth conversion rate increased from 40% to 50%.
 
 ### 25 Mar 2025
 
@@ -56,7 +58,7 @@ General updates Most damage-dealing projectile sizes have been increased by a ne
 
 ### 9 Jan 2024
 
-Base Health increased from 250 to 300. Base Armor decreased from 250 to 200. Incendiary and Volatile Chainguns Ammo decreased from 350 to 300. Cardiac Overdrive Lifesteal decreased from 70% to 60%. Cooldown increased from 10 seconds to 12 seconds. Cage Fight No longer grants infinite ammo. Still reloads Mauga's Chainguns at the start of the ultimate. Berserker Overhealth conversion rate decreased from 60% to 50%.
+Base Health increased from 250 to 300. Base Armor decreased from 250 to 200. Incendiary and Volatile Chainguns Ammo decreased from 350 to 300. Cardiac Overdrive Lifesteal decreased from 70% to 60%. Cooldown increased from 10 seconds to 12 seconds. Cage Fight No longer grants infinite ammo. Still reloads Mauga’s Chainguns at the start of the ultimate. Berserker Overhealth conversion rate decreased from 60% to 50%.
 
 ### 19 Dec 2023
 
@@ -68,4 +70,5 @@ Incendiary and Volatile Chainguns Chaingun damage reduced from 5 to 4. The numbe
 
 ### 5 Dec 2023
 
-Mauga has been added to the lineup. Incendiary Chaingun (Primary Fire) Automatic weapon that ignites enemies on repeated impacts. Volatile Chaingun (Secondary Fire) Automatic weapon that deals critical damage to burning enemies. Overrun (Ability 1) Charge forward and stomp to launch enemies. You are unstoppable while charging. Cardiac Overdrive (Ability 2) Nearby allies take reduced damage and heal by dealing damage. Cage Fight (Ultimate) Deploy a barrier that traps yourself and enemies. Gain unlimited ammo while inside. Berserker (Passive) Gain temporary health when dealing critical damage. Changes from preview weekend: Developer Comments: We got a lot of constructive feedback from players when Mauga was available to try during his free preview weekend, so we've adjusted his kit for his official launch to give him the ability to last longer in a fight. Base health reduced from 500 to 350. Base armor increased from 0 to 150. Head hit volume reduced 15%. Incendiary and Volatile Chainguns Spread for firing both guns reduced 15%. Fire rate multiplier for firing both guns reduced from 25% to 0%. Damage per shot increased from 4.5 to 5. Damage falloff range increased from 25 to 30 meters. Max ammo increased from 300 to 350. Movement speed penalty reduced from 20% to 15% per gun. Overrun Can no longer be interrupted by Hack. Damage reduction increased from 30 to 50%. Cardiac Overdrive Lifesteal increased from 60 to 70%. Berserker Overhealth conversion rate increased from 40% to 50%.
+Mauga has been added to the lineup. Incendiary Chaingun (Primary Fire) Automatic weapon that ignites enemies on repeated impacts. Volatile Chaingun (Secondary Fire) Automatic weapon that deals critical damage to burning enemies. Overrun (Ability 1) Charge forward and stomp to launch enemies. You are unstoppable while charging. Cardiac Overdrive (Ability 2) Nearby allies take reduced damage and heal by dealing damage. Cage Fight (Ultimate) Deploy a barrier that traps yourself and enemies. Gain unlimited ammo while inside. Berserker (Passive) Gain temporary health when dealing critical damage. Changes from preview weekend: Developer Comments: We got a lot of constructive feedback from players when Mauga was available to try during his free preview weekend, so we’ve adjusted his kit for his official launch to give him the ability to last longer in a fight. Base health reduced from 500 to 350. Base armor increased from 0 to 150. Head hit volume reduced 15%. Incendiary and Volatile Chainguns Spread for firing both guns reduced 15%. Fire rate multiplier for firing both guns reduced from 25% to 0%. Damage per shot increased from 4.5 to 5. Damage falloff range increased from 25 to 30 meters. Max ammo increased from 300 to 350. Movement speed penalty reduced from 20% to 15% per gun. Overrun Can no longer be interrupted by Hack. Damage reduction increased from 30 to 50%. Cardiac Overdrive Lifesteal increased from 60 to 70%. Berserker Overhealth conversion rate increased from 40% to 50%.
+

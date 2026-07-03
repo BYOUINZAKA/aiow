@@ -12,13 +12,13 @@
 
 **Match-Up**: Doomfist's high mobility means he will have little trouble closing the distance on you. Try to position yourself on a strong high ground to force him to use both movement cooldowns to reach you, be mindful of his position at all times and keep your grapple available to escape him because you are unlikely to defeat him in a 1v1. However, if he's not going for you, his large hitbox makes him an easy target for your sniper, just be wary of shooting into his power block and charging his rocket punch.
 
-**Team Synergy**:
+**Team Synergy**: 
 
 #### Junker Queen
 
 **Match-Up**: Junker Queen's pump shotgun has limited range meaning she is not a threat to you, and her low HP and lack of defensive cooldowns means she can easily be killed with 2 successive headshots even if she uses Commanding shout in response to the first. Despite this, Widowmaker is an easy target for Junker Queen's jagged knife, and if you get hit she can pull you away from your position and into her team, so be prepared to dodge it if she throws one at you.
 
-**Team Synergy**:
+**Team Synergy**: 
 
 #### Orisa
 
@@ -30,7 +30,7 @@
 
 **Match-Up**: Ramattra can prove to be a tough opponent in both of his forms. He can protect himself and his team with his void barrier and poke you from afar with his weapon while in Omnic form, and his Nemesis form increases his armour and health pool drastically while giving him the ability to block your shots, making him an undesirable target. His ravenous vortex will also disable your movement heavily if you're caught in it making you an easy target. Mostly try to avoid him unless you catch him without his barrier or nemesis form to protect him.
 
-**Team Synergy**:
+**Team Synergy**: 
 
 #### Reinhardt
 
@@ -134,7 +134,7 @@
 
 **Match-Up**: Sojourn can be troublesome to deal with due to her Disruptor and Charged shots. Try to play to your strengths of long range and don't contest her while her railgun is fully charged, as she can easily one shot you while you're scoped. Force her away from strong high ground positions by shooting at her.
 
-**Team Synergy**:
+**Team Synergy**: 
 
 #### Soldier: 76
 
@@ -196,19 +196,19 @@
 
 **Match-Up**: If it's ever in your line of sight, destroy Illari's healing pylon for your team.
 
-**Team Synergy**:
+**Team Synergy**: 
 
 #### Kiriko
 
-**Match-Up**:
+**Match-Up**: 
 
-**Team Synergy**:
+**Team Synergy**: 
 
 #### Lifeweaver
 
-**Match-Up**:
+**Match-Up**: 
 
-**Team Synergy**:
+**Team Synergy**: 
 
 #### Lúcio
 
@@ -233,3 +233,4 @@
 **Match-Up**: Zenyatta has decent power at range that he can augment with his Orb of Discord, but he's required to stand in the open when attacking, making him incredibly easy to snipe. Should he hit you with his Orb of Discord, you can duck behind cover to wait for its influence to expire, or you can snipe him down before he can pelt you with orbs. Either way, you'll generally maintain superiority over Zenyatta should he show himself.
 
 **Team Synergy**: Zenyatta can pocket heal you with Harmony orb or you can pick off enemies he uses Discord orb on.
+

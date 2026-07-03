@@ -1,14 +1,14 @@
 # Winston - Strategy
 
-### Strengths
+## Strengths
 
 Winston is one of the game's most mobile Tanks, capable of crossing vast distances in a single leap to bring the fight to his enemies. His Tesla Cannon can't be blocked by a general barrier, given its splash effect, making it very dangerous to most low-health heroes. The agility provided by his Jump Pack makes him a persistent menace that can easily disrupt any enemy team through constant harassment. Barrier Projector is his method of defense for himself or his teammates for a short duration. With the barrier being bubble-shaped, it can be one of the best barriers in the game. Primal Rage not only saves his life by increasing both his current and maximum health, it also greatly reduces the cooldown of Jump Pack and replaces his Tesla Cannon with melee attacks that can disrupt any enemy hit by it. He is of great use for diving into an open space and disrupting enemies.
 
-### Weaknesses
+## Weaknesses
 
 Much like Reinhardt, however, he is only capable of fighting at short range, and he is not nearly as consistently durable as the other Tanks. His damage output is considered to be lowest of its class, as any enemy healer will reduce the effectiveness of his weapon or even negate it. His personal barrier is very weak and has a very lengthy cooldown, not suited to be used as a main defensive tool. He has to make use of his Primal Rage to disrupt the enemies as much as possible; otherwise, it is a great ultimate battery due to his higher health and larger collision.
 
-### Weapons & Abilities
+## Weapons & Abilities
 
 - Tesla Cannon: Winston's primary weapon. The Tesla Cannon causes continual damage in a cone in front of Winston as long as the primary fire button is held down. The Tesla Cannon automatically targets any enemies who are within the cone. Even evasive targets like Tracer cannot avoid being damaged by Winston so long as they are within range of the Cannon. The Tesla Cannon has fairly low damage compared to the weapons of other Tanks. It's best not to go head-to-head with other Tanks unless they're already low on Health. Tesla Cannon is not blocked by barriers or Genji's Deflect. Using melee attacks to repeatedly interrupt the Tesla Cannon fire does slightly more damage per second as simply firing the weapon. When attacking a single target, this technique is optimal for damage output, as it also conserves ammunition. The risk is that Winston needs to get closer to his target than he would usually have to, potentially making him miss out on damage if he loses track of his target.
 - The Tesla Cannon automatically targets any enemies who are within the cone. Even evasive targets like Tracer cannot avoid being damaged by Winston so long as they are within range of the Cannon.
@@ -30,11 +30,11 @@ Much like Reinhardt, however, he is only capable of fighting at short range, and
 
 - Primal Rage (Ultimate): Winston's Ultimate ability. When activated, Winston transforms into a berserk ape, gaining a massive amount of maximum Health, greatly shortening the cooldown on Jump Pack, and changing his primary weapon into fast-hitting hand swipes that deal damage and knock enemies back a great distance. Winston cannot use Barrier Projector while Primal Rage is active. Winston returns to base maximum Health after Primal Rage ends. Primal Rage causes Winston's Health to be immediately refilled to the new, higher value. Use Primal Rage when you're in danger of dying. Primal Rage has rather low damage output for an Ultimate, but the knockback from his hand swipes is impressive. Use this with frequent jumps to disrupt enemies, lock them in corners and push them off objectives or the map. Due to the lingering hitbox of the melee attacks, rotating Winston along with the swing can allow hitting enemies in a wider arc. Jump Pack will immediately come off cooldown both when activating Primal Rage and when Primal Rage ends. This guarantees a safe entrance and exit to a skirmish.
 - Primal Rage causes Winston's Health to be immediately refilled to the new, higher value. Use Primal Rage when you're in danger of dying.
-- Primal Rage has rather low damage output for an Ultimate, but the knockback from his hand swipes is impressive. Use this with frequent jumps to disrupt enemies, lock them in corners and push them off the map.
+- Primal Rage has rather low damage output for an Ultimate, but the knockback from his hand swipes is impressive. Use this with frequent jumps to disrupt enemies, lock them in corners and push them off objectives or the map.
 - Due to the lingering hitbox of the melee attacks, rotating Winston along with the swing can allow hitting enemies in a wider arc.
 - Jump Pack will immediately come off cooldown both when activating Primal Rage and when Primal Rage ends. This guarantees a safe entrance and exit to a skirmish.
 
-### General Strategies
+## General Strategies
 
 - Winston is a great Tank for new players. His Tesla Cannon automatically hits any enemies in front of him, minimizing the amount of aiming you need to do, and his Barrier Projector gives both him and his team extra survivability.
 - Winston's charged shot can be combined with Jump Pack and melee when diving an enemy, dealing a burst of up to 130 damage: Start charging Tesla Cannon's secondary fire slightly before leaping and try to hit the leap as close to them as possible. Upon closing the enemy, release the fire and hit them with melee right as you land.
@@ -45,3 +45,4 @@ Much like Reinhardt, however, he is only capable of fighting at short range, and
 - Primal Rage is best used in cases where you need to force an enemy team away from a position. If they've heavily entrenched themselves in an area, use Primal Rage to knock them back so that your team has an opportunity to move in. Remember that you gain a massive amount of Health, and you fully heal to the new health pool when Primal Rage is used, so try to delay using it until you are low on Health to maximize the amount of time you spend in the fight.
 - Although Winston may seem as an easy class to play, he is quite difficult to master. Winston can be eliminated rather quickly if he jumps into a new area headfirst without teammates. Consider sticking with teammates and launching at solo targets like Widowmaker, Genji, Tracer, etc.
 - Winston is perfect for taking out Support heroes that are alone or have wandered from their team, so don't hesitate to go after them. Make sure you are quick, as the enemy will soon rush to save their Support.
+

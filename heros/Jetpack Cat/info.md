@@ -1,5 +1,7 @@
 # Jetpack Cat - Info
 
+> 资料更新时间：2026-07-03
+
 ## Base Stats
 
 - **Real name**: Fika ("Fee-Ka")
@@ -22,7 +24,7 @@
 - **Additional details:**
   - Tacticians can charge up to 25% of their next ultimate after reaching 100%.
   - This is visible from an orange bar above the ultimate icon in the bottom-middle of the screen.
-  - The additional 25% has a 25% reduced gain rate. You will not passively gain ultimate charge towards the extra 25%.
+  - Past 100%: The additional 25% has a 25% reduced gain rate. You will not passively gain ultimate charge towards the extra 25%.
 
 #### Jetpack
 - **Type**: Passive Ability
@@ -57,7 +59,7 @@
 - **Additional details:**
   - Damage/healing per second: 120.96 while firing (98.08 w/ reload)
   - Does 45 damage if all paw pellets are headshots.
-  - Each shot is 5 pellets: 1 below the aiming reticle, and 4 above the aiming reticle in an arc. (It makes a paw shape.) Though the lower pellet appears larger than the others, it is currently unknown whether it has a larger hitbox.
+  - Each shot is 5 pellets: 1 below the aiming reticle, and 4 above the aiming reticle in an arc. (It makes a paw 🐾 shape.) Though the lower pellet appears larger than the others, it is currently unknown whether it has a larger hitbox.
   - The lower shot does not deal critical damage.
   - At close range, the shots will actually hit completely to the left and right of the aiming reticle (outside the circle).
 
@@ -86,12 +88,11 @@
 - **Effect**: Toggle into transport mode, allowing an ally to be towed. Increases movement speed and heals your ally.
 - **Keywords**: area of effect✱, channeled, ignore barrier✱, movement, requires interaction, swap reloads, tether
 - **Additional details:**
-  - Unlike Life Grip, allies may choose to interact to be carried by Lifeline. The text "Grappled" will appear on the ally's screen while being carried.
-  - B.O.B. will automatically be carried if in the selection radius. If D.Va activates Self-Destruct while being lifelined, the self-destructing mech (not the pilot) will continue to be carried.
+  - Unlike Life Grip, allies may choose to interact to be carried by Lifeline. The text "Grappled" will appear on the ally's screen while being carried. B.O.B. will automatically be carried if in the selection radius. If D.Va activates Self-Destruct while being lifelined, the self-destructing mech (not the pilot) will continue to be carried.
   - For the ally attached to Lifeline, using movement abilities or pressing space will disconnect the tether. When disconnected, momentum is carried, allowing for additional movement after use.
   - For Jetpack Cat, using primary fire, her ultimate, or pressing the key/button again will end Lifeline. However, she can use Frenetic Flight and Purr while using Lifeline.
   - Cannot carry connected targets through terrain, disconnecting them if they get too far from Jetpack Cat.
-  - Abilities that require the player to be on the ground to use (such as RIP-Tire or Teleporter) cannot be used while being carried in the air by Lifeline. They can still be used if tethered while on the ground.
+  - Abilities that require the player to be on the ground to use (Such as RIP-Tire or Teleporter) cannot be used while being carried in the air by Lifeline. They can still be used if tethered while on the ground.
 
 #### Purr
 - **Key**: E
@@ -118,7 +119,7 @@
 - **Effect Type**: Area of effect
 - **Damage**: 25
 - **Headshot**: ✕
-- **Healing**: 30 healing per second (self)
+- **Healing**: 30 per second (self)
 - **Duration**: 1.5 seconds (stun), 4 seconds (max ultimate duration)
 - **Max. range**: 25 meters
 - **Radius**: 6 meters
@@ -133,11 +134,11 @@
   - The ultimate can only be used if targeting a flat surface or slope. If used on a wall, it will automatically target the floor below the wall, if in sight. Will automatically target the floor at the max range if pointing beyond the range. Cannot be used if targeting areas outside the environment, and will instead target the closest surface from that area.
   - Jetpack Cat automatically activates Lifeline when the ultimate is used: if no enemies are hit, Lifeline will remain active until disabled.
   - Jetpack Cat can use Purr, Frenetic Flight and quick melee while carrying an enemy, but not their primary fire.
-  - Unlike with Lifeline, connected enemies cannot exit the tether early with movement abilities or jumping. Only a very few abilities can break the tether. A few examples are: Life Grip, Charge, Chain Hook, Overrun, and an enemy cat's Catnapper. Abilities that you might intuitively expect to break the tether do not (such as Cryo-Freeze). However, abilities that don't break tether but do hinder JPC (such as Flashbang) are considered counters.
+  - Unlike with Lifeline, connected enemies cannot exit the tether early with movement abilities or jumping. Only a very few abilities can break the tether. A few examples are: Life Grip, Charge, Chain Hook, Overrun, and an enemy cat's Catnapper. Abilities that you might intuitively expect to break the tether do not (such as Cryo-Freeze). However, abilities that dont break tether but do hinder JPC (such as Flashbang) are considered counters.
   - Can be cancelled by Jetpack Cat by pressing Ultimate again or by activating Lifeline. Unlike Lifeline, cannot be cancelled by Jetpack Cat pressing primary fire.
   - Connected targets can get stuck on terrain, disconnecting them if they get too far from Jetpack Cat.
   - If an enemy D.Va has been catnapped, and then activates Self-Destruct, the mech (not the pilot) will remain tethered. However, a mech that is already self-destructing cannot be catnapped.
-  - Using Catnapper to drop an enemy off a cliff grants zero ult charge. However, hitting them with Purr after dropping them will change it to a Purr environmental kill, granting ult charge.
+  - Using Catnapper to drop an enemy off a cliff grants zero ult charge.  However, hitting them with Purr after dropping them will change it to a Purr environmental kill, granting ult charge.
 
 ## Perks
 

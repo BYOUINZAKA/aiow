@@ -12,7 +12,7 @@ Perk Costs Minor Perk cost reduced by 6%. Major Perk cost reduced by 5%. Stealth
 
 ### 10 Feb 2026
 
-With the introduction of the Recon Sub Role Passive, Sombra's Opportunist has been updated to avoid overlap. Revealing enemy ultimate status on nameplates provides unique information that supports Sombra's fantasy. Opportunist No longer detects enemies below half health. Now reveals enemy ultimate abilities on nameplates. Healthy Hacker – Major Perk Removed. High-Speed Bandwidth – Major Perk Hacked health packs grant allies 25% movement speed and 50 overhealth for 4 seconds.
+With the introduction of the Recon Sub Role Passive, Sombra’s Opportunist has been updated to avoid overlap. Revealing enemy ultimate status on nameplates provides unique information that supports Sombra’s fantasy. Opportunist No longer detects enemies below half health. Now reveals enemy ultimate abilities on nameplates. Healthy Hacker – Major Perk Removed. High-Speed Bandwidth – Major Perk Hacked health packs grant allies 25% movement speed and 50 overhealth for 4 seconds.
 
 ### 11 Nov 2025
 
@@ -96,7 +96,7 @@ Machine Pistol Damage increased from 7.5 to 8. Minimum Spread reduced from 0.5 t
 
 ### 10 Aug 2023
 
-Developer Comments: EMP frequency is a little too high given its relative power so we are increasing its cost. It will now also deal the usual percentage of max health damage to Lifeweaver's Tree of Life ultimate instead of treating it like a barrier and destroying it instantly. EMP Ultimate cost increased 15%. No longer destroys Lifeweaver's Tree of Life.
+Developer Comments: EMP frequency is a little too high given its relative power so we are increasing its cost. It will now also deal the usual percentage of max health damage to Lifeweaver’s Tree of Life ultimate instead of treating it like a barrier and destroying it instantly. EMP Ultimate cost increased 15%. No longer destroys Lifeweaver's Tree of Life.
 
 ### 11 Apr 2023
 
@@ -112,12 +112,13 @@ Hack Ability lockout duration reduced from 1.75 to 1.5 seconds Hacked enemies ar
 
 ### 4 Oct 2022
 
-Hack Ability lockout duration increased from 1 to 1.75 seconds Developer Comment: The duration of Hack's ability lockout often goes unnoticed, unless it's being used as an active interrupt. While we're not looking to go back to previous lockout numbers, we do want Sombra to have slightly more time to feel as though the ability is effective. This change stays in line with our goals for less crowd control abilities in Overwatch 2, and we'll continue to closely monitor performance data and player feedback to ensure that this remains the case.
+Hack Ability lockout duration increased from 1 to 1.75 seconds Developer Comment: The duration of Hack’s ability lockout often goes unnoticed, unless it’s being used as an active interrupt. While we’re not looking to go back to previous lockout numbers, we do want Sombra to have slightly more time to feel as though the ability is effective. This change stays in line with our goals for less crowd control abilities in Overwatch 2, and we’ll continue to closely monitor performance data and player feedback to ensure that this remains the case.
 
 ### 5 May 2022(beta)
 
-Developer Comment: After a week of testing the new damage passive, we decided to balance Sombra's Stealth speed with the 10% movement speed increase in mind. Stealth Movement speed reduced from 65 to 50%
+Developer Comment: After a week of testing the new damage passive, we decided to balance Sombra’s Stealth speed with the 10% movement speed increase in mind. Stealth Movement speed reduced from 65 to 50%
 
 ### 26 Apr 2022(beta)
 
-GENERAL Sombra Hack effect is now removed by phase effects HERO Machine Pistol Damage reduced from 8 to 7 Spread reduced by 10% Hack Cooldown reduced from 8 to 4 seconds Cooldown is no longer reduced when hacking health packs Cast time increased from 0.65 to 0.85 seconds Health pack hack duration reduced from 60 to 30 seconds Ability lock duration reduced from 5 to 1 second Reveals hacked enemies through walls to Sombra's team for 8 seconds Interrupting Hack during the channel time now incurs the full cooldown Stun duration on Bob reduced from 5 to 2 seconds Now destroys Baptiste's Immortality Field when it is hacked Stealth Fade-in time reduced by 50% Enemy detection radius increased from 2 to 4 meters Can now use Hack during Stealth without ending the Stealth ability, but is revealed to enemies while hacking and for 0.75 seconds after hacking Opportunist Damage dealt to hacked targets is now increased by 40% EMP In addition to hacking them, now also deals 40% of current health as damage to enemies No longer deals additional damage to base shield health pools EMP still deals massive damage to barriers
+GENERAL Sombra Hack effect is now removed by phase effects HERO Machine Pistol Damage reduced from 8 to 7 Spread reduced by 10% Hack Cooldown reduced from 8 to 4 seconds Cooldown is no longer reduced when hacking health packs Cast time increased from 0.65 to 0.85 seconds Health pack hack duration reduced from 60 to 30 seconds Ability lock duration reduced from 5 to 1 second Reveals hacked enemies through walls to Sombra's team for 8 seconds Interrupting Hack during the channel time now incurs the full cooldown Stun duration on Bob reduced from 5 to 2 seconds Now destroys Baptiste’s Immortality Field when it is hacked Stealth Fade-in time reduced by 50% Enemy detection radius increased from 2 to 4 meters Can now use Hack during Stealth without ending the Stealth ability, but is revealed to enemies while hacking and for 0.75 seconds after hacking Opportunist Damage dealt to hacked targets is now increased by 40% EMP In addition to hacking them, now also deals 40% of current health as damage to enemies No longer deals additional damage to base shield health pools EMP still deals massive damage to barriers
+

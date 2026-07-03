@@ -1,5 +1,7 @@
 # Juno - Synergy
 
+> 资料更新时间：2026-07-03
+
 ## Team Matchups
 
 ### Tank
@@ -259,3 +261,4 @@
 **Match-Up**: TBA PRIORITY TARGET
 
 **Team Synergy**: TBA SYNERGY
+

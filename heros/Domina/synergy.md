@@ -10,7 +10,7 @@
 
 #### Domina
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Domina are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: MIRROR MATCHUP | MEDIUM RISK Matchup details for Domina are currently missing. You can help the Overwatch Wiki by adding them!
 
 **Team Synergy**: This Synergy can only occur in Gamemodes with no role-locks or if an Echo is present.TBA SYNERGY Team synergy details with Domina are currently missing. You can help the Overwatch Wiki by adding them!
 
@@ -34,7 +34,7 @@
 
 #### Mauga
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Mauga are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: EXTREMELY HIGH PRIORITY TARGET | EXTREME RISK Matchup details for Mauga are currently missing. You can help the Overwatch Wiki by adding them!
 
 **Team Synergy**: This Synergy can only occur in Gamemodes with no role-locks or if an Echo is present.TBA SYNERGY Team synergy details with Mauga are currently missing. You can help the Overwatch Wiki by adding them!
 
@@ -58,19 +58,19 @@
 
 #### Roadhog
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Roadhog are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: HIGH PRIORITY TARGET | EXTREME RISK Matchup details for Roadhog are currently missing. You can help the Overwatch Wiki by adding them!
 
 **Team Synergy**: This Synergy can only occur in Gamemodes with no role-locks or if an Echo is present.TBA SYNERGY Team synergy details with Roadhog are currently missing. You can help the Overwatch Wiki by adding them!
 
 #### Sigma
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Sigma are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: MEDIUM PRIORITY TARGET | MEDIUM RISK Matchup details for Sigma are currently missing. You can help the Overwatch Wiki by adding them!
 
 **Team Synergy**: This Synergy can only occur in Gamemodes with no role-locks or if an Echo is present.TBA SYNERGY Team synergy details with Sigma are currently missing. You can help the Overwatch Wiki by adding them!
 
 #### Winston
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Winston are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: HIGH PRIORITY TARGET | HIGH RISK Matchup details for Winston are currently missing. You can help the Overwatch Wiki by adding them!
 
 **Team Synergy**: This Synergy can only occur in Gamemodes with no role-locks or if an Echo is present.TBA SYNERGY Team synergy details with Winston are currently missing. You can help the Overwatch Wiki by adding them!
 
@@ -82,7 +82,7 @@
 
 #### Zarya
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Zarya are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: MEDIUM PRIORITY TARGET | MEDIUM RISK Matchup details for Zarya are currently missing. You can help the Overwatch Wiki by adding them!
 
 **Team Synergy**: This Synergy can only occur in Gamemodes with no role-locks or if an Echo is present.TBA SYNERGY Team synergy details with Zarya are currently missing. You can help the Overwatch Wiki by adding them!
 
@@ -165,6 +165,12 @@
 **Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Reaper are currently missing. You can help the Overwatch Wiki by adding them!
 
 **Team Synergy**: TBA SYNERGY Team synergy details with Reaper are currently missing. You can help the Overwatch Wiki by adding them!
+
+#### Shion
+
+**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Shion are currently missing. You can help the Overwatch Wiki by adding them!
+
+**Team Synergy**: TBA SYNERGY Team synergy details with Shion are currently missing. You can help the Overwatch Wiki by adding them!
 
 #### Sierra
 
@@ -266,7 +272,7 @@
 
 #### Kiriko
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Kiriko are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: MEDIUM PRIORITY TARGET | LOW RISK Matchup details for Kiriko are currently missing. You can help the Overwatch Wiki by adding them!
 
 **Team Synergy**: TBA SYNERGY Team synergy details with Kiriko are currently missing. You can help the Overwatch Wiki by adding them!
 
@@ -311,3 +317,4 @@
 **Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Zenyatta are currently missing. You can help the Overwatch Wiki by adding them!
 
 **Team Synergy**: TBA SYNERGY Team synergy details with Zenyatta are currently missing. You can help the Overwatch Wiki by adding them!
+

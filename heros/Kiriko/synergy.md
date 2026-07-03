@@ -221,4 +221,3 @@
 **Match-Up**: Protect Suzu can remove discord effect, but unable to also prevent Zenyatta place the discord to target. In 1v1, Kiriko is favor into him, she can use Swift Step to get away if she's low health, as this abilities can cancel Discord effect too. Meanwhile, Kitsune Rush will easily get neutralize by Transcendence, as your team damage is not enough to out damage on this abilities unless your team is heavily poke comp.
 
 **Team Synergy**: (To be added)
-

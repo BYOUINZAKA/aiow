@@ -1,5 +1,7 @@
 # Junker Queen - Info
 
+> 资料更新时间：2026-07-03
+
 ## Base Stats
 
 - **Real name**: Odessa Stone[1]
@@ -37,7 +39,7 @@
 - **Type**: Passive Ability
 - **Movement slow**: -40% received
 - **Knockback Mod.**: -40% received
-- **Effect**: Reduces knockbacks and slows received.
+- **Effect**: Gain knockback and slow resistance.
 - **Additional details:** 
   - Reduces the speed of knockback and the effectiveness of slowdown effects received by 40%.
 
@@ -101,10 +103,10 @@
   - The blade can be recalled anytime after the throw, even while still in mid-air.
   - The blade is automatically recalled, if has travelled for 1.5 seconds (60m) without hitting an enemy or terrain.
   - If the blade hits an enemy or terrain, it is automatically recalled 3 seconds after the impact.
-  - The blade is automatically recalled when blocked by Defense Matrix, Kinetic Grasp, Javelin Spin or Deflect.
+  - The blade is automatically recalled when blocked by Defense Matrix, Kinetic Grasp, Javelin Spin, Deflect, Power Matrix or Kekkai Sanctuary.
   - The return of Jagged Blade only applies the wound.
-  - Melee attacks while the blade is thrown do not apply a wound. No wound is inflicted, if the attack is blocked by Deflect or Javelin Spin.
-  - No wound is inflicted, if the attack is blocked by Deflect or Javelin Spin.
+  - Melee attacks while the blade is thrown do not apply a wound. No wound is inflicted, if the attack is blocked by Deflect, Javelin Spin or Warding Stance.
+  - No wound is inflicted, if the attack is blocked by Deflect, Javelin Spin or Warding Stance.
   - Jagged Blade drops down if the enemy it was stuck to dies or becomes phased out (e.g. Wraith Form), or if the object it was stuck to is destroyed or recalled. The falling knife may stick to another enemy.
   - The falling knife may stick to another enemy.
   - From Season 11 until Mid-Season 12, pull strength against tanks was increased, resulting in only ~25% overall reduction with tank passive taken into account. This change was silently reverted when the global knockback resistance was reduced from 40% to 25%.
@@ -199,10 +201,12 @@ A Major Perk can be chosen at level 3.
 
 #### Willy-Willy
 - **Type**: Major Perk
+- **Effect Type**: Melee Arcing projectile
 - **Damage**: 0 → 30 (return impact)
 - **Headshot**: ✕
 - **Projectile radius**: 0.27 → 0.54
 - **Effect**: When recalling Jagged Blade its radius is increased by 100% and it deals 30 additional impact damage.
+- **Interactions**: Ignores barriers., Ignores Defense Matrix/Kinetic Grasp., Ignores Deflect/Javelin Spin., Ignores damage boosts., Ignores Amplification Matrix.
 - **Additional details:** 
   - The 30 extra recall damage also applies to the stuck target.
 
@@ -220,3 +224,4 @@ A Major Perk can be chosen at level 3.
 - **Additional details:** 
   - Removed in Season 18.
   - Can only trigger once per shot per enemy. Multiple pellets from the same shot hitting does not grant more duration increase.
+

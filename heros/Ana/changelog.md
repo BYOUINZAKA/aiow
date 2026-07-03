@@ -2,9 +2,13 @@
 
 ## Overwatch PvP
 
+### 16 Jun 2026
+
+Speed Serum – Minor Perk Movement speed bonus reduced from 40% to 30%.
+
 ### 14 Apr 2026
 
-With the removal of the Support passive, Ana has become more dependent on Biotic Grenade for self-healing. Lowering its cooldown gives her more frequent access to the ability while supporting both offensive and defensive use cases. Biotic Grenade Cooldown reduced from 14 to 12 seconds.
+With the removal of the Support passive, Ana has become more dependent on Biotic Grenade for self‑healing. Lowering its cooldown gives her more frequent access to the ability while supporting both offensive and defensive use cases. Biotic Grenade Cooldown reduced from 14 to 12 seconds.
 
 ### 14 Oct 2025
 
@@ -92,6 +96,14 @@ Sleep Dart Cooldown increased from 12 to 15 seconds
 
 ## Overwatch Stadium
 
+### 25 Jun 2026
+
+Dream Field Healing per 1s increased to 15% of your Max Life (Up from 10%).
+
+### 16 Jun 2026
+
+These changes are intended to improve clarity and solidify the niches for Ana's less popular powers, as well as tune her items to be more in line with their costs. We nerfed Dash Boots especially significantly so it can be a more situational option instead of an auto pick in all Ana builds. Currency from damage and healing reduced by 10%. Artsy Dartsy - Power Added +75 [Sleep Dart] Base Damage. Dream Field - Power New "[Sleep Dart] hits heal you and nearby allies for 10% of your Max Life every 1s for 5s." Dreamy - Power Removed. Home Remedy - Power Reworked from "[Biotic Grenade] applies Overhealth equal to 200% of its healing" to "+30% [Biotic Grenade] Radius. [Biotic Grenade] applies Overhealth equal to 30% of your Max Life for [Biotic Grenade]'s duration." Venomous - Power Damage increased to 75 (Up from 60). Target Tracker - Epic Hero Weapon Item Cost increased to 12000 (Up from 4000). Rarity increased to Epic (Up from Rare). Category changed to Weapon (from Ability). Added 10% Weapon Power and 10% Cooldown Reduction. Unscoped Resources - Epic Hero Weapon Item Removed +4 Ammo. Added 30% Max Ammo. Cluster Core - Epic Hero Ability Item Removed 25% Ability Lifesteal. Added 25 Health and 10% Ability Power. Grenadius Pin - Epic Hero Ability Item Removed. Lethal Dose - Epic Hero Ability Item Removed. Sleep Regimen - Rare Hero Survival Item Cost reduced to 4000 (Down from 4500). Category changed to Survival (from Ability). Maximum Health increased to 100 (Up from 50). Time Out - Rare Hero Survival Item Cost reduced to 4500 (Down from 9000). Rarity reduced to Rare (Down from Epic). Health reduced to 25 (Down from 75). Added 5% Cooldown Reduction. Now also knocks back yourself. Dash Boots - Epic Hero Survival Item Cost increased to 10000 (Up from 4000). Rarity increased to Epic (Up from Rare). Cooldown increased to 5s (Up from 3s).
+
 ### 23 Apr 2026
 
 Cluster Core Re-enabled.
@@ -106,7 +118,7 @@ These changes are aimed at sharpening her playmaking potential and rewarding pro
 
 ### 14 Oct 2025
 
-Developer Comments: Ana's ability power builds weren't pulling its weight and often felt ineffective compared to her other options, especially in mid-late game. We've redesigned it to make her more impactful and ensure the build feels like a viable path for players who want to lean into ability power focused play. Artsy Dartsy - Power New Power. While scoped with Biotic Rifle, Ana can shoot Sleep Dart through the Biotic Rifle with 150% increased projectile speed. Fountain of Soothe - Power New Power. Sleep Dart spawns a Biotic Grenade with 50% healing damage and duration on impact. NanoNade - Power New Power. Biotic Grenade grants Nano Boost with 25% effectiveness to all allies for 1.5s. Falconer - Power New Power. Nano Boost also gives 20% increased Attack Speed and 15% Ultimate Charge. Your Full Potential - Power Removed. Venomous - Power Damage decreased to 60 (Down from 75). Tactical Rifle (New) - Rare Weapon Hero Item Changed from a Power to a Rare Weapon Hero Item. 10% Weapon Power. While scoped, Biotic Rifle will lock-on to allies for guaranteed hits and has less reduced movement speed. Cost: 5,000. Sleep Regimen (New) - Rare Ability Hero Item Changed from a Power to a Rare Ability Hero Item. 25 Health. When you apply Sleep to an enemy, gain 10 Health, up to 50. Cost: 4,500. Lethal Dose - Epic Ability Hero Item Ability Lifesteal decreased to 10% (Down from 50%). Now gives Ana 60 Overhealth. Cluster Core - Epic Ability Hero Item Cooldown Reduction decreased to 1s (Down from 2s). Tranquilizer - Epic Ability Hero Item Removed. Double Dosage - Epic Ability Hero Item Removed. Time Out (New) - Epic Survival Hero Item Changed from a Power to a Epic Surival Hero Item. 75 Health. Biotic Grenade knocks back enemies, and Ana gains 20% Move Speed while affected by it. Cost: 9,000.
+Developer Comments: Ana’s ability power builds weren't pulling its weight and often felt ineffective compared to her other options, especially in mid-late game. We’ve redesigned it to make her more impactful and ensure the build feels like a viable path for players who want to lean into ability power focused play. Artsy Dartsy - Power New Power. While scoped with Biotic Rifle, Ana can shoot Sleep Dart through the Biotic Rifle with 150% increased projectile speed. Fountain of Soothe - Power New Power. Sleep Dart spawns a Biotic Grenade with 50% healing damage and duration on impact. NanoNade - Power New Power. Biotic Grenade grants Nano Boost with 25% effectiveness to all allies for 1.5s. Falconer - Power New Power. Nano Boost also gives 20% increased Attack Speed and 15% Ultimate Charge. Your Full Potential - Power Removed. Venomous - Power Damage decreased to 60 (Down from 75). Tactical Rifle (New) – Rare Weapon Hero Item Changed from a Power to a Rare Weapon Hero Item. 10% Weapon Power. While scoped, Biotic Rifle will lock-on to allies for guaranteed hits and has less reduced movement speed. Cost: 5,000. Sleep Regimen (New) – Rare Ability Hero Item Changed from a Power to a Rare Ability Hero Item. 25 Health. When you apply Sleep to an enemy, gain 10 Health, up to 50. Cost: 4,500. Lethal Dose – Epic Ability Hero Item Ability Lifesteal decreased to 10% (Down from 50%). Now gives Ana 60 Overhealth. Cluster Core – Epic Ability Hero Item Cooldown Reduction decreased to 1s (Down from 2s). Tranquilizer – Epic Ability Hero Item Removed. Double Dosage – Epic Ability Hero Item Removed. Time Out (New) – Epic Survival Hero Item Changed from a Power to a Epic Surival Hero Item. 75 Health. Biotic Grenade knocks back enemies, and Ana gains 20% Move Speed while affected by it. Cost: 9,000.
 
 ### 26 Aug 2025
 
@@ -118,20 +130,21 @@ Developer Comments: Ana has struggled to make an impact in the late game with un
 
 ### 8 Jul 2025
 
-Developer Comments: Ana remains one of the most impactful heroes when it comes to empowering her teammates, and this patch leans further into that strength. We're enhancing her ability to turn the tide of battle with key utility, particularly by increasing the impact of Biotic Grenade to create more high-stakes, high-reward moments in critical team fights. These changes aim to make Ana an even more decisive force in coordinated play. Our Turn - Power Decreased duration reduction to 25% (Down from 50%). My Turn - Power Increased self [Nano Boost] duration to 100%. (Up from 50%). Your Full Potential - Power Increased ultimate charge given to 35%. (Up from 25%). Time Out (old) - Power Increased slow duration to 2.5s. (Up from 1.5s). Venomous - Power Increased damage to 75. (Up from 50).
+Developer Comments: Ana remains one of the most impactful heroes when it comes to empowering her teammates, and this patch leans further into that strength. We're enhancing her ability to turn the tide of battle with key utility, particularly by increasing the impact of Biotic Grenade to create more high-stakes, high-reward moments in critical team fights. These changes aim to make Ana an even more decisive force in coordinated play. Our Turn - Power Decreased duration reduction to 25% (Down from 50%). My Turn - Power Increased self [Nano Boost] duration to 100%. (Up from 50%). Your Full Potential - Power Increased ultimate charge given to 35%. (Up from 25%). Time Out - Power Increased slow duration to 2.5s. (Up from 1.5s). Venomous - Power Increased damage to 75. (Up from 50).
 
 ### 24 Jun 2025
 
-Developer Comments: Double Dosage was originally designed to support aggressive plays. We've redesigned it to better serve as a forward-facing tool, rewarding players who take initiative and engage directly with the enemy. Double Dosage - Rare Ability Hero Item Redesigned to work only on enemies, only up to 30%. Does not stack. Decreased cooldown to 30% (Down from 35%).
+Developer Comments: Double Dosage was originally designed to support aggressive plays. We’ve redesigned it to better serve as a forward-facing tool, rewarding players who take initiative and engage directly with the enemy. Double Dosage - Rare Ability Hero Item Redesigned to work only on enemies, only up to 30%. Does not stack. Decreased cooldown to 30% (Down from 35%).
 
 ### 29 May 2025
 
-Developer Comments: We're aiming to make Ana feel more agile and resilient in mid-range engagements, where she often finds herself most vulnerable. By improving her survivability, these changes should help her better reposition under pressure and stay active in fights without compromising her high-impact support role. Tactical Rifle is a well-loved power, but we've received consistent feedback that its targeting could feel more like a hindrance than a help. In high-pressure moments, the auto-aim was too frequently locking onto allies instead of enemies, disrupting damage output. We're refining its behavior to better prioritize threats and ensure it feels like a reliable tool in combat. Tactical Rifle (old) - Power Reduced aim tracking angle by 50%. Dash Boots - Rare Ability Hero Item Increased Movement Speed bonus to 10% (Up from 5%). Decreased cooldown to 3 seconds (Down from 4 seconds). Cluster Core - Epic Ability Hero Item Biotic Grenade cooldown is reduced by 2 seconds for each target it hits (up from 1 second).
+Developer Comments: We’re aiming to make Ana feel more agile and resilient in mid-range engagements, where she often finds herself most vulnerable. By improving her survivability, these changes should help her better reposition under pressure and stay active in fights without compromising her high-impact support role. Tactical Rifle is a well-loved power, but we've received consistent feedback that its targeting could feel more like a hindrance than a help. In high-pressure moments, the auto-aim was too frequently locking onto allies instead of enemies, disrupting damage output. We're refining its behavior to better prioritize threats and ensure it feels like a reliable tool in combat. Tactical Rifle - Power Reduced aim tracking angle by 50%. Dash Boots – Rare Ability Hero Item Increased Movement Speed bonus to 10% (Up from 5%). Decreased cooldown to 3 seconds (Down from 4 seconds). Cluster Core – Epic Ability Hero Item Biotic Grenade cooldown is reduced by 2 seconds for each target it hits (up from 1 second).
 
 ### 15 May 2025
 
-Developer Comments: Ana's abilities feature some of the longest cooldowns in the support roster, and their impact hasn't always matched that investment in Stadium. This update improves the effectiveness of her utility, helping her keep allies in the fight longer and better rewarding well-timed ability usage. These changes should give Ana more consistent value in extended engagements. Home Remedy - Power Increased Overhealth gain to 200% (up from 100%). Dreamy - Power Decreased heal to 80% (down from 100%). Decreased duration to 4s (down from 8s). Venomous - Power Increased damage to 50 (up from 30). Quick Scope - Rare Hero Weapon Item Increased Weapon Power to +10% (up from 5%). I.V. Drip - Rare Hero Survival Item Increased Overhealth to 150 (up from 100).
+Developer Comments: Ana’s abilities feature some of the longest cooldowns in the support roster, and their impact hasn’t always matched that investment in Stadium. This update improves the effectiveness of her utility, helping her keep allies in the fight longer and better rewarding well-timed ability usage. These changes should give Ana more consistent value in extended engagements. Home Remedy - Power Increased Overhealth gain to 200% (up from 100%). Dreamy - Power Decreased heal to 80% (down from 100%). Decreased duration to 4s (down from 8s). Venomous - Power Increased damage to 50 (up from 30). Quick Scope – Rare Hero Weapon Item Increased Weapon Power to +10% (up from 5%). I.V. Drip – Rare Hero Survival Item Increased Overhealth to 150 (up from 100).
 
 ### 22 Apr 2025
 
 Introducing Stadium Tank Heroes: D.Va, Junker Queen, Orisa, Reinhardt, and Zarya. Damage Heroes: Ashe, Cassidy, Genji Mei, Reaper, and Soldier: 76. Support Heroes: Ana, Juno, Kiriko, Lucio, Mercy, and Moira.
+

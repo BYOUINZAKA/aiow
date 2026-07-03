@@ -2,9 +2,13 @@
 
 ## Overwatch PvP
 
+### 16 Jun 2026
+
+Dire Triggers has increased Reaper's strengths across many matchups and added more lethality to his kit. Combined with his survivability, this pushes him past intended durability and kill potential. Reducing his health lowers his survivability while preserving the lethality Dire Triggers provides. Health reduced from 300 to 275. Lingering Wraith – Minor Perk Movement speed bonus reduced from 40% to 30%.
+
 ### 14 Apr 2026
 
-Dire Triggers has been moved into Reaper's base kit to give him more consistent mid-range options on a cooldown. This change adds additional decision-making and skill expression to his gameplay. Dire Triggers Moved from Perk to Baseline ability. Cooldown increased from 3 to 6 seconds. Trigger Finger - Major Perk Added. Using an ability or reloading refreshes Dire Triggers' cooldown.
+Dire Triggers has been moved into Reaper's base kit to give him more consistent mid-range options on a cooldown. This change adds additional decision-making and skill expression to his gameplay. Dire Triggers Moved from Perk to Baseline ability. Cooldown increased from 3 to 6 seconds. Trigger Finger – Major Perk Added. Using an ability or reloading refreshes Dire Triggers' cooldown.
 
 ### 10 Feb 2026
 
@@ -79,6 +83,18 @@ Hellfire Shotguns Spread reduced from 8 to 7 degrees
 GENERAL Phase effects no longer clear the Zarya Graviton Surge or Sigma Gravitic Flux movement restriction effects E.g., Reaper can still use Wraith Form while in Graviton Surge to prevent damage but can't walk out of it Sombra Hack effect is now removed by phase effects HERO Hellfire Shotguns Damage per pellet reduced from 6 to 5.4 Spread increased from 6 to 8
 
 ## Overwatch Stadium
+
+### 25 Jun 2026
+
+Hellshroud Duration reduced to 2s (Down from 3s). Damage reduced to 20% of Max Life (Down from 25%). Slow and Attack Speed Slow reduced to 20% (Down from 30%).
+
+### 16 Jun 2026
+
+We're happy with how Reaper's build variety has improved after the his midseason mini rework. These changes aim to further improve that by improving Reaper's Wraith Form oriented builds. Ghosted - Power Removed. Harvest Fest - Power Chance increased to 20% (Up from 10%). Life Restoration reduced to 15% (Down from 25%). Ammo Restoration reduced to 15% (Down from 25%). Move Speed reduced to 15% (Down from 25%). Now has bad luck protection. Pickup distance increased to 2m (Up from 1m). Hellshroud - Power New "While in [Wraith Form], passing through enemies burns them for 25% of your Max Life and slows their Move Speed and Attack Speed by 30% for 3s." Shared Siphon - Power Removed. Silent as the Grave - Power Removed. Wall of Life and Death - Power New "While in [Wraith Form], become 50% larger and block incoming projectiles while healing all other allies within 6m for 35(AP) every 1s." Wraith Flight - Power Reworked to Power (from Item). Added "While airborne, press [Jump] to glide." Crimson Cloak - Epic Hero Ability Item Cost increased to 13000 (Up from 9500). Added 10% Ability Lifesteal. Health increased to 50 (Up from 25). Ability Power increased to 15% (Up from 10%). Devastation - Rare Hero Survival Item Cost reduced to 3750 (Down from 4000).
+
+### 12 May 2026
+
+This is a mini rework designed to give Reaper a more potent anti-air build option, especially with the introduction of the Cat to the roster. Backstabber - Power Reworked to "[Dire Triggers] deals 30(AP) additional damage over 3s to Airborne enemies and to enemies beyond 8m." Trigger Finger - Power New. After use an ability or reloading, refresh cooldown of [Dire Triggers]. Vampiric Touch - Power Removed.
 
 ### 10 Feb 2026
 

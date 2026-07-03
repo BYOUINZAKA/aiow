@@ -2,6 +2,14 @@
 
 ## Overwatch PvP
 
+### 16 Jun 2026
+
+Double-Barreled – Minor Perk Knockback reduction of second shot removed. Viper Sting – Major Perk Ammo gain removed. Airburst – Major Perk Ammo gained increased from 3 to 6.
+
+### 14 Apr 2026
+
+Double Barreled – Minor Perk Time required to retrigger Coach Gun increased from 1 to 2 seconds.
+
 ### 10 Feb 2026
 
 Sidewinder – Minor Perk Removed. Double-Barreled – Minor Perk Knocking an enemy back with Coach Gun briefly allows it to be used again with 25% reduced knockback.
@@ -59,6 +67,10 @@ Developer Comment: We want to enable Ashe and B.O.B. to easily assist one anothe
 B.O.B. BOB base health reduced from 1200 to 1000
 
 ## Overwatch Stadium
+
+### 16 Jun 2026
+
+We're lowering Ashe's reliance on Infrared Lenses in all her builds by making it more focused on a hybrid niche to open up her itemization more. We're also adding some quality of life to her less popular options. Currency earned from damage and healing reduced by 5%. Viper Scoped base damage reduced to 72 (Down from 75). Calamity - Power Ammo restored increased to 25% (Up from 20%). Missed shots now consume Calamity stacks. PinB.O.B. - Power Added 3s Cooldown so charge can be re-activated without eliminating an enemy. Now charges towards where your crosshair is pointed instead of its current target. Reload Therapy - Power Changed from Restore to Heal. Stacked Sticks - Power Faster Burn Rate increased to 40% (Up from 25%). What In Tarnation!? - Power Added "If [Coach Gun] doesn't deal any damage, refund 3s of its cooldown." Build-a-Blast Buckshot - Epic Hero Weapon Item Cost increased to 11000 (Up from 10000). Added 10% Weapon Power. Category changed to Weapon (from Survival). B.O.B. Wire Defense - Rare Hero Ability Item Cost reduced to 4000 (Down from 10000). Rarity reduced to Rare (Down from Epic). Category changed to Ability (from Survival). Ability Power reduced to 5% (Down from 10%). Silver Lighter - Rare Hero Ability Item Ability Power reduced to 5% (Down from 10%). Ultimate Charge gain reduced to 15% (Down from 20%). Incendiary Blastpaper - Epic Hero Ability Item Removed 10% Ability Power. Added 50 Health, 5% Cooldown Reduction. Infrared Lenses - Epic Hero Ability Item Cost increased to 12000 (Up from 10000). Added 10% Weapon Power Ability Power reduced to 10% (Down from 15%). Damage increase only applies to non-Burning damage. Firestarter - Epic Hero Survival Item Cost reduced to 9000 (Down from 10000).
 
 ### 10 Feb 2026
 

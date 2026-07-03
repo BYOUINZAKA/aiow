@@ -1,8 +1,10 @@
 # Widowmaker - Info
 
+> 资料更新时间：2026-07-03
+
 ## Base Stats
 
-- **Real name**: Amélie Lacroix (née Guillard)
+- **Real name**: Amélie Lacroix (née Guillard)[1]
 - **Birth**: November 19th
 - **Age**: 35
 - **Nationality**: French
@@ -22,7 +24,7 @@
 #### Sub-Role: Sharpshooter
 - **Type**: Passive Ability
 - **Effect**: Critical hits reduce your movement ability cooldowns.
-- **Additional details:**
+- **Additional details:** 
   - Critical hits will grant cooldown reduction to Movement Abilities based on 0.75% of damage dealt.
 
 ### Weapons
@@ -42,7 +44,7 @@
 - **Interactions**: Ignores barriers., Ignores Defense Matrix/Kinetic Grasp., Ignores Deflect/Javelin Spin., Ignores damage boosts., Ignores Amplification Matrix.
 - **Keywords**: critical, hitscan
 - **Description**: Should targets be in close to medium range, the rifle can also be fired in fully-automatic mode.
-- **Additional details:**
+- **Additional details:** 
   - Damage per second: 140 while firing (98 overall w/ reload)
   - Maximum spread is reached after 11 shots.
 
@@ -63,8 +65,8 @@
 - **Effect**: Hold for long-ranged sniper weapon.
 - **Interactions**: Ignores barriers., Ignores Defense Matrix/Kinetic Grasp., Ignores Deflect/Javelin Spin., Ignores damage boosts., Ignores Amplification Matrix.
 - **Keywords**: greater critical, hitscan
-- **Description**: Widowmaker's versatile sniper rifle is ideal for scope-aimed shots at distant targets.
-- **Additional details:**
+- **Description**: Widowmaker’s versatile sniper rifle is ideal for scope-aimed shots at distant targets.
+- **Additional details:** 
   - Damage per second: 80 while firing (full charge) (70 overall w/reload)
   - The base damage is 12 and scales linearly to 120. Each percent of power increases the damage by 1.08.
   - The minimum power required to kill a full health target less than 50 meters away (without armor) with a single headshot: 175 HP: 54% 200 HP: 63% 225 HP: 73% 250 HP: 82% 275 HP: 91% 300 HP: 100%
@@ -88,8 +90,8 @@
 - **Effect**: Launch a hook that pulls you towards a ledge.
 - **Interactions**: Ignores barriers., Ignores Defense Matrix/Kinetic Grasp., Ignores Deflect/Javelin Spin., Ignores damage boosts., Ignores Amplification Matrix.
 - **Keywords**: jump cancel, movement
-- **Description**: Widowmaker launches a grappling hook towards the location she's aiming at – when the hook connects with a scalable surface, she's quickly drawn towards it, allowing her to expand her view of the battlefield and evade or flank targets.
-- **Additional details:**
+- **Description**: Widowmaker launches a grappling hook towards the location she’s aiming at – when the hook connects with a scalable surface, she’s quickly drawn towards it, allowing her to expand her view of the battlefield and evade or flank targets.
+- **Additional details:** 
   - Grappling Hook can be cancelled by pressing the jump key.
   - Grappling Hook can attach to Lifeweaver's Petal Platform and Tree of Life.
   - Will attempt to go around fences and other breakables when grappling through them, but can break them if they are in the way.
@@ -109,13 +111,13 @@
 - **Effect**: Launch a poison trap.
 - **Interactions**: Ignores barriers., Ignores Defense Matrix/Kinetic Grasp., Ignores Deflect/Javelin Spin., Ignores damage boosts., Ignores Amplification Matrix.
 - **Keywords**: area of effect✱, armor piercing✱, cleansable✱, deployable✱, fixed✱
-- **Description**: Widowmaker adheres a swiftly-arming venom mine to nearly any surface. When a target wanders within range of the mine's motion trigger, it explodes, delivering poison gas to any enemies in the vicinity.
-- **Additional details:**
+- **Description**: Widowmaker adheres a swiftly-arming venom mine to nearly any surface. When a target wanders within range of the mine’s motion trigger, it explodes, delivering poison gas to any enemies in the vicinity.
+- **Additional details:** 
   - Enemies who trigger the mine can be seen by Widowmaker through walls for a short time.
   - The venom effect is removed immediately upon taking a Health Pack.
   - If the ability is interrupted before cast time ends, the ability's cooldown will not trigger.
   - Does not stick to players, barriers or other deployables.
-  - The projectile can be destroyed by Defense Matrix, Kinetic Grasp and Javelin Spin and reflected by Deflect before it attaches to a surface. The reflected mine is non-functional; it explodes only if someone from Widowmaker's team walks directly on it, and it deals no damage.
+  - The projectile can be destroyed by Defense Matrix, Kinetic Grasp, Javelin Spin, Power Matrix and Kekkai Sanctuary and reflected by Deflect before it attaches to a surface. The reflected mine is non-functional; it explodes only if someone from Widowmaker's team walks directly on it, and it deals no damage.
   - The reflected mine is non-functional; it explodes only if someone from Widowmaker's team walks directly on it, and it deals no damage.
   - Projectile is stopped by fences and other breakables, but it will not attach to them unless it has a walkable surface.
 
@@ -129,8 +131,8 @@
 - **Radius**: Global
 - **Effect**: Provide your team with a view of the enemy's location.
 - **Keywords**: health reveal, transformation
-- **Description**: Widowmaker's recon visor allows her to see the heat signatures of her targets through walls and objects for a moderate amount of time. This enhanced vision is shared with her allies.
-- **Additional details:**
+- **Description**: Widowmaker’s recon visor allows her to see the heat signatures of her targets through walls and objects for a moderate amount of time. This enhanced vision is shared with her allies.
+- **Additional details:** 
   - Allows Widowmaker's entire team to see enemies through walls and their health bars.
   - Infra-Sight only ends if Widowmaker is eliminated or once the duration runs out.
 
@@ -151,28 +153,50 @@ A Minor Perk can be chosen at level 2.
 - **Duration**: 2 seconds
 - **Effect**: Scoped shots charge 100% faster for 2 seconds after using Grappling Hook.
 
+#### Focused Aim
+- **Type**: Minor Perk
+- **Effect**: Scoped shots charge 50% faster during Infra-Sight.
+- **Additional details:** 
+  - Removed in Season 18.
+
 ### Major Perks
 
 A Major Perk can be chosen at level 3.
 
-#### Widow's Bite
+#### Widow’s Bite
 - **Type**: Major Perk
+- **Effect Type**: Hitscan
+- **Damage**: 150 - 75 (at 125% power)
+- **Headshot**: ✓ (x2.5)
 - **Duration**: 0.9 → 1.125 seconds charging
 - **Effect**: Scoped shots can charge up to 125%, piercing enemies when fully charged.
-- **Additional details:**
-  - Increases max bodyshot damage to 150 and headshot damage to 375
+- **Interactions**: Ignores barriers., Ignores Defense Matrix/Kinetic Grasp., Ignores Deflect/Javelin Spin., Ignores damage boosts., Ignores Amplification Matrix.
 
 #### Seeker Mine
 - **Type**: Major Perk
-- **Effect Type**: Projectile
+- **Effect Type**: Arcing projectile (mine) Projectile (dart)
 - **Damage**: 10 per second75 total
 - **Headshot**: ✕
 - **Duration**: 5 seconds (poison)8.2 seconds (rearming time)
 - **Radius**: 10 meters
 - **Effect**: Venom Mine now fires poison darts at enemies within 10 meters and remains active after triggered.
 - **Interactions**: Ignores barriers., Ignores Defense Matrix/Kinetic Grasp., Ignores Deflect/Javelin Spin., Ignores damage boosts., Ignores Amplification Matrix.
-- **Additional details:**
+- **Additional details:** 
   - One dart is shot towards each enemy hero in radius.
   - Shots ignore heroes that are not their intended target.
   - Cannot target through barriers.
   - Poisoned targets are revealed, similar to regular Venom Mine.
+
+#### Deadly Deux
+- **Type**: Major Perk
+- **Effect**: Venom Mine gains 100% increased damage and a second charge, enabling 2 active mines at a time.
+- **Additional details:** 
+  - Removed in Season 18.
+
+#### Escape Plan
+- **Type**: Major Perk
+- **Effect**: Scoped shot hits reduce Grappling Hook's cooldown by up to 4 seconds.
+- **Additional details:** 
+  - Removed in Reign of Talon Season 1
+  - Cooldown reduction depends on the charge.
+

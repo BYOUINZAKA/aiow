@@ -1,5 +1,7 @@
 # Symmetra - Info
 
+> 资料更新时间：2026-07-03
+
 ## Base Stats
 
 - **Real name**: Satya Vaswani (सत्य वासवानी)
@@ -23,7 +25,7 @@
 - **Type**: Passive Ability
 - **Reload time**: -33%
 - **Duration**: 3 seconds
-- **Effect**: Eliminating an enemy briefly increases your reload speed.
+- **Effect**: Eliminating an enemy briefly increases reload speed.
 - **Additional details:**
   - Reload speed is 1.5x faster after an elimination. This only lasts for 3 seconds, but is refreshed if another elimination is earned.
   - An indicator is shown to the right of the crosshair to show when the reload increase is active.
@@ -38,13 +40,14 @@
 - **Ammo consumption**: 10 per second
 - **Ammo**: 100
 - **Reload time**: 1.5 seconds animation
+- **Shields**: 10/20/30 per second against barrier or shield health (depending on her charge level)
 - **Duration**: 2 seconds (decay delay)1.7 seconds (decay per level)
 - **Max. range**: 12 meters
 - **Projectile radius**: 0.25 meters
 - **Effect**: Short-range beam weapon with increasing damage.
 - **Interactions**: Ignores barriers., Ignores Defense Matrix/Kinetic Grasp., Ignores Deflect/Javelin Spin., Ignores damage boosts., Ignores Amplification Matrix.
 - **Keywords**: beam
-- **Description**: Symmetra's weapon emits a ranged beam. It deals continuous damage that increases the longer it is connected.
+- **Description**: Symmetra’s weapon emits a ranged beam. It deals continuous damage that increases the longer it is connected.
 - **Additional details:**
   - Charge level increases after hitting an enemy hero or deployable (e.g. barrier, turret, mine, etc.) for 0.9 seconds.
   - When damaging an enemy's barrier or shield health with her beam, Symmetra regenerates 10 ammo per second and 10/20/30 shields per second, depending on her charge level (1/2/3). This does not affect her base health.
@@ -61,7 +64,7 @@
 - **Duration**: 1 second (to max charge)
 - **Radius**: 0.5 meters (falloff start)0.5 - 2.0 meters (max radius, min - max charge)
 - **Projectile speed**: 50 m/s
-- **Projectile radius**: 0.115 - 0.475 meters (min - max charge)
+- **Projectile radius**: 0.125 - 0.475 meters (min - max charge)
 - **Spread**: None
 - **Effect**: Hold to charge, release to fire explosive orb.
 - **Interactions**: Ignores barriers., Ignores Defense Matrix/Kinetic Grasp., Ignores Deflect/Javelin Spin., Ignores damage boosts., Ignores Amplification Matrix.
@@ -75,7 +78,7 @@
   - Charge can be canceled by using any ability, including just entering the targeting mode. Any ammo that went to charging the shot is consumed.
   - The damage is scaled off charge time, not ammo consumption. Minimum of 1 ammo will be consumed.
   - As long as there is any ammo left, an energy ball can still be fired at full charge.
-  - The projectile can be destroyed while in air by Defense Matrix, Kinetic Grasp and Javelin Spin and reflected by Deflect, but the explosion is unaffected.
+  - The projectile can be destroyed while in air by Defense Matrix, Kinetic Grasp, Javelin Spin, Power Matrix and Kekkai Sanctuary and reflected by Deflect, but the explosion is unaffected.
   - Amplification Matrix affects all damage dealt, if the projectile passes through it. Splash damage alone going through is not amplified.
 
 ### Special Abilities
@@ -117,7 +120,7 @@
 - **Radius**: 1.5 meter (interact range)
 - **Effect**: Create two temporary teleporters that enable instance travel between them.
 - **Keywords**: break, deployable, requires interaction
-- **Description**: Symmetra places a temporary teleporter exit pad at a distance and connects it to a teleporter entry pad at her current location. Allies (and some of their abilities, such as Junkrat's RIP-Tire) can travel from the entry pad to the exit pad instantly.
+- **Description**: Symmetra places a temporary teleporter exit pad at a distance and connects it to a teleporter entry pad at her current location. Allies (and some of their abilities, such as Junkrat’s RIP-Tire) can travel from the entry pad to the exit pad instantly.
 - **Additional details:**
   - Requires the player to use the Interact key to activate, unless it's an entity separate from a player, in which case it will teleport automatically. (Turrets, D.Va's MEKA when self-destructing, etc) Teleporter is prioritized over most other actions that require using the Interaction key.
   - Teleporter is prioritized over most other actions that require using the Interaction key.
@@ -176,7 +179,7 @@
 - **Shields**: 350
 - **Cast time**: 2 seconds
 - **Duration**: Until destroyed or out of uses
-- **Effect**: Symmetra places a teleporter exit pad at her current location, and connects it to a teleporter entry pad at her team's starting point. Allies can travel through the entry pad to the exit pad instantly, enabling them to return to the fight swiftly after being defeated.
+- **Effect**: Symmetra places a teleporter exit pad at her current location, and connects it to a teleporter entry pad at her team’s starting point. Allies can travel through the entry pad to the exit pad instantly, enabling them to return to the fight swiftly after being defeated.
 - **Additional details:**
   - Symmetra does not gain Ultimate charge while the Teleporter is active.
   - The teleporter is refunded if there is a change in objective (e.g. point captured/lost).
@@ -199,7 +202,6 @@
   - It can be destroyed just like the teleporter
   - Strangely, newer heros such as Juno have voice lines for destroying a "Shield Generator" despite it not being in the game since OW1
 
-
 ## Perks
 
 ### Minor Perks
@@ -212,12 +214,14 @@ A Minor Perk can be chosen at level 2.
 
 #### Perfect Alignment
 - **Type**: Minor Perk
+- **Effect Type**: Beam
 - **Max. range**: 12 → 14.4
 - **Effect**: Increase the range of Photon Projector's primary fire by 20%.
+- **Interactions**: Ignores barriers., Ignores Defense Matrix/Kinetic Grasp., Ignores Deflect/Javelin Spin., Ignores damage boosts., Ignores Amplification Matrix.
 
 #### Advanced Teleportation
 - **Type**: Minor Perk
-- **Effect**: Teleporter's range is increased by 50%.
+- **Effect**: Teleporter’s range is increased by 50%.
 - **Additional details:**
   - Removed in Season 18.
 
@@ -228,13 +232,21 @@ A Major Perk can be chosen at level 3.
 #### Hovering Barrier
 - **Key**: E
 - **Type**: Major Perk
+- **Effect Type**: Projectile
 - **Barrier health**: 600
 - **Duration**: 6 seconds
 - **Projectile speed**: 5.5 m/s
 - **Effect**: Teleporter gains the option to create a forward moving barrier instead. Pressing Ability 2 again slows down the barrier's movement.
+- **Interactions**: Ignores barriers., Ignores Defense Matrix/Kinetic Grasp., Ignores Deflect/Javelin Spin., Ignores damage boosts., Ignores Amplification Matrix.
 - **Additional details:**
   - Shares a cooldown with Teleporter.
+  - This barrier will destroyed when it touch the wall.
 
 #### Shield Battery
 - **Type**: Major Perk
+- **Effect Type**: Beam (no target, indicator)
+- **Shields**: 20 per second
+- **Max. range**: 10 meters
 - **Effect**: Symmetra regenerates 20 shields per second while within 10 meters of her teleporter.
+- **Interactions**: Ignores barriers., Ignores Defense Matrix/Kinetic Grasp., Ignores Deflect/Javelin Spin., Ignores damage boosts., Ignores Amplification Matrix.
+

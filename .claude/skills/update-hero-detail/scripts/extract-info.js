@@ -159,7 +159,11 @@
       }
     }
 
+    const d = new Date();
+    const updateDate = d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2);
+
     let md = "# " + heroName + " - Info\n\n";
+    md += "> 资料更新时间：" + updateDate + "\n\n";
     md += "## Base Stats\n\n";
     for (const k in stats) {
       if (stats.hasOwnProperty(k)) {

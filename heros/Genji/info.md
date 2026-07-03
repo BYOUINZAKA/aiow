@@ -1,5 +1,7 @@
 # Genji - Info
 
+> 资料更新时间：2026-07-03
+
 ## Base Stats
 
 - **Real name**: Genji Shimada (島田 源氏)
@@ -8,14 +10,13 @@
 - **Age**: 37 (Overwatch 2)35 (Overwatch)
 - **Nationality**: Japanese
 - **Occupation**: AdventurerSamurai
-- **Base**: Hanamura, Japan (formerly)Shambali Monastery, Nepal (formerly)Watchpoint: Gibraltar
-- **Affiliation**: Shimada Clan (formerly)Blackwatch (formerly)Overwatch (left, later rejoined)Shambali (temporary)
+- **Base**: Hanamura, Japan (formerly)Shambali Monastery, Nepal (formerly)Watchpoint: Gibraltar(formerly)
+- **Affiliation**: Shimada Clan (formerly)Blackwatch (formerly)Shambali (temporary)Overwatch
 - **Relations**: Sojiro Shimada (father)Rumiko Shimada (mother) Hanzo Shimada (older brother) Tekhartha Zenyatta (mentor)
 - **Role**: Damage
 - **Sub-Role**: Flanker
 - **Health**: 250
 - **Perk level up**: 1,520 XP (Minor) 3,800 XP (Major)
-- **Stadium**: Stadium page
 
 ## Abilities
 
@@ -24,11 +25,11 @@
 #### Sub-Role: Flanker
 - **Type**: Passive Ability
 - **Healing**: +75 from health packs
-- **Effect**: Health packs restore more health
+- **Effect**: Health packs restore more health.
 - **Additional details:** 
   - Small Health packs restore 150 Hit points, up from 75.
-  - Large Health packs restore 325 Hit points, up from 250. Only Reaper and Vendetta benefit from this increase from large health packs.
-  - Only Reaper and Vendetta benefit from this increase from large health packs.
+  - Large Health packs restore 325 Hit points, up from 250. Only Reaper, Venture (with Explorer's Resolve active) and Vendetta benefit from this increase from large health packs.
+  - Only Reaper, Venture (with Explorer's Resolve active) and Vendetta benefit from this increase from large health packs.
   - Anran, Genji, and Tracer additionally have a higher base movement speed of 6.0m/s, rather than the normal 5.5m/s.
 
 #### Cyber-Agility
@@ -214,7 +215,8 @@ A Major Perk can be chosen at level 3.
 
 #### Meditation
 - **Type**: Major Perk
-- **Healing**: 35 per second
-- **Effect**: Regenerate 35 health per second while Deflect is active.
+- **Healing**: 50 per second
+- **Effect**: Regenerate 50 health per second while Deflect is active.
 - **Additional details:** 
   - Unlike Dragon's Thirst, healing from Meditation is reduced by the global healing reduction passive.
+

@@ -8,6 +8,12 @@
 
 **Team Synergy**: (To be added)
 
+#### Doomfist
+
+**Match-Up**: (To be added)
+
+**Team Synergy**: (To be added)
+
 #### Orisa
 
 **Match-Up**: (To be added)
@@ -67,12 +73,6 @@
 #### Cassidy
 
 **Match-Up**: Cassidy is easily one of your worst nightmares. One good shot from Cassidy is enough to bring you down to extremely low health, and that's before he uses Flashbang and Fan the Hammer to instantly kill you. Try to keep some distance between you and Cassidy; his smaller magazine means that each wasted shot is a point in your favor. Keep Blinking to his blind spots, attacking, then and Blink again when he turns around. If you can bait him into wasting Flashbang and can avoid his shots then you should handle yourself okay. If you're hit by so much as a single headshot, though, swallow your pride and retreat; if you don't, you'll be dead before you know it.
-
-**Team Synergy**: (To be added)
-
-#### Doomfist
-
-**Match-Up**: (To be added)
 
 **Team Synergy**: (To be added)
 
@@ -197,3 +197,4 @@
 **Match-Up**: Zenyatta's lack of mobility will make him an easy target if you choose to hunt him down. Your fast firing rate and slightly larger hitbox can help you kill him quickly in a clip or two. Be careful about fighting him at low health or when he's in a group, though; a cornered Zenyatta can be exceptionally dangerous. After he applies Orb if Discord to you, it will only take a single headshot to take out 120 health, and accurate Zenyattas will be able to keep aim on you under pressure. Once you close the gap on him, confuse him with Blink and keep moving into his blind spots so he can't land his shots. Should he land a strong hit on you, be ready to use Recall and either finish him off or flee based on his health and whether his team is nearby. The burst damage of your Pulse Bomb can kill an ally being healed by Transcendence, meaning you can still take out a crucial target even when Zenyatta is trying to keep his team safe.
 
 **Team Synergy**: (To be added)
+

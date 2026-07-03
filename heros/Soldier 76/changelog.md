@@ -72,6 +72,14 @@ Developer Comment: We believe Soldier 76 was over tuned during the first week of
 
 ## Overwatch Stadium
 
+### 16 Jun 2026
+
+These changes are aimed at giving Soldier 76 a couple new build options and playstyles, including a unique Sprint payoff in Run and Gun and a more crit oriented Weapon Power build. We're also lowering the effectiveness of power outliers and shaving off some of Soldier 76's baseline consistency. Pulse Rifle base damage reduced to 18 (Down from 19). Aura Cloud - Power Renamed from "Back Off". Added "+40% Biotic Field Radius." Biotic Bullseye - Power Ammo restore increased to 20% (Up from 10%). Added "gain 50% more Ultimate Charge" while in Biotic Field. Chaingun - Power Weapon Power per stack increased to 0.5% (Up from 0.4%). Frontliners - Power Overhealth Duration reduced to 2s (Down from 3s). Man on the Run - Power Removed. On Me! - Power Removed increased Max Life. Run and Gun - Power New "Shooting [Pulse Rifle] and using abilities doesn't interrupt [Sprint]. Dealing damage during [Sprint] grants 1% [Sprint] Move Speed and Lifesteal for 5s, up to 25%." Track and Field - Power Reworked to "During [Sprint], [Biotic Field] cooldown refreshes 150% faster" to "During [Sprint], abilities refresh 75% faster and you restore 15% Max Ammo every 1s". No Visor Needed - Epic Hero Weapon Item New 15% Critical Damage 20% Ultimate Cost Reduction "While [Tactical Visor] is active, gain 25% Attack Speed and 35% Critical Damage but [Tactical Visor] no longer auto-aims." 10000 Cost. Battery Pack - Rare Hero Ability Item Removed +40% Biotic Field Duration. Added "[Helix Rocket] damage reduces [Biotic Field] cooldown by 1s." Endgame Equalizer - Epic Hero Ability Item Now grants 300% increased Ability Refresh Rate instead of 20% Cooldown Reduction. Cost reduced to 9000 (Down from 10000). Rapid Response Radius - Epic Hero Ability Item Removed +40% Biotic Field Radius. Added +40% Biotic Field Duration. Bonus healing increased to 25% (Up from 10%). Iron Lung - Epic Hero Survival Item Cost reduced to 9000 (Down from 10000).
+
+### 12 May 2026
+
+This interaction of Powers combined with Double Helix has proven to be out of bounds, so we're limiting how much Overhealth this setup grants to be more in line with Soldier: 76's other Power options. Frontliners - Power Applied reduced effectiveness of Biotic Fields spawned via Hunker Down (50%) to Overhealth.
+
 ### 24 Jun 2025
 
 Developer Comments: Frontliners continues to be one of Soldier 76's least popular options. We're allowing the Overhealth to stack to enable more synergies with Powers that create additional Biotic Fields to allow for more build paths. Frontline - Power Overhealth now stacks when multiple Biotic Fields are active at once. Overhealth based on Max Life reduced to 25% (down from 30%).

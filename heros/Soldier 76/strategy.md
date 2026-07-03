@@ -36,15 +36,9 @@ Tactical Visor
 ### General Strategies
 
 - A reliable source of steady damage, a dependable AoE heal, and a powerful burst make Soldier: 76 the very definition of frontline presence and assault. Alongside a Reinhardt or any other frontline hero, 76 can push or protect objectives with relative ease by mowing down anyone in his path, all while pressuring snipers and Pharahs.
-
 - Soldier: 76 is a great addition to any team. His lack of guaranteed escape tools makes him less effective at flanking than heroes like Genji, Tracer, or Reaper. He therefore tends to serve his team best by staying with them and helping them out with suppressive fire from his Heavy Pulse Rifle, and healing with his Biotic Field.
-
 - Soldier: 76 does his best work when he assails from a defensible position on high ground, ensuring that powerful close-range heroes can't easily reach him, giving him cover from return fire, and allowing him to more easily aim his Helix Rockets.
-
 - Soldier can occasionally branch off from his team and attack from a separate position, using his Biotic Field to sustain him, if it means finding a good vantage point from high ground. Be ready to Sprint back to the safety of your team if someone comes to deal with you, however, as Soldier does poorly in close-range engagements, and the distraction alone can sometimes be enough for his team to make gains - but not if Soldier dies, where the loss of his damage will be sorely felt.
-
 - Get into the habit of using Sprint whenever you're not in combat, as it gives you a big mobility advantage over many of the heroes in the game. You can Sprint indefinitely, so don't worry about overusing it.
-
 - Drop Biotic Field at the start of a fight to give yourself constant healing. This can give you a big Health advantage, especially when facing multiple opponents.
-
 - Helix Rockets can deal heavy damage if it directly hits an enemy. Try to bait your opponent around a corner and then fire the Rocket when they turn it.

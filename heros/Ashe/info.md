@@ -1,5 +1,7 @@
 # Ashe - Info
 
+> 资料更新时间：2026-07-03
+
 ## Base Stats
 
 - **Real name**: Elizabeth Caledonia Ashe
@@ -151,6 +153,7 @@
   - Damage from B.O.B. applies the healing reduction from the Role: Damage passive, as if he were a Damage hero.
   - B.O.B. does not receive the healing reduction from damage role passive when hit by a damage hero.
   - B.O.B. has the Role: Tank passive and is considered a Tank in most regards. This includes receiving reduced critical/headshot damage, reduced knockback, reduced Sleep Dart duration, additional Hit points in Role Queue, etc.
+  - B.O.B. can accept Jetpack Cat's Lifeline.
 
 ## Perks
 
@@ -167,9 +170,8 @@ A Minor Perk can be chosen at level 2.
 
 #### Double-Barreled
 - **Type**: Minor Perk
-- **Duration**: 1 second (Time to reuse Coach Gun)
-- **Knockback speed**: 13.5 m/s (self)
-- **Effect**: Knocking an enemy back with Coach Gun briefly allows it to be used again with 25% reduced knockback.
+- **Duration**: 2 seconds (Time to reuse Coach Gun)
+- **Effect**: Knocking an enemy back with Coach Gun briefly allows you to use it one extra time within 2 seconds.
 
 #### Rapid Fire
 - **Type**: Minor Perk
@@ -196,9 +198,8 @@ A Major Perk can be chosen at level 3.
 - **Type**: Major Perk
 - **Damage**: 25
 - **Headshot**: ✕
-- **Ammo**: +1 current ammo
 - **Duration**: 1 second
-- **Effect**: Hitting 2 consecutive scoped shots on a target deals 25 extra damage and reloads 1 ammo.
+- **Effect**: Hitting 2 consecutive scoped shots on a target deals 25 extra damage.
 - **Additional details:**
   - Applies a damage over time effect.
   - The counter is reset if a scoped shot misses, hits another enemy or does not hit the target again within the next 3 seconds. Unscoped shots can be fired in between scoped shots and have no effect on the counter.
@@ -207,6 +208,6 @@ A Major Perk can be chosen at level 3.
 #### Airburst
 - **Type**: Major Perk
 - **Radius**: 5 → 7 meters
-- **Effect**: Dynamite has a 40% increased detonation radius while airborne and refunds 3 ammo when thrown.
+- **Effect**: Dynamite has a 40% increased detonation radius while airborne and refunds 6 ammo when thrown.
 - **Additional details:**
   - Successful air detonations play a louder sound effect.

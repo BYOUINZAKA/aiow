@@ -1,5 +1,7 @@
 # Doomfist - Info
 
+> 资料更新时间：2026-07-03
+
 ## Base Stats
 
 - **Real name**: Akande Ogundimu
@@ -44,7 +46,7 @@
   - Hazard: Violent Leap
   - Wrecking Ball: Grappling Claw (with fireball)
   - Doomfist: Rocket Punch
-  - Lasts for 1 second with a 5 second cooldown.
+  - Lasts for 1 second with a 5 second cooldown. This is seperate from the cooldown of the ability.
   - Once triggered, all 50 healing will be granted, even if the hero takes damage mid-heal.
   - The passive doesn't activate if the hero is full health.
 
@@ -133,15 +135,15 @@
 - **Additional details:** 
   - In addition to damage, charge also affects the distance the punch will travel and the distance of the knockback.
   - The punch impact hitbox is roughly the same size as Doomfist.
-  - If Rocket Punch connects, it will also apply its effects to all targets in a small area behind the punched target. This is called 'Blastback'. The following deployables are applicable punch targets to trigger the Blastback. Mei's Ice Wall, Torbjörn's Deploy Turret, Baptiste's Immortality Field, Illari's Healing Pylon and Lifeweaver's Tree of Life.
-  - The following deployables are applicable punch targets to trigger the Blastback. Mei's Ice Wall, Torbjörn's Deploy Turret, Baptiste's Immortality Field, Illari's Healing Pylon and Lifeweaver's Tree of Life.
+  - If Rocket Punch connects, it will also apply its effects to all targets in a small area behind the punched target. This is called 'Blastback'. The following deployables are applicable punch targets to trigger the Blastback. Mei's Ice Wall, Torbjörn's Deploy Turret, Baptiste's Immortality Field, Illari's Healing Pylon, Lifeweaver's Tree of Life and Hazard's Jagged Wall.
+  - The following deployables are applicable punch targets to trigger the Blastback. Mei's Ice Wall, Torbjörn's Deploy Turret, Baptiste's Immortality Field, Illari's Healing Pylon, Lifeweaver's Tree of Life and Hazard's Jagged Wall.
   - Rocket Punch briefly stuns enemies on initial impact and again for 0.15 seconds if the enemy is knocked against a wall.
   - Rocket Punch can be empowered by Power Block: An empowered Rocket Punch deals +50% damage, has +50% speed/distance, greatly increased blastback area, and the wall slam stuns the target for 0.15 - 0.6 seconds based on charge.
   - An empowered Rocket Punch deals +50% damage, has +50% speed/distance, greatly increased blastback area, and the wall slam stuns the target for 0.15 - 0.6 seconds based on charge.
-  - Rocket Punch has natural power limiters in the form of what is known as 'Sliders' & 'Bouncers'. Both are intentional parts of controlling how often and easily punched targets will impact a surface and will only activate if specific conditions are met. A Slider will trigger if a punched target impacts a surface at an angle greater than 55° relative to their knockback trajectory. A Bouncer will trigger if a punched target impacts an obstacle in their trajectory path with less than 50% of their hitbox vertically. Bouncers tend to occur less often as they depend heavily on the shape of nearby geometry.
+  - Rocket Punch has natural power limiters in the form of what is known as ‘Sliders’ & ‘Bouncers’. Both are intentional parts of controlling how often and easily punched targets will impact a surface and will only activate if specific conditions are met. A Slider will trigger if a punched target impacts a surface at an angle greater than 55° relative to their knockback trajectory. A Bouncer will trigger if a punched target impacts an obstacle in their trajectory path with less than 50% of their hitbox vertically. Bouncers tend to occur less often as they depend heavily on the shape of nearby geometry.
   - A Slider will trigger if a punched target impacts a surface at an angle greater than 55° relative to their knockback trajectory.
   - A Bouncer will trigger if a punched target impacts an obstacle in their trajectory path with less than 50% of their hitbox vertically. Bouncers tend to occur less often as they depend heavily on the shape of nearby geometry.
-  - If Rocket Punch collides with another ability with Collide property ( Charge, Shield Bash, a charging B.O.B., or another Rocket Punch) both participants get knocked down for 1.7 seconds. This is also called 'The Stalemate Mechanic'. The Blastback effect of Rocket Punch will ignore and override the Stalemate mechanic where applicable.
+  - If Rocket Punch collides with another ability with Collide property ( Charge, Shield Bash, Whirlwind Dash, a charging B.O.B., or another Rocket Punch) both participants get knocked down for 1.7 seconds. This is also called 'The Stalemate Mechanic'. The Blastback effect of Rocket Punch will ignore and override the Stalemate mechanic where applicable.
   - The Blastback effect of Rocket Punch will ignore and override the Stalemate mechanic where applicable.
   - While the Melee keyword states that it is blocked by Ignore Melee abilities (e.g. Javelin Spin, Deflect), the Stun can go through and interrupt these abilities, which allows the punch to connect. If the target is Unstoppable or the Ignore Melee ability cannot be interrupted, for example Orisa during Fortify, they will not take damage from the punch, but the blastback effect to enemies behind them will still apply.
   - If the target is Unstoppable or the Ignore Melee ability cannot be interrupted, for example Orisa during Fortify, they will not take damage from the punch, but the blastback effect to enemies behind them will still apply.
@@ -155,7 +157,7 @@
 #### Seismic Slam
 - **Key**: LSHIFT
 - **Type**: Ability
-- **Effect Type**: Area of effect Movement
+- **Effect Type**: Shockwave Movement
 - **Damage**: 50
 - **Headshot**: ✕
 - **Cast time**: None
@@ -164,7 +166,6 @@
 - **Height**: 1.45 meters (shockwave)1.45 meters (climb and drop)
 - **Movement speed**: 30 m/s
 - **Effect**: Leap forward and smash the ground.
-- **Interactions**: Ignores barriers., Ignores Defense Matrix/Kinetic Grasp., Ignores Deflect/Javelin Spin., Ignores damage boosts., Ignores Amplification Matrix.
 - **Keywords**: evasive, movement, shockwave
 - **Additional details:** 
   - Seismic Slam features a micro-lock that will fully stop a target's movement if they are airborne, but will do virtually nothing to a grounded target.
@@ -280,7 +281,7 @@
   - While in Meteor Strike, Doomfist regenerates health and his ability cooldown rates are accelerated by 100%.
   - While in Meteor Strike, Doomfist is untargetable and invisible to by both allies and enemies and and cannot contest objectives while in Meteor Strike. He also becomes phased out, cleansing most negative effects and stuck projectiles, such as Tracer's Pulse Bomb.
   - While targeting, the "Zoom Out" option on secondary fire allows moving to the highest elevation level as opposed to staying on current level.
-  - Contrary to Meteor Strike's display reticle, the Ultimate's area of effect is not a 2-D circle on the floor, but is actually a 3-D sphere. The display reticle is a cross section of the central point of the Ultimate.
+  - Contrary to Meteor Strike’s display reticle, the Ultimate's area of effect is not a 2-D circle on the floor, but is actually a 3-D sphere. The display reticle is a cross section of the central point of the Ultimate.
   - If Doomfist selects his landing zone in a void/death pit, he will be instantly eliminated and will lose the Ultimate.
   - If there is a Tree of Life at the landing location, Doomfist will slide to its side upon landing.
   - Meteor Strike's speed buff while targeting does not count towards global speed buff cap.
@@ -321,6 +322,9 @@ A Minor Perk can be chosen at level 2.
 - **Type**: Minor Perk
 - **Overhealth**: 25
 - **Effect**: The Best Defense grants 25 overhealth from eliminations and its max overhealth is increased by 50.
+- **Additional details:** 
+  - Max overhealth gained to 250
+  - 200 (6v6)
 
 ### Major Perks
 
@@ -332,7 +336,7 @@ A Major Perk can be chosen at level 3.
 
 #### Power Matrix
 - **Type**: Major Perk
-- **Effect**: Power Block absorbs projectiles for the first second of its duration.
+- **Effect**: Power Block absorbs projectiles for the first 0.8 seconds of its duration.
 - **Additional details:** 
   - The absorption functions similarly to Defense Matrix and Kinetic Grasp, fully negating the projectile before it hits. Melee, AoE and beam attacks and certain projectiles, like Accretion and Chain Hook, cannot be absorbed.
   - Absorbed projectiles' damage charges empowered Rocket Punch an equivalent amount to Power Block.

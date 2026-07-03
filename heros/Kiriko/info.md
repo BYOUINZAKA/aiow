@@ -1,5 +1,7 @@
 # Kiriko - Info
 
+> 资料更新时间：2026-07-03
+
 ## Base Stats
 
 - **Real name**: Kiriko Kamori (家守 霧子)
@@ -103,7 +105,7 @@
 - **Additional details:** 
   - Swift Step can target allies through walls.
   - Swift Step has a brief casting animation that can be interrupted.
-  - Objects that are attached to Kiriko are dropped at the cast location when she teleports. This includes Jagged Blade, Sonic Arrow, Pulse Bomb and Sticky Bombs.
+  - Objects that are attached to Kiriko are dropped at the cast location when she teleports. This includes Jagged Blade, Sonic Arrow, Pulse Bomb, Sticky Bombs, Take Aim and Tracking Shot.
   - Kiriko is briefly phased out after using Swift Step, making her immune to damage.
   - Swift Step can be used on airborne allies, such as Pharah. Kiriko will appear at their side and begin to fall immediately.
   - Swift Step cannot be used while Kiriko is under a movement lock effect such as Steel Trap, Gravitic Flux or Graviton Surge
@@ -123,30 +125,13 @@
 - **Additional details:** 
   - Protection Suzu makes allies phased out, making them immune to most negative effects and damage. They are not targetable by enemies and become non-physical. Abilities, such as Chain Hook, will pass through them.
   - Protection Suzu does not work on constructs like Torbjörn's Turret.
-  - The projectile can be destroyed while in air by Defense Matrix, Kinetic Grasp and Javelin Spin and reflected by Deflect, but the explosion is unaffected.
+  - The projectile can be destroyed while in air by Defense Matrix, Kinetic Grasp, Javelin Spin, Power Matrix and Kekkai Sanctuary and reflected by Deflect, but the explosion is unaffected.
   - Amplification Matrix affects all healing dealt, if the projectile passes through it. Area healing alone going through is not amplified.
   - Protection Suzu does not collide with enemies.
   - Protection Suzu, if thrown straight up, takes 7 seconds before it will impact the ground and trigger.
-  - Following effects are prevented and removed by Protection Suzu: Anti-heal, such as Biotic Grenade, Rampage and Damage role passive Damage over time effects, such as Dynamite, Venom Mine and Junker Queen's wounds Stuns (incl. freeze), such as Energy Javelin and Blizzard Ana's Sleep Dart Sombra's Hack Zenyatta's Orb of Discord Illari's Captive Sun sunstruck debuff Attached objects, such as Jagged Blade, Sonic Arrow, Pulse Bomb and Sticky Bombs Movement slows, such as Endothermic Blaster and Meteor Strike
-  - Anti-heal, such as Biotic Grenade, Rampage and Damage role passive
-  - Damage over time effects, such as Dynamite, Venom Mine and Junker Queen's wounds
-  - Stuns (incl. freeze), such as Energy Javelin and Blizzard
-  - Ana's Sleep Dart
-  - Sombra's Hack
-  - Zenyatta's Orb of Discord
-  - Illari's Captive Sun sunstruck debuff
-  - Attached objects, such as Jagged Blade, Sonic Arrow, Pulse Bomb and Sticky Bombs
-  - Movement slows, such as Endothermic Blaster and Meteor Strike
+  - Following effects are prevented and removed by Protection Suzu: Anti-heal, such as Biotic Grenade, Rampage and Healing reduction from damage Damage over time effects, such as Dynamite, Venom Mine and Junker Queen's wounds Stuns (incl. freeze), such as Energy Javelin and Blizzard Ana's Sleep Dart Sombra's Hack Zenyatta's Orb of Discord Illari's Captive Sun sunstruck debuff Attached objects, such as Jagged Blade, Sonic Arrow, Pulse Bomb, Sticky Bombs, Take Aim and Tracking Shot. Movement slows, such as Endothermic Blaster and Meteor Strike
   - Following effects are prevented but not removed by Protection Suzu: Knockdowns, such as Earthshatter Knockback's and knockups, such as Soundwave Junkrat's Steel Trap Reinhardt's Charge Roadhog's Chain Hook
-  - Knockdowns, such as Earthshatter
-  - Knockback's and knockups, such as Soundwave
-  - Junkrat's Steel Trap
-  - Reinhardt's Charge
-  - Roadhog's Chain Hook
   - Following effects are completely unaffected by Protection Suzu. Damage portions may still be prevented, but the effect will not end: Sigma's Gravitic Flux Zarya's Graviton Surge Mauga's Cage Fight
-  - Sigma's Gravitic Flux
-  - Zarya's Graviton Surge
-  - Mauga's Cage Fight
   - Protection Suzu can affect allies through walls and floors as long as their bodies are sticking through them.
   - Destroys fences and other breakables in the area of effect.
 
@@ -167,12 +152,13 @@
   - Grants +30% move speed, +50% reload and attack speed, and +100% cooldown recharge rate. The bonuses persist for 1 second after leaving the area.
   - Kitsune Rush's deployment is completely stopped if the fox spirit collides with terrain under certain conditions. Whatever path was laid prior to collision with terrain remains in effect. If the fox hits a surface at a low angle, it will slide along it, maintaining its original direction, instead of stopping. The fox can jump walls roughly up to Kiriko's height, but it will not cover gaps. If Kitsune Rush goes down a ledge, it will deploy along the ground beneath regardless of height. Destroys fences and other breakables in its path.
   - Kitsune Rush's deployment is not impacted by barriers and will pass through them. Terrain-like objects, such as Mei's Ice Wall and Cryo-Freeze and Lifeweaver's Tree of Life, can block the deployment of Kitsune's Rush, regardless of whether the ability is from an ally or an enemy.
-  - B.O.B receives the benefits of Kitsune Rush. Other deployables, like Torbjorn's Turret and Junkrat's Rip-Tire do not receive any benefit.
+  - B.O.B receives the benefits of Kitsune Rush. Other deployables, like Torbjorn's Turret and Junkrat's RIP-Tire do not receive any benefit.
   - Functions with Beam-type weapons, such as Tesla Cannon, by increasing the tick rate.
   - Works on abilities which have a rate of fire, such as Storm Arrows and Whole Hog.
   - Speeds up the charge time of most weapons, such as Storm Bow and Healing Blossom.
   - Kitsune Rush cannot be cancelled mid-animation by stuns, but getting killed or hacked mid-animation does.
   - Kitsune Rush's movement speed buff counts towards global movement speed buff cap.
+
 
 ## Perks
 
@@ -182,8 +168,10 @@ A Minor Perk can be chosen at level 2.
 
 #### Urgent Care
 - **Type**: Minor Perk
+- **Effect Type**: Projectile
 - **Projectile speed**: 30 → 42 m/s
 - **Effect**: Healing Ofuda projectile speed is increased by 50% when seeking critical health allies.
+- **Interactions**: Ignores barriers., Ignores Defense Matrix/Kinetic Grasp., Ignores Deflect/Javelin Spin., Ignores damage boosts., Ignores Amplification Matrix.
 - **Additional details:** 
   - Increases the speed by 50% of non-homing talismans' speed.
 
@@ -206,9 +194,11 @@ A Major Perk can be chosen at level 3.
 
 #### Foxtrot
 - **Type**: Major Perk
+- **Effect Type**: Arcing projectile Area of effect
 - **Duration**: 4 seconds
 - **Mov. speed buff**: +30%
 - **Effect**: Protection Suzu grants allies 30% increased movement speed for 4 seconds.
+- **Interactions**: Ignores barriers., Ignores Defense Matrix/Kinetic Grasp., Ignores Deflect/Javelin Spin., Ignores damage boosts., Ignores Amplification Matrix.
 
 #### Shuffling
 - **Type**: Major Perk

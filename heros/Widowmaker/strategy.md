@@ -4,43 +4,30 @@ Widowmaker is the archetypical sniper of Overwatch. Equipped with a powerful sni
 
 Being a powerful ranged hero, Widowmaker's weaknesses primarily lie in her close range capabilities. Having 225 HP and only a measly automatic fire to work with, she will prove to be relatively helpless without support when enemies close the distance on you. Furthermore, being a sniper means you will have to be positioned in the backline, away from your team and the objective which means you may be caught without your team to protect you from enemy flankers. Ironically however, the single biggest threat to a Widowmaker is an enemy Widowmaker. As you will both be playing the same sightlines, if you're not aware of her presence, you may end up getting sniped yourself. Not to mention, if the enemy Widowmaker is more skilled, you may find yourself losing the sniper duel often. Widowmaker is also relatively map dependent, being stronger on maps with long sightlines, lots of high ground and cover such as Circuit Royal and weaker on maps with less of these.
 
-### Weapons & Abilities
+## Weapons & Abilities
 
 - Widow's Kiss: Widowmaker's primary weapon. Widow's Kiss has two firing modes, which are switched between with the secondary fire button. The standard firing mode is a submachine gun, similar to Soldier: 76's Heavy Pulse Rifle, though with less accuracy and a larger magazine. The secondary firing mode is a sniper rifle that zooms in Widowmaker's vision and reduces the firing rate to single shots. A charge meter is visible while scoped that fills over time, with the damage of the shot increasing the more the meter is filled. The secondary firing mode is Widowmaker's main source of damage. It allows her to deal impressive damage at long range. Critical hits with Widowmaker's secondary fire deal 2.5x critical damage as opposed to the normal 2x. As a result, a fully charged critical hit deals 300 damage. An uncharged shot from the sniper rifle deals miniscule damage. Aim to have your shot at least 60-70% charged before firing. The submachine gun is clearly meant for fighting at close range, and is a valid option for doing so. However, if you are skilled enough to successfully get headshots with the sniper mode at close range, the DPS of the sniper mode is still much higher.
-
 - The secondary firing mode is Widowmaker's main source of damage. It allows her to deal impressive damage at long range.
-
 - Critical hits with Widowmaker's secondary fire deal 2.5x critical damage as opposed to the normal 2x. As a result, a fully charged critical hit deals 300 damage.
-
 - An uncharged shot from the sniper rifle deals miniscule damage. Aim to have your shot at least 60-70% charged before firing.
-
 - The submachine gun is clearly meant for fighting at close range, and is a valid option for doing so. However, if you are skilled enough to successfully get headshots with the sniper mode at close range, the DPS of the sniper mode is still much higher.
 
 - Grappling Hook: When activated, Widowmaker shoots out a wrist-mounted grappling hook. If the hook impacts a solid surface, Widowmaker will pull herself to the hook. She maintains some of the pull momentum after arriving at the hook's location. If the hook does not impact a solid surface, it will return to Widowmaker and not be put on cooldown. Grappling Hook allows Widowmaker to get to almost any vertical area that she can see. Use this mobility to get to strong high ground positions or access off angles enemies will not expect you to be. Grappling Hook can be used to escape from enemies who get too close to Widowmaker. Fire it at a distant wall to gain some distance from flankers like Genji. Since Widowmaker still maintains some momentum after arriving at the hook's location, she can use it as a sort of "high jump" to use her sniper rifle on targets normally out of her line of fire while midair. This is very challenging to do, however, and is not normally recommended. Grappling Hook can be interrupted at any time during the pull by jumping. Use this to gain control over Widowmaker faster after grappling.
-
 - Grappling Hook allows Widowmaker to get to almost any vertical area that she can see. Use this mobility to get to strong high ground positions or access off angles enemies will not expect you to be.
-
 - Grappling Hook can be used to escape from enemies who get too close to Widowmaker. Fire it at a distant wall to gain some distance from flankers like Genji.
-
 - Since Widowmaker still maintains some momentum after arriving at the hook's location, she can use it as a sort of "high jump" to use her sniper rifle on targets normally out of her line of fire while midair. This is very challenging to do, however, and is not normally recommended.
-
 - Grappling Hook can be interrupted at any time during the pull by jumping. Use this to gain control over Widowmaker faster after grappling.
 
 - Venom Mine: When activated, Widowmaker fires out a small mine that attaches to the first solid surface it impacts, arming itself after it lands. If an enemy walks near to the mine while it's armed, it will detonate, poisoning them and any nearby enemies with a toxic gas that deals damage over time and revealing their position to you through walls. The mine has a Health pool, and will be destroyed if it takes enough damage, preventing the detonation. Venom Mine's primary purpose is to protect Widowmaker from flankers. Place it around a corner leading to your sniping spot so that you're alerted if an enemy tries to make their way through there. You will see a small alert on your HUD if it is either destroyed or triggered, allowing you to escape with your grappling hook or prepare to fight the weakened enemy.
-
 - Venom Mine's primary purpose is to protect Widowmaker from flankers. Place it around a corner leading to your sniping spot so that you're alerted if an enemy tries to make their way through there. You will see a small alert on your HUD if it is either destroyed or triggered, allowing you to escape with your grappling hook or prepare to fight the weakened enemy.
 
 - Infra-Sight (Ultimate): Widowmaker's Ultimate ability. When activated, Widowmaker and her team temporarily gain infravision, showing them the location of all enemies by highlighting their silhouettes with a red glow when they are behind walls or other solid surfaces. Widowmaker can see the remaining duration of Infra-Sight on her UI. While Infra-Sight has little direct combat power in comparison to something like Soldier: 76's Tactical Visor, it provides a massive amount of information to Widowmaker's entire team. Use Infra-Sight to set up headshots more easily by waiting for enemies to come around corners. The knowledge of their position makes it much easier to get a headshot successfully as you can leave your crosshair at the corner they will appear at and fire before they can react. Infra-Sight is incredibly valuable against stealthy flankers like Sombra, as it will reveal her to your entire team even while she is invisible. This also applies to heroes like Reaper who may want to sneak up on your team to pull off a powerful Ultimate. Your infra-sight will reveal them and allow your team to react. Use Infra-Sight to gain a tactical advantage over enemy Widowmakers. Being able to see her through walls gives you an advantage during sniper duels and can help you locate her if you're unsure of her position to ensure she doesn't catch you off guard,
-
 - While Infra-Sight has little direct combat power in comparison to something like Soldier: 76's Tactical Visor, it provides a massive amount of information to Widowmaker's entire team.
-
 - Use Infra-Sight to set up headshots more easily by waiting for enemies to come around corners. The knowledge of their position makes it much easier to get a headshot successfully as you can leave your crosshair at the corner they will appear at and fire before they can react.
-
 - Infra-Sight is incredibly valuable against stealthy flankers like Sombra, as it will reveal her to your entire team even while she is invisible. This also applies to heroes like Reaper who may want to sneak up on your team to pull off a powerful Ultimate. Your infra-sight will reveal them and allow your team to react.
-
 - Use Infra-Sight to gain a tactical advantage over enemy Widowmakers. Being able to see her through walls gives you an advantage during sniper duels and can help you locate her if you're unsure of her position to ensure she doesn't catch you off guard,
 
-### General Strategies
+## General Strategies
 
 - Widowmaker has the potential to be an absolute menace to the enemy team when played well. She is best used on maps with lots of long corridors and open areas with little cover that she can shoot down on, picking off her opponents one by one. She works less well on maps with lots of small rooms and side routes that her enemies can travel through to avoid her.
 
@@ -53,5 +40,5 @@ Being a powerful ranged hero, Widowmaker's weaknesses primarily lie in her close
 - When fighting enemies up close, use Venom Mine and switch to your submachine gun to fight them. Venom Mine does a surprising amount of damage, as does Widowmaker's submachine gun. While most skilled flankers will be able to kill you if they get that close to you, you can sometimes do enough damage to drive them away, especially if you aren't caught off-guard by them.
 
 - In general, you want to maintain distance from your opponents, as you're vulnerable in close combat. If you're presented the opportunity to safely flank your opponents at closer ranges, do so, as it makes lining up sniper rifle shots and dealing damage with Venom Mine much easier. Be ready to quickly escape with Grappling Hook once the enemy team turns their attention to you.
-
 - Prioritising certain targets over others is an important aspect of playing Widowmaker. Enemy snipers such as another Widowmaker, Hanzo or Ana should be your main priority as they can challenge you from afar and are easy targets for a headshot while scoped/aiming. Next you should prioritise Supports, especially Mercy due to her Resurrection and Zenyatta because of his large hitbox and lack of mobility. If you can pick off one or both Supports, your team has an easier job of engaging as the enemy will have no more healing. Additionally, aerial heroes such as Pharah should be focused as you can one shot her out of the sky. Mostly avoid shooting Tanks unless there aren't any other targets or the enemy Tank is low on health and is being focused by your team.
+

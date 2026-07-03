@@ -114,7 +114,7 @@
 
 #### Junkrat
 
-**Match-Up**: Junkrat's Concussion Mine and Steel Trap won't be a major threat if you stick with your team and keep your distance from him. Try to avoid a direct confrontation with him, as his Frag Grenades, while inaccurate, are devastating if they hit and can kill you in two shots. However, if he is out in the open you can easily pick him off from a distance or hit him with a Sleep Dart. This is a very feast-or-famine match-up; if Junkrat is in your line of fire, he can quickly be picked off, but if he stays out of your view, you'll need to watch for his area denial tactics.
+**Match-Up**: Junkrat's Concussion Mine and Steel Trap won't be a major threat if you stick with your team and keep your distance from him. Try to avoid a direct confrontation with him, as his Frag Grenades, while inaccurate, are devastating if they hit and can kill you in two shots. However, if he is out in the open you can easily pick him off from a distance or hit him with a Sleep Dart. This is a very feast-or-famine match-up; if Junkrat is your line of fire, he can quickly be picked off, but if he stays out of your view, you'll need to watch for his area denial tactics.
 
 **Team Synergy**: (To be added)
 

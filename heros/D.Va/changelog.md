@@ -2,17 +2,21 @@
 
 ## Overwatch PvP
 
+### 16 Jun 2026
+
+Shield System - Major Perk Shield conversion reduced from 150 to 100.
+
 ### 12 May 2026
 
-This change reduces Micro Missiles' effectiveness at quickly eliminating lower maximum health targets, lowering D.Va's assassination potential. Micro Missiles Impact damage reduced from 3 to 2.
+This change reduces Micro Missiles’ effectiveness at quickly eliminating lower maximum health targets, lowering D.Va’s assassination potential. Micro Missiles Impact damage reduced from 3 to 2.
 
 ### 10 Mar 2026
 
-D.Va's mobility and survivability combination provides a high level of uptime during engagements. Increasing Boosters' cooldown creates clearer commitment windows while reducing the effectiveness of the Initiator subrole. Boosters Cooldown increased from 3.5 to 4 seconds.
+D.Va’s mobility and survivability combination provides a high level of uptime during engagements. Increasing Boosters’ cooldown creates clearer commitment windows while reducing the effectiveness of the Initiator subrole. Boosters Cooldown increased from 3.5 to 4 seconds.
 
 ### 10 Feb 2026
 
-D.Va's combined mobility, defensive tools, and health pool make her overly durable and difficult to punish. Reducing her base health increases opportunities to force her out of mech. Base Health reduced from 375 to 325. (5v5) Total reduced from 700 to 650
+D.Va’s combined mobility, defensive tools, and health pool make her overly durable and difficult to punish. Reducing her base health increases opportunities to force her out of mech. Base Health reduced from 375 to 325. (5v5) Total reduced from 700 to 650
 
 ### 8 Jan 2026
 
@@ -32,7 +36,7 @@ Heavy Rockets - Major Perk Number of rockets reduced from 8 to 7. Impact damage 
 
 ### 22 Apr 2025
 
-Bunny Stomp Now combined with Ejection Suit. Bunny Power New Minor Perk Eject grants 75 temporary overhealth and Call Mech's damage radius is increased by 50%. Extended Boosters New Minor Perk Hitting an enemy with Boosters increases the duration by 0.5 seconds.
+Bunny Stomp Now combined with Ejection Suit. Bunny Power New Minor Perk Eject grants 75 temporary overhealth and Call Mech’s damage radius is increased by 50%. Extended Boosters New Minor Perk Hitting an enemy with Boosters increases the duration by 0.5 seconds.
 
 ### 18 Feb 2025
 
@@ -44,7 +48,7 @@ Global Projectile Size Bonus Hitscan radius small reduced from 0.05 to 0.04 mete
 
 ### 17 Sep 2024
 
-Developer Comment: There has been a lot of community feedback surrounding D.Va lately. On average she hasn't been overperforming, but she's quite difficult to take down. So we're shifting some of her armor to normal health and reducing her max combined health by 25 armor. With armor's effectiveness being hit in the same patch, we'll keep an eye on how this plays out and adjust as necessary. Mech armor health reduced from 375 to 325. Mech base health increased from 200 to 225.
+Developer Comment: There has been a lot of community feedback surrounding D.Va lately. On average she hasn't been overperforming, but she’s quite difficult to take down. So we're shifting some of her armor to normal health and reducing her max combined health by 25 armor. With armor's effectiveness being hit in the same patch, we'll keep an eye on how this plays out and adjust as necessary. Mech armor health reduced from 375 to 325. Mech base health increased from 200 to 225.
 
 ### 20 Aug 2024
 
@@ -76,7 +80,7 @@ Developer comments: The added projectile speed to Micro Missiles helps improve t
 
 ### 10 Aug 2023
 
-Developer Comments: Once D.Va's mech was destroyed, there was a window of time where the pilot could be damaged or killed before the player fully had control over their character. With this change, D.Va can no longer be damaged by things like explosions or melee attacks before the player fully transitions control from the mech to the pilot. Boosters Cooldown reduced from 4 to 3.5 seconds. Eject! Pilot is now damage immune for 0.4 seconds while ejecting.
+Developer Comments: Once D.Va’s mech was destroyed, there was a window of time where the pilot could be damaged or killed before the player fully had control over their character. With this change, D.Va can no longer be damaged by things like explosions or melee attacks before the player fully transitions control from the mech to the pilot. Boosters Cooldown reduced from 4 to 3.5 seconds. Eject! Pilot is now damage immune for 0.4 seconds while ejecting.
 
 ### 7 Feb 2023
 
@@ -88,7 +92,7 @@ Fusion Cannons Spread increased from 3.5 to 3.75 Boosters Damage reduced from 25
 
 ### 4 Oct 2022
 
-Boosters Impact damage increased from 10 to 25 Micro Missiles Cooldown reduced from 8 to 7 seconds Call Mech Ultimate cost reduced by 12% Developer Comment: D.Va has been slightly underperforming in comparison to other tanks in 5v5. Increasing the damage on Boosters impact will add more weight to that "rush-in" moment for her, leaning into her strengths as a fast-moving engager who can push deep into the enemy lines.
+Boosters Impact damage increased from 10 to 25 Micro Missiles Cooldown reduced from 8 to 7 seconds Call Mech Ultimate cost reduced by 12% Developer Comment: D.Va has been slightly underperforming in comparison to other tanks in 5v5. Increasing the damage on Boosters impact will add more weight to that “rush-in” moment for her, leaning into her strengths as a fast-moving engager who can push deep into the enemy lines.
 
 ### 28 Jun 2022(beta)
 
@@ -100,13 +104,17 @@ Base Health increased from 300 to 450 Base Armor reduced from 300 to 200 Fusion 
 
 ## Overwatch Stadium
 
+### 16 Jun 2026
+
+These changes are aimed at giving D.Va a healthier Pilot oriented option, improving her Missile build and opening up its itemization by lowering reliance on hero specifics, and lowering the ease of value of Defense Matrix oriented strategies. Express Detonation - Power Added "+50% [Call Mech] Radius." Legendary Loadout - Power Bonus Explosion Damage increased to 375% (Up from 325%). Multitask Mod - Power Reworked to Power. Nano Cola Nitrous - Power Reworked to Power. Reworked from "When you eject from your Mech, gain [Nano Boost] for 4s" to "While ejected from your [Mech], gain 40% increased Max Life and 30% Move Speed". Party Protector - Power Removed. Ultrawide Matrix - Power Removed. Mastermind's Mitigator - Rare Hero Ability Item Added 10% Ability Lifesteal. Busan Blaster - Epic Hero Ability Item Cost reduced to 9000 (Down from 10000). Removed 20% Ability Power. Added 50 Armor. Explosive damage reduced to 60 (Down from 80). Can now generate Ultimate Charge. Dae-Hyun's Detonator - Epic Hero Ability Item Cost increased to 9000 (Up from 4000). Rarity increased to Epic (Up from Rare). Removed 15% Ability Lifesteal. Added 15% Starting Ultimate Charge and 25 Armor. Macro Missile - Epic Hero Ability Item Removed. Onslaught Ordinance - Epic Hero Ability Item Cost reduced to 10000 (Down from 12000). Ability Power reduced to 10% (Down from 15%).
+
 ### 10 Feb 2026
 
-This change is part of an effort to reduce the use of Lava for gameplay clarity. With Ignition Burst shifting to a burn effect on Boosters, D.Va still retains her ability to deal damage and control space through mobility, while giving Lava a clearer home elsewhere. This keeps Booster oriented builds impactful without overlapping too heavily with other heroes' signature mechanics. Ignition Burst - Power Redesigned: [Boosters] knockback applies burn that deals 60 damage over 3s.
+This change is part of an effort to reduce the use of Lava for gameplay clarity. With Ignition Burst shifting to a burn effect on Boosters, D.Va still retains her ability to deal damage and control space through mobility, while giving Lava a clearer home elsewhere. This keeps Booster oriented builds impactful without overlapping too heavily with other heroes’ signature mechanics. Ignition Burst - Power Redesigned: [Boosters] knockback applies burn that deals 60 damage over 3s.
 
 ### 4 Sep 2025
 
-Developer Comments: D.Va's early weapon power spike created by the low cost 20% weapon power epic was providing disproportionate efficiency compared to similar options. This allowed her to secure early eliminations too reliably and snowball matches ahead of curve. Additionally, her Facetanking builds offered above-average durability relative to other tanks. This update reduces both the efficiency of her early weapon power scaling and the overall survivability of Facetanking strategies to better align with intended balance. Facetanking - Power Healing decreased to 30% (Down from 40%). Multi-Task Mod - Epic Weapon Hero Item Weapon power decreased to 10% (Down from 20%).
+Developer Comments: D.Va’s early weapon power spike created by the low cost 20% weapon power epic was providing disproportionate efficiency compared to similar options. This allowed her to secure early eliminations too reliably and snowball matches ahead of curve. Additionally, her Facetanking builds offered above-average durability relative to other tanks. This update reduces both the efficiency of her early weapon power scaling and the overall survivability of Facetanking strategies to better align with intended balance. Facetanking - Power Healing decreased to 30% (Down from 40%). Multi-Task Mod - Epic Weapon Hero Item Weapon power decreased to 10% (Down from 20%).
 
 ### 26 Aug 2025
 
@@ -118,19 +126,19 @@ Developer Comments: Micro Missile build has been delivering consistently high da
 
 ### 22 Jul 2025
 
-Developer Comments: D.Va has been having a tough time in early rounds, especially against beam-heavy heroes that counter her defensive tools. To address this, we're introducing a new hero item aimed at improving her effectiveness in those matchups. Additionally, her solo survivability has been lagging behind other tanks, so this patch includes improvements to help her stay in the fight longer and thrive even without immediate team support. TOKKI Slam - Power Now the damage scales from both armor and shield combined. Facetanking - Power Increased healing scalar to 50% (up from 30%). Refraction Armor - Normal Survival Hero Item New Hero Item +25 Armor While you have Armor, gain 15% damage reduction against beams. Cost: 2000
+Developer Comments: D.Va has been having a tough time in early rounds, especially against beam-heavy heroes that counter her defensive tools. To address this, we're introducing a new hero item aimed at improving her effectiveness in those matchups. Additionally, her solo survivability has been lagging behind other tanks, so this patch includes improvements to help her stay in the fight longer and thrive even without immediate team support. Tokki Slam - Power Now the damage scales from both armor and shield combined. Facetanking - Power Increased healing scalar to 50% (up from 30%). Refraction Armor - Normal Survival Hero Item New Hero Item +25 Armor While you have Armor, gain 15% damage reduction against beams. Cost: 2000
 
 ### 8 Jul 2025
 
-Developer Comments: Tokki Slam was originally toned down due to its disruptive potential, but after observing its performance over a full season, it's clear the impact was reduced a bit too much. We're bringing some power back to the ability to give D.Va that big slam-dunk moment she deserves which is rewarding well-timed engages with satisfying payoff. Tokki Slam - Power Increased Tokki Slam's damage scalar to 30% (Up from 20%).
+Developer Comments: Tokki Slam was originally toned down due to its disruptive potential, but after observing its performance over a full season, it’s clear the impact was reduced a bit too much. We’re bringing some power back to the ability to give D.Va that big slam-dunk moment she deserves which is rewarding well-timed engages with satisfying payoff. Tokki Slam - Power Increased Tokki Slam's damage scalar to 30% (Up from 20%).
 
 ### 24 Jun 2025
 
-Developer Comments: After a full season of play, it's clear that D.Va isn't standing out as a top-tier tank pick in the current meta. While this update focuses on improving clarity and consistency, we're keeping a close eye on her performance and have additional changes planned to help her hold her own against the fierce competition in Stadium. MEKA Punch - Power Booster elimination also resets cooldown of boosters. During boosters, quick melee now gains 50% attack speed (instead of 75% damage). Dae-hyun's Detonator - Rare Ability Hero Item Now shows danger warning sign to the enemy if the enemy is within the blast radius. Decreased radius to 100% (down from 200%). Nano Cola™ Nitrous - Epic Survival Hero Item Increased health stat to 50 (up from 25). Removed stat: health increase 5%.
+Developer Comments: After a full season of play, it's clear that D.Va isn’t standing out as a top-tier tank pick in the current meta. While this update focuses on improving clarity and consistency, we’re keeping a close eye on her performance and have additional changes planned to help her hold her own against the fierce competition in Stadium. MEKA Punch - Power Booster elimination also resets cooldown of boosters. During boosters, quick melee now gains 50% attack speed (instead of 75% damage). Dae-Hyun's Detonator - Rare Ability Hero Item Now shows danger warning sign to the enemy if the enemy is within the blast radius. Decreased radius to 100% (down from 200%). Nano Cola™ Nitrous - Epic Survival Hero Item Increased health stat to 50 (up from 25). Removed stat: health increase 5%.
 
 ### 29 May 2025
 
-Developer Comments: D.Va's been having a hard time asserting space effectively, especially when trying to control key areas. Buffing Lava should help her create more threatening zones and discourage enemies from waltzing into her turf uninvited. As for Focused Fusion—the concept was solid, but in practice it struggled to keep up when enemies were practically doing laps around her. We're adjusting just a bit, so it doesn't feel like D.Va brought a sniper rifle to a knife fight but still have the ability to hit enemies from near and far. Focused Fusion - Power Decreased Fusion Cannon spread to 50% (Down from 66%). Ignition Burst - Power Increased Lava damage to 80 (Up from 30). Vesuvius Protocol – Rare Ability Hero Item Increased Lava damage to 80 (Up from 30).
+Developer Comments: D.Va's been having a hard time asserting space effectively, especially when trying to control key areas. Buffing Lava should help her create more threatening zones and discourage enemies from waltzing into her turf uninvited. As for Focused Fusion—the concept was solid, but in practice it struggled to keep up when enemies were practically doing laps around her. We're adjusting just a bit, so it doesn’t feel like D.Va brought a sniper rifle to a knife fight but still have the ability to hit enemies from near and far. Focused Fusion - Power Decreased Fusion Cannon spread to 50% (Down from 66%). Ignition Burst - Power Increased Lava damage to 80 (Up from 30). Vesuvius Protocol – Rare Ability Hero Item Increased Lava damage to 80 (Up from 30).
 
 ### 8 May 2025
 
@@ -142,8 +150,10 @@ Developer Comments: Nano Cola™ Nitrous has been making it too difficult for op
 
 ### 25 Apr 2025
 
-Developer Comments: We want to make sure that every Hero has answers to their potential counter so we're increasing D.Va's ability to combat Zarya's beam damage. Plot Armor – Rare Hero Survival Item Increased damage reduction against Beams to 65% (up from 30%).
+Developer Comments: We want to make sure that every Hero has answers to their potential counter so we're increasing D.Va's ability to combat Zarya’s beam damage. Plot Armor – Rare Hero Survival Item Increased damage reduction against Beams to 65% (up from 30%).
 
 ### 22 Apr 2025
 
 Introducing Stadium Tank Heroes: D.Va, Junker Queen, Orisa, Reinhardt, and Zarya. Damage Heroes: Ashe, Cassidy, Genji, Mei, Reaper, and Soldier: 76. Support Heroes: Ana, Juno, Kiriko, Lucio, Mercy, and Moira.
+
+

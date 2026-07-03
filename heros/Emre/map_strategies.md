@@ -1,3 +1,11 @@
 # Emre - Map Strategies
 
-(TODO: Populate from wiki Map Strategies section when content is available)
+### Control
+
+### Escort
+
+### Hybrid
+
+### Push
+
+### Flashpoint

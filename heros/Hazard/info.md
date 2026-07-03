@@ -1,5 +1,7 @@
 # Hazard - Info
 
+> 资料更新时间：2026-07-03
+
 ## Base Stats
 
 - **Real name**: Findlay Docherty
@@ -7,11 +9,11 @@
 - **Status**: Active
 - **Birth**: November 11
 - **Age**: 24
-- **Nationality**: Scottish
-- **Occupation**: Soldier (formerly)Punk rocker[1]
+- **Nationality**: 󠁧󠁢󠁳 Scottish
+- **Occupation**: Soldier (formerly)Punk rocker
 - **Base**: Glasgow, Scotland (formerly)Unknown
 - **Affiliation**: British military (formerly)Phreaks
-- **Relations**: Susannah (partner)[2]
+- **Relations**: Susannah (partner)
 - **Role**: Tank
 - **Sub-Role**: Initiator
 - **Health**: 275 (Open queue)425 (Role queue)
@@ -46,7 +48,7 @@
   - Hazard: Violent Leap
   - Wrecking Ball: Grappling Claw (with fireball)
   - Doomfist: Rocket Punch
-  - Lasts for 1 second with a 5 second cooldown.
+  - Lasts for 1 second with a 5 second cooldown. This is seperate from the cooldown of the ability.
   - Once triggered, all 50 healing will be granted, even if the hero takes damage mid-heal.
   - The passive doesn't activate if the hero is full health.
 
@@ -95,13 +97,13 @@
 #### Spike Guard
 - **Type**: Ability
 - **Effect Type**: Projectile
-- **Damage**: 11.67 per projectile210.06 maximum
+- **Damage**: 11.67 per projectile175 maximum
 - **Headshot**: ✕
 - **Rate of fire**: 6 shots/s
 - **Shots per volley**: 1 per enemy
 - **Dmg. reduction**: -60% taken
 - **Cast time**: 0 + 0.29 seconds
-- **Duration**: 0.3 seconds (min)3 seconds (max)
+- **Duration**: 0.3 seconds (min)2.5 seconds (max)
 - **Radius**: 7 meters (targeting)
 - **View angle**: 79 degrees (targeting)180 degrees (dmg. reduction)
 - **Height**: 6 meters (targeting)
@@ -178,10 +180,10 @@
 - **Keywords**: deployable, fixed✱, immobilize, travel time
 - **Additional details:** 
   - Cooldown begins as soon as it's fired.
-  - The projectile will transform into a wall upon impacting the ground, ceiling, wall or a surface of another terrain-like object. The projectile doesn't collide with enemy heroes. Projectile can be blocked by barriers while in flight, but contact with the deployed wall cannot. Projectile can be destroyed by Defense Matrix, Kinetic Grasp and Javelin Spin and reflected by Deflect while in flight, but contact with the deployed wall cannot be blocked. If the object the wall is attached to is destroyed, Jagged Wall will be destroyed as well. The deployed wall can be manually destroyed by pressing the ability button again.
+  - The projectile will transform into a wall upon impacting the ground, ceiling, wall or a surface of another terrain-like object. The projectile doesn't collide with enemy heroes. Projectile can be blocked by barriers while in flight, but contact with the deployed wall cannot. Projectile can be destroyed by Defense Matrix, Kinetic Grasp, Javelin Spin, Power Matrix and Kekkai Sanctuary and reflected by Deflect while in flight, but contact with the deployed wall cannot be blocked. If the object the wall is attached to is destroyed, Jagged Wall will be destroyed as well. The deployed wall can be manually destroyed by pressing the ability button again.
   - The projectile doesn't collide with enemy heroes.
   - Projectile can be blocked by barriers while in flight, but contact with the deployed wall cannot.
-  - Projectile can be destroyed by Defense Matrix, Kinetic Grasp and Javelin Spin and reflected by Deflect while in flight, but contact with the deployed wall cannot be blocked.
+  - Projectile can be destroyed by Defense Matrix, Kinetic Grasp, Javelin Spin, Power Matrix and Kekkai Sanctuary and reflected by Deflect while in flight, but contact with the deployed wall cannot be blocked.
   - If the object the wall is attached to is destroyed, Jagged Wall will be destroyed as well.
   - The deployed wall can be manually destroyed by pressing the ability button again.
   - Enemies that touch the wall take damage and are knocked back. Whenever an enemy is hit by the wall, there is a 1.75 second delay before they can be hit by it again.
@@ -201,7 +203,7 @@
 #### Downpour
 - **Key**: Q
 - **Type**: Ultimate Ability
-- **Effect Type**: Hitscan
+- **Effect Type**: Projectile Area of effect
 - **Damage**: 90 over 0.3 seconds
 - **Headshot**: ✕
 - **Cast time**: 0.59 + 0.3 seconds
@@ -215,10 +217,10 @@
 - **Additional details:** 
   - Downpour's cast can be interrupted from being hit by crowd control during its startup.
   - Hazard loses 50% of his aerial momentum while casting Downpour.
-  - A hitscan attack is fired from above each enemy in the area at an angle of 70°. Targets can be hit by shots aimed at targets under them, causing them to block it and take the damage instead. The area and spikes are not blocked by terrain. The spikes can be blocked by barriers, destroyed by D.Va's Defense Matrix, Orisa's Javelin Spin, and Sigma's Kinetic Grasp and reflected by Genji's Deflect on the way down. The initial animation, where Hazard fires the shots upwards, is only a visual effect and does not produce projectiles that can be interacted with in any way. Also targets objects, excluding barriers.
+  - A hitscan attack is fired from above each enemy in the area at an angle of 70°. Targets can be hit by shots aimed at targets under them, causing them to block it and take the damage instead. The area and spikes are not blocked by terrain. The spikes can be blocked by barriers, destroyed by D.Va's Defense Matrix, Orisa's Javelin Spin, Sigma's Kinetic Grasp, Doomfist's Power Matrix, and Mizuki's Kekkai Sanctuary and reflected by Genji's Deflect on the way down. The initial animation, where Hazard fires the shots upwards, is only a visual effect and does not produce projectiles that can be interacted with in any way. Also targets objects, excluding barriers.
   - Targets can be hit by shots aimed at targets under them, causing them to block it and take the damage instead.
   - The area and spikes are not blocked by terrain.
-  - The spikes can be blocked by barriers, destroyed by D.Va's Defense Matrix, Orisa's Javelin Spin, and Sigma's Kinetic Grasp and reflected by Genji's Deflect on the way down.
+  - The spikes can be blocked by barriers, destroyed by D.Va's Defense Matrix, Orisa's Javelin Spin, Sigma's Kinetic Grasp, Doomfist's Power Matrix, and Mizuki's Kekkai Sanctuary and reflected by Genji's Deflect on the way down.
   - The initial animation, where Hazard fires the shots upwards, is only a visual effect and does not produce projectiles that can be interacted with in any way.
   - Also targets objects, excluding barriers.
   - Spikes start falling in front of Hazard 0.9 seconds after the startup finishes. The rain then extends away from Hazard, reaching the maximum range over 0.7 seconds.
@@ -231,43 +233,34 @@
 
 A Minor Perk can be chosen at level 2.
 
-#### Deep Leap
+#### Reconstitution
 - **Type**: Minor Perk
-- **Effect**: Violent Leap's range is increased by 15%.
+- **Effect**: Jagged Wall hits overfill Spike Guard with 25% additional energy.
+- **Additional details:** 
+  - Additional resource is drained before base resource.
 
 #### Anarchic Zeal
 - **Type**: Minor Perk
-- **Healing**: 30% of damage dealt
-- **Effect**: Spike Guard's spikes gain 30% Lifesteal.
+- **Healing**: 40% of damage dealt
+- **Effect**: Spike Guard’s spikes gain 30% Lifesteal.
 - **Additional details:** 
   - Self-healing is not reduced by the global healing reduction passive.
-
-#### Off The Top
-- **Type**: Minor Perk
-- **Damage**: 120
-- **Headshot**: ✕
-- **Effect**: Violent Leap's Slash deals 50% more damage to enemies above 250 health.
-- **Additional details:** 
-  - Removed in Season 18.
-  - HP threshold is of the target's current total hit points. Heroes exactly at 250 HP do not take bonus damage.
-  - The hit marker gains a slight yellow hue and plays a higher pitch sound when the bonus damage triggers.
 
 ### Major Perks
 
 A Major Perk can be chosen at level 3.
 
-#### Reconstitution
+#### Deep Leap
 - **Type**: Major Perk
-- **Effect**: Jagged Wall hits charge Spike Guard with 25 energy, up to 50 extra.
-- **Additional details:** 
-  - Additional resource is drained before base resource.
+- **Effect**: Violent Leap’s range is increased by 20%.
 
 #### Explosive Impalements
 - **Type**: Major Perk
-- **Damage**: 40
+- **Damage**: 30
 - **Headshot**: ✕
 - **Duration**: 4 seconds (counter timeout)8 seconds (spike)
-- **Effect**: Bonespur hits mark targets with spikes. Quick Melee and Violent Leap's slash detonate them for 40 explosive damage.
+- **Effect**: Bonespur hits mark targets with spikes. Quick Melee and Violent Leap's slash detonate them for 30 explosive damage.
 - **Additional details:** 
   - A spike is created when the target has been hit by 14 pellets from Bonespur.
   - Multiple enemies can be marked at the same time, however each enemy can only have one mark at a time.
+

@@ -4,7 +4,7 @@
 
 #### D.Va
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for D.Va are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: VERY WEAK MATCHUP | EXTREME RISK Matchup details for D.Va are currently missing. You can help the Overwatch Wiki by adding them!
 
 **Team Synergy**: TBA SYNERGY Team synergy details with D.Va are currently missing. You can help the Overwatch Wiki by adding them!
 
@@ -16,13 +16,13 @@
 
 #### Doomfist
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Doomfist are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: STRONG MATCHUP | MEDIUM RISK Matchup details for Doomfist are currently missing. You can help the Overwatch Wiki by adding them!
 
 **Team Synergy**: TBA SYNERGY Team synergy details with Doomfist are currently missing. You can help the Overwatch Wiki by adding them!
 
 #### Hazard
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Hazard are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: STRONG MATCHUP | MEDIUM RISK Matchup details for Hazard are currently missing. You can help the Overwatch Wiki by adding them!
 
 **Team Synergy**: TBA SYNERGY Team synergy details with Hazard are currently missing. You can help the Overwatch Wiki by adding them!
 
@@ -52,13 +52,13 @@
 
 #### Reinhardt
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Reinhardt are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: VERY STRONG MATCHUP | LOW RISK Matchup details for Reinhardt are currently missing. You can help the Overwatch Wiki by adding them!
 
 **Team Synergy**: TBA SYNERGY Team synergy details with Reinhardt are currently missing. You can help the Overwatch Wiki by adding them!
 
 #### Roadhog
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Roadhog are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: MEDIUM MATCHUP | HIGH RISK Matchup details for Roadhog are currently missing. You can help the Overwatch Wiki by adding them!
 
 **Team Synergy**: TBA SYNERGY Team synergy details with Roadhog are currently missing. You can help the Overwatch Wiki by adding them!
 
@@ -166,7 +166,13 @@
 
 **Team Synergy**: SITUATIONAL SYNERGY Reaper and Pharah operate on completely different planes of engagement, meaning they rarely interact directly. However, they effectively split the enemy's defensive attention. Reaper's lethal close-quarters presence demands the immediate focus of the enemy Tanks on the ground, which naturally creates the space Pharah needs to operate unpressured in the sky.If Reaper equips the Lingering Wraith Minor Perk (granting a 40% movement speed boost upon exiting Wraith Form), he can easily run down and execute the vulnerable targets that Pharah physically displaces out from behind enemy barriers using her Concussive Blast.
 
-#### File:Icon-sierra.pngSierra
+#### Shion
+
+**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Shion are currently missing. You can help the Overwatch Wiki by adding them!
+
+**Team Synergy**: TBA SYNERGY Team synergy details with Shion are currently missing. You can help the Overwatch Wiki by adding them!
+
+#### Sierra
 
 **Match-Up**: EXTREMELY HIGH PRIORITY TARGET | EXTREME RISK As a Recon hero equipped with tracking munitions, Sierra is an existential threat to Pharah. While her Helix Rifle naturally tightens its spread under sustained fire (made even faster by the Tight Grip Minor Perk), the true danger lies in her Tracking Shot. If Pharah is marked by this dart, Sierra's primary fire will automatically curve and track Pharah through the air. Because aerial evasion is completely useless against tracking bullets, Pharah must immediately use Jet Dash to drop behind hard environmental cover until the 5-second mark expires.Do not assume you are safe simply because you are high up. Sierra's Anchor Drone allows her to grapple vertically to directly contest the skybox, a threat heavily amplified if she uses the Full Flight Minor Perk to increase her grapple range by 25%. If Sierra equips the Locked In Major Perk, successfully marking Pharah grants her an immediate 20% attack speed boost, melting Pharah out of the sky almost instantly. Pharah must utilize stealthy flanks to ambush Sierra, securing two quick direct hits before the Tracking Shot can be cast.
 
@@ -230,43 +236,43 @@
 
 #### Ana
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Ana are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: EXTREMELY HIGH PRIORITY TARGET | HIGH RISK Matchup details for Ana are currently missing. You can help the Overwatch Wiki by adding them!
 
 **Team Synergy**: TBA SYNERGY Team synergy details with Ana are currently missing. You can help the Overwatch Wiki by adding them!
 
 #### Baptiste
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Baptiste are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: HIGH PRIORITY TARGET | HIGH RISK Matchup details for Baptiste are currently missing. You can help the Overwatch Wiki by adding them!
 
 **Team Synergy**: TBA SYNERGY Team synergy details with Baptiste are currently missing. You can help the Overwatch Wiki by adding them!
 
 #### Brigitte
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Brigitte are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: EXTREMELY HIGH PRIORITY TARGET | LOW RISK Matchup details for Brigitte are currently missing. You can help the Overwatch Wiki by adding them!
 
 **Team Synergy**: TBA SYNERGY Team synergy details with Brigitte are currently missing. You can help the Overwatch Wiki by adding them!
 
 #### Illari
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Illari are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: HIGH PRIORITY TARGET | HIGH RISK Matchup details for Illari are currently missing. You can help the Overwatch Wiki by adding them!
 
 **Team Synergy**: TBA SYNERGY Team synergy details with Illari are currently missing. You can help the Overwatch Wiki by adding them!
 
 #### Jetpack Cat
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Jetpack Cat are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: LOW PRIORITY TARGET | EXTREME RISK Matchup details for Jetpack Cat are currently missing. You can help the Overwatch Wiki by adding them!
 
 **Team Synergy**: TBA SYNERGY Team synergy details with Jetpack Cat are currently missing. You can help the Overwatch Wiki by adding them!
 
 #### Juno
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Juno are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: EXTREMELY HIGH PRIORITY TARGET | EXTREME RISK You have to land two direct shots with catch her off guard as fast as possible. Otherwise, Juno have All THE TOOLS SHE NEED to defeat you. As you're more often to miss your shot because her flying movement (Lift Off Perk make her even harder to hit). And her hitscan plus Pulsar Torpedoes will always hit you unless you have to find cover (Faster Blaster Perk make her remove you even more faster with automatic shot). Overall Juno is very bad matchup for Pharah.
 
 **Team Synergy**: TBA SYNERGY Team synergy details with Juno are currently missing. You can help the Overwatch Wiki by adding them!
 
 #### Kiriko
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Kiriko are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: EXTREMELY HIGH PRIORITY TARGET | MEDIUM RISK Matchup details for Kiriko are currently missing. You can help the Overwatch Wiki by adding them!
 
 **Team Synergy**: TBA SYNERGY Team synergy details with Kiriko are currently missing. You can help the Overwatch Wiki by adding them!
 
@@ -284,9 +290,9 @@
 
 #### Mercy
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Mercy are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: HIGH PRIORITY TARGET | HIGH RISK Matchup details for Mercy are currently missing. You can help the Overwatch Wiki by adding them!
 
-**Team Synergy**: TBA SYNERGY Team synergy details with Mercy are currently missing. You can help the Overwatch Wiki by adding them!
+**Team Synergy**: GOOD SYNERGY Team synergy details with Mercy are currently missing. You can help the Overwatch Wiki by adding them!
 
 #### Mizuki
 
@@ -311,3 +317,4 @@
 **Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Zenyatta are currently missing. You can help the Overwatch Wiki by adding them!
 
 **Team Synergy**: TBA SYNERGY Team synergy details with Zenyatta are currently missing. You can help the Overwatch Wiki by adding them!
+

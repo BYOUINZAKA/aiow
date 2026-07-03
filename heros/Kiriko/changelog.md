@@ -8,19 +8,19 @@ Protection Suzu offers strong defensive utility across many scenarios. Removing 
 
 ### 14 Apr 2026
 
-Kiriko's mobility has been reduced to limit her ability to escape from long distances and require her to play closer to her teammates. To help offset this change, we're increasing the cadence of Healing Ofuda to support her overall effectiveness despite the mobility reduction. Swift Step Teleport range reduced from 35 to 30 meters. Healing Ofuda Fire rate increased from 5 to 7 per second.
+Kiriko’s mobility has been reduced to limit her ability to escape from long distances and require her to play closer to her teammates. To help offset this change, we’re increasing the cadence of Healing Ofuda to support her overall effectiveness despite the mobility reduction. Swift Step Teleport range reduced from 35 to 30 meters. Healing Ofuda Fire rate increased from 5 to 7 per second.
 
 ### 10 Feb 2026
 
-Kiriko's healing can feel inconsistent for allies at range or moving quickly. Increasing Healing Ofuda's projectile speed improves reliability while retaining its identity. Swift Step previously gave Kiriko multiple self-cleansing options, making her difficult to eliminate. Removing the cleanse on Swift Step preserves its mobility value while improving counterplay. Healing Ofuda Projectile speed increased from 18 to 24. Swift Step No longer cleanses on use. Foxtrot – Major Perk Removed increased cooldown recovery buff Movement speed buff duration increased from 2 to 4 seconds
+Kiriko’s healing can feel inconsistent for allies at range or moving quickly. Increasing Healing Ofuda’s projectile speed improves reliability while retaining its identity. Swift Step previously gave Kiriko multiple self-cleansing options, making her difficult to eliminate. Removing the cleanse on Swift Step preserves its mobility value while improving counterplay. Healing Ofuda Projectile speed increased from 18 to 24. Swift Step No longer cleanses on use. Foxtrot – Major Perk Removed increased cooldown recovery buff Movement speed buff duration increased from 2 to 4 seconds
 
 ### 9 Dec 2025
 
-Kiriko's Kunai has strong damage output given its high critical damage and lack of falloff. Reducing projectile size increases the accuracy requirement while maintaining her lethality. Kunai Base projectile size reduced from 0.15 to 0.12.
+Kiriko’s Kunai has strong damage output given its high critical damage and lack of falloff. Reducing projectile size increases the accuracy requirement while maintaining her lethality. Kunai Base projectile size reduced from 0.15 to 0.12.
 
 ### 11 Nov 2025
 
-Kiriko's Ultimate remains one of the most powerful in the game because of its large area and the value it provides to her team. Increasing its cost brings its time to earn more in line with its impact. Kitsune Rush Ultimate cost increased by 8%
+Kiriko’s Ultimate remains one of the most powerful in the game because of its large area and the value it provides to her team. Increasing its cost brings its time to earn more in line with its impact. Kitsune Rush Ultimate cost increased by 8%
 
 ### 14 Oct 2025
 
@@ -100,13 +100,17 @@ NEW HERO Kiriko (Support)
 
 ## Overwatch Stadium
 
+### 16 Jun 2026
+
+Two-Zu has been contentious for most of Stadium's lifetime. We're removing it since it has been generically too useful regardless of build, and we've made further changes aimed at making Kiriko's powers more specialized to promote more build diversity. Clone Conjuration - Power Clone now triggers Powers. Clone Damage and Healing reduced to 75% less (down from 65% less). Crossing Guard - Power Removed. Donut Delivery - Power Reworked to Power (from Item). Removed 5% Cooldown Reduction. Foxy Fireworks - Power Reworked from "After reloading, your next 3 [Kunai] explode on contact, dealing 20 damage to nearby enemies" to "After using an ability or gadget, your next 3 [Kunai] explode on contact, dealing 20 damage to nearby enemies". Fleet Foot - Power Removed Increased Cooldown if Swift Step with no target. Added "Range is reduced by 50% when used without a target." Minimum Range is now 0m (Down from 5m). Good Fortune - Power New Kunai hits launch 3 [Healing Ofuda] to an ally in front of you. Our Bikes - Power Reworked to Power (from Item). Added "After using [Kitsune Rush], refresh all other ability cooldowns." Self-Care - Power Self Healing per Ofuda reduced to 2% of Max Life (Down from 3%). Talisman of Life - Power Reworked to Power (from Item). Added "For each ally affected, reduce [Swift Step]'s cooldown by 1s." Removed 15% Ability Power. Triple Threat - Power Removed.
+
 ### 16 Sep 2025
 
-Developer comments: We've trimmed the numbers so talismans aren't quite so magical, and donuts aren't quite so nutritious. Sometimes too many sprinkles really are a bad thing. Donut Delivery - Epic Ability Hero Item Cooldown Reduction decreased to 5% (Down from 10%). Healing decreased to 80 (Down from 120). Talisman of Life - Epic Survival Hero Item Ability Power decreased to 15% (Down from 20%). Overhealth decreased to 80 (Down from 100).
+Developer comments: We’ve trimmed the numbers so talismans aren’t quite so magical, and donuts aren’t quite so nutritious. Sometimes too many sprinkles really are a bad thing. Donut Delivery - Epic Ability Hero Item Cooldown Reduction decreased to 5% (Down from 10%). Healing decreased to 80 (Down from 120). Talisman of Life - Epic Survival Hero Item Ability Power decreased to 15% (Down from 20%). Overhealth decreased to 80 (Down from 100).
 
 ### 22 Jul 2025
 
-Developer Comments: Kiriko's clone is reworked to serve a more utility-focused role, rather than functioning as the overly lethal auto-turret it once was. This change should help her contribute more reliably to team utility and generate Stadium Cash more consistently. In addition, Fleet Foot has been updated based on popular feedback, requiring a bit more commitment when diving into the backline, reinforcing the risk-reward dynamic of aggressive plays. Clone Conjuration - Power Now the Clone's heal and damage contributes to earning Stadium Cash. Now there is a short delay before the Clone starts healing or dealing damage after being spawned. Clone's health has been reduced and can be increased by Ability Power. Fleet Foot - Power Swift Step cooldown is increased by 30% when used without a target. Foxy Fireworks - Power Projectile speed is now the same as regular kunai.
+Developer Comments: Kiriko’s clone is reworked to serve a more utility-focused role, rather than functioning as the overly lethal auto-turret it once was. This change should help her contribute more reliably to team utility and generate Stadium Cash more consistently. In addition, Fleet Foot has been updated based on popular feedback, requiring a bit more commitment when diving into the backline, reinforcing the risk-reward dynamic of aggressive plays. Clone Conjuration - Power Now the Clone's heal and damage contributes to earning Stadium Cash. Now there is a short delay before the Clone starts healing or dealing damage after being spawned. Clone's health has been reduced and can be increased by Ability Power. Fleet Foot - Power Swift Step cooldown is increased by 30% when used without a target. Foxy Fireworks - Power Projectile speed is now the same as regular kunai.
 
 ### 8 Jul 2025
 
@@ -118,7 +122,7 @@ We have identified that Kiriko's clone is causing significant gameplay disruptio
 
 ### 24 Jun 2025
 
-Developer Comments: Soothing Step was designed to be a core part of Kiriko's ability power-focused build, enabling her to serve as a highly mobile healer. This update brings it more in line with other build options while reinforcing her role as a capable burst healer in fast-paced fights. Additionally, Self-Care has been redesigned—both to address a bug and to make its healing more accurately reflect Kiriko's healing output. Soothing Step - Power Increased Healing to 120 (Up from 80). Replaced stat: From 10% Ability power to 10% Cooldown reduction. Triple Threat - Power Spread reduced by 50%. Self-Care Redesigned to: When you use Healing Ofuda, each Ofuda thrown heals you for 3% of max life.
+Developer Comments: Soothing Step was designed to be a core part of Kiriko’s ability power-focused build, enabling her to serve as a highly mobile healer. This update brings it more in line with other build options while reinforcing her role as a capable burst healer in fast-paced fights. Additionally, Self-Care has been redesigned—both to address a bug and to make its healing more accurately reflect Kiriko’s healing output. Soothing Step - Power Increased Healing to 120 (Up from 80). Replaced stat: From 10% Ability power to 10% Cooldown reduction. Triple Threat - Power Spread reduced by 50%. Self-Care Redesigned to: When you use Healing Ofuda, each Ofuda thrown heals you for 3% of max life.
 
 ### 29 May 2025
 

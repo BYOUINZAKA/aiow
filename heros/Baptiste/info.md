@@ -1,20 +1,22 @@
 # Baptiste - Info
 
+> 资料更新时间：2026-07-03
+
 ## Base Stats
 
-- **Real name**: Jean-Baptiste Augustin
-- **Status**: Active
-- **Birth**: March 12th[1]
-- **Age**: 38 (Overwatch 2)[1]36 (Overwatch)[2]
-- **Nationality**: Haitian
-- **Occupation**: Combat medic
-- **Base**: Tortuga, Haiti (formerly)Watchpoint: Gibraltar
-- **Affiliation**: Caribbean Coalition (formerly), Talon (formerly)Overwatch
-- **Relations**: Several cousins[3]
-- **Role**: Support
-- **Sub-Role**: Tactician
-- **Health**: 250
-- **Perk level up**: 2,400 XP (Minor) 5,830 XP (Major)
+- **Real name:** Jean-Baptiste Augustin
+- **Status:** Active
+- **Birth:** March 12th
+- **Age:** 38 (Overwatch 2)36 (Overwatch)
+- **Nationality:** Haitian
+- **Occupation:** Combat medic
+- **Base:** Tortuga, Haiti (formerly)Watchpoint: Gibraltar
+- **Affiliation:** Caribbean Coalition (formerly), Talon (formerly)Overwatch
+- **Relations:** Several cousins
+- **Role:** Support
+- **Sub-Role:** Tactician
+- **Health:** 250
+- **Perk level up:** 2,400 XP (Minor) 5,830 XP (Major)
 
 ## Abilities
 
@@ -22,7 +24,7 @@
 
 #### Sub-Role: Tactician
 - **Type**: Passive Ability
-- **Effect**: You can gain excess ultimate charge, which carries over after using your ultimate ability.
+- **Effect**: Store excess ultimate charge.
 - **Additional details:** 
   - Tacticians can charge up to 25% of their next ultimate after reaching 100%.
   - This is visible from an orange bar above the ultimate icon in the bottom-middle of the screen.
@@ -61,7 +63,7 @@
 - **Effect**: Three-round burst gun.
 - **Interactions**: Ignores barriers., Ignores Defense Matrix/Kinetic Grasp., Ignores Deflect/Javelin Spin., Ignores damage boosts., Ignores Amplification Matrix.
 - **Keywords**: critical, hitscan
-- **Description**: Baptiste's three-round-burst Biotic Launcher rewards accuracy and recoil control with significant damage output.
+- **Description**: Baptiste’s three-round-burst Biotic Launcher rewards accuracy and recoil control with significant damage output.
 - **Additional details:** 
   - Damage per second: ~127.5 while firing (109 overall w/reload)
   - Baptiste's crosshair moves up as he fires, then comes back down after firing.
@@ -90,7 +92,7 @@
   - Reloading Biotic Launcher replenishes the ammo for both the primary and alternate fire.
   - Baptiste can alternate between the two modes of fire. There is a 0.144 seconds recovery to use primary fire after firing.
   - There is a 0.144 seconds recovery to use primary fire after firing.
-  - The projectile can be destroyed while in air by Defense Matrix, Kinetic Grasp, Power Matrix and Javelin Spin and reflected by Deflect, but the explosion is unaffected.
+  - The projectile can be destroyed while in air by Defense Matrix, Kinetic Grasp, Power Matrix, Javelin Spin and Kekkai Sanctuary and reflected by Deflect, but the explosion is unaffected.
   - Amplification Matrix affects all healing dealt, if the projectile passes through it. Splash healing alone going through is not amplified.
   - Projectile does not collide with fences and other breakables.
 
@@ -165,7 +167,7 @@
   - This includes abilities that travel as a projectile but deal damage/healing in an AoE or as a DoT/HoT, such as Blizzard, Dynamite and Biotic Orb (note that it does not change the total damage/healing for Biotic Orb, just the rate of damage/healing), as long as (and only if) the projectile passes through.
   - This does not include Brigitte's Repair Pack and Zenyatta's Orb of Harmony/Discord.
   - You can tell if your projectile has been successfully amplified, as there is an associated sound effect and visual effect.
-  - Cannot amplify the damage of melee-based projectiles such as Chain Hook or Whip Shot.
+  - Cannot amplify the damage of melee-based projectiles such as Chain Hook, Whip Shot or Binding Chain.
   - Amplification Matrix does not actually double final damage/healing, but increases base damage dealt by an additional 100%. When combined with other amplification abilities, they are added together. For example, Amplification Matrix (+100%) and Mercy's Damage Boost (+25%) will result in +125% damage (225% damage overall).
   - If Amplification Matrix is placed on a temporary surface, such as Petal Platform, it will remain suspended in midair after the surface disappears. Conversely, if it is placed on a moving surface, such as the payload, it will move with that surface.
   - Can be destroyed by EMP.
@@ -181,23 +183,14 @@ A Minor Perk can be chosen at level 2.
 #### Assault Burst
 - **Type**: Minor Perk
 - **Effect**: Regenerative Burst now provides Baptiste with 20% increased attack speed for 3 seconds.
+- **Additional details:** 
+  - Damage per second: 153 while firing (130.8 overall w/reload)
+  - Healing per second: 79.99 - 119.99 (indirect - direct) while firing (68.51 - 102.77 overall w/reload)
 
 #### Expanded Field
 - **Type**: Minor Perk
 - **Radius**: 5 → 6.5 meters
 - **Effect**: Immortality Field radius increased by 30%.
-
-#### Field Medicine
-- **Type**: Minor Perk
-- **Effect**: Immortality Field restores 80 health to nearby allies and 40 health to Baptiste when destroyed.
-- **Additional details:** 
-  - Removed in Season 18.
-
-#### Biotic Reloader
-- **Type**: Minor Perk
-- **Effect**: Hitting an entire three-round burst reloads a healing projectile. Healing projectile direct hits reloads 3 primary fire ammo.
-- **Additional details:** 
-  - Removed in Reign of Talon Season 1
 
 ### Major Perks
 
@@ -210,7 +203,8 @@ A Major Perk can be chosen at level 3.
 - **Rate of fire**: 1.33 shots/s
 - **Ammo**: 3
 - **Max. range**: 60 meters
-- **Effect**: Using any ability triggers Baptiste's Shoulder Turret, periodically firing up to 3 shots at allies, each restoring 25 health.
+- **Projectile radius**: 0.03 meters
+- **Effect**: Using any ability triggers Baptiste's Shoulder Turret, periodically firing up to 3 shots at allies, each restoring 40 health.
 - **Interactions**: Ignores barriers., Ignores Defense Matrix/Kinetic Grasp., Ignores Deflect/Javelin Spin., Ignores damage boosts., Ignores Amplification Matrix.
 - **Additional details:** 
   - Shots target the allied hero with lowest health.
@@ -227,3 +221,4 @@ A Major Perk can be chosen at level 3.
 - **Effect**: While airborne from Exo Boots, use (SPACE) to dash horizontally.
 - **Additional details:** 
   - Cannot be used if airborne through any other means than Exo Boots.
+

@@ -10,7 +10,7 @@
 
 #### Doomfist
 
-**Match-Up**: You are able to counter Doomfist relatively well if you are paying attention to him. His abilities don't do enough damage to kill you instantly and you can negate most of it with your barriers. Be careful though, you can still be knocked back by his Rocket Punch and other abilities even while your barrier is active. If he uses his ultimate, stand right where he is going to land and use your barrier. This will cause all the damage to go to your barrier and will protect everyone in the area.
+**Match-Up**: You are able to counter Doomfist reletively well if you are paying attention to him. His abilities don't do enough damage to kill you instantly and you can negate most of it with your barriers. Be careful though, you can still be knocked back by his Rocket Punch and other abilities even while your barrier is active. If he uses his ultimate, stand right where he is going to land and use your barrier. This will cause all the damage to go to your barrier and will protect everyone in the area.
 
 **Team Synergy**: Enemies trapped in a Graviton Surge are ideal targets for Meteor Strike. Once all targets are lined up in the center ring, he can inflict 300 HP of damage, killing all squishy targets.
 
@@ -58,7 +58,7 @@
 
 #### Winston
 
-**Match-Up**: Winston's constant mobility makes him capable of eaching you or your teammates with ease. His auto-multitargeting Tesla Cannon can harm both you and your teammates when you are clustered together. His Barrier Projector will protect himself from any harm he may take from your Particle Cannon, and it will be difficult to shatter when you are at low Energy. However, the situation will improve should you gain more Energy, as you can easily outdamage him after he's landed with Jump Pack if you're near his landing area. While your Particle Barrier won't absorb much energy from Winston's Tesla Cannon, it will leave him few means of retaliating while you open fire on him. Winston's Jump Pack can't be used to escape from your Graviton Surge, which is especially useful when he activates Primal Rage. Try to stay close to your team, and you will be able to handle Winston fine.
+**Match-Up**: Winston's constant mobility makes him capable of eaching you or your teammates with ease. His auto-multitargeting Tesla Cannon can harm both you and your teammates when you are clustered together. His Barrier Projector will protect himself from any harm he may take from your Particle Cannon, and it will be difficult to shatter when you are at low Energy. However, the situation will improve should you gain more Energy, as you can easily outdamage him after he's landed with Jump Pack if you're near his landing area. While your Particle Barrier won't absorb much energy from Winston’s Tesla Cannon, it will leave him few means of retaliating while you open fire on him. Winston’s Jump Pack can’t be used to escape from your Graviton Surge, which is especially useful when he activates Primal Rage. Try to stay close to your team, and you will be able to handle Winston fine.
 
 **Team Synergy**: Winston needs to be close to his enemies in order to be useful, so make sure to keep an eye on him when he leaps in and give him a barrier. Just make sure he has not used his Barrier Projector yet or it has been destroyed.
 
@@ -221,3 +221,4 @@
 **Match-Up**: Zenyatta is a dire threat at range with his highly accurate Orbs of Destruction and his damage-amplifying Orb of Discord. However, his low mobility means that he won't be able to escape if you catch him off guard. You also lack mobility, though, so you'll need to take creative routes to flank him and will be incapable of chasing him if he flees. You shouldn't be flanking unless you're with your team, though, so better to leave Zenyatta for teammates who can handle him better. Your Barriers will remove Orb of Discord from yourself or an ally, but once your Barrier wears off, he can immediately reapply his Orb. While Zenyatta can't escape Graviton Surge with Transcendence, he can use it to protect all of his allies trapped in it from enemy attacks or Ultimates such as Dragonstrike or Death Blossom; try to kill Zenyatta before attempting a big play with Graviton Surge, or if you have a friendly Sombra, have her hack him prior to using your Ultimate.
 
 **Team Synergy**: If you find yourself trapped in a Graviton Surge, a friendly Transcendence will keep you alive (most of the time) with its high healing out. Also, discorded targets are easier to melt down with your attacks.
+

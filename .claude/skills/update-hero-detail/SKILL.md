@@ -177,9 +177,11 @@ follow these formatting rules:
 - Use the existing file headers (e.g., `# D.Va - Info`).
 - Replace `(TODO: ...)` placeholders with the extracted content.
 - For `info.md`, structure as:
+  - File header with hero name and a **source update timestamp** (`> 资料更新时间：YYYY-MM-DD`) immediately below the H1.
   - `## Base Stats` — from Game info (Role, Health, Armor, etc.).
   - `## Abilities` — from Abilities section (group by Passive / Weapons / Special / Ultimate).
   - `## Perks` — from Perks section (Minor at level 2, Major at level 3).
+- Update the timestamp every time the hero detail is refreshed, even if the wiki content appears unchanged.
 - For `synergy.md`, group by role (`### Tank`, `### Damage`, `### Support`) and
   each hero as `#### HeroName` with `**Match-Up**:` and `**Team Synergy**:`.
 - For `changelog.md`, group by sub-section (`## Overwatch PvP`, `## Overwatch

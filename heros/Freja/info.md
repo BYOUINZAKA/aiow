@@ -1,22 +1,23 @@
 # Freja - Info
 
+> 资料更新时间：2026-07-03
+
 ## Base Stats
 
 - **Real name**: Freja Skov
-- **Aliases**: Gefn[2]
+- **Aliases**: Gefn
 - **Status**: Active
-- **Birth**: September 6th[2]
-- **Age**: 34[2]
+- **Birth**: September 6th
+- **Age**: 34
 - **Nationality**: Danish
 - **Occupation**: Search and rescue specialist (formerly)Bounty hunter
-- **Base**: Copenhagen, Denmark (formerly)[2]Unknown[2]
+- **Base**: Copenhagen, Denmark (formerly)Unknown
 - **Affiliation**: Danish Armed Forces (formerly)Overwatch Search and Rescue (formerly)Talon
 - **Relations**: Skov (mother)
 - **Role**: Damage
 - **Sub-Role**: Recon
 - **Health**: 225
 - **Perk level up**: 1,800 XP (Minor) 4,000 XP (Major)
-- **Stadium**: Stadium page
 
 ## Abilities
 
@@ -25,7 +26,7 @@
 #### Sub-Role: Recon
 - **Type**: Passive Ability
 - **Duration**: 3.5 seconds
-- **Effect**: You detect enemies below half health through walls after damaging them.
+- **Effect**: Damaging enemies below half health reveals them.
 - **Additional details:** 
   - The duration starts from the last instance of damage you dealt to them, so long as they are below half health.
 
@@ -74,6 +75,7 @@
 - **Duration**: 1 second (slowdown)
 - **Radius**: 0.6 - 2.5 meters (falloff start - max)
 - **Mov. speed penalty**: -80% (on ground)-85% (in air)-35% (after slowdown)
+- **Knockback speed**: 1.1 m/s
 - **Projectile speed**: 125 m/s
 - **Projectile radius**: 0.175 meters
 - **Spread**: None
@@ -156,30 +158,6 @@ A Minor Perk can be chosen at level 2.
 - **Movement speed**: 23.3 m/s (horizontal input)12.3 m/s (upward, no input)
 - **Effect**: Quick Dash distance is increased by 20%.
 
-#### Frost Bolts
-- **Type**: Minor Perk
-- **Duration**: 2 seconds
-- **Movement slow**: -20%
-- **Effect**: Enemies hit by 3 regular bolts in quick succession are slowed by 20% for 2 seconds.
-- **Additional details:** 
-  - Removed in Season 18.
-  - The counter resets if the player is not hit again within 0.5 seconds. Missing a shot does not reset the counter.
-  - Cannot trigger again on the same target until the slow has ended.
-
-#### Tracking Instinct
-- **Type**: Minor Perk
-- **Effect**: Critical health enemies are revealed to you.
-- **Additional details:** 
-  - Removed in Season 18.
-  - Enemies revealed this way can be pinged through walls.
-
-#### Hunters Instinct
-- **Type**: Minor Perk
-- **Duration**: 3 seconds
-- **Effect**: Direct hits with Take Aim reveal enemies to Freja for 3 seconds.
-- **Additional details:** 
-  - Removed in Season 1: Conquest.
-
 ### Major Perks
 
 A Major Perk can be chosen at level 3.
@@ -192,11 +170,4 @@ A Major Perk can be chosen at level 3.
 #### Rising Winds
 - **Type**: Major Perk
 - **Effect**: Updraft gains an additional charge.
-
-#### Ready to Hunt
-- **Type**: Major Perk
-- **Duration**: 3 seconds
-- **Effect**: Updraft grants a temporary free use of Quick Dash.
-- **Additional details:** 
-  - Removed in Season 18.
 

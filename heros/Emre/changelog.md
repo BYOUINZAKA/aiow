@@ -2,9 +2,13 @@
 
 ## Overwatch PvP
 
+### 16 Jun 2026
+
+Emre’s ultimate generation rate is high due to his damage output and exceeds the impact of the ultimate. Increasing its cost better aligns its charge rate with its overall effectiveness. Override Protocol Ultimate cost increased 10%.
+
 ### 12 May 2026
 
-Emre's ability to sustain while applying consistent close-range pressure was exceeding intended levels. Reducing Siphon Blaster's healing conversion lowers survivability. Cyber Frag's minimum radius has also been reduced to require greater precision to get maximum value. Siphon Blaster Healing conversion reduced from 80% to 60%. Cyber Frag Radius of maximum explosion damage reduced from 2 to 1.5 meters.
+Emre’s ability to sustain while applying consistent close‑range pressure was exceeding intended levels. Reducing Siphon Blaster’s healing conversion lowers survivability. Cyber Frag’s minimum radius has also been reduced to require greater precision to get maximum value. Siphon Blaster Healing conversion reduced from 80% to 60%. Cyber Frag Radius of maximum explosion damage reduced from 2 to 1.5 meters.
 
 ### 14 Apr 2026
 

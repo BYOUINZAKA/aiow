@@ -10,7 +10,7 @@
 
 #### D.Va
 
-**Match-Up**: D.Va can prove the be a big nuisance to you. She can easily engage and disengage with her boosters and deny all your shots and your Energy Javelin ability with her Defense Matrix. Her damage output is very dangerous at close range, even with Fortify active, and her Self-Destruct can cause problems. While there are occasions in which you can win against a D.Va in her mech by yourself, try to get your team to help you with the process before she can disengage. If you manage to get her outside her mech though, she's child play; Try to deal with her quick before she can regroup with her team, which shouldn't be too hard considering her low health and lack of mobility. Remember that Energy Javelin posesses a stun, allowing you to interrupt D.Va's Call Mech if she uses it carelessly in your presence.
+**Match-Up**: D.Va can prove the be a big nuisance to you. She can easily engage and disengage with her boosters and deny all your shots and your Energy Javelin ability with her Defense Matrix. Her damage output is very dangerous at close range, even with Fortify active, and her Self-Destruct can cause problems. While there are occasions in which you can win against a D.Va in her mech by yourself, try to get your team to help you with the process before she can disengage. If you manage to get her outside her mech though, she’s child play; Try to deal with her quick before she can regroup with her team, which shouldn’t be too hard considering her low health and lack of mobility. Remember that Energy Javelin posesses a stun, allowing you to interrupt D.Va's Call Mech if she uses it carelessly in your presence.
 
 **Team Synergy**: (To be added)
 
@@ -22,7 +22,7 @@
 
 #### Reinhardt
 
-**Match-Up**: As Orisa, you can almost completely prevent an enemy Reinhardt from playing his game. You can use any of your abilites to negate his Charge, and if he tries to get close to take a swing at you, you can force him back with Energy Javelin or Javelin Spin. While you will have trouble destroying his barrier, with team support this shouldn't be much of an issue. If Reinhardt uses Earthshatter, try to interrupt it with Energy Javelin or use Fortify to prevent yourself from being stunned and prevent him from following up on your teammates. Try to stay at range when Reinhardt has Earthshatter, especially when you do not have Fortify, as getting hit at melee range with bonus damage can allow him to turn the tables on you, if you are caught off guard.
+**Match-Up**: As Orisa, you can almost completely prevent an enemy Reinhardt from playing his game. You can use any of your abilites to negate his Charge, and if he tries to get close to take a swing at you, you can force him back with Energy Javelin or Javelin Spin. While you will have trouble destroying his barrier, with team support this shouldn’t be much of an issue. If Reinhardt uses Earthshatter, try to interrupt it with Energy Javelin or use Fortify to prevent yourself from being stunned and prevent him from following up on your teammates. Try to stay at range when Reinhardt has Earthshatter, especially when you do not have Fortify, as getting hit at melee range with bonus damage can allow him to turn the tables on you, if you are caught off guard.
 
 **Team Synergy**: (To be added)
 
@@ -96,19 +96,19 @@
 
 #### Junkrat
 
-**Match-Up**: Having a big hitbox and lacking mobility, an encounter with an enemy Junkrat is very unfortunate: Your Fortify will do very little difference, should the enemy Junkrat focus on you, and he can save himself from environmental hazards with his Concussion Mine. It's also way easier for him to retreat a fight should it not go well for him. Try not to face a Junkrat head on and keep a fair distance to make it harder for him to hit you consistently. If he gets too close though, Javelin Spin will render him unable to retaliate with his mines, and can threaten a kill by pushing him into a wall and following up with Energy Javelin. During RIP-Tire, use Fortify to mitigate the explosion damage and try to shoot the tire down before it explodes.
+**Match-Up**: Having a big hitbox and lacking mobility, an encounter with an enemy Junkrat is very unfortunate: Your Fortify will do very little difference, should the enemy Junkrat focus on you, and he can save himself from environmental hazards with his Concussion Mine. It’s also way easier for him to retreat a fight should it not go well for him. Try not to face a Junkrat head on and keep a fair distance to make it harder for him to hit you consistently. If he gets too close though, Javelin Spin will render him unable to retaliate with his mines, and can threaten a kill by pushing him into a wall and following up with Energy Javelin. During RIP-Tire, use Fortify to mitigate the explosion damage and try to shoot the tire down before it explodes.
 
 **Team Synergy**: (To be added)
 
 #### Mei
 
-**Match-Up**: Your Fortify ability will make you unable to be frozen during her ultimate, however, when you use Fortify you should try to get near teammates that can handle her better rather than keep fighting her yourself. Due to Mei's Cryo-Freeze ability, she can usually win a one-on-one fight with you or leave you with small health. Mind your positioning, as her Ice Wall can cut you off when try to retreat, and she can also use it to retreat herself. If she's at low health and has used Cryo-Freeze recently, you can go for the kill.
+**Match-Up**: Your Fortify ability will make you unable to be frozen during her ultimate, however, when you use Fortify you should try to get near teammates that can handle her better rather than keep fighting her yourself. Due to Mei’s Cryo-Freeze ability, she can usually win a one-on-one fight with you or leave you with small health. Mind your positioning, as her Ice Wall can cut you off when try to retreat, and she can also use it to retreat herself. If she’s at low health and has used Cryo-Freeze recently, you can go for the kill.
 
 **Team Synergy**: (To be added)
 
 #### Pharah
 
-**Match-Up**: There's very little you can do to counter an enemy Pharah, shooting her in the sky will prove to be a waste of time, don't bother trying to take her down and leave her to your teammates instead.
+**Match-Up**: There’s very little you can do to counter an enemy Pharah, shooting her in the sky will prove to be a waste of time, don’t bother trying to take her down and leave her to your teammates instead.
 
 **Team Synergy**: (To be added)
 

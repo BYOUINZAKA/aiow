@@ -4,16 +4,26 @@ Torbjörn is the tool-tip damage-dealer that has most abilities which are useful
 
 ### Weapons & Abilities
 
-Rivet Gun: Torbjörn's primary weapon. This gun is an arcing weapon but packs a punch. Rivet Gun has two firing modes: a single arc projectile, and a shotgun fire. Both modes can headshot. The primary fire has a bit of a slow fire rate. Try to aim for body shots to maximize accuracy. The secondary fire sends a burst of ammo out. While there are 10 bullets per shot, it costs only 3 rounds.
+Rivet Gun: Torbjörn's primary weapon. This gun is an arcing weapon but packs a punch. Rivet Gun has two firing modes: a single arc projectile, and a shotgun fire. Both modes can headshot.
 
-Forge Hammer: Torbjörn's secondary weapon. The hammer is a useful tool as it heals turrets for 50 health per swing. As a last resort, this can be used as a weapon. The Forge Hammer can only heal Torbjörn's own turret; it can't heal turrets other than than the player's. The swing speed is relatively low, so it is not recommended to use it as a weapon.
+Forge Hammer: Torbjörn's secondary weapon. The hammer is a useful tool as it heals turrets for 50 health per swing. As a last resort, this can be used as a weapon.
 
-Deploy Turret: Torbjörn builds a turret that automatically locks on to enemies. The turret takes some time to fully deploy; it can be destroyed while deploying. The turret can only be healed via the Forge Hammer.
+Deploy Turret: Torbjörn builds a turret that automatically locks on to enemies.
 
-Overload: Torbjörn gains overhealth as well as attack, reload, and movement speed. Use to save yourself with temporary overhealth or body block your turret from damage. Although Overload increases reload speed, it is preferable to reload before activating Overload to better utilize the attack speed. Overload grants Torbjörn a small increase in movement speed that could save you from certain Ultimates.
+Overload: Torbjörn gains overhealth as well as attack, reload, and movement speed.
 
-Molten Core (Ultimate): Torbjörn's Ultimate ability. Torbjörn throws multiple orbs of molten lava that spread out when they hit the floor. Torbjörn can place up to 10 pools of molten lava that do not add up in damage, so spread them out as much as possible, either in one large area or multiple choke points. Molten Core does extra damage against armor, so it works well against tanks and Brigitte's Ultimate.
+Molten Core (Ultimate): Torbjörn's Ultimate ability. Torbjörn throws multiple orbs of molten lava that spread out when they hit the floor.
 
 ### General strategies
 
-Players are advised to know the map well, in order to deploy his gear the most effectively.[3] Torbjörn is most commonly used on Defense because of his ability to cover choke-points so effectively. One option on Attack is to deploy your turrets on top of a payload, effectively creating a mobile turret. While many players focus on Torbjörn's turret, it should be noted that Torbjörn himself deals a considerable amount of damage - his shotgun alt-fire does massive damage at close range, and his ordinary fire does a not-inconsiderable amount of damage, especially with a headshot. It is important to make full use of both Torbjörn himself as well as his turret; focusing too much on using your turret will result in a lesser contribution to the team. When using Molten Core, try to spread it out as much as possible, as overlapping pools don't add extra damage. Molten Core does more damage against armor than other forms of health. A common mistake players make is they will sometimes stay by their turret and constantly use the Forge Hammer. This can be a good idea to use for making sure the turret survives. However, it can leave you vulnerable to Pharahs or Junkrats, as their explosives will damage you and the turret. Remember that Deploy Turret has a very quick cool-down (10s). Change your turret's position often to catch enemies off guard.
+Players are advised to know the map well, in order to deploy his gear the most effectively.
+
+Torbjörn is most commonly used on Defense because of his ability to cover choke-points so effectively. One option on Attack is to deploy your turrets on top of a payload, effectively creating a mobile turret.
+
+While many players focus on Torbjörn's turret, it should be noted that Torbjörn himself deals a considerable amount of damage - his shotgun alt-fire does massive damage at close range, and his ordinary fire has solid range and does a not-inconsiderable amount of damage, especially with a headshot. It is important to make full use of both Torbjörn himself as well as his turret; focusing too much on using your turret will result in a lesser contribution to the team.
+
+When using Molten Core, try to spread it out as much as possible, as overlapping pools don't add extra damage. Molten Core does more damage against armor than other forms of health.
+
+A common mistake players make is they will sometimes stay by their turret and constantly use the Forge Hammer. This can be a good idea to use for making sure the turret survives. However, it can leave you vulnerable to Pharahs or Junkrats, as their explosives will damage you and the turret.
+
+Remember that Deploy Turret has a very quick cool-down (10s). Change your turret's position often to catch enemies off guard.

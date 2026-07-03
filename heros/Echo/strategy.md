@@ -42,4 +42,3 @@ Communication
 
 - Like Pharah, Echo makes for an excellent scout due to her ability to get a bird's-eye-view of the battlefield. On many maps, Echo can fly high enough to peek over obstacles and get an idea of where the enemy team is grouping up/going to push through.
 - If your Sticky Bombs seriously injure a target, but you can't follow-up with your Focusing Beam, call out the target for your team to follow up on
-

@@ -4,31 +4,31 @@
 
 #### D.Va
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for D.Va are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK D.Va can quickly close the distance on you thanks to her boosters, and her Defense Matrix can soak up all of your attacks, including your ultimate. However, your Siphon Blaster is a great get-off-me tool to use against her, as her large stature makes her extremely easy to hit with it once her Matrix ends. In general, she is a sitting duck without Matrix, so focus on poking her from distance to try and force her to waste it while remaining mobile yourself and not allowing her to get the drop on you with her boosters.
 
 **Team Synergy**: TBA SYNERGY Team synergy details with D.Va are currently missing. You can help the Overwatch Wiki by adding them!
 
 #### Domina
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Domina are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Domina's barrier can block your damage for an extended period of time, since your bursts will have to contend with each individual panel instead of having a set health bar, wasting a lot of your time. Without it, however, she is extremely easy to shoot down, and her lack of mobility makes it difficult for her to avoid your Cyber Frags or Siphon Blaster. Still, try not to get too close to her, as her Sonic Repulsors can potentially set you up for a quick death.
 
 **Team Synergy**: TBA SYNERGY Team synergy details with Domina are currently missing. You can help the Overwatch Wiki by adding them!
 
 #### Doomfist
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Doomfist are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Much like D.Va, Doom excels at getting in your face and harassing you. Thankfully, though, your Siphon Blaster gives you all the edge you need against him: the increased jump and movement speed lets you easily kite him and avoid his punches, slams or ultimate, and the lifesteal lets you heal up what miniscule damage he'll be able to throw your way without it. Against Doom, always play around when Siphon Blaster is available: if you have it, feel free to take riskier engagements with him, but if not, stay well away and have your team cover you.
 
 **Team Synergy**: TBA SYNERGY Team synergy details with Doomfist are currently missing. You can help the Overwatch Wiki by adding them!
 
 #### Hazard
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Hazard are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Hazard likes jumping in your face and harassing you, however much like Doomfist, your Siphon Blaster lets you avoid most of his deadlier tools while also letting you quickly heal up the damage he tries to throw your way. Stay well away when you can, save your Blaster for when fights with him start getting hairy, and avoid his ultimate at all costs: getting caught by it is almost certain doom for you.
 
 **Team Synergy**: TBA SYNERGY Team synergy details with Hazard are currently missing. You can help the Overwatch Wiki by adding them!
 
 #### Junker Queen
 
-**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Junker Queen are currently missing. You can help the Overwatch Wiki by adding them!
+**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Junker Queen lacks any mobility or defensive tools such as barriers or blocks, making it very easy for you to pump shots and grenades into her while she's in the open. In addition, your Siphon Blaster's increased mobility and lifesteal can allow you to do a good job of dueling her even if she sticks you with her knife. If you do get stuck and pulled toward her, save your Blaster for when she starts to pull you in: this will let you potentially jump away ASAP and give her less time to hit you, while also giving you a golden opportunity to fire away at her.
 
 **Team Synergy**: TBA SYNERGY Team synergy details with Junker Queen are currently missing. You can help the Overwatch Wiki by adding them!
 
@@ -165,6 +165,12 @@
 **Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Reaper are currently missing. You can help the Overwatch Wiki by adding them!
 
 **Team Synergy**: TBA SYNERGY Team synergy details with Reaper are currently missing. You can help the Overwatch Wiki by adding them!
+
+#### Shion
+
+**Match-Up**: TBA MATCHUP OR PRIORITY | TBA RISK Matchup details for Shion are currently missing. You can help the Overwatch Wiki by adding them!
+
+**Team Synergy**: TBA SYNERGY Team synergy details with Shion are currently missing. You can help the Overwatch Wiki by adding them!
 
 #### Sierra
 

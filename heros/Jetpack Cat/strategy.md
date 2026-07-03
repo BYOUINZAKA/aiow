@@ -1,31 +1,38 @@
 # Jetpack Cat - Strategy
 
 ### General
+
 - Utilize your high-mobility to your advantage. Whether it's finishing off opponents who try run away, or escaping a fight before they can catch you.
 - Try stay in your effective range: Biotic Pawjectiles has a range, so staying further than that would be pointless.
 
 ### Jetpack (Passive)
+
 - Position is key. Whilst you are in constant flight, it makes you more vulnerable to Hitscan heroes who can more easily track you if you stay in the open. Use environmental terrain and ally barriers to protect against this.
 - Don't stay miles in the air to avoid a fight, instead use your high mobility to enter and exit when appropriate.
 
 ### Biotic Pawjectiles
+
 - The closer you are to your target, the easier it is to hit them: boosting directly onto an enemy can help maximise your damage. Be careful not to use all your boost's energy, as you'll want to use it to escape if you get too low.
 
 ### Frenetic Flight
+
 - This is arguably one of the most powerful movement abilities in the Support role, as it's short energy-based cooldown allow you to zip around the battlefield at high speeds.
 - If safe, use the high speed to chase down low-health opponents who are trying to run away.
 - Since tethering to allies or opponents will cause the energy meter to recharge slower, try be at full energy when using Lifeline, so you can boost the attached target further.
 
 ### Lifeline
+
 - Coordinate with your team regarding this ability: offering to carry an ally during their ultimate can provide them with the positioning to better secure eliminations.
 - Be wary of your team's situation whilst tether to an ally, as it prevents you from using Biotic Pawjectiles to heal them. If necessary, disconnecting to heal an ally can save them.
 
 ### Purr
+
 - Purr is your only self-sustain, so try not to use it carelessly and avoid making risky plays when it's on cooldown.
 - It's the only healing ability that can be used during Lifeline, so if your tethered target is getting too low, use it to save them.
 - As the majority of the healing will come from the later end of the duration, try use the ability moments prior to your team taking significant damage to get the most of it.
 
 ### Catnapper
+
 - The target being grabbed can still attack you, so be careful who you target.
 - The impact causes a knockdown and stun which can interrupt channeled abilities (such as Resurrect or Coalescence).
 - If you want to drop an enemy off the map, but end up getting a target who could get back out/the enemy has heroes who can save them, you can lower them into the kill zone rather than dropping them.
