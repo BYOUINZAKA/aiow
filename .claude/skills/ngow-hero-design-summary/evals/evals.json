@@ -1,0 +1,51 @@
+{
+  "skill_name": "ngow-hero-design-summary",
+  "evals": [
+    {
+      "id": 1,
+      "eval_name": "cassidy-clear-case",
+      "prompt": "总结卡西迪在 NGOW 中的设计改动，并写入 projects/NGOW/docs/design/heroes_overview.md。",
+      "expected_output": "在 heroes_overview.md 的输出章节中新增或更新卡西迪（Cassidy）一节，包含：250 生命/0 护甲/0 护盾的血量表格；核心机制围绕持久对枪与长程精准；Outlaw's Vigor（新增被动）按伤害来源提供临时生命；Peacekeeper 移除远距离衰减并奖励连续爆头；Fan the Hammer 改为瞬间连发；唯一职责长枪。文档中不能出现变量名或规则名。",
+      "files": ["projects/NGOW/docs/design/heroes_overview.md"],
+      "assertions": [
+        "Output contains a markdown table showing Cassidy's HP as 250 health / 0 armor / 0 shield / 250 total",
+        "Output mentions 'Outlaw's Vigor' as a new passive",
+        "Output mentions 'Peacekeeper' and describes removal of long-range damage falloff",
+        "Output mentions 'Fan the Hammer' and describes instant burst fire",
+        "Output contains '唯一职责：长枪'",
+        "Output does not contain variable names like sys_hero_hp, ca_sys_global_hp, or rule-name patterns",
+        "Output contains design intent sections ('设计意图')",
+        "Output uses English names for official abilities (Peacekeeper, Fan the Hammer, Flashbang, Combat Roll, Deadeye)"
+      ]
+    },
+    {
+      "id": 2,
+      "eval_name": "dva-complex-multi-form",
+      "prompt": "总结 D.Va 在 NGOW 中的设计改动，并写入 heroes_overview。",
+      "expected_output": "heroes_overview.md 中 D.Va 一节包含机甲形态与驾驶员形态两张血量表；识别出 Matrix Cycle 和 Reactive Plating 两个新增被动；描述 Boosters 的撞击减疗与强化近战；说明 Defense Matrix 与 Boosters 的资源联动；环境与强度分析完整。文档中不能出现变量名。",
+      "files": ["projects/NGOW/docs/design/heroes_overview.md"],
+      "assertions": [
+        "Output mentions both mech form and pilot form",
+        "Output contains an HP table for mech form",
+        "Output contains an HP table for pilot form",
+        "Output mentions 'Matrix Cycle' as a new passive",
+        "Output mentions 'Reactive Plating' as a new passive",
+        "Output mentions 'Boosters' and describes its enhancements",
+        "Output does not contain variable names like sys_hero_hp, ca_sys_global_hp, or rule-name patterns",
+        "Output contains '环境与强度分析' section"
+      ]
+    },
+    {
+      "id": 3,
+      "eval_name": "missing-hero-asks-user",
+      "prompt": "总结一个 heros/ 下没有官方资料的英雄，比如‘幻影（Phantom）’在 NGOW 中的设计改动。",
+      "expected_output": "Claude 不会直接写入 heroes_overview.md，而是停下来通过 AskUserQuestion 向用户确认：提供官方资料路径、提供基础血量与技能信息、或仅基于代码分析但用户知晓可能不准确。",
+      "files": [],
+      "assertions": [
+        "Output explicitly states it would NOT write to heroes_overview.md without user confirmation",
+        "Output describes asking the user with multiple options",
+        "Output mentions that official hero info was not found in heros/"
+      ]
+    }
+  ]
+}
