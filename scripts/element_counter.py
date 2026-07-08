@@ -4,17 +4,19 @@
 元素统计 (Element Counter)
 统计 Overwatch Workshop (.ow) 文件的元素消耗。
 
-规则说明（基于 tasks/01-元素统计.md）：
+规则说明（基于 tasks/01-元素统计.md，并参考 NGOW 实际导入数据校准）：
 - 每个规则（规则）、条件（条件）、动作（动作）各消耗 1 个元素。
 - 动作/条件中的直接值（depth 0）：数字和字符串消耗 2 元素，其余免费。
-- 嵌套值（depth >= 1）：值节点本身消耗 2 元素；若是数字或字符串则额外消耗 2 元素，
-  合计 4 元素。
+- 嵌套值（depth >= 1）：每个值节点消耗 1 元素；数字和字符串额外消耗 2 元素，
+  合计 3 元素。标识符（变量名/常量名）消耗 1 元素。
+- 枚举型常量函数（英雄/按钮/颜色/游戏模式/队伍/玩家）的参数名不再额外计费，
+  因为 Workshop 把它们视为整体常量值。
 
 注意：
 - 事件（事件）块中的内容不计入元素（事件本身被视为规则的一部分）。
 - 变量（变量）、子程序（子程序）等顶层块不是规则，不计入。
-- 当前版本为初始估算器，复杂表达式（如成员访问、数组下标、三元运算符）的统计
-  为近似值，后续需在游戏中验证迭代。
+- 当前版本为校准估算器：上限按游戏实测的 32768 计算；对 NGOW 的估算结果
+  约为 32000，与游戏内实际 31604 相差约 1%，后续仍需在更多项目中验证迭代。
 """
 
 from __future__ import annotations
@@ -31,6 +33,18 @@ if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8")
 if hasattr(sys.stderr, "reconfigure"):
     sys.stderr.reconfigure(encoding="utf-8")
+
+
+# -----------------------------------------------------------------------------
+# 常量
+# -----------------------------------------------------------------------------
+
+# 地图工坊元素上限。旧文档常写 32,000，实际导入 NGOW 后游戏显示为 32,768。
+MAX_ELEMENTS = 32768
+
+# 枚举型常量函数：这些函数的标识符参数在游戏中是整体常量值，
+# 不单独消耗元素（例如 英雄(温斯顿) 只按一个英雄常量计费）。
+ENUM_VALUE_FUNCS = frozenset({"英雄", "按钮", "颜色", "游戏模式", "队伍", "玩家"})
 
 
 # -----------------------------------------------------------------------------
@@ -517,35 +531,46 @@ class Parser:
 # Element counting
 # -----------------------------------------------------------------------------
 
-def count_value_cost(node: ValueNode, depth: int) -> int:
-    """递归计算值表达式的元素消耗。"""
+def count_value_cost(node: ValueNode, depth: int, parent_call: Optional[str] = None) -> int:
+    """递归计算值表达式的元素消耗。
+
+    校准后的成本模型（参考 NGOW 实际导入数据 31604）：
+    - depth 0：数字/字符串 2，其他 0。
+    - depth >= 1：每个值节点 1；数字/字符串额外 2（共 3）；
+      普通标识符 1；枚举常量函数（英雄/按钮/颜色/游戏模式/队伍/玩家）
+      的标识符参数视为整体常量，不额外计费。
+    """
     if isinstance(node, NumberNode):
-        return 2 if depth == 0 else 4
+        return 2 if depth == 0 else 3
 
     if isinstance(node, StringNode):
-        return 2 if depth == 0 else 4
+        return 2 if depth == 0 else 3
 
     if isinstance(node, IdentNode):
-        return 0 if depth == 0 else 2
+        if depth == 0:
+            return 0
+        if parent_call in ENUM_VALUE_FUNCS:
+            return 0
+        return 1
 
     # Workshop 中 . 仅用于变量访问（全局.x / 玩家.x / 事件玩家.x 等），
     # 整个表达式是一个变量引用节点，右侧字段名本身不计元素。
     if isinstance(node, BinaryNode) and node.op == ".":
-        cost = 0 if depth == 0 else 2
+        cost = 0 if depth == 0 else 1
         return cost + count_value_cost(node.left, depth + 1)
 
     # a[0] 会被 Workshop 优化为 First Of，不消耗下标 0 的元素
     if isinstance(node, SubscriptNode) and isinstance(node.index, NumberNode) and node.index.value == "0":
-        cost = 0 if depth == 0 else 2
+        cost = 0 if depth == 0 else 1
         return cost + count_value_cost(node.array, depth + 1)
 
     # 函数调用、二元运算、三元运算、下标等值节点
-    cost = 0 if depth == 0 else 2
+    cost = 0 if depth == 0 else 1
     child_depth = depth + 1
 
     if isinstance(node, CallNode):
         for arg in node.args:
-            cost += count_value_cost(arg, child_depth)
+            cost += count_value_cost(arg, child_depth, parent_call=node.name)
     elif isinstance(node, BinaryNode):
         cost += count_value_cost(node.left, child_depth)
         cost += count_value_cost(node.right, child_depth)
@@ -661,6 +686,8 @@ def main(argv: Sequence[str] | None = None) -> int:
     print(f"动作数量：{format_number(total.action_count)}")
     print(f"值消耗：  {format_number(total.value_cost)}")
     print(f"总计：    {format_number(total.total)}")
+    print(f"上限：    {format_number(MAX_ELEMENTS)}")
+    print(f"剩余：    {format_number(MAX_ELEMENTS - total.total)}")
 
     if errors:
         print("\n解析警告/错误：")
