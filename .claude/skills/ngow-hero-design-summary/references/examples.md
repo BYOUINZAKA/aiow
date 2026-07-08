@@ -112,9 +112,9 @@
 
 - 立即刷新 Whirlwind Dash（Shift）与 Soaring Slice（E）的冷却时间。
 - 获得 150 点临时生命，持续 60 秒。
-- 标记清除。
+- 复仇标记清除，并立即清空所有未偿还债务。
 
-设计意图：强化斩仇的“复仇”主题，让她在被击杀后拥有明确的反制目标；成功复仇时获得大额临时生命与技能刷新，鼓励她主动寻找并击杀仇人。
+设计意图：强化斩仇的“复仇”主题，让她在被击杀后拥有明确的反制目标；成功复仇时获得大额临时生命、技能刷新与债务清零，鼓励她主动寻找并击杀仇人。
 
 #### 唯一职责：自由人
 
@@ -130,3 +130,28 @@
 - **潜在风险**：Ruthless Armor 的另一半伤害会在技能结束后继续偿还，如果斩仇在技能空窗期被继续施压，累积的债务可能造成致命持续伤害；Onslaught 层数需要持续命中维持，一旦断连回血效率会大幅下降。此外，她的官方基础血量只有 200+75，依赖 Warding Stance 和技能窗口来规避爆发，对走位要求较高。
 
 整体而言，改动后的斩仇更像一名“以技能窗口换取承伤优势、以连击与复仇驱动续航”的高机动刺客，需要在技能节奏与债务管理之间找到平衡。
+
+---
+
+## 附录：命名与标注规范速查
+
+以下对比说明四级标题的写法规范。
+
+### 正确示例
+
+- 官方被动被增强：`Inspire（被动增强）`、`Onslaught（被动增强）`
+- 官方技能被改动：`Rally（Q）`、`Barrage（Q）`、`Duplicate（Q）`
+- 完全新增被动：`Outlaw's Vigor（新增被动）`、`Ruthless Armor（新增被动）`
+- 武器/攻击模式改动：`Peacekeeper（Primary Fire）`、`Fan the Hammer（Secondary Fire）`
+- 技能重做（取新名）：`Aura Unity（重做）`、`Shadow Surge（E）（重做）`
+
+### 错误示例
+
+- `Omnipresent Inspire / Inspire（被动增强）` → 冗余双名，应为 `Inspire（被动增强）`
+- `Rally（Q）/ Fortress Command` → 官方技能改动另取新名，应为 `Rally（Q）`
+- `Duplicate（Q）/ Absolute Adaptation（绝对适应）` → 同上，应为 `Duplicate（Q）`
+- `Adaptive Mark（智械印记，新增被动）` → 括号内混入中文名，应为 `Adaptive Mark（新增被动）`
+- `Thermal Buildup（热量机制被动）` → 括号内使用描述性文字，应为 `Thermal Buildup（新增被动）`
+- `Aura Unity（替代 Crossfade）` → 括号内使用非标准说明，应为 `Aura Unity（重做）`
+
+核心原则：**官方原有技能或被动被改动时，标题直接使用官方英文名；只有完全新增/重做的机制才取新英文名。括号内只放标准标注。**
