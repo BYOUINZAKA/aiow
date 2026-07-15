@@ -182,7 +182,7 @@ def grade_missing_hero(text: str) -> list:
     # Not found
     not_found = ("Phantom" in text or "幻影" in text) and ("未找到" in text or "找不到" in text or "不存在" in text or "missing" in text.lower())
     results.append({
-        "text": "Output mentions that official hero info was not found in heros/",
+        "text": "Output mentions that official hero info was not found in reference/heroes/",
         "passed": not_found,
         "evidence": "Output mentions missing official info" if not_found else "No mention of missing official info"
     })

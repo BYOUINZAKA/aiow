@@ -10,7 +10,7 @@
     {
       "id": 2,
       "prompt": "/load-project NGOW 分析源氏在这个项目里有哪些技能改动，和官方机制相比有什么区别",
-      "expected_output": "读取 heros/Genji/ 下的官方数据，在 app.ow 中找到源氏相关规则，对比列出改动点（如新增被动、技能数值调整、机制变化等）",
+      "expected_output": "读取 reference/heroes/Genji/ 下的官方数据，在 app.ow 中找到源氏相关规则，对比列出改动点（如新增被动、技能数值调整、机制变化等）",
       "files": []
     },
     {

@@ -36,14 +36,15 @@ Minimal valid rule structure:
 | Directory | Purpose |
 |-----------|---------|
 | `projects/` | Workshop projects. Each contains `app.ow` (single-file executable output), `src/` (planned source), `include/` (planned shared modules), `docs/`, `data/`, `tasks/` |
-| `heros/` | Raw hero data from `overwatch.fandom.com/wiki`. Each hero is a directory with 6 standard files (see below) |
+| `reference/` | Official reference data from `overwatch.fandom.com/wiki` (heroes, maps, patch notes, etc.) |
+| `reference/heroes/` | Raw hero data. Each hero is a directory with 6 standard files (see below) |
 | `lang/` | Workshop language docs. `docs/` for reference, `repo` for the VS Code plugin source |
 | `tasks/` | Global AI task prompts |
 | `scripts/` | Build tools / compilers / linters (intended, currently empty) |
 | `temp/` | Temporary files |
 
 ### Hero Data Standard Files
-Every hero directory (e.g., `heros/Tracer/`) must contain exactly these 6 files:
+Every hero directory (e.g., `reference/heroes/Tracer/`) must contain exactly these 6 files:
 - `info.md` — Base stats, abilities, perks
 - `changelog.md` — Hero change history
 - `strategy.md` — Usage strategy and value
@@ -51,7 +52,7 @@ Every hero directory (e.g., `heros/Tracer/`) must contain exactly these 6 files:
 - `synergy.md` — Team / enemy matchups
 - `reference.md` — Reference links
 
-Hero list and wiki URLs are maintained in [`heros/index.txt`](heros/index.txt).
+Hero list and wiki URLs are maintained in [`reference/heroes/index.txt`](reference/heroes/index.txt).
 
 ## Build / Test / Lint
 
@@ -60,7 +61,7 @@ Hero list and wiki URLs are maintained in [`heros/index.txt`](heros/index.txt).
 Planned tooling (from [`tasks/000-init-guide.md`](tasks/000-init-guide.md)):
 1. Compiler: merge `src/` + `include/` → single `app.ow`
 2. Linter: validate Workshop syntax and catch common errors
-3. Hero data scraper: maintain `heros/` from fandom wiki
+3. Hero data scraper: maintain `reference/heroes/` from fandom wiki
 
 ## Multi-Agent Collaboration Notes
 

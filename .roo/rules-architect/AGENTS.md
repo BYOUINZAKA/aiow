@@ -16,7 +16,7 @@ AIOW is a workspace for developing and analyzing Overwatch Workshop (地图工�
 
 1. **Compiler**: Merge `src/` + `include/` → single `app.ow`.
 2. **Linter**: Validate Workshop syntax and catch common errors.
-3. **Hero data scraper**: Maintain `heros/` from fandom wiki.
+3. **Hero data scraper**: Maintain `reference/heroes/` from fandom wiki.
 
 ## Directory Structure
 
@@ -30,7 +30,7 @@ aiow/
 │       ├── docs/       # Project docs
 │       ├── data/       # Project data
 │       └── tasks/      # Project-level AI prompts
-├── heros/              # Raw hero data from overwatch.fandom.com/wiki
+├── reference/heroes/              # Raw hero data from overwatch.fandom.com/wiki
 │   ├── index.txt       # Hero list and wiki URLs
 │   └── Tracer/         # Example hero directory
 │       ├── info.md

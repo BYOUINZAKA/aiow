@@ -28,10 +28,10 @@ description: 整理 NGOW（AI Based Overwatch）中单个英雄的设计改动�
 
 ### 2. 读取官方英雄资料
 
-官方资料优先从 `heros/<folder>/info.md` 读取。文件夹命名可能不一致，必须尝试多种变体：
-- 中文文件夹，如 `heros/卡西迪/`
-- 英文文件夹，如 `heros/Cassidy/`
-- 旧英文名，如 `heros/McCree/`
+官方资料优先从 `reference/heroes/<folder>/info.md` 读取。文件夹命名可能不一致，必须尝试多种变体：
+- 中文文件夹，如 `reference/heroes/卡西迪/`
+- 英文文件夹，如 `reference/heroes/Cassidy/`
+- 旧英文名，如 `reference/heroes/McCree/`
 - 大小写变体、空格/连字符变体
 
 如果尝试后仍未找到 `info.md`，**立即停止分析**，使用 `AskUserQuestion` 给出选项：

@@ -24,7 +24,7 @@ aiow/
 │       ├── data/      # Project data
 │       └── tasks/     # Project-level AI prompts
 │
-├── heros/             # Raw hero data (from Overwatch Wiki)
+├── reference/heroes/             # Raw hero data (from Overwatch Wiki)
 │   ├── index.txt      # Hero list and Wiki URL index
 │   └── Tracer/        # Example: Tracer
 │       ├── info.md           # Base stats, abilities, perks
@@ -59,10 +59,10 @@ cat projects/hello_world/app.ow
 
 ```bash
 # View hero index
-cat heros/index.txt
+cat reference/heroes/index.txt
 
 # View specific hero info
-cat heros/Tracer/info.md
+cat reference/heroes/Tracer/info.md
 ```
 
 ### Browse Language Reference
@@ -104,7 +104,7 @@ Skill definitions are located under `.claude/skills/` and contain complete workf
 
 ## Contributing
 
-Issues and Pull Requests are welcome. When adding hero data, please follow the file naming and formatting conventions in the `heros/` directory.
+Issues and Pull Requests are welcome. When adding hero data, please follow the file naming and formatting conventions in the `reference/heroes/` directory.
 
 ## License
 

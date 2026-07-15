@@ -24,7 +24,7 @@ aiow/
 │       ├── data/      # 项目数据
 │       └── tasks/     # 项目级 AI 提示归档
 │
-├── heros/             # 英雄原始数据（来自 Overwatch Wiki）
+├── reference/heroes/             # 英雄原始数据（来自 Overwatch Wiki）
 │   ├── index.txt      # 英雄列表与 Wiki 链接索引
 │   └── Tracer/        # 示例：猎空
 │       ├── info.md           # 基础属性、技能、威能
@@ -59,10 +59,10 @@ cat projects/hello_world/app.ow
 
 ```bash
 # 查看英雄索引
-cat heros/index.txt
+cat reference/heroes/index.txt
 
 # 查看具体英雄信息
-cat heros/Tracer/info.md
+cat reference/heroes/Tracer/info.md
 ```
 
 ### 查看语法参考
@@ -114,7 +114,7 @@ Skill 定义文件位于 `.claude/skills/` 目录下，包含完整的工作流�
 
 ## 参与贡献
 
-欢迎提交 Issue 或 Pull Request。在新增英雄数据时，请遵循 `heros/` 目录下的文件命名与格式规范。
+欢迎提交 Issue 或 Pull Request。在新增英雄数据时，请遵循 `reference/heroes/` 目录下的文件命名与格式规范。
 
 ## 许可证
 

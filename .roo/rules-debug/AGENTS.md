@@ -12,7 +12,7 @@ This file provides debug-mode-specific guidance for agents working in this repos
 
 - `.ow` files use **Chinese keywords**; using English keywords will cause import failures in Overwatch Workshop.
 - `app.ow` must be a single file for Overwatch import. If compilation from `src/` + `include/` is implemented, verify the merged output is valid.
-- Hero data in `heros/` is scraped from `overwatch.fandom.com/wiki`; discrepancies should be checked against the live wiki.
+- Hero data in `reference/heroes/` is scraped from `overwatch.fandom.com/wiki`; discrepancies should be checked against the live wiki.
 
 ## Debug Workflow
 

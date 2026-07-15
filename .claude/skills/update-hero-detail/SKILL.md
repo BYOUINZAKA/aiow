@@ -2,7 +2,7 @@
 name: update-hero-detail
 description: >
   Fetch detailed hero information from overwatch.fandom.com and populate the
-  local heros/<Hero>/ files (info.md, strategy.md, synergy.md,
+  local reference/heroes/<Hero>/ files (info.md, strategy.md, synergy.md,
   changelog.md). Use this skill when the user asks to update,
   refresh, sync, or fetch a specific hero's details, abilities, perks, strategy,
   matchups, or changelog. Also trigger when hero data files contain TODO
@@ -12,13 +12,13 @@ description: >
 # Update Hero Detail
 
 Fetch detailed information for a specific Overwatch hero from the Fandom wiki
-and write it into the project's `heros/<Hero>/` directory files.
+and write it into the project's `reference/heroes/<Hero>/` directory files.
 
 ## Prerequisites
 
 - The `web-access` skill must be available for browser-based page fetching.
-- The hero must already exist in `heros/index.txt` and have a directory under
-  `heros/`.
+- The hero must already exist in `reference/heroes/index.txt` and have a directory under
+  `reference/heroes/`.
 
 ## Input
 
@@ -32,7 +32,7 @@ resolves the directory name:
 
 ### 1. Resolve hero URL
 
-Look up the hero in `heros/index.txt`. The URL is the Fandom wiki page for that
+Look up the hero in `reference/heroes/index.txt`. The URL is the Fandom wiki page for that
 hero (e.g., `https://overwatch.fandom.com/wiki/D.Va`).
 
 ### 2. Open the hero page via CDP
@@ -171,7 +171,7 @@ Perks group into:
 
 ### 4. Formatting rules
 
-When writing each extracted section into its target file under `heros/<Hero>/`,
+When writing each extracted section into its target file under `reference/heroes/<Hero>/`,
 follow these formatting rules:
 
 - Use the existing file headers (e.g., `# D.Va - Info`).
@@ -204,7 +204,7 @@ Tell the user:
 
 ## Error handling
 
-- If the hero is not found in `heros/index.txt`, report the error and suggest
+- If the hero is not found in `reference/heroes/index.txt`, report the error and suggest
   running `update-hero-list` first.
 - If a section is missing from the wiki page, leave the corresponding file
   unchanged (or keep the TODO placeholder) and note the omission in the report.

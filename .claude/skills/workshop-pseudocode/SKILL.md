@@ -38,7 +38,7 @@ Before translating any code, load the necessary reference materials:
 4. Read `lang/docs/engine-principles.md` for execution semantics (edge triggering, wait semantics, reevaluation)
 5. Read the target `app.ow` or relevant code sections
 
-For hero-specific translations, also read the hero's official data in `heros/<Hero>/`.
+For hero-specific translations, also read the hero's official data in `reference/heroes/<Hero>/`.
 
 ## Step 2: Identify and Declare Events
 

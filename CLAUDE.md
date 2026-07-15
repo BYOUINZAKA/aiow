@@ -14,13 +14,14 @@ AIOW (AI Based Overwatch) is a workspace for developing and analyzing Overwatch 
   - `include/` — Shared logic modules (planned). Also compiled into `app.ow`.
   - `docs/`, `data/`, `tasks/` — Project docs, data, and AI prompts.
 
-- `heros/` — Raw hero data scraped from `overwatch.fandom.com/wiki`. `index.txt` maps hero names to wiki URLs. Each hero is a directory (e.g., `Tracer/`) containing standard files:
-  - `info.md` — Base stats, abilities, perks.
-  - `changelog.md` — Hero change history.
-  - `strategy.md` — Usage strategy and value.
-  - `map_strategies.md` — Map suitability.
-  - `synergy.md` — Team / enemy matchups.
-  - `reference.md` — Reference links.
+- `reference/` — Official reference data scraped from `overwatch.fandom.com/wiki`. Subdirectories organize different data types (heroes, maps, patch notes, etc.).
+  - `reference/heroes/` — Raw hero data. `index.txt` maps hero names to wiki URLs. Each hero is a directory (e.g., `Tracer/`) containing standard files:
+    - `info.md` — Base stats, abilities, perks.
+    - `changelog.md` — Hero change history.
+    - `strategy.md` — Usage strategy and value.
+    - `map_strategies.md` — Map suitability.
+    - `synergy.md` — Team / enemy matchups.
+    - `reference.md` — Reference links.
 
 - `lang/` — Workshop language documentation.
   - `docs/` — Reference docs.

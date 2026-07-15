@@ -21,4 +21,4 @@ This file provides code-mode-specific guidance for agents working in this reposi
 - Planned tooling (from [`tasks/000-init-guide.md`](../../tasks/000-init-guide.md)):
   1. Compiler: merge `src/` + `include/` → single `app.ow`
   2. Linter: validate Workshop syntax and catch common errors
-  3. Hero data scraper: maintain `heros/` from fandom wiki
+  3. Hero data scraper: maintain `reference/heroes/` from fandom wiki

@@ -2,10 +2,10 @@
 name: update-hero-list
 description: >
   Update the Overwatch hero list by fetching the latest heroes from
-  overwatch.fandom.com/wiki/Heroes and synchronizing the local heros/index.txt
+  overwatch.fandom.com/wiki/Heroes and synchronizing the local reference/heroes/index.txt
   and directory structure. Use this skill whenever the user asks to update,
   refresh, sync, or fetch the hero list from Fandom; when a new hero is
-  released and the local list needs updating; or whenever the heros/ directory
+  released and the local list needs updating; or whenever the reference/heroes/ directory
   needs to be brought in sync with the official Overwatch wiki. Also trigger
   when the user mentions hero scraping, hero initialization, or Fandom wiki
   synchronization for this project.
@@ -14,12 +14,12 @@ description: >
 # Update Hero List
 
 Fetch the current list of playable Overwatch heroes from the Fandom wiki and
-update the project's `heros/index.txt` and directory structure accordingly.
+update the project's `reference/heroes/index.txt` and directory structure accordingly.
 
 ## Prerequisites
 
 - The `web-access` skill must be available for browser-based page fetching.
-- This project uses the `heros/` directory layout documented in `CLAUDE.md`.
+- This project uses the `reference/heroes/` directory layout documented in `CLAUDE.md`.
 
 ## Workflow
 
@@ -70,9 +70,9 @@ Use a JavaScript eval like:
 - Deduplicate by hero name.
 - Preserve the exact display name (including `Soldier: 76`).
 
-### 4. Update `heros/index.txt`
+### 4. Update `reference/heroes/index.txt`
 
-Write the file at `heros/index.txt` with this format:
+Write the file at `reference/heroes/index.txt` with this format:
 
 ```
 Index: https://overwatch.fandom.com/wiki/Heroes
@@ -91,7 +91,7 @@ For every hero in the filtered list:
 - Determine the directory name:
   - Usually the same as the hero name.
   - `Soldier: 76` → directory `Soldier 76` (colon removed for filesystem safety).
-- If the directory does not already exist under `heros/`, create it.
+- If the directory does not already exist under `reference/heroes/`, create it.
 - If the directory does not contain a `.gitkeep` file, create one so git tracks
 the empty directory.
 
