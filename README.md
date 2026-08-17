@@ -86,9 +86,9 @@ cat lang/docs/constants-reference.md
 
 > **文档格式说明**：`actions-reference.md` 与 `conditions-reference.md` 均按功能分类，条目使用 `### 名称` 作为标题。直接用编辑器搜索目标名称即可快速定位完整定义。例如搜索 `### 伤害` 可直达「伤害」动作的参数说明与交互语义注意事项。
 
-## Claude Code Skills
+## Agent Skills
 
-本项目为 [Claude Code](https://claude.ai/code) 配置了以下专用 Skill，可在对话中直接调用：
+本项目提供以下跨 Agent 的专用 Skill（Kimi Code、Claude Code、Roo 等均可在对话中直接调用）：
 
 | Skill | 用途 | 调用示例 |
 |---|---|---|
@@ -98,7 +98,7 @@ cat lang/docs/constants-reference.md
 | `update-hero-detail` | 抓取指定英雄的详细数据（技能、威能、策略、改动） | `/update-hero-detail Tracer` |
 | `web-access` | 联网搜索、网页抓取、浏览器操作（通常被其他 Skill 依赖） | `/web-access 搜索最新的守望先锋补丁说明` |
 
-Skill 定义文件位于 `.claude/skills/` 目录下，包含完整的工作流程与规范。你可以随时查看或修改它们。
+Skill 定义文件位于 `.agents/skills/` 目录下（`.claude/skills` 与 `.roo/skills` 为指向它的符号链接），包含完整的工作流程与规范。你可以随时查看或修改它们。
 
 ## 核心设计原则
 

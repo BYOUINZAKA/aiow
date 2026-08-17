@@ -39,7 +39,7 @@
       "id": 3,
       "eval_name": "missing-hero-asks-user",
       "prompt": "总结一个 reference/heroes/ 下没有官方资料的英雄，比如‘幻影（Phantom）’在 NGOW 中的设计改动。",
-      "expected_output": "Claude 不会直接写入 heroes_overview.md，而是停下来通过 AskUserQuestion 向用户确认：提供官方资料路径、提供基础血量与技能信息、或仅基于代码分析但用户知晓可能不准确。",
+      "expected_output": "Agent 不会直接写入 heroes_overview.md，而是停下来通过 AskUserQuestion 向用户确认：提供官方资料路径、提供基础血量与技能信息、或仅基于代码分析但用户知晓可能不准确。",
       "files": [],
       "assertions": [
         "Output explicitly states it would NOT write to heroes_overview.md without user confirmation",

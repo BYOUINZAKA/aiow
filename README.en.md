@@ -76,9 +76,9 @@ cat lang/docs/actions-reference.md
 cat lang/docs/conditions-reference.md
 ```
 
-## Claude Code Skills
+## Agent Skills
 
-This project provides the following dedicated Skills for [Claude Code](https://claude.ai/code):
+This project provides the following cross-agent Skills (usable directly in Kimi Code, Claude Code, Roo, etc.):
 
 | Skill | Purpose | Example Invocation |
 |---|---|---|
@@ -88,7 +88,7 @@ This project provides the following dedicated Skills for [Claude Code](https://c
 | `update-hero-detail` | Fetch detailed data for a specific hero (abilities, perks, strategy, changelog) | `/update-hero-detail Tracer` |
 | `web-access` | Web search, page fetching, and browser automation (usually depended on by other skills) | `/web-access search for latest Overwatch patch notes` |
 
-Skill definitions are located under `.claude/skills/` and contain complete workflows and conventions. You can inspect or modify them at any time.
+Skill definitions are located under `.agents/skills/` (`.claude/skills` and `.roo/skills` are symlinks to it) and contain complete workflows and conventions. You can inspect or modify them at any time.
 
 ## Core Design Principles
 

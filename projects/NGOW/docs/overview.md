@@ -135,7 +135,7 @@ NGOW/docs/
 
 ## 7. 项目演进方向（供参考）
 
-当前 NGOW 的所有逻辑集中在单文件 `app.ow` 中。根据 `CLAUDE.md` 和 `tasks/000-init-guide.md` 的规划，未来可能：
+当前 NGOW 的所有逻辑集中在单文件 `app.ow` 中。根据 `AGENTS.md` 和 `tasks/000-init-guide.md` 的规划，未来可能：
 
 - **模块化拆分**：将 `src/` 作为源码目录，`include/` 作为共享逻辑，`app.ow` 作为编译输出。
 - **编译器/链接器**：开发脚本将多文件 Workshop 源码合并为单文件 `app.ow`。

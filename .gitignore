@@ -141,3 +141,5 @@ cython_debug/
 temp/
 # Claude Code local settings
 .claude/settings.local.json
+# Kimi Code project-local settings
+.kimi-code/local.toml

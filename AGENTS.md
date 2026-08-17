@@ -2,9 +2,10 @@
 
 This file provides guidance to agents when working with code in this repository.
 
-> **Multi-Agent Collaboration**: This file is shared across AI assistants (Claude, Roo, Kimi, etc.).
-> For Claude-specific settings, see [`CLAUDE.md`](CLAUDE.md).
-> For mode-specific rules (code/debug/ask/architect), see [`.roo/rules-*/AGENTS.md`](.roo/).
+> **Multi-Agent Collaboration**: This file is the **single source of truth** for all AI assistants (Kimi Code, Claude Code, Roo, etc.).
+> Tool-specific files only contain thin pointers or mode-specific rules:
+> - [`CLAUDE.md`](CLAUDE.md) → points here (read by Claude Code)
+> - [`.roo/rules-*/AGENTS.md`](.roo/) → Roo mode-specific rules (code/debug/ask/architect)
 
 ## Project Overview
 
@@ -15,7 +16,7 @@ AIOW (AI Based Overwatch) is a workspace for developing and analyzing Overwatch 
 - **Primary language**: Overwatch Workshop script (`.ow`) using **Chinese keywords**
 - **No build system / package manager** configured yet
 - **Target platform**: Overwatch 2 in-game Workshop importer (single-file `.ow` scripts)
-- **Authoritative syntax reference**: [`lang/repo`](lang/repo) → `https://github.com/xhanl/overwatch-workshop.git` (VS Code plugin for Workshop grammar)
+- **Authoritative syntax reference**: [`lang/overwatch-workshop`](lang/overwatch-workshop) → `https://github.com/xhanl/overwatch-workshop.git` (VS Code plugin for Workshop grammar)
 
 ## Critical Conventions
 
@@ -31,6 +32,16 @@ Minimal valid rule structure:
 }
 ```
 
+### Workshop Core Principle (Critical)
+
+Workshop modifications are **overlays on top of official mechanics**, not replacements.
+
+- Unless a rule explicitly disables a default ability, clears default projectiles, or overwrites an official property, the live-server hero mechanics remain fully intact.
+- Actions like `创建弹道` (Create Projectile), `伤害` (Damage), and `设置玩家属性` (Set Player Property) typically mean **something extra happens in addition to** the official behavior.
+- When analyzing or designing hero changes, always verify whether the official mechanism is preserved before evaluating the Workshop 附加 layer.
+
+Example: In NGOW Ashe, the rule `艾什-被动:霰弹狙` creates Roadhog scrap-gun projectiles while Ashe is using her primary weapon. Her official Viper shots still fire normally; the scrap-gun pellets are an extra damage layer on top.
+
 ### Project Structure
 
 | Directory | Purpose |
@@ -38,9 +49,9 @@ Minimal valid rule structure:
 | `projects/` | Workshop projects. Each contains `app.ow` (single-file executable output), `src/` (planned source), `include/` (planned shared modules), `docs/`, `data/`, `tasks/` |
 | `reference/` | Official reference data from `overwatch.fandom.com/wiki` (heroes, maps, patch notes, etc.) |
 | `reference/heroes/` | Raw hero data. Each hero is a directory with 6 standard files (see below) |
-| `lang/` | Workshop language docs. `docs/` for reference, `repo` for the VS Code plugin source |
+| `lang/` | Workshop language docs. `docs/` for reference, `overwatch-workshop/` for the VS Code plugin source |
 | `tasks/` | Global AI task prompts |
-| `scripts/` | Build tools / compilers / linters (intended, currently empty) |
+| `scripts/` | Build tools / compilers / linters (intended, currently mostly empty) |
 | `temp/` | Temporary files |
 
 ### Hero Data Standard Files
@@ -63,9 +74,20 @@ Planned tooling (from [`tasks/000-init-guide.md`](tasks/000-init-guide.md)):
 2. Linter: validate Workshop syntax and catch common errors
 3. Hero data scraper: maintain `reference/heroes/` from fandom wiki
 
-## Multi-Agent Collaboration Notes
+## Multi-Agent Layout
 
-- **Claude Code** reads `CLAUDE.md` (already exists)
-- **Roo / other agents** read this `AGENTS.md` + `.roo/rules-*/AGENTS.md` for mode-specific guidance
-- When adding new conventions, update this file; keep tool-specific quirks in their respective files
-- Shared skills (e.g., web scraping for hero data) should be documented here with usage patterns
+| Path | Purpose | Read by |
+|------|---------|---------|
+| `AGENTS.md` | **Single source of truth** for project guidance | All agents (Kimi Code, Claude Code, Roo, …) |
+| `CLAUDE.md` | Thin pointer to `AGENTS.md` | Claude Code |
+| `.agents/skills/` | **Canonical project skills** (cross-agent standard) | Kimi Code, and any agent supporting `.agents/skills` |
+| `.claude/skills` | Symlink → `../.agents/skills` | Claude Code |
+| `.roo/skills` | Symlink → `../.agents/skills` | Roo |
+| `.agents/memory/` | **Canonical memory notes** (plain Markdown lessons learned) | All agents may read; Claude Code auto-loads via symlink |
+| `.claude/memory` | Symlink → `../.agents/memory` | Claude Code |
+| `.roo/rules-*/AGENTS.md` | Roo mode-specific rules | Roo |
+
+Notes for agents:
+- **Skills**: edit skills only under `.agents/skills/` (the real directory). The `.claude/skills` and `.roo/skills` symlinks exist for tool compatibility — do not create real files there.
+- **Memory**: `.agents/memory/` contains human-readable Markdown notes (e.g. the Workshop overlay principle). Any agent can read them; `.claude/memory` is a symlink to it, so Claude Code maintains them automatically.
+- When adding new conventions, update **this file**; keep tool-specific quirks in their respective files.

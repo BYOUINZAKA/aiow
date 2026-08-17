@@ -19,7 +19,7 @@ update the project's `reference/heroes/index.txt` and directory structure accord
 ## Prerequisites
 
 - The `web-access` skill must be available for browser-based page fetching.
-- This project uses the `reference/heroes/` directory layout documented in `CLAUDE.md`.
+- This project uses the `reference/heroes/` directory layout documented in `AGENTS.md`.
 
 ## Workflow
 

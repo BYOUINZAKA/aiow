@@ -12,7 +12,7 @@ description: >
 
 # Workshop 编码指引
 
-本 skill 用于指导 Claude 正确使用项目中的 Workshop 参考资料来分析和编写 `.ow` 代码。
+本 skill 用于指导 AI Agent 正确使用项目中的 Workshop 参考资料来分析和编写 `.ow` 代码。
 **本 skill 不存储具体语法知识，而是指导你如何读取和使用参考资料。**
 
 ## 参考资料位置

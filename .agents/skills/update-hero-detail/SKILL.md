@@ -91,14 +91,15 @@ curl -s -X POST "http://localhost:3456/eval?target=<ID>" \
   -d "$(cat temp/<hero>_extract_info.js)"
 ```
 
-If the returned payload exceeds ~30–50 KB, the proxy will persist it to a
-`.claude/projects/.../tool-results/...txt` file and return a preview with a path.
+If the returned payload exceeds ~30–50 KB, the agent runtime may persist it to a
+tool-results file (e.g. `.claude/projects/.../tool-results/...txt` in Claude Code)
+and return a preview with a path.
 Read that persisted-output file to obtain the full markdown string.
 
 #### Reusable script templates
 
 The skill provides pre-built, hero-agnostic extraction scripts in
-`.claude/skills/update-hero-detail/scripts/`:
+`.agents/skills/update-hero-detail/scripts/`:
 
 - `extract-info.js` — Portable infobox + ability boxes + perks → `info.md`
 - `extract-synergy.js` — Match-Ups wikitable → `synergy.md`

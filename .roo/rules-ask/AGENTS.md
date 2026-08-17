@@ -4,8 +4,8 @@ This file provides ask-mode-specific guidance for agents working in this reposit
 
 ## Documentation Structure
 
-- [`AGENTS.md`](../../AGENTS.md) — Shared guidance for all AI assistants (Claude, Roo, Kimi, etc.).
-- [`CLAUDE.md`](../../CLAUDE.md) — Claude Code-specific settings.
+- [`AGENTS.md`](../../AGENTS.md) — Shared guidance for all AI assistants (Kimi Code, Claude Code, Roo, etc.). **Single source of truth.**
+- [`CLAUDE.md`](../../CLAUDE.md) — Thin pointer to `AGENTS.md` (kept for Claude Code).
 - [`tasks/000-init-guide.md`](../../tasks/000-init-guide.md) — Project initialization guide (in Chinese).
 - [`README.md`](../../README.md) / [`README.en.md`](../../README.en.md) — Basic project description (mostly placeholder content).
 - `reference/heroes/<name>/` — Hero-specific data:

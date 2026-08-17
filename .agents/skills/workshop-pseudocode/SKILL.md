@@ -32,7 +32,7 @@ Workshop is also an **overlay** on top of official game mechanics. Most rules ad
 
 Before translating any code, load the necessary reference materials:
 
-1. Read `CLAUDE.md` for project conventions
+1. Read `AGENTS.md` for project conventions
 2. Read `lang/docs/actions-reference.md` for action definitions
 3. Read `lang/docs/conditions-reference.md` for condition definitions
 4. Read `lang/docs/engine-principles.md` for execution semantics (edge triggering, wait semantics, reevaluation)

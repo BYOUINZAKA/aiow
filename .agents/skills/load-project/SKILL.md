@@ -38,7 +38,7 @@ description: |
 
 按顺序读取以下文件，建立全局语境：
 
-1. `CLAUDE.md` — 项目全局约定、目录结构、Workshop 核心原则
+1. `AGENTS.md` — 项目全局约定、目录结构、Workshop 核心原则
 2. `lang/docs/syntax-basics.md` — Workshop 语法基础（变量、规则、事件、条件、动作、控制流）
 3. `lang/docs/engine-principles.md` — 底层执行模型（线程调度、边沿触发、等待语义、重新赋值、类型系统）
 4. `lang/docs/language-specification.md` — 语言规范（词法结构、语法结构、运算符优先级）
