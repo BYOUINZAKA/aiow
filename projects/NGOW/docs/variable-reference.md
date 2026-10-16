@@ -169,11 +169,7 @@
 | **卡西迪** | `cassidy_distance` | 距离相关状态（暴击倍率计算） |
 | | `cassidy_demage` | 伤害记录 |
 | **死神** | `reaper_q_begin` | Q 开始标记 |
-| **黑影** | `sombra_demage` | 伤害记录 |
-| | `sombra_timer` | 通用计时器 |
-| | `sombra_player` | 目标玩家 |
-| | `sombra_hacked` | 被入侵状态 |
-| | `sombra_emp_temp` | EMP 临时数据 |
+| **黑影** | `sombra_vars` | 统一状态数组：`[0]`=伤害入侵累计伤害记录（存于被攻击方）、`[1]`=伤害入侵攻击者黑影（存于被攻击方）、`[2]`=被入侵完成标记（存于被攻击方）、`[3]`=EMP 临时目标玩家；入侵计时与右键治疗标记改用通用定时器 `a_sys_timers[28]` / `[27]` |
 | **D.Va** | `dva_armor_recover` | 护甲恢复状态数组 |
 | **法老之鹰** | `pharah_timer` | 通用计时器数组 |
 | **破坏球** | `wrecking_ball_dec` | 衰减值 |
