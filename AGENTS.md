@@ -65,6 +65,65 @@ Every hero directory (e.g., `reference/heroes/Tracer/`) must contain exactly the
 
 Hero list and wiki URLs are maintained in [`reference/heroes/index.txt`](reference/heroes/index.txt).
 
+## Git Commit Style (Mandatory)
+
+All agents must follow this commit style. The reference example is commit `3b70a084cd67a72f4f2f4a0a74088e9d06a40e45`; inspect it with `git show --no-patch 3b70a084cd67a72f4f2f4a0a74088e9d06a40e45` when unsure.
+
+### Split Commits by Logical Change
+
+- Create one commit per logical change set. Do not bundle unrelated changes merely because the user asked to "commit all changes".
+- Separate unrelated projects and change types. For example, language documentation, NGOW implementation, NGOW documentation, and a new `target_test` project should normally be separate commits.
+- Keep tightly coupled changes together when they form one coherent feature; otherwise split implementation, documentation, tests, and refactors into separate commits.
+- Before committing, inspect `git status`, the relevant diffs, and recent history with `git log`. Ensure every file belongs in the commit being created.
+
+### Write Specific Chinese Commit Messages
+
+Use Conventional Commits with a Chinese summary:
+
+```text
+type(scope): 具体说明主要对象、机制与关键数值改动
+```
+
+- Common types: `feat`, `fix`, `refactor`, `docs`, `test`, `chore`.
+- Common scopes: `NGOW`, `DAS2.0`, `lang`, `target_test`, `repo`; use another existing project name when appropriate.
+- The title must enumerate the main changes using concrete system, hero, rule, or mechanism names. Include important numeric changes in the title when practical.
+- Do not use vague summaries such as `优化AI`、`调整英雄机制`、`同步文档`、`更新代码` or `提交当前改动` without identifying what actually changed.
+
+For every non-trivial commit, add a body grouped by module or system. Use Chinese section labels and bullet points:
+
+```text
+feat(NGOW): 新增血律生命易伤被动与Q生命转化机制，战线拉锯比分改用目标点描述
+
+血律:
+- 新增被动「生命易伤」: 写明触发方式、5.0s持续时间、伤害公式与1.0s结算间隔
+- 血量 700 → 250；补充 doctrine_vars 与 a_sys_timers 的具体用途
+
+战线拉锯:
+- 写明HUD替换对象、各队视角以及逐帧/定时重估方式
+
+调试规则:
+- 单独列出测试阵容、自动充能、测试生命值和调试HUD改动
+```
+
+Body requirements:
+
+- **Behavior**: state the actual trigger, target, duration, cooldown, stack limit, cleanup condition, formula, and control flow when relevant; do not only say a mechanism was "added" or "adjusted".
+- **Before/after values**: use `旧值 → 新值` for numeric or implementation changes, such as `125 → 200` or `相移 → 无敌`.
+- **Implementation details**: name important variables, array slots, subroutines, resource-pool entries, and rules when they are part of the contract or useful for future maintenance.
+- **Removals and migrations**: explicitly identify deleted variables, disabled rules, replaced APIs, and migrated call sites.
+- **Documentation commits**: identify the affected sections and the semantic corrections, architecture updates, variable contracts, designs, or plans added; do not merely say `同步文档`.
+- **Test commits**: describe scenarios, round counts, input variations, ground truth, logged fields, compared algorithms, output summaries, and failure/timeout handling when applicable.
+- **Verification boundary**: never claim in-game behavior was verified unless it was actually run in Overwatch. Static checks are not in-game verification.
+
+### Commit Self-Check
+
+Before creating each commit, confirm:
+
+1. The commit contains only one logical change set; unrelated projects and change types have been split.
+2. The title names the concrete changes rather than relying on generic verbs.
+3. The body is organized by module and records the actual behavior, important values, implementation contracts, removals, and debug/test changes.
+4. After committing, inspect `git show --stat --oneline HEAD` and `git status`; when rewriting or splitting commits, verify that the final tree matches the pre-rewrite tree.
+
 ## Build / Test / Lint
 
 **None exist yet.** The project is pre-build-system. If asked for commands, they need to be created first (typically in `scripts/`).
