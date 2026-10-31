@@ -1,0 +1,550 @@
+变量
+{
+	全局:
+		0: phase
+		1: round
+		2: round_limit
+		3: target_count
+		4: heal_timeout
+		5: origin
+		6: yaw
+		7: caster
+		8: targets
+		9: actors
+		10: actual_target
+		11: predicted_target
+		12: heal_amount
+		13: heal_skill
+		14: cast_observed
+		15: command_time
+		16: cast_time
+		17: heal_time
+		18: index
+		19: spawn_pos
+		20: current_bot
+		22: status_hud
+		23: actual_id
+		24: cleanup_remaining
+		25: aim_position
+		28: candidate_ray
+		30: candidate_perp
+		31: eligible_targets
+		33: random_distance
+		34: random_angle
+		35: aim_index
+		36: random_height
+		37: preset_positions
+		38: preset_aim
+		39: ray_offsets
+		40: ray_index
+		41: ray_direction
+		42: hit_count
+		45: command_facing
+		46: cast_facing
+		47: heal_facing
+		48: aim_ready
+		49: desired_facing
+		50: candidate_nearest_union
+		51: candidate_nearest_raw
+		52: candidate_nearest_confident
+		53: scoreboard
+		54: rounds_scored
+		55: candidate_k
+		56: candidate_l
+		57: candidate_m
+		58: candidate_n
+
+	玩家:
+		0: test_role
+		1: test_id
+		2: test_score
+		3: test_score_union
+}
+
+子程序
+{
+	0: spawn_caster
+	1: spawn_targets
+	2: cast_skill
+	3: log_round
+	4: cleanup_round
+	5: identify_target
+}
+
+规则("主控-轮次编排")
+{
+	事件
+	{
+		持续 - 全局;
+	}
+
+	条件
+	{
+		游戏正在进行中 == 真;
+	}
+
+	动作
+	{
+		全局.phase = 0;
+		全局.round_limit = 地图工坊设置整数(自定义字符串("目标选择测试"), 自定义字符串("轮次数"), 100, 1, 500, 0);
+		全局.target_count = 地图工坊设置整数(自定义字符串("目标选择测试"), 自定义字符串("队友机器人数"), 4, 2, 4, 1);
+		全局.heal_timeout = 地图工坊设置实数(自定义字符串("目标选择测试"), 自定义字符串("治疗等待超时秒数"), 4, 1, 10, 2);
+		启用查看器录制;
+		消除所有HUD文本;
+		创建HUD文本(所有玩家(所有队伍), 自定义字符串("目标选择测试"), 空, 全局.phase == 99 ? 自定义字符串("全部测试结束，请导出查看器日志") : 自定义字符串("轮次 {0}/{1} 阶段 {2}", 全局.round, 全局.round_limit, 全局.phase), 顶部, 0, 颜色(白色), 颜色(白色), 颜色(白色), 可见和字符串, 始终可见);
+		全局.status_hud = 上一个文本ID;
+		等待(10, 无视条件);
+		全局.round = 0;
+		全局.phase = 4;
+		全局.caster = 空;
+		调用子程序(cleanup_round);
+		全局.scoreboard = 数组(0, 0, 0, 0, 0, 0, 0);
+		全局.rounds_scored = 0;
+		全局.target_count = 较大(0, 较小(全局.target_count, 栏位数量(队伍1) - 数量(所有玩家(队伍1)) - 1));
+		记入查看器(自定义字符串("SLOTS team1={0} players={1} effectiveTargets={2}", 栏位数量(队伍1), 数量(所有玩家(队伍1)), 全局.target_count));
+		记入查看器(自定义字符串("START rounds={0} targets={1} timeout={2}", 全局.round_limit, 全局.target_count, 全局.heal_timeout));
+		For 全局变量(round, 1, 全局.round_limit + 1, 1);
+			全局.phase = 1;
+			全局.caster = 空;
+			全局.targets = 空数组;
+			全局.actors = 空数组;
+			全局.actual_target = 空;
+			全局.predicted_target = 空;
+			全局.candidate_ray = 空;
+			全局.candidate_perp = 空;
+			全局.candidate_nearest_union = 空;
+			全局.candidate_nearest_raw = 空;
+			全局.candidate_nearest_confident = 空;
+			全局.candidate_k = 空;
+			全局.candidate_l = 空;
+			全局.candidate_m = 空;
+			全局.candidate_n = 空;
+			全局.command_facing = 空;
+			全局.cast_facing = 空;
+			全局.heal_facing = 空;
+			全局.aim_ready = 假;
+			全局.desired_facing = 空;
+			全局.ray_offsets = 空数组;
+			全局.eligible_targets = 空数组;
+			全局.aim_position = 空;
+			全局.preset_positions = 空数组;
+			全局.preset_aim = 空;
+			全局.aim_index = -1;
+			全局.actual_id = -1;
+			全局.heal_amount = -1;
+			全局.heal_skill = 空;
+			全局.cast_observed = 假;
+			全局.command_time = -1;
+			全局.cast_time = -1;
+			全局.heal_time = -1;
+			全局.origin = 最近的可行走位置(首个(重生点(队伍1))) + 矢量(0, 0.5, 0);
+			全局.yaw = 随机实数(0, 360);
+			调用子程序(spawn_caster);
+			调用子程序(spawn_targets);
+			If(!实体存在(全局.caster) || 数量(全局.targets) < 2);
+				记入查看器(自定义字符串("R{0} SETUP_FAIL caster={1} targets={2}", 全局.round, 实体存在(全局.caster), 数量(全局.targets)));
+				全局.phase = 4;
+				调用子程序(cleanup_round);
+				继续;
+			End;
+			If(数量(全局.targets) != 全局.target_count);
+				记入查看器(自定义字符串("R{0} SETUP_WARN expected={1} actual={2}", 全局.round, 全局.target_count, 数量(全局.targets)));
+			End;
+			等待(0.25, 无视条件);
+			For 全局变量(index, 0, 数量(全局.targets), 1);
+				全局.current_bot = 全局.targets[全局.index];
+				设置玩家生命值(全局.current_bot, 1);
+				记入查看器(自定义字符串("R{0} PRIME target={1} hp={2}", 全局.round, 全局.current_bot.test_id, 生命值(全局.current_bot)));
+			End;
+			等待直到(数量(已过滤的数组(全局.targets, 生命值(当前数组元素) >= 最大生命值(当前数组元素))) == 0, 1);
+			If(数量(已过滤的数组(全局.targets, 生命值(当前数组元素) >= 最大生命值(当前数组元素))) > 0);
+				记入查看器(自定义字符串("R{0} HP_NOT_READY full={1} t={2}", 全局.round, 数量(已过滤的数组(全局.targets, 生命值(当前数组元素) >= 最大生命值(当前数组元素))), 总计消耗时间));
+				全局.phase = 4;
+				调用子程序(cleanup_round);
+				继续;
+			End;
+			记入查看器(自定义字符串("R{0} READY targets={1} t={2}", 全局.round, 数量(全局.targets), 总计消耗时间));
+			If(全局.round <= 8 && 数量(全局.targets) >= 4);
+				If(全局.round == 2);
+					全局.aim_position = 眼睛位置(全局.targets[2]);
+				Else If(全局.round == 3);
+					全局.aim_position = 眼睛位置(全局.targets[0]);
+				Else If(全局.round == 4);
+					全局.aim_position = (全局.preset_aim + 眼睛位置(全局.targets[2])) / 2;
+				Else If(全局.round == 6);
+					全局.aim_position = 眼睛位置(全局.targets[0]);
+				Else If(全局.round == 7);
+					全局.aim_position = 眼睛位置(全局.targets[3]);
+				Else If(全局.round == 8);
+					全局.aim_position = (全局.preset_aim + 眼睛位置(全局.targets[0])) / 2;
+				Else;
+					全局.aim_position = 全局.preset_aim;
+				End;
+			Else;
+				全局.aim_index = 随机整数(0, 数量(全局.targets) - 1);
+				全局.aim_position = 眼睛位置(全局.targets[全局.aim_index]) + 矢量(随机实数(-0.45, 0.45), 随机实数(-0.2, 0.2), 随机实数(-0.45, 0.45));
+			End;
+			全局.desired_facing = 方向(眼睛位置(全局.caster), 全局.aim_position);
+			设置朝向(全局.caster, 全局.desired_facing, 至地图);
+			等待直到(矢量间夹角(面朝方向(全局.caster), 全局.desired_facing) <= 0.05, 1);
+			全局.aim_ready = 矢量间夹角(面朝方向(全局.caster), 全局.desired_facing) <= 0.05;
+			If(!全局.aim_ready);
+				记入查看器(自定义字符串("R{0} AIM_NOT_READY angle={1} t={2}", 全局.round, 矢量间夹角(面朝方向(全局.caster), 全局.desired_facing), 总计消耗时间));
+				全局.phase = 4;
+				调用子程序(cleanup_round);
+				继续;
+			End;
+			等待(0.25, 无视条件);
+			记入查看器(自定义字符串("R{0} AIM={1} FACING={2}", 全局.round, 全局.aim_position, 面朝方向(全局.caster)));
+			记入查看器(自定义字符串("R{0} AIM_READY={1} angle={2}", 全局.round, 全局.aim_ready, 矢量间夹角(面朝方向(全局.caster), 全局.desired_facing)));
+			If(全局.round <= 8 && 数量(全局.targets) >= 4);
+				记入查看器(自定义字符串("R{0} PRESET_CASE={1}", 全局.round, 全局.round));
+			Else;
+				记入查看器(自定义字符串("R{0} AIM_ID={1} INDEX={2}", 全局.round, 全局.aim_index + 1, 全局.aim_index));
+			End;
+			全局.command_facing = 面朝方向(全局.caster);
+			全局.phase = 2;
+			全局.command_time = 总计消耗时间;
+			调用子程序(cast_skill);
+			等待直到(全局.phase == 3, 全局.heal_timeout);
+			If(全局.phase != 3);
+				全局.phase = 3;
+			End;
+			调用子程序(log_round);
+			等待(0.25, 无视条件);
+			全局.phase = 4;
+			调用子程序(cleanup_round);
+			等待(0.5, 无视条件);
+		End;
+		全局.phase = 99;
+		For 全局变量(index, 0, 7, 1);
+			记入查看器(自定义字符串("SUMMARY {0} {1}", 数组(自定义字符串("H"), 自定义字符串("I"), 自定义字符串("J"), 自定义字符串("K"), 自定义字符串("L"), 自定义字符串("M"), 自定义字符串("N"))[全局.index], 自定义字符串("{0}/{1}", 全局.scoreboard[全局.index], 全局.rounds_scored)));
+		End;
+		记入查看器(自定义字符串("DONE t={0}", 总计消耗时间));
+		消除HUD文本(全局.status_hud);
+		创建HUD文本(所有玩家(所有队伍), 自定义字符串("目标选择测试"), 空, 自定义字符串("全部测试结束，请导出查看器日志"), 顶部, 0, 颜色(白色), 颜色(白色), 颜色(绿色), 全部禁用, 始终可见);
+	}
+}
+
+规则("插件-生成施法者")
+{
+	事件
+	{
+		子程序;
+		spawn_caster;
+	}
+
+	动作
+	{
+		生成机器人(英雄(布丽吉塔), 队伍1, -1, 全局.origin, 与此角度的相对方向(全局.yaw, 0));
+		等待直到(实体存在(最后创建的实体) && 是否是机器人(最后创建的实体), 1);
+		全局.caster = 最后创建的实体;
+		If(实体存在(全局.caster));
+			全局.caster.test_role = 0;
+			全局.caster.test_id = 0;
+			全局.actors = 数组(全局.caster);
+			开始为机器人强制设置名称(全局.caster, 自定义字符串("CASTER"));
+			隐藏消灭提示(全局.caster);
+			开始强制设置玩家位置(全局.caster, 全局.origin, 假);
+			设置朝向(全局.caster, 与此角度的相对方向(全局.yaw, 0), 至地图);
+			设置引力(全局.caster, 0);
+			设置状态(全局.caster, 空, 定身, 9999);
+			设置技能冷却(全局.caster, 按钮(技能2), 0);
+			等待直到(存活(全局.caster), 1);
+			等待(0.01, 无视条件);
+		Else;
+			记入查看器(自定义字符串("R{0} CASTER_SPAWN_FAIL slots={1} players={2}", 全局.round, 栏位数量(队伍1), 数量(所有玩家(队伍1))));
+		End;
+	}
+}
+
+规则("插件-生成目标")
+{
+	事件
+	{
+		子程序;
+		spawn_targets;
+	}
+
+	动作
+	{
+		If(全局.round <= 4);
+			全局.preset_positions = 数组(矢量(3.01, 1.33, 9.29), 矢量(4.85, 1.74, 13.70), 矢量(2.52, 0.87, 8.48), 矢量(3.74, 0.45, 5.99));
+			全局.preset_aim = 全局.origin + 矢量(4.61, 3.10, 13.25);
+		Else If(全局.round <= 8 && 全局.target_count >= 4);
+			全局.preset_positions = 数组(矢量(3.28, 1.49, 5.09), 矢量(5.61, 1.20, 8.49), 矢量(11.03, 2.91, 7.47), 矢量(3.74, 2.16, 7.78));
+			全局.preset_aim = 全局.origin + 矢量(2.87, 2.87, 5.20);
+		End;
+		For 全局变量(index, 0, 全局.target_count, 1);
+			If(实体存在(全局.caster));
+				If(全局.round <= 8 && 全局.target_count >= 4);
+					全局.spawn_pos = 全局.origin + 全局.preset_positions[全局.index];
+				Else;
+					If(全局.index == 0);
+						全局.random_distance = 随机实数(6, 10);
+						全局.random_angle = 随机实数(-8, 8);
+						全局.random_height = 随机实数(0, 2);
+					Else If(全局.index == 1);
+						全局.random_distance += 随机实数(3, 6);
+						全局.random_angle += 随机实数(-2, 2);
+						全局.random_height = 较大(0, 全局.random_height + 随机实数(-0.5, 0.5));
+					Else;
+						全局.random_distance = 随机实数(6, 14);
+						全局.random_angle = 随机实数(-20, 20);
+						全局.random_height = 随机实数(0, 3.5);
+					End;
+					全局.spawn_pos = 地图矢量(矢量(全局.random_distance * 角度的正切值(全局.random_angle), 全局.random_height, 全局.random_distance), 全局.caster, 旋转并转换);
+				End;
+				生成机器人(数组随机取值(从数组中移除(全部英雄, 所用英雄(全局.caster))), 队伍1, -1, 全局.origin, 方向(全局.spawn_pos, 全局.origin));
+				等待直到(实体存在(最后创建的实体) && !数组包含(全局.actors, 最后创建的实体), 1);
+				全局.current_bot = 最后创建的实体;
+				If(实体存在(全局.current_bot) && !数组包含(全局.actors, 全局.current_bot));
+					全局.current_bot.test_role = 1;
+					全局.current_bot.test_id = 全局.index + 1;
+					全局.targets = 添加至数组(全局.targets, 全局.current_bot);
+					全局.actors = 添加至数组(全局.actors, 全局.current_bot);
+					开始为机器人强制设置名称(全局.current_bot, 自定义字符串("T{0}", 全局.current_bot.test_id));
+					隐藏消灭提示(全局.current_bot);
+					开始强制设置玩家位置(全局.current_bot, 全局.spawn_pos, 假);
+					设置引力(全局.current_bot, 0);
+					设置状态(全局.current_bot, 空, 定身, 9999);
+					等待直到(存活(全局.current_bot), 1);
+					设置玩家生命值(全局.current_bot, 1);
+					记入查看器(自定义字符串("R{0} SPAWN_OK target={1} slot={2}", 全局.round, 全局.current_bot.test_id, 栏位(全局.current_bot)));
+					If(全局.round <= 8 && 全局.target_count >= 4);
+						记入查看器(自定义字符串("R{0} SPAWN_PRESET case={1} target={2}", 全局.round, 全局.round, 全局.current_bot.test_id));
+					Else;
+						记入查看器(自定义字符串("R{0} SPAWN_RANDOM target={1} {2}", 全局.round, 全局.current_bot.test_id, 自定义字符串("angle={0} dist={1} height={2}", 全局.random_angle, 全局.random_distance, 全局.random_height)));
+					End;
+					等待(0.5, 无视条件);
+				Else;
+					记入查看器(自定义字符串("R{0} SPAWN_FAIL target={1} duplicate={2}", 全局.round, 全局.index + 1, 数组包含(全局.actors, 全局.current_bot)));
+				End;
+			End;
+		End;
+	}
+}
+
+规则("插件-释放技能")
+{
+	事件
+	{
+		子程序;
+		cast_skill;
+	}
+
+	动作
+	{
+		开始按下按钮(全局.caster, 按钮(技能2));
+		等待(0.2, 无视条件);
+		停止按下按钮(全局.caster, 按钮(技能2));
+	}
+}
+
+规则("采集-技能释放与目标预测")
+{
+	事件
+	{
+		持续 - 每名玩家;
+		双方;
+		布丽吉塔;
+	}
+
+	条件
+	{
+		全局.phase == 2;
+		事件玩家 == 全局.caster;
+		全局.cast_observed != 真;
+		正在使用技能 2(事件玩家) == 真;
+	}
+
+	动作
+	{
+		全局.cast_observed = 真;
+		全局.cast_time = 总计消耗时间;
+		全局.cast_facing = 面朝方向(全局.caster);
+		调用子程序(identify_target);
+	}
+}
+
+规则("插件-布丽吉塔E目标识别")
+{
+	事件
+	{
+		子程序;
+		identify_target;
+	}
+
+	动作
+	{
+		全局.eligible_targets = 已过滤的数组(全局.targets, 存活(当前数组元素) && 相距距离(眼睛位置(全局.caster), 眼睛位置(当前数组元素)) <= 25 && (在视线内(眼睛位置(全局.caster), 眼睛位置(当前数组元素), 屏障不会阻挡视线) || 在视线内(眼睛位置(全局.caster), 所选位置(当前数组元素) + 上 * 0.5, 屏障不会阻挡视线)));
+		全局.candidate_ray = 射线命中玩家(眼睛位置(全局.caster), 眼睛位置(全局.caster) + 面朝方向(全局.caster) * 25, 全局.eligible_targets, 全局.caster, 假);
+		全局.candidate_perp = 首个(已排序的数组(全局.eligible_targets, 相距距离(眼睛位置(全局.caster), 当前数组元素) * 角度的正弦值(矢量间夹角(面朝方向(全局.caster), 方向(眼睛位置(全局.caster), 当前数组元素)))));
+		全局.ray_offsets = 数组(矢量(0, 0, 1), 矢量(角度的正切值(-0.5), 0, 1), 矢量(角度的正切值(0.5), 0, 1), 矢量(角度的正切值(-1), 0, 1), 矢量(角度的正切值(1), 0, 1), 矢量(0, 角度的正切值(0.5), 1), 矢量(0, 角度的正切值(-0.5), 1), 矢量(0, 角度的正切值(1), 1), 矢量(0, 角度的正切值(-1), 1));
+		For 全局变量(index, 0, 数量(全局.targets), 1);
+			全局.current_bot = 全局.targets[全局.index];
+			全局.hit_count = 0;
+			For 全局变量(ray_index, 0, 数量(全局.ray_offsets), 1);
+				全局.ray_direction = 地图矢量(全局.ray_offsets[全局.ray_index], 全局.caster, 旋转);
+				If(射线命中玩家(眼睛位置(全局.caster), 眼睛位置(全局.caster) + 全局.ray_direction * 25, 全局.eligible_targets, 全局.caster, 假) == 全局.current_bot);
+					全局.hit_count += 1;
+				End;
+			End;
+			全局.current_bot.test_score = 全局.hit_count;
+			全局.current_bot.test_score_union = 全局.hit_count + (全局.candidate_ray == 全局.current_bot ? 1 : 0);
+			记入查看器(自定义字符串("R{0} MULTI id={1} hits={2}", 全局.round, 全局.current_bot.test_id, 全局.hit_count));
+			记入查看器(自定义字符串("R{0} UNION id={1} hits={2}", 全局.round, 全局.current_bot.test_id, 全局.current_bot.test_score_union));
+		End;
+		If(数量(已过滤的数组(全局.eligible_targets, 当前数组元素.test_score_union > 0)) > 0);
+			全局.candidate_nearest_union = 首个(已排序的数组(已过滤的数组(全局.eligible_targets, 当前数组元素.test_score_union > 0), 相距距离(眼睛位置(全局.caster), 当前数组元素)));
+		Else;
+			全局.candidate_nearest_union = 全局.candidate_perp;
+		End;
+		If(数量(已过滤的数组(全局.eligible_targets, 当前数组元素.test_score > 0)) > 0);
+			全局.candidate_nearest_raw = 首个(已排序的数组(已过滤的数组(全局.eligible_targets, 当前数组元素.test_score > 0), 相距距离(眼睛位置(全局.caster), 当前数组元素)));
+		Else;
+			全局.candidate_nearest_raw = 全局.candidate_perp;
+		End;
+		If(数量(已过滤的数组(全局.eligible_targets, 当前数组元素.test_score >= 2)) > 0);
+			全局.candidate_nearest_confident = 首个(已排序的数组(已过滤的数组(全局.eligible_targets, 当前数组元素.test_score >= 2), 相距距离(眼睛位置(全局.caster), 当前数组元素)));
+		Else;
+			全局.candidate_nearest_confident = 全局.candidate_perp;
+		End;
+		全局.candidate_k = 数量(已过滤的数组(全局.eligible_targets, 当前数组元素.test_score_union > 0)) > 0 ? 全局.candidate_nearest_union : 全局.candidate_perp;
+		If(数量(已过滤的数组(全局.eligible_targets, 当前数组元素.test_score_union > 0 && 矢量间夹角(面朝方向(全局.caster), 方向(眼睛位置(全局.caster), 眼睛位置(当前数组元素))) <= 3)) > 0);
+			全局.candidate_l = 首个(已排序的数组(已过滤的数组(全局.eligible_targets, 当前数组元素.test_score_union > 0 && 矢量间夹角(面朝方向(全局.caster), 方向(眼睛位置(全局.caster), 眼睛位置(当前数组元素))) <= 3), 相距距离(眼睛位置(全局.caster), 当前数组元素)));
+		Else;
+			全局.candidate_l = 全局.candidate_perp;
+		End;
+		If(数量(已过滤的数组(全局.eligible_targets, 当前数组元素.test_score > 0 && 矢量间夹角(面朝方向(全局.caster), 方向(眼睛位置(全局.caster), 眼睛位置(当前数组元素))) <= 3)) > 0);
+			全局.candidate_m = 首个(已排序的数组(已过滤的数组(全局.eligible_targets, 当前数组元素.test_score > 0 && 矢量间夹角(面朝方向(全局.caster), 方向(眼睛位置(全局.caster), 眼睛位置(当前数组元素))) <= 3), 相距距离(眼睛位置(全局.caster), 当前数组元素)));
+		Else;
+			全局.candidate_m = 全局.candidate_perp;
+		End;
+		If(数量(已过滤的数组(全局.eligible_targets, 当前数组元素.test_score_union > 0 && 矢量间夹角(面朝方向(全局.caster), 方向(眼睛位置(全局.caster), 当前数组元素)) <= 15)) > 0);
+			全局.candidate_n = 首个(已排序的数组(已过滤的数组(全局.eligible_targets, 当前数组元素.test_score_union > 0 && 矢量间夹角(面朝方向(全局.caster), 方向(眼睛位置(全局.caster), 当前数组元素)) <= 15), 相距距离(眼睛位置(全局.caster), 当前数组元素)));
+		Else;
+			全局.candidate_n = 全局.candidate_perp;
+		End;
+		全局.predicted_target = 全局.candidate_k;
+		For 全局变量(index, 0, 数量(全局.targets), 1);
+			全局.current_bot = 全局.targets[全局.index];
+			记入查看器(自定义字符串("R{0} METRIC id={1} {2}", 全局.round, 全局.current_bot.test_id, 自定义字符串("angle={0} eyeAngle={1} dist={2}", 矢量间夹角(面朝方向(全局.caster), 方向(眼睛位置(全局.caster), 全局.current_bot)), 矢量间夹角(面朝方向(全局.caster), 方向(眼睛位置(全局.caster), 眼睛位置(全局.current_bot))), 相距距离(眼睛位置(全局.caster), 全局.current_bot))));
+		End;
+	}
+}
+
+规则("真值-布丽吉塔E治疗")
+{
+	事件
+	{
+		玩家受到治疗;
+		双方;
+		全部;
+	}
+
+	条件
+	{
+		全局.phase == 2;
+		治疗者 == 全局.caster;
+		事件玩家.test_role == 1;
+		所用英雄(治疗者) == 英雄(布丽吉塔);
+		事件技能 == 按钮(技能2);
+	}
+
+	动作
+	{
+		全局.actual_target = 事件玩家;
+		全局.actual_id = 事件玩家.test_id;
+		全局.heal_amount = 事件治疗;
+		全局.heal_skill = 事件技能;
+		全局.heal_time = 总计消耗时间;
+		全局.heal_facing = 面朝方向(治疗者);
+		全局.phase = 3;
+	}
+}
+
+规则("插件-写入轮次日志")
+{
+	事件
+	{
+		子程序;
+		log_round;
+	}
+
+	动作
+	{
+		记入查看器(自定义字符串("R{0} RESULT {1} {2}", 全局.round, 实体存在(全局.actual_target) ? 自定义字符串("HEAL") : 自定义字符串("TIMEOUT"), 自定义字符串("actual={0} id={1} amount={2}", 全局.actual_target, 全局.actual_id, 全局.heal_amount)));
+		记入查看器(自定义字符串("R{0} SKILL={1} HEAL_TIME={2}", 全局.round, 全局.heal_skill, 全局.heal_time));
+		记入查看器(自定义字符串("R{0} PRED={1} MATCH={2}", 全局.round, 实体存在(全局.predicted_target) ? 全局.predicted_target : 自定义字符串("N/A"), 实体存在(全局.actual_target) && 全局.predicted_target == 全局.actual_target));
+		记入查看器(自定义字符串("R{0} CAND_H id={1} match={2}", 全局.round, 实体存在(全局.candidate_nearest_union) ? 全局.candidate_nearest_union.test_id : -1, 实体存在(全局.actual_target) && 全局.candidate_nearest_union == 全局.actual_target));
+		记入查看器(自定义字符串("R{0} CAND_I id={1} match={2}", 全局.round, 实体存在(全局.candidate_nearest_raw) ? 全局.candidate_nearest_raw.test_id : -1, 实体存在(全局.actual_target) && 全局.candidate_nearest_raw == 全局.actual_target));
+		记入查看器(自定义字符串("R{0} CAND_J id={1} match={2}", 全局.round, 实体存在(全局.candidate_nearest_confident) ? 全局.candidate_nearest_confident.test_id : -1, 实体存在(全局.actual_target) && 全局.candidate_nearest_confident == 全局.actual_target));
+		记入查看器(自定义字符串("R{0} CAND_K id={1} match={2}", 全局.round, 实体存在(全局.candidate_k) ? 全局.candidate_k.test_id : -1, 实体存在(全局.actual_target) && 全局.candidate_k == 全局.actual_target));
+		记入查看器(自定义字符串("R{0} CAND_L id={1} match={2}", 全局.round, 实体存在(全局.candidate_l) ? 全局.candidate_l.test_id : -1, 实体存在(全局.actual_target) && 全局.candidate_l == 全局.actual_target));
+		记入查看器(自定义字符串("R{0} CAND_M id={1} match={2}", 全局.round, 实体存在(全局.candidate_m) ? 全局.candidate_m.test_id : -1, 实体存在(全局.actual_target) && 全局.candidate_m == 全局.actual_target));
+		记入查看器(自定义字符串("R{0} CAND_N id={1} match={2}", 全局.round, 实体存在(全局.candidate_n) ? 全局.candidate_n.test_id : -1, 实体存在(全局.actual_target) && 全局.candidate_n == 全局.actual_target));
+		记入查看器(自定义字符串("R{0} CAST={1} YAW={2}", 全局.round, 全局.cast_observed, 全局.yaw));
+		记入查看器(自定义字符串("R{0} TIMES {1} {2}", 全局.round, 自定义字符串("command={0} cast={1}", 全局.command_time, 全局.cast_time), 总计消耗时间));
+		记入查看器(自定义字符串("R{0} FACES {1} {2}", 全局.round, 全局.command_facing, 自定义字符串("cast={0} heal={1}", 全局.cast_facing, 全局.heal_facing)));
+		If(实体存在(全局.actual_target));
+			全局.rounds_scored += 1;
+			If(全局.candidate_nearest_union == 全局.actual_target);
+				全局.scoreboard[0] += 1;
+			End;
+			If(全局.candidate_nearest_raw == 全局.actual_target);
+				全局.scoreboard[1] += 1;
+			End;
+			If(全局.candidate_nearest_confident == 全局.actual_target);
+				全局.scoreboard[2] += 1;
+			End;
+			If(全局.candidate_k == 全局.actual_target);
+				全局.scoreboard[3] += 1;
+			End;
+			If(全局.candidate_l == 全局.actual_target);
+				全局.scoreboard[4] += 1;
+			End;
+			If(全局.candidate_m == 全局.actual_target);
+				全局.scoreboard[5] += 1;
+			End;
+			If(全局.candidate_n == 全局.actual_target);
+				全局.scoreboard[6] += 1;
+			End;
+		End;
+		For 全局变量(index, 0, 数量(全局.actors), 1);
+			全局.current_bot = 全局.actors[全局.index];
+			记入查看器(自定义字符串("R{0} BOT={1} {2}", 全局.round, 全局.current_bot.test_id, 自定义字符串("hero={0} hp={1} role={2}", 所用英雄(全局.current_bot), 生命值(全局.current_bot), 全局.current_bot.test_role)));
+			记入查看器(自定义字符串("R{0} BOT={1} {2}", 全局.round, 全局.current_bot.test_id, 自定义字符串("pos={0} eye={1} t={2}", 所选位置(全局.current_bot), 眼睛位置(全局.current_bot), 总计消耗时间)));
+		End;
+	}
+}
+
+规则("插件-清理轮次")
+{
+	事件
+	{
+		子程序;
+		cleanup_round;
+	}
+
+	动作
+	{
+		If(实体存在(全局.caster));
+			停止按下按钮(全局.caster, 按钮(技能2));
+		End;
+		停止强制设置玩家位置(已过滤的数组(所有玩家(队伍1), 是否是机器人(当前数组元素)));
+		清除状态(已过滤的数组(所有玩家(队伍1), 是否是机器人(当前数组元素)), 定身);
+		击杀(已过滤的数组(所有玩家(队伍1), 是否是机器人(当前数组元素)), 空);
+		等待(0.5, 无视条件);
+		移除所有机器人;
+		等待直到(数量(已过滤的数组(所有玩家(队伍1), 是否是机器人(当前数组元素))) == 0, 2);
+		全局.cleanup_remaining = 数量(已过滤的数组(所有玩家(队伍1), 是否是机器人(当前数组元素)));
+		记入查看器(自定义字符串("R{0} CLEAN remaining={1} t={2}", 全局.round, 全局.cleanup_remaining, 总计消耗时间));
+		全局.caster = 空;
+		全局.targets = 空数组;
+		全局.actors = 空数组;
+		全局.actual_target = 空;
+		全局.predicted_target = 空;
+		全局.current_bot = 空;
+	}
+}
