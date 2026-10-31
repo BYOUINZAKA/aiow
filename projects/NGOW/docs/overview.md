@@ -21,7 +21,7 @@
 |---|---|---|
 | **英雄差异化** | 每位英雄都有独特的被动和机制，玩法区分度高 | 英雄专属规则层（300+ 条规则） |
 | **团队协同** | 队伍构成会影响全队能力，鼓励合理搭配 | 职责被动系统（`a_sys_herotype` + 职责被动规则） |
-| **AI 也能打配合** | 人机对战时，AI 会判断局势开大，体验接近真人 | 能量运营系统（`sys_ultra_rating` + 禁用中断规则） |
+| **AI 大招时机** | AI 会根据自身状态、友方血损和视野内敌我位置选择开大时机 | 终极 AI（`系统-终极AI` + `ai_judge`） |
 | **持续新鲜感** | 切换英雄等于换一套玩法，没有"万能英雄" | 英雄初始化系统 + 资源统一池自动回收 |
 | **平衡可控** | 所有数值集中管理，调整一个参数即可全局生效 | 参数数组（`args_*`）+ 生命表（`sys_hero_hp`） |
 
@@ -98,7 +98,7 @@ NGOW/docs/
 ### 6.1 5 分钟快速上手
 
 1. **了解这是什么**：NGOW 是一个全英雄重做的守望先锋 Workshop 模式，`app.ow` 是单文件可执行脚本。
-2. **理解核心架构**：`system-framework.md` 第 3 章的"七大基础设施"是项目骨架——资源池、全局定时器、英雄初始化、生命系统、冷却/按钮禁用、能量运营、对物伤害系统。
+2. **理解核心架构**：`system-framework.md` 第 3 章的"七大基础设施"是项目骨架——资源池、全局定时器、英雄初始化、生命系统、冷却/按钮禁用、终极 AI、对物伤害系统。
 3. **知道怎么加英雄**：`hero-dev-guide.md` 第 1 章的"Checklist"提供了从变量声明到 AI 配置的 7 步流程。
 
 ### 6.2 常见任务速查
@@ -108,7 +108,7 @@ NGOW/docs/
 | 新增一位英雄 | `hero-dev-guide.md` | 完整 Checklist + 最小示例 |
 | 修改英雄数值 | `hero-dev-guide.md` | 3.1 修改参数 + `variable-reference.md` 参数表 |
 | 设计英雄被动/技能 | `game-design-primer.md` | 3.1~3.3 设计模板 |
-| 调整 AI 大招行为 | `system-framework.md` | 3.6 能量运营 + `hero-dev-guide.md` 6.1~6.2 |
+| 调整 AI 大招行为 | `system-framework.md` | 3.6 终极 AI + `hero-dev-guide.md` Step 6 |
 | 新增职责被动 | `system-framework.md` | 第 4 章职责被动 + `variable-reference.md` `a_sys_herotype` |
 | 排查资源泄漏 | `system-framework.md` | 3.1 资源池（重点看"回收机制"和"Q1"） |
 | 确认变量编号是否冲突 | `variable-reference.md` | 全局变量表 + 玩家变量表 |
@@ -123,11 +123,11 @@ NGOW/docs/
 
 | 文档 | 对应 `app.ow` 区域 |
 |---|---|
-| `variable-reference.md` | 第 80~257 行（变量声明）、第 272~519 行（常量初始化） |
-| `system-framework.md` 资源池 | 第 656~739 行（回收子程序 + 系统资源回收规则） |
-| `system-framework.md` 全局定时器 | 第 752 行起（全局定时器规则） |
-| `system-framework.md` 英雄初始化 | 第 2257 行起（系统-英雄初始化规则） |
-| `system-framework.md` 能量运营 | 第 1584 行起（能量运营系列规则） |
+| `variable-reference.md` | 变量声明块、`常量` 规则 |
+| `system-framework.md` 资源池 | 资源回收子程序 + `系统资源回收` |
+| `system-framework.md` 全局定时器 | `全局定时器` 规则 |
+| `system-framework.md` 英雄初始化 | `系统-英雄初始化` 规则 |
+| `system-framework.md` 终极 AI | `子程序-ai_press`、`子程序-ai_judge`、`系统-终极AI` |
 | `system-framework.md` 对物伤害系统 | 第 1032 行起（`sys_object_damage` 规则） |
 | `hero-dev-guide.md` Checklist | 贯穿 `常量`、`系统-英雄初始化`、`全局定时器`、英雄规则区 |
 
