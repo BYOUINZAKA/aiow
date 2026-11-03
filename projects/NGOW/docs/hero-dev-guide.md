@@ -227,7 +227,7 @@ End;
 | 治疗调整 | `t_enum_heal_adjust` | `上一个治疗调整ID` |
 | 视觉/实体效果 | `t_enum_effect` | `最后创建的实体` |
 | 移动速度修正 | `t_enum_speed` | `数组(目标玩家, 修正百分比)` |
-| 位移技能冷却修正 | `t_enum_move_cd` | `数组(目标玩家, 修正百分比)` |
+| 技能冷却时间缩减 | `t_enum_move_cd` | `数组(目标玩家, 缩减比例)` |
 | 地图文本 | `t_enum_map_text` | `上一个文本ID` |
 | 助攻 | `t_enum_assists` | `上一个助攻ID` |
 | 按钮禁用 | `t_enum_disable_button` | `数组(玩家, 按钮)` |
