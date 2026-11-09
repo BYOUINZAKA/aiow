@@ -1862,6 +1862,7 @@
 
 	条件
 	{
+		攻击方 != 被攻击方;
 		被攻击方.a_sys_user_status[全局.t_enum_status_thorns] + 攻击方.a_sys_user_status[全局.t_enum_drain] > 0;
 		事件伤害 > 1.0;
 	}
