@@ -12446,12 +12446,15 @@
 	动作
 	{
 		事件玩家.doctrine_vars[1] = (最大生命值(事件玩家) - 事件玩家.doctrine_vars[0] - 事件玩家.sys_static_max_hp) * 0.5;
+		事件玩家.doctrine_vars[2] += 1;
+		事件玩家.doctrine_vars[4] = 已过滤的数组(所有玩家(所在队伍(事件玩家)), 所用英雄(当前数组元素) == 英雄(血律) && 正在使用终极技能(当前数组元素))[0];
 
 		事件玩家.doctrine_vars[0] += 事件玩家.doctrine_vars[1];
 		为玩家添加生命池(事件玩家, 生命值, 单次赋值(事件玩家.doctrine_vars[1]), 真, 真);
 		事件玩家.sys_default_status_pool[数量(事件玩家.sys_default_status_pool)] = 数组(全局.t_enum_real_hp_pool, 最后创建的生命池, 总计消耗时间, 60, 所用英雄(事件玩家), 自定义字符串("DoctrineQHP"));
 
-		事件玩家.doctrine_vars[2] += 1;
+		开始持续治疗(事件玩家, 事件玩家.doctrine_vars[4], 2.0, 事件玩家.doctrine_vars[1]);
+
 		事件玩家.a_sys_timers[31] = 30;
 
 		等待(2.0, 无视条件);
