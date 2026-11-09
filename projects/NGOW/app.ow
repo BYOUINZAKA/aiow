@@ -2893,6 +2893,7 @@
 
 	动作
 	{
+		等待(0.5, 无视条件);
 		If(数量(已过滤的数组(事件玩家.sys_default_status_pool, 当前数组元素[5] == 自定义字符串("SYS_ROLE_DAMAGE_SUPPORT"))) == 1);
 			移除玩家的生命池(已过滤的数组(事件玩家.sys_default_status_pool, 当前数组元素[5] == 自定义字符串("SYS_ROLE_DAMAGE_SUPPORT"))[0][1]);
 			为玩家添加生命池(事件玩家, 生命值, 25, 假, 假);
