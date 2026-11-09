@@ -51,7 +51,6 @@
 | `args_tracer` | 20 | 猎空 | 能量机制参数（过热阈值、冷却速率等） |
 | `args_zenyata` | 21 | 禅雅塔 | 破坏之珠追踪弹参数 |
 | `args_reaper` | 22 | 死神 | 灵魂球/恐惧霰弹参数 |
-| `args_mei` | 26 | 美 | 冰锥/暴雪射线/冰盾参数（共 20 项） |
 | `args_ana` | 28 | 安娜 | 生物手雷/纳米激素参数 |
 | `args_ramattra` | 29 | 拉玛刹 | 吸收/超量治疗参数 |
 | `args_junkerqueen` | 30 | 渣客女王 | 流血/荆棘参数 |
@@ -144,11 +143,10 @@
 | | `kiriko_heal_pos` | 治疗弹道起点位置 |
 | | `kiriko_q_record` | 终极技能记录 |
 | | `kiriko_headshots` | 爆头计数 |
-| **美** | `mei_s_timer` | S（急冻）计时器 |
+| **美** | `mei_s_timer` | 冰刺墙来源/伤害间隔；`[2]` 为冰晶风暴结算 Index（每跳 0.2 秒，兼作减速轮转、持续时长与冷却返还依据） |
 | | `mei_Q_center` | Q 中心位置 |
 | | `mei_Q_vec` | Q 方向向量 |
 | | `mei_ice_pos` | 冰锥位置/状态 |
-| | `mei_e_pos` | E 位置 |
 | | `mei_freeze` | 冰冻状态数组 |
 | | `mei_e_timer` | E 计时器 |
 | | `mei_Q_overheal` | Q 超量治疗 |
