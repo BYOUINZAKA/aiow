@@ -6642,7 +6642,7 @@
 			为玩家添加生命池(事件玩家, 护盾, 较大(0, 125 - 50 * (总计消耗时间 - 事件玩家.doomfist_timer[0])), 真, 真);
 			事件玩家.sys_default_status_pool[数量(事件玩家.sys_default_status_pool)] = 数组(全局.t_enum_hp_pool, 最后创建的生命池, 总计消耗时间, 2, 英雄(末日铁拳), 自定义字符串("Doomfist Rocket Punch"));
 		Else;
-			为玩家添加生命池(事件玩家, 生命值, 200, 假, 假);
+			为玩家添加生命池(事件玩家, 生命值, 250, 假, 假);
 			事件玩家.sys_default_status_pool[数量(事件玩家.sys_default_status_pool)] = 数组(全局.t_enum_hp_pool, 最后创建的生命池, 总计消耗时间, 5, 英雄(末日铁拳), 自定义字符串("Doomfist Rocket Punch"));
 		End;
 
@@ -6679,7 +6679,7 @@
 			事件玩家.sys_default_status_pool[数量(事件玩家.sys_default_status_pool)] = 数组(全局.t_enum_hp_pool, 最后创建的生命池, 总计消耗时间, 2.0, 英雄(末日铁拳), 自定义字符串(
 				"Doomfist Power Block"));
 		Else;
-			为玩家添加生命池(事件玩家, 生命值, 200 + (事件玩家.a_sys_timers[17] > 0 ? 33.75 : 0.0), 假, 假);
+			为玩家添加生命池(事件玩家, 生命值, 250 + (事件玩家.a_sys_timers[17] > 0 ? 33.75 : 0.0), 假, 假);
 			事件玩家.sys_default_status_pool[数量(事件玩家.sys_default_status_pool)] = 数组(全局.t_enum_hp_pool, 最后创建的生命池, 总计消耗时间, 5.0, 英雄(末日铁拳), 自定义字符串("Doomfist Power Block"));
 		End;
 
@@ -6720,7 +6720,7 @@
 			事件玩家.sys_default_status_pool[数量(事件玩家.sys_default_status_pool)] = 数组(全局.t_enum_hp_pool, 最后创建的生命池, 总计消耗时间, 2, 英雄(末日铁拳), 自定义字符串(
 				"Doomfist Seismic Slam"));
 		Else;
-			为玩家添加生命池(事件玩家, 生命值, 200, 假, 假);
+			为玩家添加生命池(事件玩家, 生命值, 250, 假, 假);
 			事件玩家.sys_default_status_pool[数量(事件玩家.sys_default_status_pool)] = 数组(全局.t_enum_hp_pool, 最后创建的生命池, 总计消耗时间, 5, 英雄(末日铁拳), 自定义字符串("Doomfist Seismic Slam"));
 		End;
 
