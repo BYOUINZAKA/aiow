@@ -8697,6 +8697,8 @@
 		事件玩家.sys_default_status_pool[数量(事件玩家.sys_default_status_pool)] = 数组(全局.t_enum_drain, 数组(事件玩家, 0.35), 总计消耗时间, 3.0, 英雄(渣客女王), 自定义字符串("Junker Queen Carnage Thorns"));
 
 		等待直到(!正在使用技能 2(事件玩家), 3.0);
+		等待(0.26, 无视条件);
+
 		事件玩家.a_sys_pool_args = 自定义字符串("Junker Queen Carnage Thorns");
 		调用子程序(do_refresh_status_pool);
 	}
