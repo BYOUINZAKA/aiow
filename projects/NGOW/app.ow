@@ -6840,14 +6840,14 @@
 
 	动作
 	{
-		If(数组包含(添加至数组(全局.sys_tank, 英雄(末日铁拳)), 正在复制的英雄(事件玩家)));
+		If(数组包含(所有重装英雄, 正在复制的英雄(事件玩家)));
 			为玩家添加生命池(事件玩家, 护甲, 已过滤的数组(全局.sys_hero_hp, 当前数组元素[0] == 正在复制的英雄(事件玩家))[0][1] - 最大生命值(事件玩家), 假, 假);
 			事件玩家.sys_default_status_pool[数量(事件玩家.sys_default_status_pool)] = 数组(全局.t_enum_hp_pool, 最后创建的生命池, 总计消耗时间, 18, 英雄(回声), 自定义字符串("Echo Q"));
 
 			事件玩家.a_sys_user_status[全局.t_enum_status_thorns] += 0.30;
 			事件玩家.sys_default_status_pool[数量(事件玩家.sys_default_status_pool)] = 数组(全局.t_enum_status_thorns, 数组(事件玩家, 0.30), 总计消耗时间, 18, 英雄(回声), 自定义字符串("Echo Q"));
 
-		Else If(数组包含(全局.sys_damage, 正在复制的英雄(事件玩家)));
+		Else If(数组包含(所有输出英雄, 正在复制的英雄(事件玩家)));
 			事件玩家.a_sys_user_status[全局.t_enum_drain] += 0.50;
 			事件玩家.sys_default_status_pool[数量(事件玩家.sys_default_status_pool)] = 数组(全局.t_enum_drain, 数组(事件玩家, 0.50), 总计消耗时间, 18, 英雄(回声), 自定义字符串("Echo Q"));
 
@@ -6857,8 +6857,11 @@
 			事件玩家.d_sys_cd += 0.30;
 			事件玩家.sys_default_status_pool[数量(事件玩家.sys_default_status_pool)] = 数组(全局.t_enum_move_cd, 数组(事件玩家, 0.30), 总计消耗时间, 18, 英雄(回声), 自定义字符串("Echo Q"));
 
-		Else If(数组包含(全局.sys_support, 正在复制的英雄(事件玩家)));
-			设置终极技能充能(事件玩家, 100);
+		Else If(数组包含(所有支援英雄, 正在复制的英雄(事件玩家)));
+			等待(1.0, 无视条件);
+			If(正在人格复制(事件玩家) && 正在复制的英雄(事件玩家) != 空);
+				设置终极技能充能(事件玩家, 150);
+			End;
 		End;
 
 		等待直到((!正在人格复制(事件玩家) && 正在复制的英雄(事件玩家) == 空) || !存活(事件玩家), 18);
