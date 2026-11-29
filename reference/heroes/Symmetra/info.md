@@ -116,7 +116,7 @@
 - **Shields**: 200
 - **Cast time**: 1 + 0.72 seconds (deployment)
 - **Duration**: 10 seconds
-- **Max. range**: 30 meters
+- **Max. range**: 25 meters
 - **Radius**: 1.5 meter (interact range)
 - **Effect**: Create two temporary teleporters that enable instance travel between them.
 - **Keywords**: break, deployable, requires interaction
