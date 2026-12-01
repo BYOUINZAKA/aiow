@@ -1,152 +1,85 @@
 # AGENTS.md
 
-This file provides guidance to agents when working with code in this repository.
+本文件是仓库中所有 Agent 的唯一约定来源。`CLAUDE.md` 仅保留指向本文件和 Claude 符号链接的说明。
 
-> **Multi-Agent Collaboration**: This file is the **single source of truth** for all AI assistants (Kimi Code, Claude Code, Roo, etc.).
-> Tool-specific files only contain thin pointers or mode-specific rules:
-> - [`CLAUDE.md`](CLAUDE.md) → points here (read by Claude Code)
-> - [`.roo/rules-*/AGENTS.md`](.roo/) → Roo mode-specific rules (code/debug/ask/architect)
+## 项目概览
 
-## Project Overview
+AIOW（AI Based Overwatch）用于开发和分析 Overwatch Workshop（地图工坊）项目。
 
-AIOW (AI Based Overwatch) is a workspace for developing and analyzing Overwatch Workshop (地图工坊) mods. Early stage — most tooling is planned but not yet implemented.
+- 主要语言：使用**中文关键字**的 `.ow`，除非用户明确要求其他语言。
+- 运行目标：游戏内 Workshop 导入器；每个项目的 `app.ow` 是完整单文件输出。
+- 权威语法来源：`lang/overwatch-workshop/`（VS Code 插件源码）；常用说明位于 `lang/docs/`。
+- 当前没有统一构建、测试或 lint 工具链；不要为了运行简单检查而引入依赖。
 
-## Language & Stack
+## 核心原则
 
-- **Primary language**: Overwatch Workshop script (`.ow`) using **Chinese keywords**
-- **No build system / package manager** configured yet
-- **Target platform**: Overwatch 2 in-game Workshop importer (single-file `.ow` scripts)
-- **Authoritative syntax reference**: [`lang/overwatch-workshop`](lang/overwatch-workshop) → `https://github.com/xhanl/overwatch-workshop.git` (VS Code plugin for Workshop grammar)
+### Workshop 是叠加层
 
-## Critical Conventions
+Workshop 默认在官方机制之上附加效果，而不是替换官方机制。除非代码显式禁用技能、清除弹道或覆盖官方属性，否则分析时必须保留原版行为。例如额外调用 `创建弹道` 或 `伤害`，不代表官方攻击失效。
 
-### `.ow` File Syntax
-Always use **Chinese keywords** when editing or generating `.ow` files, unless user explicitly requests otherwise.
+### 资料访问：浏览器优先，本地快照按需
 
-Minimal valid rule structure:
-```
-规则("Hello World")
-{
-    事件 { 持续 - 全局; }
-    动作 { 小字体信息(所有玩家(所有队伍), 自定义字符串("Hello World!")); }
-}
-```
+访问英雄数据、补丁和机制说明时：
 
-### Workshop Core Principle (Critical)
+1. **优先使用 Agent Browser、Kimi Code 侧边浏览器等直接打开页面**，通过页面内导航、搜索和目录定位所需内容。
+2. 补丁公告优先核对 Blizzard 官方页面；详细数值和机制可使用 Overwatch Wiki，必要时用中文 Wiki 辅助理解。Wiki 是社区资料，不称为 Blizzard 官方来源。
+3. **不要把 `web-access` 的抓取、解析、落盘流程作为默认路径**，也不要例行把网页内容保存到本地。
+4. `reference/` 是本地快照，可能过期。只有用户明确要求同步，或任务交付物本身要求更新这些文件时，才写入本地资料。
+5. 具体入口、搜索方法、来源优先级和代理备用方案见 [`reference/wiki_guide.md`](reference/wiki_guide.md)。
 
-Workshop modifications are **overlays on top of official mechanics**, not replacements.
+## 目录约定
 
-- Unless a rule explicitly disables a default ability, clears default projectiles, or overwrites an official property, the live-server hero mechanics remain fully intact.
-- Actions like `创建弹道` (Create Projectile), `伤害` (Damage), and `设置玩家属性` (Set Player Property) typically mean **something extra happens in addition to** the official behavior.
-- When analyzing or designing hero changes, always verify whether the official mechanism is preserved before evaluating the Workshop 附加 layer.
+| 路径 | 用途 |
+|---|---|
+| `projects/<name>/` | Workshop 项目；通常含 `app.ow`、`docs/`，以及规划中的 `src/`、`include/`、`data/`、`tasks/` |
+| `reference/heroes/` | 英雄资料快照与链接索引 |
+| `reference/mechanics/` | 机制资料快照 |
+| `reference/patchs/` | 补丁索引与资料快照 |
+| `lang/docs/` | Workshop 语法、动作、条件、常量和引擎语义 |
+| `lang/overwatch-workshop/` | 权威语法插件源码 |
+| `tasks/` | 全局任务提示词 |
+| `scripts/` | 项目工具 |
+| `temp/` | 临时文件，不作为长期文档位置 |
 
-Example: In NGOW Ashe, the rule `艾什-被动:霰弹狙` creates Roadhog scrap-gun projectiles while Ashe is using her primary weapon. Her official Viper shots still fire normally; the scrap-gun pellets are an extra damage layer on top.
+每个英雄目录的标准文件为：
 
-### Project Structure
+- `info.md`：基础数值、技能、威能
+- `changelog.md`：改动历史
+- `strategy.md`：使用策略
+- `map_strategies.md`：地图策略
+- `synergy.md`：配合与克制
+- `reference.md`：来源链接
 
-| Directory | Purpose |
-|-----------|---------|
-| `projects/` | Workshop projects. Each contains `app.ow` (single-file executable output), `src/` (planned source), `include/` (planned shared modules), `docs/`, `data/`, `tasks/` |
-| `reference/` | Official reference data from `overwatch.fandom.com/wiki` (heroes, maps, patch notes, etc.) |
-| `reference/heroes/` | Raw hero data. Each hero is a directory with 6 standard files (see below) |
-| `lang/` | Workshop language docs. `docs/` for reference, `overwatch-workshop/` for the VS Code plugin source |
-| `tasks/` | Global AI task prompts |
-| `scripts/` | Build tools / compilers / linters (intended, currently mostly empty) |
-| `temp/` | Temporary files |
+英雄索引位于 `reference/heroes/index.txt`。读取项目子目录前，检查其中是否有更具体的 `AGENTS.md`。
 
-### Hero Data Standard Files
-Every hero directory (e.g., `reference/heroes/Tracer/`) must contain exactly these 6 files:
-- `info.md` — Base stats, abilities, perks
-- `changelog.md` — Hero change history
-- `strategy.md` — Usage strategy and value
-- `map_strategies.md` — Map suitability
-- `synergy.md` — Team / enemy matchups
-- `reference.md` — Reference links
+## Workshop 工作约定
 
-Hero list and wiki URLs are maintained in [`reference/heroes/index.txt`](reference/heroes/index.txt).
+- 先读项目入口、相关文档和规则，再修改；不确定的动作签名、参数单位和重求值行为必须查 `lang/docs/` 或插件源码。
+- 不要用其他编程语言的执行模型套用到 Workshop。持续规则的边沿触发、等待语义和重新求值以 `lang/docs/engine-principles.md` 为准。
+- 数值结论要先确认参数语义和项目数值框架，再计算并与官方基准或目标血量比较；不要凭变量名、注释或“感觉”推断。
+- 设计或调试时同时检查事件、状态、资源 ID 和清理边界，并确认 `app.ow` 自包含。
+- 修改后更新受影响的文档和过时注释。静态检查不等于游戏内验证。
 
-## Git Commit Style (Mandatory)
+## Git 提交约定
 
-All agents must follow this commit style. The reference example is commit `3b70a084cd67a72f4f2f4a0a74088e9d06a40e45`; inspect it with `git show --no-patch 3b70a084cd67a72f4f2f4a0a74088e9d06a40e45` when unsure.
+只有用户要求时才提交。
 
-### Split Commits by Logical Change
+- 按逻辑改动拆分提交，不混合无关项目或文档、实现、测试等独立变更。
+- 使用 Conventional Commits 和**具体中文标题**：`type(scope): 说明对象、机制与关键数值`。
+- 标题避免“优化 AI”“同步文档”“更新代码”等空泛表述；重要数值尽量写成 `旧值 → 新值`。
+- 非简单提交的正文按模块分节，说明实际触发方式、目标、持续时间、冷却、公式、清理条件、变量/子程序契约及删除或迁移内容。
+- 文档提交指出具体章节和语义变化；测试提交说明场景、输入、预期、实际结果和失败处理。
+- 未在 Overwatch 中实际运行，不得声称完成游戏内验证。
+- 提交前检查 `git status`、相关 diff 和近期历史；提交后检查 `git show --stat --oneline HEAD` 与工作区状态。
 
-- Create one commit per logical change set. Do not bundle unrelated changes merely because the user asked to "commit all changes".
-- Separate unrelated projects and change types. For example, language documentation, NGOW implementation, NGOW documentation, and a new `target_test` project should normally be separate commits.
-- Keep tightly coupled changes together when they form one coherent feature; otherwise split implementation, documentation, tests, and refactors into separate commits.
-- Before committing, inspect `git status`, the relevant diffs, and recent history with `git log`. Ensure every file belongs in the commit being created.
+参考提交：`3b70a084cd67a72f4f2f4a0a74088e9d06a40e45`。
 
-### Write Specific Chinese Commit Messages
+## 多 Agent 文件布局
 
-Use Conventional Commits with a Chinese summary:
+| 路径 | 用途 |
+|---|---|
+| `AGENTS.md` | 全局唯一约定来源 |
+| `.agents/skills/` | Agent Skill 的真实目录，只在这里编辑 |
+| `.claude/skills` | 指向 `.agents/skills/` 的 Claude 兼容链接，不创建真实文件 |
 
-```text
-type(scope): 具体说明主要对象、机制与关键数值改动
-```
-
-- Common types: `feat`, `fix`, `refactor`, `docs`, `test`, `chore`.
-- Common scopes: `NGOW`, `DAS2.0`, `lang`, `target_test`, `repo`; use another existing project name when appropriate.
-- The title must enumerate the main changes using concrete system, hero, rule, or mechanism names. Include important numeric changes in the title when practical.
-- Do not use vague summaries such as `优化AI`、`调整英雄机制`、`同步文档`、`更新代码` or `提交当前改动` without identifying what actually changed.
-
-For every non-trivial commit, add a body grouped by module or system. Use Chinese section labels and bullet points:
-
-```text
-feat(NGOW): 新增血律生命易伤被动与Q生命转化机制，战线拉锯比分改用目标点描述
-
-血律:
-- 新增被动「生命易伤」: 写明触发方式、5.0s持续时间、伤害公式与1.0s结算间隔
-- 血量 700 → 250；补充 doctrine_vars 与 a_sys_timers 的具体用途
-
-战线拉锯:
-- 写明HUD替换对象、各队视角以及逐帧/定时重估方式
-
-调试规则:
-- 单独列出测试阵容、自动充能、测试生命值和调试HUD改动
-```
-
-Body requirements:
-
-- **Behavior**: state the actual trigger, target, duration, cooldown, stack limit, cleanup condition, formula, and control flow when relevant; do not only say a mechanism was "added" or "adjusted".
-- **Before/after values**: use `旧值 → 新值` for numeric or implementation changes, such as `125 → 200` or `相移 → 无敌`.
-- **Implementation details**: name important variables, array slots, subroutines, resource-pool entries, and rules when they are part of the contract or useful for future maintenance.
-- **Removals and migrations**: explicitly identify deleted variables, disabled rules, replaced APIs, and migrated call sites.
-- **Documentation commits**: identify the affected sections and the semantic corrections, architecture updates, variable contracts, designs, or plans added; do not merely say `同步文档`.
-- **Test commits**: describe scenarios, round counts, input variations, ground truth, logged fields, compared algorithms, output summaries, and failure/timeout handling when applicable.
-- **Verification boundary**: never claim in-game behavior was verified unless it was actually run in Overwatch. Static checks are not in-game verification.
-
-### Commit Self-Check
-
-Before creating each commit, confirm:
-
-1. The commit contains only one logical change set; unrelated projects and change types have been split.
-2. The title names the concrete changes rather than relying on generic verbs.
-3. The body is organized by module and records the actual behavior, important values, implementation contracts, removals, and debug/test changes.
-4. After committing, inspect `git show --stat --oneline HEAD` and `git status`; when rewriting or splitting commits, verify that the final tree matches the pre-rewrite tree.
-
-## Build / Test / Lint
-
-**None exist yet.** The project is pre-build-system. If asked for commands, they need to be created first (typically in `scripts/`).
-
-Planned tooling (from [`tasks/000-init-guide.md`](tasks/000-init-guide.md)):
-1. Compiler: merge `src/` + `include/` → single `app.ow`
-2. Linter: validate Workshop syntax and catch common errors
-3. Hero data scraper: maintain `reference/heroes/` from fandom wiki
-
-## Multi-Agent Layout
-
-| Path | Purpose | Read by |
-|------|---------|---------|
-| `AGENTS.md` | **Single source of truth** for project guidance | All agents (Kimi Code, Claude Code, Roo, …) |
-| `CLAUDE.md` | Thin pointer to `AGENTS.md` | Claude Code |
-| `.agents/skills/` | **Canonical project skills** (cross-agent standard) | Kimi Code, and any agent supporting `.agents/skills` |
-| `.claude/skills` | Symlink → `../.agents/skills` | Claude Code |
-| `.roo/skills` | Symlink → `../.agents/skills` | Roo |
-| `.agents/memory/` | **Canonical memory notes** (plain Markdown lessons learned) | All agents may read; Claude Code auto-loads via symlink |
-| `.claude/memory` | Symlink → `../.agents/memory` | Claude Code |
-| `.roo/rules-*/AGENTS.md` | Roo mode-specific rules | Roo |
-
-Notes for agents:
-- **Skills**: edit skills only under `.agents/skills/` (the real directory). The `.claude/skills` and `.roo/skills` symlinks exist for tool compatibility — do not create real files there.
-- **Memory**: `.agents/memory/` contains human-readable Markdown notes (e.g. the Workshop overlay principle). Any agent can read them; `.claude/memory` is a symlink to it, so Claude Code maintains them automatically.
-- When adding new conventions, update **this file**; keep tool-specific quirks in their respective files.
+新增全局约定时更新本文件；工具特有细节放在对应文件中，避免复制同一份规则。

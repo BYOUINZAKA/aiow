@@ -78,17 +78,19 @@ cat lang/docs/conditions-reference.md
 
 ## Agent Skills
 
-This project provides the following cross-agent Skills (usable directly in Kimi Code, Claude Code, Roo, etc.):
+This project provides the following Skills (usable directly in Kimi Code, Claude Code, etc.):
 
 | Skill | Purpose | Example Invocation |
 |---|---|---|
 | `load-project` | Read, analyze, or modify Workshop projects in `projects/` | `/load-project NGOW analyze Ashe's passive` |
 | `workshop-coding` | Analyze, write, optimize, or review `.ow` code | `/workshop-coding write a damage-over-time rule` |
-| `update-hero-list` | Sync the latest hero list and directory structure from Fandom Wiki | `/update-hero-list` |
-| `update-hero-detail` | Fetch detailed data for a specific hero (abilities, perks, strategy, changelog) | `/update-hero-detail Tracer` |
-| `web-access` | Web search, page fetching, and browser automation (usually depended on by other skills) | `/web-access search for latest Overwatch patch notes` |
+| `update-hero-list` | Sync the Overwatch Wiki hero list and local directories on request | `/update-hero-list` |
+| `update-hero-detail` | Sync a hero's abilities, perks, strategy, and changelog to local files on request | `/update-hero-detail Tracer` |
+| `web-access` | Browser-first web access with static fetching and CDP as fallbacks | `/web-access read the latest Overwatch patch notes` |
 
-Skill definitions are located under `.agents/skills/` (`.claude/skills` and `.roo/skills` are symlinks to it) and contain complete workflows and conventions. You can inspect or modify them at any time.
+For routine hero, patch, and mechanics lookups, use an agent or side browser online instead of saving fetched pages by default. See [`reference/wiki_guide.md`](reference/wiki_guide.md) for entry points, search tips, and source priorities.
+
+Skill definitions are located under `.agents/skills/`; `.claude/skills` is a Claude-compatible symlink to it.
 
 ## Core Design Principles
 

@@ -1,107 +1,28 @@
 ---
 name: update-hero-list
-description: >
-  Update the Overwatch hero list by fetching the latest heroes from
-  overwatch.fandom.com/wiki/Heroes and synchronizing the local reference/heroes/index.txt
-  and directory structure. Use this skill whenever the user asks to update,
-  refresh, sync, or fetch the hero list from Fandom; when a new hero is
-  released and the local list needs updating; or whenever the reference/heroes/ directory
-  needs to be brought in sync with the official Overwatch wiki. Also trigger
-  when the user mentions hero scraping, hero initialization, or Fandom wiki
-  synchronization for this project.
+description: Use when the user explicitly asks to sync reference/heroes/index.txt and hero directories with Overwatch Wiki, such as after a hero release or during local list initialization.
 ---
 
-# Update Hero List
+# 同步英雄列表
 
-Fetch the current list of playable Overwatch heroes from the Fandom wiki and
-update the project's `reference/heroes/index.txt` and directory structure accordingly.
+此 Skill 是本地快照同步流程；日常查询英雄名单直接在线访问，不自动修改仓库。
 
-## Prerequisites
+## 工作流程
 
-- The `web-access` skill must be available for browser-based page fetching.
-- This project uses the `reference/heroes/` directory layout documented in `AGENTS.md`.
+1. 用 Agent Browser 或侧边浏览器打开 https://overwatch.wiki/Heroes。
+2. 在 `Hero roster` 中按 `Tank`、`Damage`、`Support` 收集可玩英雄，保留准确显示名和文章链接；子职责只用于核对分组，不写入索引。
+3. 按英雄名去重，排除非英雄、纯分类和编辑链接。顺序为重装、输出、支援，各组保持页面顺序。
+4. 将 `reference/heroes/index.txt` 写为：
 
-## Workflow
+   ```text
+   Index: https://overwatch.wiki/Heroes
+   <HeroName>: https://overwatch.wiki/<HeroPage>
+   ...
+   ```
 
-### 1. Fetch the Heroes page
+   新条目使用 `overwatch.wiki`；同步时把旧 Fandom 英雄链接迁移到同一页面名的新站地址。
+5. 为缺失英雄创建 `reference/heroes/<Hero>/` 目录。`Soldier: 76` 的目录名为 `Soldier 76`，其他通常保留英文名。
+6. 新空目录仅添加 `.gitkeep`。除非用户同时要求同步详情，不创建或修改六个标准资料文件。
+7. 只关闭自己创建的浏览器标签页，报告英雄总数、各职责数量、新增目录和过滤掉的非可玩条目。
 
-Use the `web-access` skill (or directly invoke its CDP browser) to open
-`https://overwatch.fandom.com/wiki/Heroes`.
-
-### 2. Extract heroes by role
-
-The hero list lives in a `table.navbox` on that page. Extract rows grouped by
-role header (`Tank`, `Damage`, `Support`). Within each role section, collect
-all `<a>` tags inside `<td>` cells that link to `/wiki/<HeroName>`.
-
-Use a JavaScript eval like:
-
-```javascript
-(() => {
-  const result = { Tank: [], Damage: [], Support: [] };
-  const table = document.querySelector("table.navbox");
-  if (!table) return "no table";
-  let currentRole = null;
-  for (const row of table.querySelectorAll(":scope > tbody > tr")) {
-    const headers = Array.from(row.querySelectorAll("th.navbox-header"));
-    for (const h of headers) {
-      const t = h.textContent.trim();
-      if (t === "Tank") currentRole = "Tank";
-      else if (t === "Damage") currentRole = "Damage";
-      else if (t === "Support") currentRole = "Support";
-    }
-    if (currentRole && row.querySelector("td")) {
-      for (const a of row.querySelectorAll("td a[href^=\"/wiki/\"]")) {
-        const name = a.textContent.trim();
-        if (name && name.length > 1 &&
-            !name.includes("Edit") &&
-            !name.includes("Sub-Role") &&
-            !name.includes("Category"))
-          result[currentRole].push({ name, href: a.href });
-      }
-    }
-  }
-  return result;
-})()
-```
-
-### 3. Filter and deduplicate
-
-- Deduplicate by hero name.
-- Preserve the exact display name (including `Soldier: 76`).
-
-### 4. Update `reference/heroes/index.txt`
-
-Write the file at `reference/heroes/index.txt` with this format:
-
-```
-Index: https://overwatch.fandom.com/wiki/Heroes
-<HeroName>: <HeroURL>
-<HeroName>: <HeroURL>
-...
-```
-
-Order: Tank heroes first, then Damage, then Support. Within each role, use the
-order returned by the wiki (which is the official release / display order).
-
-### 5. Create missing directories
-
-For every hero in the filtered list:
-
-- Determine the directory name:
-  - Usually the same as the hero name.
-  - `Soldier: 76` → directory `Soldier 76` (colon removed for filesystem safety).
-- If the directory does not already exist under `reference/heroes/`, create it.
-- If the directory does not contain a `.gitkeep` file, create one so git tracks
-the empty directory.
-
-Do **not** create any other files inside hero directories (e.g. `info.md`,
-`changelog.md`, etc.) unless the user explicitly asks for them.
-
-### 6. Report results
-
-Tell the user:
-- How many heroes were found on the wiki.
-- How many new directories were created.
-- The role breakdown (Tank / Damage / Support counts).
-- Any non-playable heroes that were filtered out.
+若 roster 结构变化导致无法可靠分组，停止写入并说明实际页面结构，不用搜索摘要拼凑名单。

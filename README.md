@@ -88,17 +88,19 @@ cat lang/docs/constants-reference.md
 
 ## Agent Skills
 
-本项目提供以下跨 Agent 的专用 Skill（Kimi Code、Claude Code、Roo 等均可在对话中直接调用）：
+本项目提供以下专用 Skill（Kimi Code、Claude Code 等可在对话中直接调用）：
 
 | Skill | 用途 | 调用示例 |
 |---|---|---|
 | `load-project` | 阅读、分析、修改 `projects/` 下的 Workshop 项目 | `/load-project NGOW 分析艾什的被动机制` |
 | `workshop-coding` | 分析、编写、优化、审查 `.ow` 代码 | `/workshop-coding 帮我写一条持续伤害规则` |
-| `update-hero-list` | 从 Fandom Wiki 同步最新英雄列表与目录结构 | `/update-hero-list` |
-| `update-hero-detail` | 抓取指定英雄的详细数据（技能、威能、策略、改动） | `/update-hero-detail Tracer` |
-| `web-access` | 联网搜索、网页抓取、浏览器操作（通常被其他 Skill 依赖） | `/web-access 搜索最新的守望先锋补丁说明` |
+| `update-hero-list` | 按需同步 Overwatch Wiki 英雄列表与本地目录 | `/update-hero-list` |
+| `update-hero-detail` | 按需同步指定英雄的技能、威能、策略和改动到本地 | `/update-hero-detail Tracer` |
+| `web-access` | 浏览器优先的联网访问约束，静态抓取和 CDP 按需备用 | `/web-access 查看最新的守望先锋补丁说明` |
 
-Skill 定义文件位于 `.agents/skills/` 目录下（`.claude/skills` 与 `.roo/skills` 为指向它的符号链接），包含完整的工作流程与规范。你可以随时查看或修改它们。
+日常查询英雄、补丁和机制时，优先用 Agent Browser 或侧边浏览器在线访问，不默认抓取并保存到本地。入口、搜索方法和来源优先级见 [`reference/wiki_guide.md`](reference/wiki_guide.md)。
+
+Skill 定义文件位于 `.agents/skills/` 目录下，`.claude/skills` 是指向它的 Claude 兼容符号链接。
 
 ## 核心设计原则
 
