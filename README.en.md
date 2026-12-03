@@ -24,22 +24,18 @@ aiow/
 │       ├── data/      # Project data
 │       └── tasks/     # Project-level AI prompts
 │
-├── reference/heroes/             # Raw hero data (from Overwatch Wiki)
-│   ├── index.txt      # Hero list and Wiki URL index
-│   └── Tracer/        # Example: Tracer
-│       ├── info.md           # Base stats, abilities, perks
-│       ├── changelog.md      # Hero change history
-│       ├── strategy.md       # Usage strategy and value
-│       ├── map_strategies.md # Map suitability
-│       ├── synergy.md        # Team / enemy matchups
-│       └── reference.md      # Reference links
+├── reference/         # Online lookup guide and hero index
+│   ├── wiki_guide.md  # Overwatch Wiki & Blizzard patch notes lookup guide
+│   ├── heroes/index.txt # EN/CN hero name to overwatch.wiki page mapping
+│   ├── mechanics/     # General mechanics references
+│   └── patchs/        # Patch index
 │
 ├── lang/              # Workshop language documentation
 │   ├── docs/          # Syntax, actions, conditions, constants, etc.
 │   └── overwatch-workshop/  # VS Code Workshop plugin source (subproject, authoritative grammar)
 │
 ├── tasks/             # Global AI task prompts
-├── scripts/           # Build tools and utilities (to be created)
+├── scripts/           # Zero-dependency utility scripts (ow_wiki.py, element_counter.py, etc.)
 └── temp/              # Temporary files
 ```
 
@@ -55,14 +51,19 @@ ls projects/
 cat projects/hello_world/app.ow
 ```
 
-### Browse Hero Data
+### Query Hero Data (Overwatch Wiki API + Lazy Cache)
 
 ```bash
-# View hero index
-cat reference/heroes/index.txt
+# Fetch base stats, abilities, and perks (EN/CN supported, cached 7d in .cache/ow_wiki/)
+python scripts/ow_wiki.py Reaper
+python scripts/ow_wiki.py D.Va --fresh
 
-# View specific hero info
-cat reference/heroes/Tracer/info.md
+# Fetch balance changelogs or general mechanics pages
+python scripts/ow_wiki.py Symmetra --section changelog --limit 8
+python scripts/ow_wiki.py Movement_speed --section all
+
+# Check live roster against index.txt
+python scripts/ow_wiki.py --sync-index
 ```
 
 ### Browse Language Reference
@@ -78,17 +79,15 @@ cat lang/docs/conditions-reference.md
 
 ## Agent Skills
 
-This project provides the following Skills (usable directly in Kimi Code, Claude Code, etc.):
+This project provides three streamlined, orthogonal Skills:
 
 | Skill | Purpose | Example Invocation |
 |---|---|---|
-| `load-project` | Read, analyze, or modify Workshop projects in `projects/` | `/load-project NGOW analyze Ashe's passive` |
-| `workshop-coding` | Analyze, write, optimize, or review `.ow` code | `/workshop-coding write a damage-over-time rule` |
-| `update-hero-list` | Sync the Overwatch Wiki hero list and local directories on request | `/update-hero-list` |
-| `update-hero-detail` | Sync a hero's abilities, perks, strategy, and changelog to local files on request | `/update-hero-detail Tracer` |
-| `web-access` | Browser-first web access with static fetching and CDP as fallbacks | `/web-access read the latest Overwatch patch notes` |
+| `workshop-coding` | Read, analyze, debug, write, optimize, or review Workshop projects & `.ow` code under `projects/` | `/workshop-coding analyze Ashe's passive in NGOW` |
+| `workshop-pseudocode` | Translate `.ow` rules into event-driven pseudocode or plain-language explanations | `/workshop-pseudocode explain Reaper's E rules` |
+| `ngow-hero-design-summary` | Summarize one NGOW hero's design from `app.ow` into `heroes_overview.md` | `/ngow-hero-design-summary Reaper` |
 
-For routine hero, patch, and mechanics lookups, use an agent or side browser online instead of saving fetched pages by default. See [`reference/wiki_guide.md`](reference/wiki_guide.md) for entry points, search tips, and source priorities.
+For routine hero stats, abilities, perks, and mechanics lookups, run `python scripts/ow_wiki.py`; use a browser when verifying Blizzard patch notes directly. See [`reference/wiki_guide.md`](reference/wiki_guide.md) for details.
 
 Skill definitions are located under `.agents/skills/`; `.claude/skills` is a Claude-compatible symlink to it.
 
@@ -106,7 +105,7 @@ Skill definitions are located under `.agents/skills/`; `.claude/skills` is a Cla
 
 ## Contributing
 
-Issues and Pull Requests are welcome. When adding hero data, please follow the file naming and formatting conventions in the `reference/heroes/` directory.
+Issues and Pull Requests are welcome. After a new hero release, run `python scripts/ow_wiki.py --sync-index` and update `reference/heroes/index.txt`.
 
 ## License
 

@@ -24,22 +24,18 @@ aiow/
 │       ├── data/      # 项目数据
 │       └── tasks/     # 项目级 AI 提示归档
 │
-├── reference/heroes/             # 英雄原始数据（来自 Overwatch Wiki）
-│   ├── index.txt      # 英雄列表与 Wiki 链接索引
-│   └── Tracer/        # 示例：猎空
-│       ├── info.md           # 基础属性、技能、威能
-│       ├── changelog.md      # 英雄改动历史
-│       ├── strategy.md       # 使用策略与价值
-│       ├── map_strategies.md # 地图适配性
-│       ├── synergy.md        # 队友/敌方相性
-│       └── reference.md      # 参考资料
+├── reference/         # 在线资料访问指南与英雄索引
+│   ├── wiki_guide.md  # Overwatch Wiki 与官方补丁访问指南
+│   ├── heroes/index.txt # 中英文英雄名与 overwatch.wiki 页面映射
+│   ├── mechanics/     # 通用机制参考
+│   └── patchs/        # 补丁索引
 │
 ├── lang/              # 地图工坊语言文档
 │   ├── docs/          # 语法、动作、条件、常量等参考文档
 │   └── overwatch-workshop/  # VS Code Workshop 插件源码（子项目，语法权威来源）
 │
 ├── tasks/             # 全局 AI 任务提示归档
-├── scripts/           # 构建工具与脚本（待建设）
+├── scripts/           # 零依赖辅助脚本（ow_wiki.py、element_counter.py 等）
 └── temp/              # 临时文件
 ```
 
@@ -55,14 +51,19 @@ ls projects/
 cat projects/hello_world/app.ow
 ```
 
-### 查看英雄数据
+### 查询英雄数据（Overwatch Wiki API + 懒缓存）
 
 ```bash
-# 查看英雄索引
-cat reference/heroes/index.txt
+# 查看英雄基础血量、技能与威能（支持中英文/别名，7 天懒缓存到 .cache/ow_wiki/）
+python scripts/ow_wiki.py 死神
+python scripts/ow_wiki.py D.Va --fresh
 
-# 查看具体英雄信息
-cat reference/heroes/Tracer/info.md
+# 查看英雄改动日志或通用机制页
+python scripts/ow_wiki.py 秩序之光 --section changelog --limit 8
+python scripts/ow_wiki.py Movement_speed --section all
+
+# 核对最新英雄列表
+python scripts/ow_wiki.py --sync-index
 ```
 
 ### 查看语法参考
@@ -88,17 +89,15 @@ cat lang/docs/constants-reference.md
 
 ## Agent Skills
 
-本项目提供以下专用 Skill（Kimi Code、Claude Code 等可在对话中直接调用）：
+本项目提供以下精简、正交的专用 Skill（可在对话中自动触发或直接调用）：
 
 | Skill | 用途 | 调用示例 |
 |---|---|---|
-| `load-project` | 阅读、分析、修改 `projects/` 下的 Workshop 项目 | `/load-project NGOW 分析艾什的被动机制` |
-| `workshop-coding` | 分析、编写、优化、审查 `.ow` 代码 | `/workshop-coding 帮我写一条持续伤害规则` |
-| `update-hero-list` | 按需同步 Overwatch Wiki 英雄列表与本地目录 | `/update-hero-list` |
-| `update-hero-detail` | 按需同步指定英雄的技能、威能、策略和改动到本地 | `/update-hero-detail Tracer` |
-| `web-access` | 浏览器优先的联网访问约束，静态抓取和 CDP 按需备用 | `/web-access 查看最新的守望先锋补丁说明` |
+| `workshop-coding` | 阅读、分析、调试、编写与审查 `projects/` 下的 Workshop 项目及 `.ow` 代码 | `/workshop-coding 分析 NGOW 艾什的被动机制` |
+| `workshop-pseudocode` | 将 `.ow` 规则转换为事件驱动伪代码或机制说明 | `/workshop-pseudocode 解释死神 E 技能规则` |
+| `ngow-hero-design-summary` | 按 `app.ow` 实现整理 NGOW 单英雄设计文档到 `heroes_overview.md` | `/ngow-hero-design-summary 整理死神` |
 
-日常查询英雄、补丁和机制时，优先用 Agent Browser 或侧边浏览器在线访问，不默认抓取并保存到本地。入口、搜索方法和来源优先级见 [`reference/wiki_guide.md`](reference/wiki_guide.md)。
+日常查询英雄数值、技能和机制优先使用 `python scripts/ow_wiki.py`，核对 Blizzard 官网最新补丁公告时再使用浏览器；详见 [`reference/wiki_guide.md`](reference/wiki_guide.md)。
 
 Skill 定义文件位于 `.agents/skills/` 目录下，`.claude/skills` 是指向它的 Claude 兼容符号链接。
 
@@ -116,7 +115,7 @@ Skill 定义文件位于 `.agents/skills/` 目录下，`.claude/skills` 是指�
 
 ## 参与贡献
 
-欢迎提交 Issue 或 Pull Request。在新增英雄数据时，请遵循 `reference/heroes/` 目录下的文件命名与格式规范。
+欢迎提交 Issue 或 Pull Request。新英雄上线后可通过 `python scripts/ow_wiki.py --sync-index` 检查并补充 `reference/heroes/index.txt` 映射条目。
 
 ## 许可证
 
