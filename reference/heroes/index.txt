@@ -1,53 +1,63 @@
-Index: https://overwatch.fandom.com/wiki/Heroes
-Mauga: https://overwatch.fandom.com/wiki/Mauga
-Orisa: https://overwatch.fandom.com/wiki/Orisa
-Roadhog: https://overwatch.fandom.com/wiki/Roadhog
-Zarya: https://overwatch.fandom.com/wiki/Zarya
-D.Va: https://overwatch.fandom.com/wiki/D.Va
-Doomfist: https://overwatch.fandom.com/wiki/Doomfist
-Hazard: https://overwatch.fandom.com/wiki/Hazard
-Winston: https://overwatch.fandom.com/wiki/Winston
-Wrecking Ball: https://overwatch.fandom.com/wiki/Wrecking_Ball
-Domina: https://overwatch.fandom.com/wiki/Domina
-Junker Queen: https://overwatch.fandom.com/wiki/Junker_Queen
-Ramattra: https://overwatch.fandom.com/wiki/Ramattra
-Reinhardt: https://overwatch.fandom.com/wiki/Reinhardt
-Sigma: https://overwatch.fandom.com/wiki/Sigma
-Anran: https://overwatch.fandom.com/wiki/Anran
-Genji: https://overwatch.fandom.com/wiki/Genji
-Reaper: https://overwatch.fandom.com/wiki/Reaper
-Shion: https://overwatch.fandom.com/wiki/Shion
-Tracer: https://overwatch.fandom.com/wiki/Tracer
-Vendetta: https://overwatch.fandom.com/wiki/Vendetta
-Venture: https://overwatch.fandom.com/wiki/Venture
-Echo: https://overwatch.fandom.com/wiki/Echo
-Freja: https://overwatch.fandom.com/wiki/Freja
-Pharah: https://overwatch.fandom.com/wiki/Pharah
-Sierra: https://overwatch.fandom.com/wiki/Sierra
-Sombra: https://overwatch.fandom.com/wiki/Sombra
-Ashe: https://overwatch.fandom.com/wiki/Ashe
-Cassidy: https://overwatch.fandom.com/wiki/Cassidy
-Hanzo: https://overwatch.fandom.com/wiki/Hanzo
-Sojourn: https://overwatch.fandom.com/wiki/Sojourn
-Widowmaker: https://overwatch.fandom.com/wiki/Widowmaker
-Bastion: https://overwatch.fandom.com/wiki/Bastion
-Emre: https://overwatch.fandom.com/wiki/Emre
-Junkrat: https://overwatch.fandom.com/wiki/Junkrat
-Mei: https://overwatch.fandom.com/wiki/Mei
-Soldier: 76: https://overwatch.fandom.com/wiki/Soldier:_76
-Symmetra: https://overwatch.fandom.com/wiki/Symmetra
-Torbjörn: https://overwatch.fandom.com/wiki/Torbj%C3%B6rn
-Kiriko: https://overwatch.fandom.com/wiki/Kiriko
-Lifeweaver: https://overwatch.fandom.com/wiki/Lifeweaver
-Mercy: https://overwatch.fandom.com/wiki/Mercy
-Moira: https://overwatch.fandom.com/wiki/Moira
-Brigitte: https://overwatch.fandom.com/wiki/Brigitte
-Illari: https://overwatch.fandom.com/wiki/Illari
-Juno: https://overwatch.fandom.com/wiki/Juno
-Mizuki: https://overwatch.fandom.com/wiki/Mizuki
-Wuyang: https://overwatch.fandom.com/wiki/Wuyang
-Ana: https://overwatch.fandom.com/wiki/Ana
-Baptiste: https://overwatch.fandom.com/wiki/Baptiste
-Jetpack Cat: https://overwatch.fandom.com/wiki/Jetpack_Cat
-Lúcio: https://overwatch.fandom.com/wiki/L%C3%BAcio
-Zenyatta: https://overwatch.fandom.com/wiki/Zenyatta
+# Overwatch Wiki Hero Index (https://overwatch.wiki/Heroes)
+# Format: <EnglishName> | <中文名[, 常用别名]> | <WikiPage>
+# 供 scripts/ow_wiki.py 映射中英文英雄名与页面地址；新英雄可用 `python scripts/ow_wiki.py --sync-index` 检查。
+
+# Tank
+Mauga | 毛加 | Mauga
+Orisa | 奥丽莎 | Orisa
+Roadhog | 路霸 | Roadhog
+Zarya | 查莉娅, 毛妹 | Zarya
+D.Va | D.Va | D.Va
+Doomfist | 末日铁拳, 铁拳 | Doomfist
+Hazard | 骇灾 | Hazard
+Winston | 温斯顿 | Winston
+Wrecking Ball | 破坏球 | Wrecking_Ball
+D.Mon | D.Mon | D.Mon
+Domina | 金驭 | Domina
+Junker Queen | 渣客女王 | Junker_Queen
+Ramattra | 拉玛刹 | Ramattra
+Reinhardt | 莱因哈特, 大锤 | Reinhardt
+Sigma | 西格玛 | Sigma
+
+# Damage
+Anran | 安燃 | Anran
+Genji | 源氏 | Genji
+Reaper | 死神 | Reaper
+Shion | 死怨 | Shion
+Tracer | 猎空 | Tracer
+Vendetta | 斩仇 | Vendetta
+Venture | 探奇 | Venture
+Echo | 回声 | Echo
+Freja | 弗蕾娅 | Freja
+Pharah | 法老之鹰, 法鸡 | Pharah
+Sierra | 西拉 | Sierra
+Ashe | 艾什 | Ashe
+Cassidy | 卡西迪 | Cassidy
+Hanzo | 半藏 | Hanzo
+Sojourn | 索杰恩 | Sojourn
+Widowmaker | 黑百合 | Widowmaker
+Bastion | 堡垒 | Bastion
+Emre | 埃姆雷 | Emre
+Junkrat | 狂鼠 | Junkrat
+Mei | 美, 小美 | Mei
+Soldier: 76 | 士兵：76, 士兵76, 76 | Soldier:_76
+Symmetra | 秩序之光 | Symmetra
+Torbjörn | 托比昂 | Torbjörn
+
+# Support
+Kiriko | 雾子 | Kiriko
+Lifeweaver | 生命之梭 | Lifeweaver
+Mercy | 天使 | Mercy
+Moira | 莫伊拉 | Moira
+Brigitte | 布丽吉塔 | Brigitte
+Doctrine | 血律 | Doctrine
+Illari | 伊拉锐 | Illari
+Juno | 朱诺 | Juno
+Mizuki | 瑞稀 | Mizuki
+Wuyang | 无漾 | Wuyang
+Ana | 安娜 | Ana
+Baptiste | 巴蒂斯特 | Baptiste
+Jetpack Cat | 飞天猫 | Jetpack_Cat
+Lúcio | 卢西奥 | Lúcio
+Sombra | 黑影 | Sombra
+Zenyatta | 禅雅塔 | Zenyatta
