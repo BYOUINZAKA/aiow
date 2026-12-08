@@ -5171,9 +5171,13 @@
 			If(存活(事件玩家) && 所用英雄(事件玩家) == 英雄(死神));
 				If(实体存在(事件玩家.reaper_q_begin[8]) && 存活(事件玩家.reaper_q_begin[8]));
 					事件玩家.reaper_q_begin[9] = 最近的可行走位置(眼睛位置(事件玩家.reaper_q_begin[8]) - 与此角度的相对方向(水平朝向角度(事件玩家.reaper_q_begin[8]), 0) * 2.0); // 传送瞬间按目标当前位置与朝向计算正后方2米
-					事件玩家.reaper_q_begin[8].i_sys_speed -= 60;
-					事件玩家.reaper_q_begin[8].sys_default_status_pool[数量(事件玩家.reaper_q_begin[8].sys_default_status_pool)] = 数组(全局.t_enum_speed, 数组(事件玩家.reaper_q_begin[8], -30), 总计消耗时间, 1.0, 空, 自定义字符串("Reaper Shadow Step Slow Debuff"));
-					事件玩家.reaper_q_begin[8].sys_default_status_pool[数量(事件玩家.reaper_q_begin[8].sys_default_status_pool)] = 数组(全局.t_enum_speed, 数组(事件玩家.reaper_q_begin[8], -30), 总计消耗时间, 2.5, 空, 自定义字符串("Reaper Shadow Step Slow Debuff"));
+					// 【调参】免控目标免疫减速；重装(p_sys_role==0)减速弱化为前0.7s -40% + 后1.05s -20%(总1.75s)，非重装维持前1.0s -60% + 后1.5s -30%(总2.5s)
+					If(事件玩家.reaper_q_begin[8].a_sys_user_status[全局.t_enum_status_immunity] <= 0);
+						事件玩家.reaper_q_begin[11] = 事件玩家.reaper_q_begin[8].p_sys_role == 0 ? 数组(-20, 0.7) : 数组(-30, 1.0);
+						事件玩家.reaper_q_begin[8].i_sys_speed += 事件玩家.reaper_q_begin[11][0] * 2;
+						事件玩家.reaper_q_begin[8].sys_default_status_pool[数量(事件玩家.reaper_q_begin[8].sys_default_status_pool)] = 数组(全局.t_enum_speed, 数组(事件玩家.reaper_q_begin[8], 事件玩家.reaper_q_begin[11][0]), 总计消耗时间, 事件玩家.reaper_q_begin[11][1], 空, 自定义字符串("Reaper Shadow Step Slow Debuff"));
+						事件玩家.reaper_q_begin[8].sys_default_status_pool[数量(事件玩家.reaper_q_begin[8].sys_default_status_pool)] = 数组(全局.t_enum_speed, 数组(事件玩家.reaper_q_begin[8], 事件玩家.reaper_q_begin[11][0]), 总计消耗时间, 事件玩家.reaper_q_begin[11][1] * 2.5, 空, 自定义字符串("Reaper Shadow Step Slow Debuff"));
+					End;
 					开始伤害调整(事件玩家.reaper_q_begin[8], 事件玩家, 100 + 40 * (1 - 较小(相距距离(眼睛位置(事件玩家), 眼睛位置(事件玩家.reaper_q_begin[8])) / 6, 1)), 受伤害者，伤害者及伤害百分比); // 0米增伤40%，6米及以上不增伤
 					事件玩家.sys_default_status_pool[数量(事件玩家.sys_default_status_pool)] = 数组(全局.t_enum_damage_adjust, 上一个伤害调整ID, 总计消耗时间, 2.5, 英雄(死神), 自定义字符串("Reaper Shadow Step Damage"));
 					创建效果(数组(事件玩家.reaper_q_begin[8], 事件玩家), 云, 颜色(紫色), 事件玩家.reaper_q_begin[8], 2.0, 位置和半径);
