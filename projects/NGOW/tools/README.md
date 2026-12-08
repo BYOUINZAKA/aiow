@@ -1,7 +1,7 @@
 # a_sys_ai_name 生成工具
 
 把「职业选手 → 英雄池」名单转换为 `规则("系统-职业选手")` 使用的
-`全局.a_sys_args_strings`（按 `sys_hero_hp` 索引编码），结果可直接粘贴回 `app.ow`。
+`全局.a_sys_ai_name` 分块数组（按 `sys_hero_hp` 索引编码，以完整条目分块，运行时原地展开），结果可直接粘贴回 `app.ow`。
 
 ## 文件
 
@@ -33,7 +33,7 @@ python gen_ai_name.py -o result.txt
 | `-i/--input` | `pro_players.txt` | 职业选手数据源 |
 | `-o/--output` | stdout | 输出路径 |
 | `-m/--max-len` | `120` | 单个 `自定义字符串` 内容最大字符数 |
-| `--var-name` | `全局.a_sys_args_strings` | 赋值左侧变量名 |
+| `--var-name` | `全局.a_sys_ai_name` | 赋值左侧变量名 |
 | `--all-heroes` | `False` | 关闭 AI 可用英雄白名单过滤，输出全部英雄 |
 | `--stats` | `False` | 将各英雄的选手数量分布打印到 stderr |
 
@@ -43,11 +43,13 @@ python gen_ai_name.py -o result.txt
 ## 输出格式
 
 ```text
-全局.a_sys_args_strings = 数组(
+全局.a_sys_ai_name = 数组(
     自定义字符串("玩家名|i1|i2|...|;玩家名2|..."),
     ...
 );
 ```
+
+- 按完整条目分块（每段 ≤ 120 字节，不从条目中间切断），在 `app.ow` 的 `规则("常量")` 中通过 `While` 逐段 `字符串分割(..., ";")` + `添加至数组` 原地展平。
 
 - 每个玩家一条 `玩家名|idx|idx|...|`，**行尾保留 `|`**，使每个索引（含首个）都被 `|` 双边界包裹，
   与规则中的 `字符串包含(当前数组元素, "|{0}|")` 单条匹配一致，避免 `2`/`12`、`1`/`11` 子串误命中。
@@ -60,5 +62,5 @@ python gen_ai_name.py -o result.txt
 
 1. 编辑 `pro_players.txt` 增删选手或英雄。
 2. 跑 `python gen_ai_name.py -o result.txt`。
-3. 把 `result.txt` 内容替换 `app.ow` 中的 `全局.a_sys_args_strings = 数组(...)` 整块。
+3. 把 `result.txt` 内容替换 `app.ow` 中的 `全局.a_sys_ai_name = 数组(...)` 整块。
 4. 若新增了英雄，确认它已存在于 `sys_hero_hp`，否则会被跳过。

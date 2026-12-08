@@ -5,15 +5,14 @@ a_sys_ai_name 生成工具
 
 读取 app.ow 中的 sys_hero_hp 数组，建立 "英雄名 -> 索引" 映射，
 再把 pro_players.txt（玩家名: 英雄池）转换为 Workshop 可直接粘贴的
-    全局.a_sys_args_strings = 数组( 自定义字符串("..."), ... );
+    全局.a_sys_ai_name = 数组( 自定义字符串("..."), ... );
 
-输出格式与 规则("系统-职业选手") 的匹配逻辑严格对齐：
+输出格式与 规则("常量") 原地展开 & 规则("系统-职业选手") 匹配逻辑严格对齐：
   - 每个玩家一条记录： 玩家名|i1|i2|...|   （行尾保留 | ，使每个索引都被 | 双边界包裹）
-  - 多条记录用 ; 分隔
+  - 多条记录用 ; 分隔，按 --max-len 以完整条目为单位打包（不从条目中间切断），
+    运行时直接在 全局.a_sys_ai_name 上逐段 字符串分割 + 添加至数组 原地展开，无需拼接超长字符串
   - 默认只保留 AI 实际会使用的英雄（AI_PLAYABLE_HEROES），原始 pro_players.txt 保留完整英雄池；
     传 --all-heroes 可关闭过滤
-  - 整个拼接后的长字符串按 --max-len 直接截断成多个 自定义字符串，
-    允许在任意位置切断（包括数字中间），由 string_concat 在运行时直接拼接还原
 
 用法:
     python gen_ai_name.py                      # 用默认路径，输出到 stdout（默认过滤非 AI 英雄）
@@ -157,15 +156,33 @@ def print_stats(players, hero_index, allowed_heroes=None):
 
 
 def pack(entries, max_len):
-    """先把 entries 用 ';' 拼成完整字符串，再按 max_len 直接截断。
+    """按完整条目打包为多段 ≤ max_len 的字符串，条目间以 ';' 分隔，不从条目中间切断。
 
-    与旧版不同：截断位置可以是任意字符（包括玩家名、索引数字、甚至 '|' 或 ';' 的任意位置），
-    因为运行时 string_concat 会直接按顺序拼接这些 自定义字符串，不需要保留完整的单条记录。
+    配合 app.ow 中 规则("常量") 的原地展开循环：
+      While(字符串包含(首个(全局.a_sys_ai_name), 自定义字符串(";")));
+    需保证除末段外，每段至少包含 2 条记录（含 ';'），否则会提前终止展开。
     """
-    full = ";".join(entries)
-    if not full:
-        return []
-    return [full[i : i + max_len] for i in range(0, len(full), max_len)]
+    chunks = []
+    cur = ""
+    for entry in entries:
+        if len(entry) > max_len:
+            raise SystemExit(f"[错误] 单条记录超过 max_len={max_len}: {entry}")
+        cand = entry if not cur else f"{cur};{entry}"
+        if len(cand) <= max_len:
+            cur = cand
+        else:
+            chunks.append(cur)
+            cur = entry
+    if cur:
+        chunks.append(cur)
+
+    # 校验：除最后一段外，每段都必须包含 ';'，防止原地展开 While 循环提前退出
+    for idx, chunk in enumerate(chunks[:-1]):
+        if ";" not in chunk:
+            raise SystemExit(
+                f"[错误] 第 {idx} 段仅含 1 条记录（不含 ';'），会导致原地展开提前终止；请调大 --max-len"
+            )
+    return chunks
 
 
 def render(lines, var_name):
@@ -178,12 +195,12 @@ def render(lines, var_name):
 
 
 def main():
-    ap = argparse.ArgumentParser(description="生成 全局.a_sys_args_strings")
+    ap = argparse.ArgumentParser(description="生成 全局.a_sys_ai_name 分块数组")
     ap.add_argument("-s", "--source", default=DEFAULT_SOURCE, help="app.ow 路径（解析 sys_hero_hp）")
     ap.add_argument("-i", "--input", default=DEFAULT_INPUT, help="职业选手英雄池 txt")
     ap.add_argument("-o", "--output", default=None, help="输出文件（默认 stdout）")
     ap.add_argument("-m", "--max-len", type=int, default=120, help="单个 自定义字符串 内容最大字符数")
-    ap.add_argument("--var-name", default="全局.a_sys_args_strings", help="赋值左侧变量名")
+    ap.add_argument("--var-name", default="全局.a_sys_ai_name", help="赋值左侧变量名")
     ap.add_argument("--all-heroes", action="store_true", help="关闭 AI 英雄白名单过滤，保留全部英雄")
     ap.add_argument("--stats", action="store_true", help="输出各英雄的选手分布统计到 stderr")
     args = ap.parse_args()
