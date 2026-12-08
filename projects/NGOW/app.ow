@@ -364,7 +364,7 @@
 			15, // 全局.args_junkerqueen[1]
 			25 * 0.01, // 全局.args_junkerqueen[2]
 			25 * 0.01, // 全局.args_junkerqueen[3]
-			40 * 0.01, // 全局.args_junkerqueen[4]
+			40 * 0.01, // 全局.args_junkerqueen[4]（已弃用，原大招荆棘）
 			150, // 全局.args_junkerqueen[5]
 			100 + 15 // 全局.args_junkerqueen[6]
 		);
@@ -1886,7 +1886,7 @@
 		(
 			具有状态(事件玩家, 无敌) ||
 			(正在使用技能 1(事件玩家) && 数组包含(数组(英雄(奥丽莎), 英雄(毛加), 英雄(查莉娅), 英雄(探奇)), 所用英雄(事件玩家))) ||
-			(正在使用终极技能(事件玩家) && 数组包含(数组(英雄(奥丽莎)), 所用英雄(事件玩家)))
+			(正在使用终极技能(事件玩家) && 数组包含(数组(英雄(奥丽莎), 英雄(渣客女王)), 所用英雄(事件玩家)))
 		) == 真;
 	}
 
@@ -1897,7 +1897,7 @@
 			!(
 				具有状态(事件玩家, 无敌) ||
 				(正在使用技能 1(事件玩家) && 数组包含(数组(英雄(奥丽莎), 英雄(毛加), 英雄(查莉娅), 英雄(探奇)), 所用英雄(事件玩家))) ||
-				(正在使用终极技能(事件玩家) && 数组包含(数组(英雄(奥丽莎)), 所用英雄(事件玩家)))
+				(正在使用终极技能(事件玩家) && 数组包含(数组(英雄(奥丽莎), 英雄(渣客女王)), 所用英雄(事件玩家)))
 			), 99999);
 		事件玩家.a_sys_user_status[全局.t_enum_status_immunity] -= 1;
 	}
@@ -4056,7 +4056,7 @@
 
 		While(正在使用终极技能(事件玩家) == 真);
 			事件玩家.buligita_players = 已过滤的数组(范围内玩家(眼睛位置(事件玩家), 8.500, 所在队伍(事件玩家), 表面及敌方屏障), 存活(当前数组元素));
-			事件玩家.buligita_players.sys_softirq[17] += 15;
+			事件玩家.buligita_players.sys_softirq[17] += 1;
 
 			事件玩家.buligita_players = 已过滤的数组(事件玩家.buligita_players, 当前数组元素 != 事件玩家);
 			事件玩家.buligita_players.i_sys_speed += 全局.args_brigitte[12];
@@ -4086,28 +4086,28 @@
 
 	动作
 	{
-		// 事件玩家.sys_softirq[17] = -999;
+		// sys_softirq[17] 传参为层数(1层=15甲)；每次消耗1层并推进环形槽位，余量>0时在等待前同帧连刷，单次最多刷满3层
 		If(数量(已过滤的数组(事件玩家.sys_default_status_pool, 当前数组元素[5] == 自定义字符串("Brigitte Overheal {0}", 事件玩家.brigitte_q_index))) == 1);
 			移除玩家的生命池(已过滤的数组(事件玩家.sys_default_status_pool, 当前数组元素[5] == 自定义字符串("Brigitte Overheal {0}", 事件玩家.brigitte_q_index))[0][1]);
-			为玩家添加生命池(事件玩家, 护甲, 事件玩家.sys_softirq[17], 假, 假);
+			为玩家添加生命池(事件玩家, 护甲, 15, 假, 假);
 			事件玩家.a_sys_pool_args = 数组(自定义字符串("Brigitte Overheal {0}", 事件玩家.brigitte_q_index), 空, 真, 最后创建的生命池);
 			调用子程序(do_refresh_status_pool);
-			事件玩家.sys_softirq[17] = -999;
+			事件玩家.sys_softirq[17] = 较小(事件玩家.sys_softirq[17], 3) - 1;
 			事件玩家.brigitte_q_index = (事件玩家.brigitte_q_index + 1) % 3;
 		Else If(数量(已过滤的数组(事件玩家.sys_default_status_pool, 当前数组元素[5] == 自定义字符串("Brigitte Overheal {0}", 事件玩家.brigitte_q_index))) <= 0);
-			为玩家添加生命池(事件玩家, 护甲, 事件玩家.sys_softirq[17], 假, 假);
+			为玩家添加生命池(事件玩家, 护甲, 15, 假, 假);
 			事件玩家.sys_default_status_pool[数量(事件玩家.sys_default_status_pool)] = 数组(全局.t_enum_hp_pool, 最后创建的生命池, 总计消耗时间, -1, 空, 自定义字符串("Brigitte Overheal {0}", 事件玩家.brigitte_q_index));
-			事件玩家.sys_softirq[17] = -999;
+			事件玩家.sys_softirq[17] = 较小(事件玩家.sys_softirq[17], 3) - 1;
 			事件玩家.brigitte_q_index = (事件玩家.brigitte_q_index + 1) % 3;
 		Else;
-			事件玩家.sys_softirq[17] = -999;
+			事件玩家.sys_softirq[17] = 0;
 			事件玩家.a_sys_pool_args = 自定义字符串("Brigitte Overheal {0}", 事件玩家.brigitte_q_index);
 			调用子程序(do_refresh_status_pool);
 			等待直到(数量(已过滤的数组(事件玩家.sys_default_status_pool, 当前数组元素[5] == 自定义字符串("Brigitte Overheal {0}", 事件玩家.brigitte_q_index))) <= 0, 99999);
 		End;
 		
+		如条件为“真”则循环;
 		等待(0.10, 无视条件);
-		事件玩家.sys_softirq[17] = 0;
 
 		如条件为“真”则循环;
 	}
@@ -4129,7 +4129,7 @@
 
 	动作
 	{
-		事件玩家.sys_softirq[17] += 15;
+		事件玩家.sys_softirq[17] += 1;
 		事件玩家.softlock_args = 数组(所在队伍(事件玩家), 30);
 		调用子程序(do_softlock_target);
 		事件玩家.brigitte_demage_record[2] = 事件玩家.softlock_args;
@@ -4139,7 +4139,7 @@
 
 		等待直到(!正在使用技能 2(事件玩家), 1.0);
 
-		事件玩家.brigitte_demage_record[2].sys_softirq[17] += 15;
+		事件玩家.brigitte_demage_record[2].sys_softirq[17] += 1;
 	}
 }
 
@@ -4160,8 +4160,11 @@
 
 	动作
 	{
-		// 范围内玩家(眼睛位置(事件玩家), 全局.args_brigitte[2], 所在队伍(事件玩家), 表面及敌方屏障).sys_softirq[17] += 15;
-		事件玩家.sys_softirq[17] += 15;
+		// 范围内玩家(眼睛位置(事件玩家), 全局.args_brigitte[2], 所在队伍(事件玩家), 表面及敌方屏障).sys_softirq[17] += 1;
+		事件玩家.sys_softirq[17] += 1;
+		// 【调参】威能(Inspiring Strike)：盾击立刻获得+25%移速，持续2.0s
+		事件玩家.i_sys_speed += 25;
+		事件玩家.sys_default_status_pool[数量(事件玩家.sys_default_status_pool)] = 数组(全局.t_enum_speed, 数组(事件玩家, 25), 总计消耗时间, 2.0, 英雄(布丽吉塔), 自定义字符串("Brigitte Bash Speed"));
 	}
 }
 
@@ -4178,13 +4181,15 @@
 	{
 		事件技能 == 按钮(主要攻击模式);
 		正在使用辅助武器(攻击方) == 真;
-		正在使用终极技能(攻击方) != 真;
-		被攻击方.a_sys_user_status[全局.t_enum_status_immunity] <= 0;
 	}
 
 	动作
 	{
-		设置状态(被攻击方, 攻击方, 定身, 0.75);
+		If(!正在使用终极技能(攻击方) && 被攻击方.a_sys_user_status[全局.t_enum_status_immunity] <= 0);
+			设置状态(被攻击方, 攻击方, 定身, 0.75);
+		End;
+		// 【调参】盾击命中瞬间为护甲链枷范围(8.5m)存活友方回满3层多层护甲(3×15=45)
+		已过滤的数组(范围内玩家(眼睛位置(攻击方), 全局.args_brigitte[2], 所在队伍(攻击方), 表面及敌方屏障), 存活(当前数组元素)).sys_softirq[17] += 3;
 	}
 }
 
@@ -4208,7 +4213,7 @@
 	动作
 	{
 		等待(全局.args_brigitte[3], 无视条件);
-		范围内玩家(眼睛位置(攻击方), 全局.args_brigitte[2], 所在队伍(攻击方), 表面及敌方屏障).sys_softirq[17] += 15;
+		范围内玩家(眼睛位置(攻击方), 全局.args_brigitte[2], 所在队伍(攻击方), 表面及敌方屏障).sys_softirq[17] += 1;
 	}
 }
 
@@ -4252,7 +4257,7 @@
 	{
 		While(真);
 			等待(1.0, 当为“假”时中止);
-			事件玩家.sys_softirq[17] += 15;
+			事件玩家.sys_softirq[17] += 1;
 		End;
 	}
 }
@@ -4743,7 +4748,8 @@
 
 // sombra_vars[0]: 伤害入侵-累计伤害记录（存于被攻击方）
 // sombra_vars[1]: 伤害入侵-攻击者黑影（存于被攻击方）
-// sombra_vars[3]: EMP 临时目标玩家（黑影-Q-清理暴雪射线）
+// sombra_vars[2]: E 随身加速光环目标缓存（存于黑影自身）
+// sombra_vars[3]: E 随身加速光环结束时间（存于黑影自身）
 规则("黑影-被动:伤害入侵-叠加")
 {
 	事件
@@ -4843,6 +4849,14 @@
 		End;
 
 		设置弹药(事件玩家, 0, 最大弹药(事件玩家, 0));
+
+		事件玩家.sombra_vars[3] = 总计消耗时间 + 6.0;
+		While(存活(事件玩家) && 总计消耗时间 < 事件玩家.sombra_vars[3]);
+			事件玩家.sombra_vars[2] = 已过滤的数组(范围内玩家(眼睛位置(事件玩家), 6.0, 所在队伍(事件玩家), 表面), 当前数组元素 != 事件玩家 && 存活(当前数组元素));
+			事件玩家.sombra_vars[2].i_sys_speed += 35;
+			事件玩家.sys_default_status_pool[数量(事件玩家.sys_default_status_pool)] = 数组(全局.t_enum_speed, 数组(事件玩家.sombra_vars[2], 35), 总计消耗时间, 0.5, 英雄(黑影), 自定义字符串("Sombra Translocator Speed"));
+			等待直到(!对任意为“真”(事件玩家.sys_default_status_pool, 当前数组元素[5] == 自定义字符串("Sombra Translocator Speed")), 1.0);
+		End;
 	}
 }
 
@@ -5199,7 +5213,8 @@
 		设置主要攻击模式启用(事件玩家, 真);
 
 		If(弹药(事件玩家, 0) > 0);
-			等待(0.4, 无视条件);
+			// 适配右键 0.65s 后摇（前文按下右键已等 0.10s，再等 0.55s 后补左键）
+			等待(0.55, 无视条件);
 			开始按下按钮(事件玩家, 按钮(主要攻击模式));
 			等待(0.10, 无视条件);
 			停止按下按钮(事件玩家, 按钮(主要攻击模式));
@@ -6320,13 +6335,13 @@
 
 	动作
 	{
-		// 翻滚结束后一次性 +60 移速, 注册 4 段各 15 点的速度状态, 持续时间错开实现阶梯衰减 60 -> 45 -> 30 -> 15 -> 0
+		// 【调参】翻滚结束后一次性 +45 移速, 注册 4 段各 11.25 点的速度状态, 持续时间错开实现 2.0s 阶梯衰减 45 -> 33.75 -> 22.5 -> 11.25 -> 0
 		等待直到(!正在使用技能 1(事件玩家), 2);
-		事件玩家.i_sys_speed += 60;
-		事件玩家.sys_default_status_pool[数量(事件玩家.sys_default_status_pool)] = 数组(全局.t_enum_speed, 数组(事件玩家, 15), 总计消耗时间, 0.375, 英雄(卡西迪), 自定义字符串("Cassidy Roll Speed"));
-		事件玩家.sys_default_status_pool[数量(事件玩家.sys_default_status_pool)] = 数组(全局.t_enum_speed, 数组(事件玩家, 15), 总计消耗时间, 0.750, 英雄(卡西迪), 自定义字符串("Cassidy Roll Speed"));
-		事件玩家.sys_default_status_pool[数量(事件玩家.sys_default_status_pool)] = 数组(全局.t_enum_speed, 数组(事件玩家, 15), 总计消耗时间, 1.125, 英雄(卡西迪), 自定义字符串("Cassidy Roll Speed"));
-		事件玩家.sys_default_status_pool[数量(事件玩家.sys_default_status_pool)] = 数组(全局.t_enum_speed, 数组(事件玩家, 15), 总计消耗时间, 1.500, 英雄(卡西迪), 自定义字符串("Cassidy Roll Speed"));
+		事件玩家.i_sys_speed += 45;
+		事件玩家.sys_default_status_pool[数量(事件玩家.sys_default_status_pool)] = 数组(全局.t_enum_speed, 数组(事件玩家, 11.25), 总计消耗时间, 0.500, 英雄(卡西迪), 自定义字符串("Cassidy Roll Speed"));
+		事件玩家.sys_default_status_pool[数量(事件玩家.sys_default_status_pool)] = 数组(全局.t_enum_speed, 数组(事件玩家, 11.25), 总计消耗时间, 1.000, 英雄(卡西迪), 自定义字符串("Cassidy Roll Speed"));
+		事件玩家.sys_default_status_pool[数量(事件玩家.sys_default_status_pool)] = 数组(全局.t_enum_speed, 数组(事件玩家, 11.25), 总计消耗时间, 1.500, 英雄(卡西迪), 自定义字符串("Cassidy Roll Speed"));
+		事件玩家.sys_default_status_pool[数量(事件玩家.sys_default_status_pool)] = 数组(全局.t_enum_speed, 数组(事件玩家, 11.25), 总计消耗时间, 2.000, 英雄(卡西迪), 自定义字符串("Cassidy Roll Speed"));
 	}
 }
 
@@ -7229,8 +7244,8 @@
 
 	动作
 	{
-		// 索杰恩Q伤害计数倒计时
-		事件玩家.a_sys_timers[18] = 正在使用终极技能(事件玩家) ? 随机实数(0.75, 1.0) : 随机实数(1.0, 2.5);
+		// 【调参】索杰恩Q伤害计数倒计时：a_sys_timers 按 0.1s 步进，大招取 1.05 实际落 1.0～1.1s 对齐满蓄 225 身/352 头
+		事件玩家.a_sys_timers[18] = 正在使用终极技能(事件玩家) ? 1.05 : 随机实数(1.0, 2.5);
 		事件玩家.sojourn_Q_demage_count[0] = 0;
 	}
 }
@@ -7249,7 +7264,7 @@
 		事件玩家.sys_is_ai == 真;
 		存活(事件玩家) == 真;
 		事件玩家.a_sys_timers[18] <= 0;
-		// 【调参】random^max(充能系数,0.001)压低低充能非斩杀概率，期望可斩杀必开枪；眼睛偏移0～0.25米映射暴击权重1～0，不算衰减
+		// 【调参】random^max(充能系数,0.001)压低低充能非斩杀概率，期望可斩杀必开枪；眼睛偏移0～0.25米映射暴击权重1～0，不算衰减；大招 1.9/225 与爆头系数 0.57 需与「索杰恩-主武器,副武器,E-伤害」及 args_sojourn[4] 联动同步
 		射线命中玩家(
 			眼睛位置(事件玩家),
 			眼睛位置(事件玩家) + 面朝方向(事件玩家) * 50,
@@ -7260,10 +7275,8 @@
 				&& 当前数组元素.a_sys_user_status[全局.t_enum_status_golden] <= 0
 				&& 在视线内(眼睛位置(事件玩家), 眼睛位置(当前数组元素), 敌方屏障阻挡视线)
 				&& (全局.random ^ 较大(较大(较小(事件玩家.sojourn_Q_demage_count[0], 100) / 50 - 1, 0) ^ 2, 0.001)) <= 较小(
-					(正在使用终极技能(事件玩家)
-						? 较小((20 + 较小(事件玩家.sojourn_Q_demage_count[0], 100)) * 1.9, 225)
-						: (20 + 较小(事件玩家.sojourn_Q_demage_count[0], 100))
-					) * (全局.random * 0.2 + 0.9)
+					较小((20 + 较小(事件玩家.sojourn_Q_demage_count[0], 100)) * (正在使用终极技能(事件玩家) ? 1.9 : 1), 225)
+					* (全局.random * 0.2 + 0.9)
 					* (1 + (1 - 较小(相距距离(眼睛位置(事件玩家), 眼睛位置(当前数组元素)) * 角度的正弦值(矢量间夹角(面朝方向(事件玩家), 方向(眼睛位置(事件玩家), 眼睛位置(当前数组元素)))) / 0.25, 1)) * (正在使用终极技能(事件玩家) ? 0.57 : (0.5 + 1.5 * 全局.args_sojourn[4])))
 					* 较大(
 						(较大(较小(事件玩家.sojourn_Q_demage_count[0], 100) / 50 - 1, 0) ^ 2) / 180,
@@ -7743,7 +7756,7 @@
 	{
 		While(事件玩家.a_sys_timers[13] > 0);
 			事件玩家.winston_block[4] = 射线命中位置(事件玩家.winston_block[1], 事件玩家.winston_block[1] + 下 * 5 * (0.13+总计消耗时间-事件玩家.winston_block[2])^2, 空, 空, 假);
-			事件玩家.winston_block[5] = (650 - 较大(0, 较小(650, (玩家英雄数据(事件玩家, 英雄(温斯顿), 阻挡伤害量) - 事件玩家.winston_block[0])))) / 650;
+			事件玩家.winston_block[5] = (625 - 较大(0, 较小(625, (玩家英雄数据(事件玩家, 英雄(温斯顿), 阻挡伤害量) - 事件玩家.winston_block[0])))) / 625;
 			范围内玩家(事件玩家.winston_block[4], 5.5, 所在队伍(事件玩家), 关闭).sys_softirq[26] = 数组(事件玩家, 事件玩家.winston_block[5]);
 			范围内玩家(事件玩家.winston_block[4], 5.5, 对方队伍(所在队伍(事件玩家)), 关闭).sys_softirq[27] = 数组(事件玩家, 事件玩家.winston_block[5]);
 			等待(0.5, 无视条件);
@@ -7829,7 +7842,7 @@
 	条件
 	{
 		事件玩家.a_sys_timers[13] > 0;
-		玩家英雄数据(事件玩家, 英雄(温斯顿), 阻挡伤害量) - 事件玩家.winston_block[0] > 645;
+		玩家英雄数据(事件玩家, 英雄(温斯顿), 阻挡伤害量) - 事件玩家.winston_block[0] > 620;
 	}
 
 	动作
@@ -8749,7 +8762,7 @@
 	}
 }
 
-规则("渣客女王-被动:荆棘女王-大招")
+规则("渣客女王-Q-强化")
 {
 	事件
 	{
@@ -8761,17 +8774,16 @@
 	条件
 	{
 		正在使用终极技能(事件玩家) == 真;
-		全局.args_junkerqueen[4] > 0;
 	}
 
 	动作
 	{
-		事件玩家.a_sys_user_status[全局.t_enum_status_thorns] += 全局.args_junkerqueen[4];
-		事件玩家.sys_default_status_pool[数量(事件玩家.sys_default_status_pool)] = 数组(全局.t_enum_status_thorns, 数组(事件玩家, 全局.args_junkerqueen[4]), 总计消耗时间, 6.0, 英雄(渣客女王), 自定义字符串("Junker Queen Rampage Thorns"));
+		设置状态(事件玩家, 事件玩家, 相移, 6.0);
 		事件玩家.a_sys_user_status[全局.t_enum_drain] += 0.5;
-		事件玩家.sys_default_status_pool[数量(事件玩家.sys_default_status_pool)] = 数组(全局.t_enum_drain, 数组(事件玩家, 0.5), 总计消耗时间, 6.0, 英雄(渣客女王), 自定义字符串("Junker Queen Rampage Thorns"));
+		事件玩家.sys_default_status_pool[数量(事件玩家.sys_default_status_pool)] = 数组(全局.t_enum_drain, 数组(事件玩家, 0.5), 总计消耗时间, 6.0, 英雄(渣客女王), 自定义字符串("Junker Queen Rampage"));
 		等待直到(!正在使用终极技能(事件玩家), 6.0);
-		事件玩家.a_sys_pool_args = 自定义字符串("Junker Queen Rampage Thorns");
+		清除状态(事件玩家, 相移);
+		事件玩家.a_sys_pool_args = 自定义字符串("Junker Queen Rampage");
 		调用子程序(do_refresh_status_pool);
 	}
 }
@@ -9784,8 +9796,8 @@
 		事件玩家.sys_default_status_pool[数量(事件玩家.sys_default_status_pool)] = 数组(全局.t_enum_status_immunity, 事件玩家, 总计消耗时间, 0.50);
 
 		If(数量(已过滤的数组(事件玩家.sys_default_status_pool, 当前数组元素[5] == 自定义字符串("Kiriko Suzu Immunity"))) <= 0);
-			事件玩家.i_sys_speed += 30;
-			事件玩家.sys_default_status_pool[数量(事件玩家.sys_default_status_pool)] = 数组(全局.t_enum_speed, 数组(事件玩家, 30), 总计消耗时间, 4.0, 空, 自定义字符串("Kiriko Suzu Immunity"));
+			事件玩家.i_sys_speed += 25;
+			事件玩家.sys_default_status_pool[数量(事件玩家.sys_default_status_pool)] = 数组(全局.t_enum_speed, 数组(事件玩家, 25), 总计消耗时间, 4.0, 空, 自定义字符串("Kiriko Suzu Immunity"));
 		End;
 
 		创建弹道(“天使”天使冲击枪, 已过滤的数组(所有玩家(所在队伍(事件玩家)), 所用英雄(当前数组元素) == 英雄(雾子))[0], 所选位置(事件玩家), 上, 至地图, 治疗, 所在队伍(事件玩家), 最大生命值(事件玩家) * 0.10 * (事件玩家.p_sys_role == 0 ? 全局.args_system[5] : 1.0), 1, 0, 有益爆炸, 爆炸声音, 0, 1000, 0.2, 0, 0, 0);
