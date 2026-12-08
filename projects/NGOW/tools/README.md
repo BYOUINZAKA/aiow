@@ -34,6 +34,8 @@ python gen_ai_name.py -o result.txt
 | `-o/--output` | stdout | 输出路径 |
 | `-m/--max-len` | `120` | 单个 `自定义字符串` 内容最大字符数 |
 | `--var-name` | `全局.a_sys_args_strings` | 赋值左侧变量名 |
+| `--all-heroes` | `False` | 关闭 AI 可用英雄白名单过滤，输出全部英雄 |
+| `--stats` | `False` | 将各英雄的选手数量分布打印到 stderr |
 
 > Windows 控制台直接打印会因 GBK 代码页显示中文乱码（仅显示问题，数据正确）。
 > 需要查看时用 `-o` 写入文件，或先执行 `chcp 65001`。
@@ -51,6 +53,7 @@ python gen_ai_name.py -o result.txt
   与规则中的 `字符串包含(当前数组元素, "|{0}|")` 单条匹配一致，避免 `2`/`12`、`1`/`11` 子串误命中。
 - 玩家名与索引、索引之间统一用 `|` 分隔；提取玩家名时 `字符串分割(条目, "|")[0]` 即可。
 - 索引为 `sys_hero_hp` 的 0-based 下标，按数值升序排列，与 `事件玩家.sys_current_hero[0]` 对应。
+- 默认只输出 `AI_PLAYABLE_HEROES` 白名单内（电脑 AI 实际会选用的 33 位英雄）的索引；`pro_players.txt` 仍保留完整英雄池，传 `--all-heroes` 可全量输出。
 - 不在 `sys_hero_hp` 中的英雄会被跳过并在 stderr 告警。
 
 ## 工作流

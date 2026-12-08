@@ -10,11 +10,15 @@ a_sys_ai_name 生成工具
 输出格式与 规则("系统-职业选手") 的匹配逻辑严格对齐：
   - 每个玩家一条记录： 玩家名|i1|i2|...|   （行尾保留 | ，使每个索引都被 | 双边界包裹）
   - 多条记录用 ; 分隔
+  - 默认只保留 AI 实际会使用的英雄（AI_PLAYABLE_HEROES），原始 pro_players.txt 保留完整英雄池；
+    传 --all-heroes 可关闭过滤
   - 整个拼接后的长字符串按 --max-len 直接截断成多个 自定义字符串，
     允许在任意位置切断（包括数字中间），由 string_concat 在运行时直接拼接还原
 
 用法:
-    python gen_ai_name.py                      # 用默认路径，输出到 stdout
+    python gen_ai_name.py                      # 用默认路径，输出到 stdout（默认过滤非 AI 英雄）
+    python gen_ai_name.py --all-heroes         # 不过滤，输出全部英雄
+    python gen_ai_name.py --stats              # 打印各英雄选手数量分布统计
     python gen_ai_name.py --max-len 80         # 限制每个 自定义字符串 最大字符数
     python gen_ai_name.py -o out.txt           # 写入文件
 """
@@ -27,6 +31,20 @@ import sys
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 DEFAULT_SOURCE = os.path.normpath(os.path.join(SCRIPT_DIR, "..", "app.ow"))
 DEFAULT_INPUT = os.path.join(SCRIPT_DIR, "pro_players.txt")
+
+# 游戏内置 AI 实际会选用的英雄白名单（名称与 app.ow 中 sys_hero_hp 保持一致）
+AI_PLAYABLE_HEROES = frozenset({
+    # 重装 (10)
+    "温斯顿", "路霸", "西格玛", "奥丽莎", "莱因哈特",
+    "查莉娅", "渣客女王", "毛加", "拉玛刹", "末日铁拳",
+    # 输出 (14)
+    "黑百合", "半藏", "士兵：76", "狂鼠", "托比昂",
+    "卡西迪", "猎空", "艾什", "索杰恩", "秩序之光",
+    "源氏", "美", "死神", "堡垒",
+    # 支援 (9，NGOW 中黑影归入支援)
+    "天使", "布丽吉塔", "巴蒂斯特", "安娜", "卢西奥",
+    "雾子", "禅雅塔", "黑影", "莫伊拉",
+})
 
 
 def extract_hero_index(source_path):
@@ -91,23 +109,51 @@ def parse_players(input_path):
     return players
 
 
-def build_entries(players, hero_index):
-    """把 (玩家, 英雄池) 转为 '玩家名:i1|i2|...|' 字符串列表。"""
+def build_entries(players, hero_index, allowed_heroes=None):
+    """把 (玩家, 英雄池) 转为 '玩家名|i1|i2|...|' 字符串列表。
+
+    若传入 allowed_heroes，则仅保留其中的英雄（原始 pro_players.txt 保持完整）；
+    过滤后若某玩家无剩余有效英雄则跳过该玩家。
+    """
     entries = []
+    skipped_heroes = 0
+    skipped_players = []
     for name, heroes in players:
         idxs = []
         for h in heroes:
             if h not in hero_index:
                 print(f"[告警] 英雄 '{h}' 不在 sys_hero_hp 中（玩家 {name}），已跳过", file=sys.stderr)
                 continue
+            if allowed_heroes is not None and h not in allowed_heroes:
+                skipped_heroes += 1
+                continue
             idxs.append(hero_index[h])
         idxs = sorted(set(idxs))
         if not idxs:
-            print(f"[告警] 玩家 {name} 没有有效英雄索引，已跳过", file=sys.stderr)
+            skipped_players.append(name)
             continue
         # 玩家名与索引统一用 | 分隔，行尾保留 |，使首个索引也有左边界
         entries.append(name + "|" + "".join(f"{i}|" for i in idxs))
-    return entries
+    if skipped_players:
+        print(
+            f"[提示] 以下选手无有效可用英雄，已跳过: {', '.join(skipped_players)}",
+            file=sys.stderr,
+        )
+    return entries, skipped_heroes
+
+
+def print_stats(players, hero_index, allowed_heroes=None):
+    """按 sys_hero_hp 顺序打印各英雄的选手数量分布。"""
+    counts = {h: [] for h in hero_index}
+    for name, heroes in players:
+        for h in set(heroes):
+            if h in counts:
+                counts[h].append(name)
+
+    for h, idx in sorted(hero_index.items(), key=lambda kv: kv[1]):
+        tag = "AI可用" if (allowed_heroes is None or h in allowed_heroes) else "已过滤"
+        names = counts[h]
+        print(f"{idx:2d} [{tag}] {h:6s} ({len(names):2d}): {', '.join(names)}", file=sys.stderr)
 
 
 def pack(entries, max_len):
@@ -138,11 +184,16 @@ def main():
     ap.add_argument("-o", "--output", default=None, help="输出文件（默认 stdout）")
     ap.add_argument("-m", "--max-len", type=int, default=120, help="单个 自定义字符串 内容最大字符数")
     ap.add_argument("--var-name", default="全局.a_sys_args_strings", help="赋值左侧变量名")
+    ap.add_argument("--all-heroes", action="store_true", help="关闭 AI 英雄白名单过滤，保留全部英雄")
+    ap.add_argument("--stats", action="store_true", help="输出各英雄的选手分布统计到 stderr")
     args = ap.parse_args()
 
     hero_index = extract_hero_index(args.source)
     players = parse_players(args.input)
-    entries = build_entries(players, hero_index)
+    allowed_heroes = None if args.all_heroes else AI_PLAYABLE_HEROES
+    if args.stats:
+        print_stats(players, hero_index, AI_PLAYABLE_HEROES)
+    entries, skipped_heroes = build_entries(players, hero_index, allowed_heroes)
     if not entries:
         raise SystemExit("[错误] 没有可输出的记录")
     lines = pack(entries, args.max_len)
@@ -156,8 +207,10 @@ def main():
         print(result)
         where = "stdout"
 
+    filter_note = "未过滤" if args.all_heroes else f"AI白名单={len(AI_PLAYABLE_HEROES)}, 过滤掉英雄项={skipped_heroes}"
     print(
-        f"[完成] sys_hero_hp 英雄数={len(hero_index)} 选手={len(entries)} "
+        f"[完成] sys_hero_hp 英雄数={len(hero_index)} 选手={len(entries)}/{len(players)} "
+        f"({filter_note}) 总字符={sum(len(l) for l in lines)} "
         f"自定义字符串={len(lines)} 最长={max(len(l) for l in lines)} -> {where}",
         file=sys.stderr,
     )
