@@ -21,8 +21,10 @@ Workshop 默认在官方机制之上附加效果，而不是替换官方机制�
 
 访问英雄数值、技能、威能、机制和补丁说明时：
 
-1. **默认运行 `python scripts/ow_wiki.py <英雄名或页面名>`**：直连 `overwatch.wiki` MediaWiki API，7 天懒缓存到 `.cache/ow_wiki/`（已忽略提交），1~2 秒输出精简结构化数据，无需启动浏览器；需要实时刷新时加 `--fresh`。
-2. **查 Blizzard 官网最新补丁原文、或需要交互式页面浏览时**：再用 Agent Browser / 侧边浏览器直接打开页面，只在当前任务所需范围内阅读。
+1. **默认运行轻量脚本**：
+   - 查暴雪官方补丁列表与补丁原文：运行 `python scripts/ow_patch.py --list` / `latest` / `YYYY-MM-DD`（直连 `overwatch.blizzard.com` SSR 页面，按月缓存到 `.cache/ow_patch/`，支持 `--toc` / `--section` / `--hero` / `--fresh`）。
+   - 查英雄基础数值、技能、威能与机制：运行 `python scripts/ow_wiki.py <英雄名或页面名>`（直连 `overwatch.wiki` MediaWiki API，7 天懒缓存到 `.cache/ow_wiki/`，需要实时刷新时加 `--fresh`）。
+2. **需要交互式页面浏览或脚本覆盖不到的页面时**：再用 Agent Browser / 侧边浏览器直接打开页面，只在当前任务所需范围内阅读。
 3. **区分来源**：Blizzard 页面是官方公告；Overwatch Wiki 与灰机 Wiki 是社区资料，不称为 Blizzard 官方来源。
 4. 详细用法、搜索与模式区分（Open Queue / 5v5 / 6v6 / Stadium）见 [`reference/wiki_guide.md`](reference/wiki_guide.md)。
 
@@ -42,7 +44,7 @@ Workshop 默认在官方机制之上附加效果，而不是替换官方机制�
 | `reference/patchs/` | 补丁索引 |
 | `lang/docs/` | Workshop 语法、动作、条件、常量和引擎语义 |
 | `lang/overwatch-workshop/` | 权威语法插件源码 |
-| `scripts/` | 项目工具（如 `ow_wiki.py`、`element_counter.py`） |
+| `scripts/` | 项目工具（如 `ow_patch.py`、`ow_wiki.py`、`element_counter.py`） |
 | `tasks/` | 全局任务提示词 |
 | `temp/` | 临时文件，不作为长期文档位置 |
 
