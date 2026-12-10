@@ -43,6 +43,7 @@ Mei | 美, 小美 | Mei
 Soldier: 76 | 士兵：76, 士兵76, 76 | Soldier:_76
 Symmetra | 秩序之光 | Symmetra
 Torbjörn | 托比昂 | Torbjörn
+Hudson | 哈德逊 | Hudson
 
 # Support
 Kiriko | 雾子 | Kiriko
