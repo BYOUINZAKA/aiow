@@ -8,55 +8,39 @@
 
 ### 1.1 类型枚举（`t_enum_*`）
 
-这些枚举用于 `sys_default_status_pool` 资源池的**类型标记**，也在 `a_sys_user_status` 中作为状态位索引。
+按三大连续区间分区，用于 SoA 状态池（`pool_type`）与统一状态表（`a_sys_user_status[t_enum_*]` / `a_sys_pre_status[t_enum_*]`）：
 
-| 索引 | 变量名 | 含义 | 资源池回收动作 |
-|---|---|---|---|
-| 1 | `t_enum_hp_pool` | 额外生命池 | `移除玩家的生命池` |
-| 2 | `t_enum_damage_adjust` | 伤害调整 | `停止伤害调整` |
-| 3 | `t_enum_heal_adjust` | 治疗调整 | `停止治疗调整` |
-| 4 | `t_enum_effect` | 视觉/实体效果 | `消除效果` |
-| 5 | `t_enum_speed` | 移动速度修正 | `i_sys_speed` 回退 |
-| 6 | `t_enum_move_cd` | 技能冷却时间缩减 | `d_sys_cd` 回退 |
-| 7 | `t_enum_map_text` | 地图文本 | `消除地图文本` |
-| 8 | `t_enum_assists` | 助攻标记 | `停止助攻` |
-| 9 | `t_enum_status_thorns` | 荆棘（反伤）状态层数 | `a_sys_user_status[9]` 回退 |
-| 10 | `t_enum_disable_button` | 按钮禁用层数 | `sys_button_list` 回退 |
-| 11 | `t_enum_timer` | （预留） | — |
-| 12 | `t_enum_status_immunity` | 免控状态层数 | `a_sys_user_status[12]` 回退 |
-| 13 | `t_enum_status_golden` | 金甲状态层数 | `a_sys_user_status[13]` 回退 |
-| 14 | `t_enum_heal_continued` | 持续治疗 | `停止持续治疗` |
-| 15 | `t_enum_hp_percent` | 生命百分比加成 | `sys_hp_percent` 回退 |
-| 16 | `t_enum_status_recover` | 复苏状态层数 | `a_sys_user_status[16]` 回退 |
-| 17 | `t_enum_escape` | （特殊，值为 0，表示无类型/通用清理） | — |
-| 18 | `t_enum_projectile_speed` | 弹道速度修正 | `sys_projectile_speed` 回退 |
-| 19 | `t_enum_real_hp_pool` | 真实生命池（护盾/护甲） | `移除玩家的生命池` |
-| 22 | `t_enum_object_damage` | 对物（屏障/建造物）攻击力加成 | `i_sys_object_damage[0]` 回退 |
-| 23 | `t_enum_status_debuff` | 负面状态种类数（通用计数器，由"系统-负面状态计数"规则逐帧监听维护，变化后≤1帧更新；判定口径与"系统-状态-免控"完全一致，为其唯一维护点） | 不入池，仅作 `a_sys_user_status[23]` 索引 |
-| 40 | `t_enum_map_line_text` | 进度条地图文本 | `消除进度条地图文本` |
-| 41 | `t_enum_uhd_text` | HUD 文本 | `消除HUD文本` |
-| 42 | `t_enum_drain` | 生命汲取层数 | `a_sys_user_status` 回退 |
+| 值 | 区间 | 变量名 | 含义 | 入池 / 回收行为 |
+|---|---|---|---|---|
+| 1 | 句柄 `1~10` | `t_enum_hp_pool` | 临时生命池 | 自动抓 `最后创建的生命池` / `移除玩家的生命池` |
+| 2 | 句柄 `1~10` | `t_enum_real_hp_pool` | 静态/真实生命池 | 自动抓 `最后创建的生命池` / `移除玩家的生命池` |
+| 3 | 句柄 `1~10` | `t_enum_damage_adjust` | 伤害调整 | 自动抓 `上一个伤害调整ID` / `停止伤害调整` |
+| 4 | 句柄 `1~10` | `t_enum_heal_adjust` | 治疗调整 | 自动抓 `上一个治疗调整ID` / `停止治疗调整` |
+| 5 | 句柄 `1~10` | `t_enum_effect` | 视觉/实体效果 | 自动抓 `最后创建的实体` / `消除效果` |
+| 6 | 句柄 `1~10` | `t_enum_map_text` | 地图文本 | 自动抓 `上一个文本ID` / `消除地图文本` |
+| 7 | 句柄 `1~10` | `t_enum_map_line_text` | 进度条地图文本 | 自动抓 `上一个文本ID` / `消除进度条地图文本` |
+| 8 | 句柄 `1~10` | `t_enum_uhd_text` | HUD 文本 | 自动抓 `上一个文本ID` / `消除HUD文本` |
+| 9 | 句柄 `1~10` | `t_enum_assists` | 助攻标记 | 自动抓 `上一个助攻ID` / `停止助攻` |
+| 10 | 句柄 `1~10` | `t_enum_heal_continued` | 持续治疗 | 自动抓 `上一个持续治疗效果ID` / `停止持续治疗` |
+| 11 | 数值 `11~20` | `t_enum_speed` | 移速修正（%） | `do_add_pool` 自动 `+=`、`remove_default_status` 统一 `-=` `a_sys_user_status[11]`（`sys_speed` 监听） |
+| 12 | 数值 `11~20` | `t_enum_move_cd` | 冷却缩减比例 | 同上，操作 `a_sys_user_status[12]`（`系统-技能冷却` 监听） |
+| 13 | 数值 `11~20` | `t_enum_status_immunity` | 免控层数 | 同上，操作 `a_sys_user_status[13]` |
+| 14 | 数值 `11~20` | `t_enum_status_thorns` | 荆棘反伤比例 | 同上，操作 `a_sys_user_status[14]` |
+| 15 | 数值 `11~20` | `t_enum_drain` | 生命汲取比例 | 同上，操作 `a_sys_user_status[15]` |
+| 16 | 数值 `11~20` | `t_enum_status_golden` | 金甲层数 | 同上，操作 `a_sys_user_status[16]` |
+| 17 | 数值 `11~20` | `t_enum_status_recover` | 复苏层数（预留） | 同上，操作 `a_sys_user_status[17]` |
+| 18 | 数值 `11~20` | `t_enum_hp_percent` | 最大生命百分比偏移 | 同上，操作 `a_sys_user_status[18]`（`sys_hp_percent` 监听） |
+| 19 | 数值 `11~20` | `t_enum_projectile_speed` | 弹道速度修正（%） | 同上，操作 `a_sys_user_status[19]`（`sys_projectile_speed` 监听） |
+| 20 | 数值 `11~20` | `t_enum_object_damage` | 对物攻击力加成（%） | 同上，操作 `a_sys_user_status[20]`（`sys_object_damage` 监听，`a_sys_pre_status[0]` 存人物抵消句柄） |
+| 21 | 特殊 `21~23` | `t_enum_disable_button` | 按钮禁用层数 | 入池自动 `sys_button_list[...] += 1` / 回收 `-= 1` |
+| 22 | 特殊 `21~23` | `t_enum_timer` | 纯标签计时占位（如 `INIT`、CC 标记） | 无清理动作，仅到期移除 |
+| 23 | 特殊 `21~23` | `t_enum_status_debuff` | 负面状态种类数（通用计数器） | 不入池，仅作 `a_sys_user_status[23]` 索引 |
 
-> **注意**：`t_enum_hp_pool`（1）与 `t_enum_real_hp_pool`（19）在回收动作上**完全等价**（都是 `移除玩家的生命池`），区别仅在于编码语义——前者用于通用临时生命池，后者用于静态持久的真实护甲/护盾/生命池，便于过滤时区分清理范围。
-
-> **特殊值**：`t_enum_escape = 0`，在资源池中作为"无类型/通用"标记使用。资源回收子程序对 `类型 < 0` 或 `类型 == 空` 的记录也会执行清理。
+> **注意**：`t_enum_hp_pool`（1）与 `t_enum_real_hp_pool`（2）回收动作等价（均为 `移除玩家的生命池`），区分用于半藏破临时池与 D.Va 脱机甲清静态池时的按类型过滤。
 
 ### 1.2 英雄参数数组（`args_*`）
 
-每个英雄（或少数共享机制）有一张全局参数数组，在 `常量` 规则中初始化，元素含义用行尾中文注释标注。
-
-| 变量名 | 索引 | 关联英雄 | 说明 |
-|---|---|---|---|
-| `args_tracer` | 20 | 猎空 | 能量机制参数（过热阈值、冷却速率等） |
-| `args_zenyata` | 21 | 禅雅塔 | 破坏之珠追踪弹参数 |
-| `args_reaper` | 22 | 死神 | 灵魂球/恐惧霰弹参数 |
-| `args_ana` | 28 | 安娜 | 生物手雷/纳米激素参数 |
-| `args_ramattra` | 29 | 拉玛刹 | 吸收/超量治疗参数 |
-| `args_junkerqueen` | 30 | 渣客女王 | 流血/荆棘参数 |
-| `args_brigitte` | 31 | 布丽吉塔 | 团体护甲/护甲链枷/盾击/无形治疗/集结号令参数（共 13 项） |
-| `args_sojourn` | 32 | 索杰恩 | 弹药量/机体超频/暴击参数 |
-
-> **⚠️ 参数写法约定（莫伊拉重做起）**：不再新增 `args_*` 全局调参数组。新机制数值直接内联在规则中，用中文注释标明含义与 `【调参】`；历史 `args_*` 数组暂保留。
+> 历史 `args_*` 全局调参数组已全部退役内联；新机制参数直接写在对应规则内并附 `【调参】` 中文注释。
 
 ### 1.3 系统配置数组
 
@@ -95,28 +79,28 @@
 
 | 索引 | 变量名 | 说明 |
 |---|---|---|
-| 0 | `d_sys_cd` | 全局冷却时间缩减比例。`系统-技能冷却` 统一处理技能1、技能2、主武器、副武器、跳跃和蹲下；实际冷却为原值的 `1-d_sys_cd` 倍，100% 及以上按近似无冷却处理 |
-| 1 | `i_sys_pre_speed` | 上一帧的实际移速加成值。`sys_speed` 规则用它检测变化 |
-| 2 | `i_sys_speed` | 当前移速加成值（百分比）。上限 125% |
-| 3 | `a_sys_flags` | 资源回收工作变量：`[0]` 当前记录类型，`[1]` 当前记录负载。仅供 `remove_default_status` 在无等待的回收过程中缓存，其他规则不应写入 |
-| 4 | `i_sys_timer_loop` | （当前未使用） |
+| 0 | `pool_val` | SoA 状态池负载数组（句柄 ID / `数组(target, delta)` / `数组(owner, btn)`），与 `pool_type` 等长对齐 |
+| 1 | `a_sys_pre_status` | 数值状态监听器的上次同步值缓存数组（`[t_enum_speed]`、`[t_enum_hp_percent]`、`[t_enum_projectile_speed]`、`[t_enum_object_damage]`）；`[0]` 专存 `sys_object_damage` 人物伤害抵消调整句柄 |
+| 2 | `pool_end` | SoA 状态池截止时间戳数组（`>0` 截止时刻、`-1` 永久、`0` 立即回收），与 `pool_type` 等长对齐 |
+| 3 | `a_sys_flags` | 资源回收工作变量：`[0]` 类型、`[1]` 负载、`[2]` 所属玩家、`[3]` 待删下标（`<0` 不删槽位，供 Upsert 原地覆写）。仅供 `remove_default_status` 无等待使用 |
+| 4 | `i_sys_timer_loop` | 通用短循环变量（`系统-英雄初始化` 美/温斯顿等） |
 | 11 | `sys_main_tank` | 该玩家识别出的主坦对象。`系统-识别主坦` 规则维护 |
-| 28 | `sys_hp_percent` | 生命百分比加成数组 |
+| 28 | `pool_hero` | SoA 状态池英雄过滤数组（`空` 不绑英雄），与 `pool_type` 等长对齐 |
 | 29 | `sys_global_hp_pos` | 静态生命已应用标记 |
 | 35 | `a_sys_ultimate_efficiency` | （已注释规则中遗留） |
-| 53 | `sys_no_effect_cnt` | 易伤清理相关计时 `[0]=开始时间, [1]=持续时间` |
-| 82 | `sys_projectile_speed` | 弹道速度修正数组 |
+| 53 | `projectile_args` | 抛物线落点模拟 `do_projectile_land` 传参/返回变量 |
+| 60 | `a_sys_pool_args` | `do_add_pool` / `do_refresh_status_pool` 同步传参变量（调用后清 `空`） |
+| 82 | `pool_tag` | SoA 状态池标签字符串数组（支持 `数组包含(p.pool_tag, Tag)` 直接查询），与 `pool_type` 等长对齐 |
 | 104 | `sys_static_max_hp` | 英雄**设计基准生命值**缓存，由 `系统-最大生命值` 规则从 `sys_hero_hp` 读取并维护。注意：它**不是**运行时实际最大生命值（`最大生命值()` 会随临时生命池动态变化），而是用于 AI 血量百分比计算、治疗公式等逻辑的**固定基准** |
-| 105 | `sys_default_status_pool` | **核心资源池**。数组的数组，每条资源记录的结构见 `system-framework.md` |
-| 106 | `a_sys_user_status` | 玩家状态位数组。索引与 `t_enum_*` 枚举对应，如 `[9]`=荆棘层数、`[12]`=免控层数、`[13]`=金甲层数、`[23]`=负面状态种类数（通用计数器，帧级更新，任何规则/条件可直接读取，"系统-状态-免控"的受控判定亦读此值） |
-| 107 | `sys_default_status_pool_i` | 资源回收子程序的内部循环索引 |
+| 105 | `pool_type` | **核心 SoA 状态池类型数组**（`1~23`），与 `pool_val`/`pool_end`/`pool_hero`/`pool_tag` 严格 1:1 对齐，结构见 `system-framework.md` |
+| 106 | `a_sys_user_status` | 统一数值/计数状态数组，索引严格对齐 `t_enum_*`：`[11]` 移速、`[12]` 减 CD、`[13]` 免控、`[14]` 荆棘、`[15]` 吸血、`[16]` 金甲、`[17]` 复苏、`[18]` 百分比血量、`[19]` 弹速、`[20]` 对物伤害、`[23]` 负面状态种类数 |
+| 107 | `sys_default_status_pool_i` | `系统资源回收` 倒序循环索引 |
 | 108 | `sys_tug_s` | 战线拉锯玩家暂存数组：`[0]` 压平后的当前位置；`[6]` 已响应中断号；`[7]` 推进度 s（水平距离比 d(A)/(d(A)+d(B))，连续无跳变，0=队1重生点，0.5=两锚点中分线，1=队2重生点）。懒初始化于 `战线拉锯-计分` |
 | 109 | `sys_softirq` | 软中断/信号数组，用于跨规则传递状态、目标与计时信号；具体索引含义由各使用规则约定 |
 | 114 | `sys_is_ai` | 标记该玩家是否为 AI。`系统-判断AI` 规则通过玩家名是否包含英雄名来判断 |
 | 118 | `sys_temp` | 通用临时变量（仅限无等待的规则内暂存）；`[0]` 被"系统-状态-免控"跨等待持有，`[1]`/`[2]` 由"系统-负面状态-技能标记"使用 |
 | 68 | `softlock_args` | 通用软锁定目标识别入参、临时存储与返回值：`[0]`=目标队伍、`[1]`=最大距离、`[8]`=可选严格模式，`[2]`–`[7]` 为子程序内部临时位；先按射线门控与距离×夹角正弦回退选出目标，严格模式再校验结果的 15° 夹角和视线，不符合返回 `空`。调用后整体覆盖为目标玩家或 `空`。返回值不得跨等待使用，需立即转存到调用方专有变量 |
 | 119 | `sys_button_list` | 按钮禁用计数器数组，长度与 `a_sys_all_buttons` 一致。某项 >0 时对应按钮被禁用 |
-| 121 | `i_sys_object_damage` | 对物攻击力加成数组：`[0]` 当前百分比（-90~+∞，代码中通过 `较大(-90, ...)` 限制下限），`[1]` 上一帧值，`[2]` 对英雄伤害恢复调整 ID。由 `sys_object_damage` 规则维护 |
 
 ### 2.2 英雄专属变量（按英雄分组）
 
@@ -221,10 +205,16 @@
 
 | 编号 | 名称 | 触发方式 | 用途 |
 |---|---|---|---|
-| 0 | `remove_default_status` | `调用子程序(remove_default_status)` | 资源回收执行。根据 `sys_default_status_pool_i` 指向的记录类型，执行对应的消除/停止/回退操作 |
+| 0 | `remove_default_status` | `调用子程序(remove_default_status)` | 资源回收执行。按 `a_sys_flags = 数组(type, val, owner, idx)` 执行清理，`idx >= 0` 时同步从 `owner` 的 5 条 SoA 数组移除该槽位 |
 | 1 | `do_energy_hp_loop` | （无） | **已弃用**。子程序列表中保留声明，但 `app.ow` 中无对应规则实现 |
+| 2 | `do_clean_debuff` | `调用子程序(do_clean_debuff)` | 净化原生控制状态与 `pool_tag` 含 `"Debuff"` 的状态池条目（置 `pool_end = 0`） |
+| 3 | `do_refresh_status_pool` | `调用子程序(do_refresh_status_pool)` | 状态池刷新/删除：传参 `a_sys_pool_args = [tag, dur, owner]`，`dur > 0` 刷新 `pool_end`，`<=0`/省略同步清理移除全部同 `tag` 条目 |
+| 4 | `do_projectile_land` | `调用子程序(do_projectile_land)` | 抛物线投掷物落点模拟（传参/返回 `projectile_args`） |
+| 5 | `do_add_pool` | `调用子程序(do_add_pool)` | 统一入池：传参 `a_sys_pool_args = [type, dur, tag, val, owner, no_hero]`，句柄自动抓寄存器、数值/禁键自动施加、`0 - t_enum_*` 触发同 `tag` 同步 Upsert |
 | 6 | `do_softlock_target` | `调用子程序(do_softlock_target)` | 通用软锁定目标识别：固定 9 次射线检测，15° 门控内取最近目标；默认空集合回退到距离×夹角正弦，`softlock_args[8] == 真` 时对选出的目标追加 15° 夹角与视线校验，不符合返回 `空` |
 | 10 | `cb_ramattra_overheal` | `调用子程序(cb_ramattra_overheal)` | 拉玛刹超量治疗回调（在资源回收中被条件注释触发） |
+| 20 | `ai_press` | `调用子程序(ai_press)` | 终极 AI 按键执行 |
+| 21 | `ai_judge` | `调用子程序(ai_judge)` | 终极 AI 通用开大条件判定 |
 
 > 子程序在**调用者所在线程**中同步执行。子程序规则的事件格式为 `事件 { 子程序; 名称; }`。
 
