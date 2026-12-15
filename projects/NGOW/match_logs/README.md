@@ -24,11 +24,13 @@ match_logs/
 查看器每条短行格式如下（复制时行首带时间戳，解析器自动匹配 `[NGOW]` 前缀）：
 
 ```text
-[NGOW] MATCH | map=<地图> | score=<队1分>:<队2分>
-[NGOW] PLAYER | team=<队伍> | name=<玩家名> | ai=<是否AI> | contrib=<净得分贡献>
+[NGOW] MATCH | map=<地图> | obj=<目标点索引> | dur=<对局秒数> | score=<队1分>:<队2分>
+[NGOW] PLAYER | team=<队伍> | name=<玩家名> | ai=<是否AI> | contrib=<实际推进贡献> | push=<推进意愿累计>
 [NGOW]   HERO | hero=<英雄> | sec=<秒数> | K/D/FB=<消灭>/<阵亡>/<最后一击>
 [NGOW]   STAT | dmg=<对英雄伤害> | heal=<治疗量> | taken=<承受伤害>
+[NGOW]   STAT2 | blk=<阻挡伤害> | recv=<受到治疗> | ast=<助攻(攻+防)> | ult=<获得/使用大招> | acc=<武器命中率>
 ```
 
-- `HERO`/`STAT` 紧跟在对应玩家的 `PLAYER` 行之后，按队伍 1 → 队伍 2 顺序输出。
+- `HERO`/`STAT`/`STAT2` 紧跟在对应玩家的 `PLAYER` 行之后，按队伍 1 → 队伍 2 顺序输出。
+- `contrib` 为本队得分按战线份额归属的实际贡献，`push` 为全对局每拍推进度累计（含争夺与劣势拍），两者比值 `contrib / push` 可反映推进转化率。
 - 解析脚本：`python projects/NGOW/tools/parse_match_log.py projects/NGOW/match_logs/raw/<文件>.txt`

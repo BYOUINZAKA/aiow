@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""NGOW 对局查看器日志解析器（[NGOW] MATCH / PLAYER / HERO / STAT）。"""
+"""NGOW 对局查看器日志解析器（[NGOW] MATCH / PLAYER / HERO / STAT / STAT2）。"""
 
 from __future__ import annotations
 
@@ -36,7 +36,7 @@ def _kv(body: str) -> dict[str, str]:
 
 
 def parse_log(text: str) -> dict[str, Any]:
-    match: dict[str, Any] = {"map": None, "score": {"team1": 0, "team2": 0}, "players": []}
+    match: dict[str, Any] = {"map": None, "obj": 0, "duration": 0, "score": {"team1": 0, "team2": 0}, "players": []}
     cur_p: dict[str, Any] | None = None
     cur_h: dict[str, Any] | None = None
 
@@ -48,6 +48,8 @@ def parse_log(text: str) -> dict[str, Any]:
 
         if tag == "MATCH":
             match["map"] = kv.get("map")
+            match["obj"] = _int(kv.get("obj"))
+            match["duration"] = _int(kv.get("dur"))
             score = kv.get("score", "")
             if ":" in score:
                 s1, s2 = score.split(":", 1)
@@ -56,11 +58,15 @@ def parse_log(text: str) -> dict[str, Any]:
             team_s = kv.get("team", "")
             team = 1 if "1" in team_s else (2 if "2" in team_s else 0)
             is_ai = kv.get("ai", "").lower() in ("true", "真", "1", "ai")
+            contrib = _int(kv.get("contrib"))
+            push = _int(kv.get("push"))
             cur_p = {
                 "team": team,
                 "name": kv.get("name", ""),
                 "is_ai": is_ai,
-                "score_contrib": _int(kv.get("contrib")),
+                "score_contrib": contrib,
+                "push_total": push,
+                "contrib_ratio": round(contrib / push, 3) if push > 0 else 0.0,
                 "heroes": [],
             }
             cur_h = None
@@ -79,23 +85,36 @@ def parse_log(text: str) -> dict[str, Any]:
             cur_h["hero_dmg"] = round(_num(kv.get("dmg")), 1)
             cur_h["healing"] = round(_num(kv.get("heal")), 1)
             cur_h["dmg_taken"] = round(_num(kv.get("taken")), 1)
+        elif tag == "STAT2" and cur_h is not None:
+            ult = kv.get("ult", "0/0").split("/")
+            acc = _num(kv.get("acc"))
+            cur_h["dmg_blocked"] = round(_num(kv.get("blk")), 1)
+            cur_h["heal_received"] = round(_num(kv.get("recv")), 1)
+            cur_h["assists"] = _int(kv.get("ast"))
+            cur_h["ult_earned"] = _int(ult[0]) if len(ult) > 0 else 0
+            cur_h["ult_used"] = _int(ult[1]) if len(ult) > 1 else 0
+            cur_h["accuracy_pct"] = round(acc * 100 if 0 < acc <= 1.0 else acc, 1)
 
     return match
 
 
 def format_summary(match: dict[str, Any]) -> str:
     s1, s2 = match["score"]["team1"], match["score"]["team2"]
-    lines = [f"地图: {match['map']} | 比分: {s1} : {s2}", ""]
+    lines = [f"地图: {match['map']} (目标点={match['obj']}) | 时长: {match['duration']}s | 比分: {s1} : {s2}", ""]
     for team in (1, 2):
         lines.append(f"=== 队伍 {team} ===")
         for p in [x for x in match["players"] if x["team"] == team]:
             role = "AI" if p["is_ai"] else "HU"
-            lines.append(f"  [{role}] {p['name']} | 得分贡献={p['score_contrib']}")
+            lines.append(
+                f"  [{role}] {p['name']} | 实际贡献={p['score_contrib']} | 推进累计={p['push_total']} (转化={p['contrib_ratio']:.2f})"
+            )
             for h in p["heroes"]:
                 lines.append(
                     f"      - {h['hero']} ({h['sec']}s): "
-                    f"K/D={h.get('elim',0)}/{h.get('death',0)} (FB={h.get('final_blow',0)}) | "
-                    f"伤={h.get('hero_dmg',0):.0f} 疗={h.get('healing',0):.0f} 承={h.get('dmg_taken',0):.0f}"
+                    f"K/D={h.get('elim',0)}/{h.get('death',0)} (FB={h.get('final_blow',0)}, 助={h.get('assists',0)}) | "
+                    f"伤={h.get('hero_dmg',0):.0f} 疗={h.get('healing',0):.0f} 承={h.get('dmg_taken',0):.0f} "
+                    f"挡={h.get('dmg_blocked',0):.0f} 受疗={h.get('heal_received',0):.0f} | "
+                    f"大={h.get('ult_used',0)}/{h.get('ult_earned',0)} 命={h.get('accuracy_pct',0):.1f}%"
                 )
     return "\n".join(lines)
 
