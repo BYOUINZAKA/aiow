@@ -98,6 +98,8 @@ def parse_log(text: str) -> dict[str, Any]:
                 "elim": _int(k_d_fb[0]) if len(k_d_fb) > 0 else 0,
                 "death": _int(k_d_fb[1]) if len(k_d_fb) > 1 else 0,
                 "final_blow": _int(k_d_fb[2]) if len(k_d_fb) > 2 else 0,
+                "solo_kills": _int(kv.get("solo")),
+                "multikills": _int(kv.get("mk")),
             }
             cur_p["heroes"].append(cur_h)
         elif tag == "STAT" and cur_h is not None:
@@ -107,12 +109,14 @@ def parse_log(text: str) -> dict[str, Any]:
         elif tag == "STAT2" and cur_h is not None:
             ult = kv.get("ult", "0/0").split("/")
             acc = _num(kv.get("acc"))
+            crit = _num(kv.get("crit"))
             cur_h["dmg_blocked"] = round(_num(kv.get("blk")), 1)
             cur_h["heal_received"] = round(_num(kv.get("recv")), 1)
             cur_h["assists"] = _int(kv.get("ast"))
             cur_h["ult_earned"] = _int(ult[0]) if len(ult) > 0 else 0
             cur_h["ult_used"] = _int(ult[1]) if len(ult) > 1 else 0
             cur_h["accuracy_pct"] = round(acc * 100 if 0 < acc <= 1.0 else acc, 1)
+            cur_h["crit_accuracy_pct"] = round(crit * 100 if 0 < crit <= 1.0 else crit, 1)
 
     if match["flow"]:
         diffs = [pt["diff"] for pt in match["flow"]]
@@ -153,10 +157,10 @@ def format_summary(match: dict[str, Any]) -> str:
             for h in p["heroes"]:
                 lines.append(
                     f"      - {h['hero']} ({h['sec']}s): "
-                    f"K/D={h.get('elim',0)}/{h.get('death',0)} (FB={h.get('final_blow',0)}, 助={h.get('assists',0)}) | "
+                    f"K/D={h.get('elim',0)}/{h.get('death',0)} (FB={h.get('final_blow',0)}, 单={h.get('solo_kills',0)}, 多={h.get('multikills',0)}, 助={h.get('assists',0)}) | "
                     f"伤={h.get('hero_dmg',0):.0f} 疗={h.get('healing',0):.0f} 承={h.get('dmg_taken',0):.0f} "
                     f"挡={h.get('dmg_blocked',0):.0f} 受疗={h.get('heal_received',0):.0f} | "
-                    f"大={h.get('ult_used',0)}/{h.get('ult_earned',0)} 命={h.get('accuracy_pct',0):.1f}%"
+                    f"大={h.get('ult_used',0)}/{h.get('ult_earned',0)} 命={h.get('accuracy_pct',0):.1f}% 暴={h.get('crit_accuracy_pct',0):.1f}%"
                 )
     return "\n".join(lines)
 
