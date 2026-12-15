@@ -1,0 +1,48 @@
+# META | time=2026-12-16T01:23:11 | commit=e2670a5 | dirty=False | app_sha=cb847e30
+[00:10:29] [NGOW] MATCH | map=尼泊尔 | obj=2 | dur=568 | score=960:390
+[00:10:29] [NGOW] FLOW | (44.00, 0.00, 2.00) | (126.00, 0.00, 0.00) | (156.00, 22.00, 0.00)
+[00:10:29] [NGOW] FLOW | (226.00, 29.00, 5.00) | (350.00, 29.00, 0.00) | (352.00, 40.00, 11.00)
+[00:10:29] [NGOW] FLOW | (462.00, 40.00, 0.00) | (541.00, 40.00, 0.00) | (542.00, 113.00, 1.00)
+[00:10:29] [NGOW] FLOW | (542.00, 218.00, 0.00) | (563.00, 220.00, 7.00) | (563.00, 242.00, 13.00)
+[00:10:29] [NGOW] FLOW | (651.00, 242.00, 0.00) | (816.00, 242.00, 0.00) | (817.00, 315.00, 0.00)
+[00:10:29] [NGOW] FLOW | (874.00, 330.00, 0.00) | (931.00, 330.00, 2.00) | (942.00, 378.00, 0.00)
+[00:10:29] [NGOW] PLAYER | team=队伍1 | name=Kissshot | ai=假 | contrib=182 | push=212
+[00:10:29] [NGOW]   HERO | hero=索杰恩 | sec=555 | K/D/FB=53/9/26
+[00:10:29] [NGOW]   STAT | dmg=15754.45 | heal=0 | taken=9028.70
+[00:10:29] [NGOW]   STAT2 | blk=0 | recv=5703.46 | ast=0 | ult=5/5 | acc=0.27
+[00:10:29] [NGOW] PLAYER | team=队伍1 | name=Smurf | ai=真 | contrib=219 | push=208
+[00:10:29] [NGOW]   HERO | hero=渣客女王 | sec=555 | K/D/FB=48/10/13
+[00:10:29] [NGOW]   STAT | dmg=12260.79 | heal=0 | taken=16835.46
+[00:10:29] [NGOW]   STAT2 | blk=0 | recv=7408.34 | ast=0 | ult=3/2 | acc=0.41
+[00:10:29] [NGOW] PLAYER | team=队伍1 | name=Kevster | ai=真 | contrib=188 | push=198
+[00:10:29] [NGOW]   HERO | hero=死神 | sec=555 | K/D/FB=40/10/13
+[00:10:29] [NGOW]   STAT | dmg=10083.24 | heal=0 | taken=7417.21
+[00:10:29] [NGOW]   STAT2 | blk=0 | recv=3329.18 | ast=0 | ult=8/8 | acc=0.26
+[00:10:29] [NGOW] PLAYER | team=队伍1 | name=Mewtwo | ai=真 | contrib=190 | push=194
+[00:10:29] [NGOW]   HERO | hero=卢西奥 | sec=555 | K/D/FB=29/11/7
+[00:10:29] [NGOW]   STAT | dmg=4879.83 | heal=5814.47 | taken=6045.73
+[00:10:29] [NGOW]   STAT2 | blk=0 | recv=2751.48 | ast=38 | ult=3/3 | acc=0.32
+[00:10:29] [NGOW] PLAYER | team=队伍1 | name=Cjay | ai=真 | contrib=181 | push=187
+[00:10:29] [NGOW]   HERO | hero=雾子 | sec=555 | K/D/FB=33/10/10
+[00:10:29] [NGOW]   STAT | dmg=7121.14 | heal=8133.58 | taken=6298.00
+[00:10:29] [NGOW]   STAT2 | blk=0 | recv=2844.17 | ast=51 | ult=4/8 | acc=0.54
+[00:10:29] [NGOW] PLAYER | team=队伍2 | name=BERNAR | ai=真 | contrib=83 | push=151
+[00:10:29] [NGOW]   HERO | hero=渣客女王 | sec=555 | K/D/FB=31/14/19
+[00:10:29] [NGOW]   STAT | dmg=11814.01 | heal=0 | taken=18894.26
+[00:10:29] [NGOW]   STAT2 | blk=0 | recv=7134.23 | ast=0 | ult=3/3 | acc=0.37
+[00:10:29] [NGOW] PLAYER | team=队伍2 | name=Striker | ai=真 | contrib=63 | push=128
+[00:10:29] [NGOW]   HERO | hero=死神 | sec=555 | K/D/FB=28/16/13
+[00:10:29] [NGOW]   STAT | dmg=11671.81 | heal=0 | taken=9636.62
+[00:10:29] [NGOW]   STAT2 | blk=0 | recv=4058.22 | ast=0 | ult=8/7 | acc=0.26
+[00:10:29] [NGOW] PLAYER | team=队伍2 | name=Kronik | ai=真 | contrib=85 | push=148
+[00:10:29] [NGOW]   HERO | hero=索杰恩 | sec=555 | K/D/FB=26/14/11
+[00:10:29] [NGOW]   STAT | dmg=10618.05 | heal=0 | taken=6422.14
+[00:10:29] [NGOW]   STAT2 | blk=0 | recv=2277.53 | ast=0 | ult=3/3 | acc=0.47
+[00:10:29] [NGOW] PLAYER | team=队伍2 | name=Bliss | ai=真 | contrib=81 | push=145
+[00:10:29] [NGOW]   HERO | hero=卢西奥 | sec=555 | K/D/FB=27/13/3
+[00:10:29] [NGOW]   STAT | dmg=4854.04 | heal=6342.22 | taken=7458.65
+[00:10:29] [NGOW]   STAT2 | blk=0 | recv=3112.35 | ast=23 | ult=3/3 | acc=0.27
+[00:10:29] [NGOW] PLAYER | team=队伍2 | name=Simple | ai=真 | contrib=80 | push=144
+[00:10:29] [NGOW]   HERO | hero=雾子 | sec=555 | K/D/FB=22/13/3
+[00:10:29] [NGOW]   STAT | dmg=6367.19 | heal=6265.31 | taken=7987.78
+[00:10:29] [NGOW]   STAT2 | blk=0 | recv=3365.28 | ast=28 | ult=3/6 | acc=0.45

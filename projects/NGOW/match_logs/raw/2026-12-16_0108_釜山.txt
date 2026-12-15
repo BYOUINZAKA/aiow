@@ -1,0 +1,54 @@
+# META | time=2026-12-16T01:08:56 | commit=e2670a5 | dirty=False | app_sha=cb847e30
+[00:09:14] [NGOW] MATCH | map=釜山 | obj=1 | dur=494 | score=1005:819
+[00:09:14] [NGOW] FLOW | (0.00, 61.00, 13.00) | (0.00, 250.00, 0.00) | (0.00, 466.00, 0.00)
+[00:09:14] [NGOW] FLOW | (29.00, 490.00, 0.00) | (174.00, 490.00, 0.00) | (386.00, 490.00, 0.00)
+[00:09:14] [NGOW] FLOW | (419.00, 491.00, 2.00) | (419.00, 581.00, 9.00) | (433.00, 670.00, 0.00)
+[00:09:14] [NGOW] FLOW | (517.00, 670.00, 4.00) | (622.00, 670.00, 0.00) | (622.00, 732.00, 0.00)
+[00:09:14] [NGOW] FLOW | (632.00, 817.00, 0.00) | (652.00, 819.00, 6.00) | (769.00, 819.00, 0.00)
+[00:09:14] [NGOW] FLOW | (988.00, 819.00, 0.00) | 0 | 0
+[00:09:14] [NGOW] PLAYER | team=队伍1 | name=Kissshot | ai=假 | contrib=209 | push=176
+[00:09:14] [NGOW]   HERO | hero=索杰恩 | sec=215 | K/D/FB=22/4/13
+[00:09:14] [NGOW]   STAT | dmg=8775.74 | heal=0 | taken=4244.41
+[00:09:14] [NGOW]   STAT2 | blk=0 | recv=3183.25 | ast=0 | ult=2/2 | acc=0.30
+[00:09:14] [NGOW]   HERO | hero=弗蕾娅 | sec=151 | K/D/FB=15/3/9
+[00:09:14] [NGOW]   STAT | dmg=3979.67 | heal=0 | taken=1168.19
+[00:09:14] [NGOW]   STAT2 | blk=0 | recv=449.19 | ast=0 | ult=2/2 | acc=0.33
+[00:09:14] [NGOW]   HERO | hero=法老之鹰 | sec=115 | K/D/FB=5/2/1
+[00:09:14] [NGOW]   STAT | dmg=3856.85 | heal=0 | taken=1667.12
+[00:09:14] [NGOW]   STAT2 | blk=0 | recv=1207.67 | ast=0 | ult=2/2 | acc=0.55
+[00:09:14] [NGOW] PLAYER | team=队伍1 | name=Guxue | ai=真 | contrib=233 | push=189
+[00:09:14] [NGOW]   HERO | hero=奥丽莎 | sec=482 | K/D/FB=38/9/16
+[00:09:14] [NGOW]   STAT | dmg=13595.50 | heal=0 | taken=13552.14
+[00:09:14] [NGOW]   STAT2 | blk=0 | recv=6032.96 | ast=7 | ult=3/3 | acc=0.58
+[00:09:14] [NGOW] PLAYER | team=队伍1 | name=SugarFree | ai=真 | contrib=205 | push=169
+[00:09:14] [NGOW]   HERO | hero=源氏 | sec=482 | K/D/FB=29/11/10
+[00:09:14] [NGOW]   STAT | dmg=8240.43 | heal=0 | taken=6534.79
+[00:09:14] [NGOW]   STAT2 | blk=0 | recv=2283.61 | ast=0 | ult=4/3 | acc=0.33
+[00:09:14] [NGOW] PLAYER | team=队伍1 | name=ChiYo | ai=真 | contrib=179 | push=151
+[00:09:14] [NGOW]   HERO | hero=天使 | sec=482 | K/D/FB=0/12/0
+[00:09:14] [NGOW]   STAT | dmg=107 | heal=5192.52 | taken=6331.46
+[00:09:14] [NGOW]   STAT2 | blk=0 | recv=2102.15 | ast=84 | ult=3/3 | acc=0
+[00:09:14] [NGOW] PLAYER | team=队伍1 | name=Landon | ai=真 | contrib=180 | push=153
+[00:09:14] [NGOW]   HERO | hero=雾子 | sec=482 | K/D/FB=23/11/8
+[00:09:14] [NGOW]   STAT | dmg=4617.25 | heal=9245.95 | taken=5487.47
+[00:09:14] [NGOW]   STAT2 | blk=0 | recv=2235.71 | ast=30 | ult=4/6 | acc=0.52
+[00:09:14] [NGOW] PLAYER | team=队伍2 | name=BERNAR | ai=真 | contrib=157 | push=148
+[00:09:14] [NGOW]   HERO | hero=渣客女王 | sec=482 | K/D/FB=32/13/11
+[00:09:14] [NGOW]   STAT | dmg=7503.71 | heal=0 | taken=14830.78
+[00:09:14] [NGOW]   STAT2 | blk=0 | recv=4500.53 | ast=0 | ult=2/1 | acc=0.40
+[00:09:14] [NGOW] PLAYER | team=队伍2 | name=Checkmate | ai=真 | contrib=174 | push=159
+[00:09:14] [NGOW]   HERO | hero=死神 | sec=482 | K/D/FB=34/12/13
+[00:09:14] [NGOW]   STAT | dmg=9732.98 | heal=0 | taken=8447.83
+[00:09:14] [NGOW]   STAT2 | blk=0 | recv=4014.13 | ast=0 | ult=6/6 | acc=0.36
+[00:09:14] [NGOW] PLAYER | team=队伍2 | name=Quartz | ai=真 | contrib=172 | push=144
+[00:09:14] [NGOW]   HERO | hero=索杰恩 | sec=482 | K/D/FB=28/12/15
+[00:09:14] [NGOW]   STAT | dmg=8945.89 | heal=0 | taken=5404.06
+[00:09:14] [NGOW]   STAT2 | blk=0 | recv=1811.59 | ast=0 | ult=3/2 | acc=0.59
+[00:09:14] [NGOW] PLAYER | team=队伍2 | name=FunnyAstro | ai=真 | contrib=177 | push=157
+[00:09:14] [NGOW]   HERO | hero=卢西奥 | sec=482 | K/D/FB=30/11/4
+[00:09:14] [NGOW]   STAT | dmg=5680.37 | heal=5638.01 | taken=8353.51
+[00:09:14] [NGOW]   STAT2 | blk=0 | recv=4463.89 | ast=37 | ult=3/3 | acc=0.34
+[00:09:14] [NGOW] PLAYER | team=队伍2 | name=skewed | ai=真 | contrib=140 | push=145
+[00:09:14] [NGOW]   HERO | hero=雾子 | sec=482 | K/D/FB=31/10/7
+[00:09:14] [NGOW]   STAT | dmg=6806.11 | heal=6414.56 | taken=6610.31
+[00:09:14] [NGOW]   STAT2 | blk=0 | recv=3045.34 | ast=35 | ult=3/6 | acc=0.54
