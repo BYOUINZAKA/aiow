@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""NGOW 对局查看器日志解析器（[NGOW] MATCH / PLAYER / HERO / STAT / STAT2）。"""
+"""NGOW 对局查看器日志解析器（[NGOW] MATCH / FLOW / PLAYER / HERO / STAT / STAT2）。"""
 
 from __future__ import annotations
 
@@ -11,6 +11,7 @@ from pathlib import Path
 from typing import Any
 
 LINE_RE = re.compile(r"\[NGOW\]\s*(\w+)\s*\|\s*(.+)$")
+VEC_RE = re.compile(r"^\(\s*(-?\d+(?:\.\d+)?)\s*,\s*(-?\d+(?:\.\d+)?)\s*,\s*(-?\d+(?:\.\d+)?)\s*\)$")
 
 
 def _num(val: str | None, default: float = 0.0) -> float:
@@ -36,7 +37,7 @@ def _kv(body: str) -> dict[str, str]:
 
 
 def parse_log(text: str) -> dict[str, Any]:
-    match: dict[str, Any] = {"map": None, "obj": 0, "duration": 0, "score": {"team1": 0, "team2": 0}, "players": []}
+    match: dict[str, Any] = {"map": None, "obj": 0, "duration": 0, "score": {"team1": 0, "team2": 0}, "flow": [], "players": []}
     cur_p: dict[str, Any] | None = None
     cur_h: dict[str, Any] | None = None
 
@@ -44,7 +45,25 @@ def parse_log(text: str) -> dict[str, Any]:
         m = LINE_RE.search(raw.strip())
         if not m:
             continue
-        tag, kv = m.group(1).upper(), _kv(m.group(2))
+        tag, body = m.group(1).upper(), m.group(2)
+
+        if tag == "FLOW":
+            for seg in body.split("|"):
+                vm = VEC_RE.match(seg.strip())
+                if not vm:
+                    continue
+                s1, s2, contest = _int(vm.group(1)), _int(vm.group(2)), _int(vm.group(3))
+                sec = (len(match["flow"]) + 1) * 30
+                match["flow"].append({
+                    "sec": sec,
+                    "team1": s1,
+                    "team2": s2,
+                    "diff": s1 - s2,
+                    "contest_sec": contest,
+                })
+            continue
+
+        kv = _kv(body)
 
         if tag == "MATCH":
             match["map"] = kv.get("map")
@@ -95,12 +114,35 @@ def parse_log(text: str) -> dict[str, Any]:
             cur_h["ult_used"] = _int(ult[1]) if len(ult) > 1 else 0
             cur_h["accuracy_pct"] = round(acc * 100 if 0 < acc <= 1.0 else acc, 1)
 
+    if match["flow"]:
+        diffs = [pt["diff"] for pt in match["flow"]]
+        match["flow_summary"] = {
+            "max_lead_t1": max(0, max(diffs)),
+            "max_lead_t2": max(0, -min(diffs)),
+            "lead_samples": {
+                "team1": sum(1 for d in diffs if d > 0),
+                "team2": sum(1 for d in diffs if d < 0),
+                "tied": sum(1 for d in diffs if d == 0),
+            },
+            "total_contest_sec": sum(pt["contest_sec"] for pt in match["flow"]),
+        }
+
     return match
 
 
 def format_summary(match: dict[str, Any]) -> str:
     s1, s2 = match["score"]["team1"], match["score"]["team2"]
-    lines = [f"地图: {match['map']} (目标点={match['obj']}) | 时长: {match['duration']}s | 比分: {s1} : {s2}", ""]
+    lines = [f"地图: {match['map']} (目标点={match['obj']}) | 时长: {match['duration']}s | 比分: {s1} : {s2}"]
+    if match.get("flow"):
+        fs = match["flow_summary"]
+        pts = " → ".join(f"{pt['sec']}s({pt['team1']}:{pt['team2']}/{pt['contest_sec']}s)" for pt in match["flow"])
+        lines.append(
+            f"走势(每30s 队1:队2/争夺): {pts}\n"
+            f"极值: 队1最大领先=+{fs['max_lead_t1']} | 队2最大领先=+{fs['max_lead_t2']} | "
+            f"领跑节点(队1/队2/平)={fs['lead_samples']['team1']}/{fs['lead_samples']['team2']}/{fs['lead_samples']['tied']} | "
+            f"采样争夺累计={fs['total_contest_sec']}s"
+        )
+    lines.append("")
     for team in (1, 2):
         lines.append(f"=== 队伍 {team} ===")
         for p in [x for x in match["players"] if x["team"] == team]:
