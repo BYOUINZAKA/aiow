@@ -1,0 +1,42 @@
+# META | time=2026-12-16T00:07:31 | commit=78067a4 | dirty=True | app_sha=c5fab779 | patch=snapshots/c5fab779.patch
+[00:07:26] [NGOW] MATCH | map=伊利奥斯 | obj=2 | dur=385 | score=1001:370
+[00:07:26] [NGOW] PLAYER | team=队伍1 | name=Kissshot | ai=假 | contrib=243 | push=206
+[00:07:26] [NGOW]   HERO | hero=D.Va | sec=376 | K/D/FB=37/2/16
+[00:07:26] [NGOW]   STAT | dmg=10345.00 | heal=0 | taken=19152.05
+[00:07:26] [NGOW]   STAT2 | blk=14108.13 | recv=14316.56 | ast=0 | ult=2/4 | acc=0.23
+[00:07:26] [NGOW] PLAYER | team=队伍1 | name=MER1T | ai=真 | contrib=176 | push=142
+[00:07:26] [NGOW]   HERO | hero=索杰恩 | sec=376 | K/D/FB=28/6/14
+[00:07:26] [NGOW]   STAT | dmg=7551.02 | heal=0 | taken=3874.14
+[00:07:26] [NGOW]   STAT2 | blk=0 | recv=2010.26 | ast=0 | ult=3/3 | acc=0.47
+[00:07:26] [NGOW] PLAYER | team=队伍1 | name=Striker | ai=真 | contrib=188 | push=149
+[00:07:26] [NGOW]   HERO | hero=死神 | sec=376 | K/D/FB=31/6/10
+[00:07:26] [NGOW]   STAT | dmg=8292.25 | heal=0 | taken=4861.68
+[00:07:26] [NGOW]   STAT2 | blk=0 | recv=2925.74 | ast=0 | ult=6/6 | acc=0.28
+[00:07:26] [NGOW] PLAYER | team=队伍1 | name=Lukemino | ai=真 | contrib=212 | push=155
+[00:07:26] [NGOW]   HERO | hero=卢西奥 | sec=376 | K/D/FB=26/5/5
+[00:07:26] [NGOW]   STAT | dmg=3904.76 | heal=6100.72 | taken=3389.35
+[00:07:26] [NGOW]   STAT2 | blk=0 | recv=1871.75 | ast=32 | ult=3/3 | acc=0.31
+[00:07:27] [NGOW] PLAYER | team=队伍1 | name=Simple | ai=真 | contrib=183 | push=141
+[00:07:27] [NGOW]   HERO | hero=雾子 | sec=376 | K/D/FB=20/6/1
+[00:07:27] [NGOW]   STAT | dmg=3629.49 | heal=8707.81 | taken=3570.37
+[00:07:27] [NGOW]   STAT2 | blk=0 | recv=1596.57 | ast=31 | ult=2/4 | acc=0.53
+[00:07:27] [NGOW] PLAYER | team=队伍2 | name=Void | ai=真 | contrib=81 | push=104
+[00:07:27] [NGOW]   HERO | hero=渣客女王 | sec=376 | K/D/FB=15/9/7
+[00:07:27] [NGOW]   STAT | dmg=9441.43 | heal=0 | taken=12292.69
+[00:07:27] [NGOW]   STAT2 | blk=0 | recv=4334.88 | ast=0 | ult=2/2 | acc=0.51
+[00:07:27] [NGOW] PLAYER | team=队伍2 | name=SeonJun | ai=真 | contrib=53 | push=88
+[00:07:27] [NGOW]   HERO | hero=死神 | sec=376 | K/D/FB=14/10/6
+[00:07:27] [NGOW]   STAT | dmg=10185.13 | heal=0 | taken=6256.73
+[00:07:27] [NGOW]   STAT2 | blk=0 | recv=3053.80 | ast=0 | ult=4/3 | acc=0.51
+[00:07:27] [NGOW] PLAYER | team=队伍2 | name=TR33 | ai=真 | contrib=84 | push=97
+[00:07:27] [NGOW]   HERO | hero=索杰恩 | sec=376 | K/D/FB=17/10/7
+[00:07:27] [NGOW]   STAT | dmg=7396.98 | heal=0 | taken=4877.94
+[00:07:27] [NGOW]   STAT2 | blk=0 | recv=2155.31 | ast=0 | ult=2/2 | acc=0.56
+[00:07:28] [NGOW] PLAYER | team=队伍2 | name=CH0R0NG | ai=真 | contrib=79 | push=92
+[00:07:28] [NGOW]   HERO | hero=卢西奥 | sec=376 | K/D/FB=11/10/1
+[00:07:28] [NGOW]   STAT | dmg=2749.64 | heal=3490.14 | taken=4853.85
+[00:07:28] [NGOW]   STAT2 | blk=0 | recv=2050.96 | ast=9 | ult=2/1 | acc=0.27
+[00:07:28] [NGOW] PLAYER | team=队伍2 | name=Viol2t | ai=真 | contrib=73 | push=97
+[00:07:28] [NGOW]   HERO | hero=雾子 | sec=376 | K/D/FB=12/8/4
+[00:07:28] [NGOW]   STAT | dmg=4849.98 | heal=5127.60 | taken=5446.32
+[00:07:28] [NGOW]   STAT2 | blk=0 | recv=2344.95 | ast=17 | ult=3/4 | acc=0.61

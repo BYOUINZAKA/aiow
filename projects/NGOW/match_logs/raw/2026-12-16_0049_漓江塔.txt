@@ -1,0 +1,50 @@
+# META | time=2026-12-16T00:49:16 | commit=9f3dda0 | dirty=True | app_sha=cb847e30 | patch=snapshots/cb847e30.patch
+[00:08:37] [NGOW] MATCH | map=漓江塔 | obj=2 | dur=457 | score=1000:216
+[00:08:37] [NGOW] FLOW | (4.00, 14.00, 10.00) | (10.00, 93.00, 0.00) | (139.00, 93.00, 0.00)
+[00:08:37] [NGOW] FLOW | (284.00, 94.00, 0.00) | (284.00, 177.00, 0.00) | (284.00, 197.00, 15.00)
+[00:08:37] [NGOW] FLOW | (289.00, 208.00, 12.00) | (362.00, 208.00, 9.00) | (512.00, 208.00, 0.00)
+[00:08:37] [NGOW] FLOW | (658.00, 208.00, 0.00) | (667.00, 211.00, 14.00) | (823.00, 211.00, 0.00)
+[00:08:37] [NGOW] FLOW | (864.00, 211.00, 3.00) | (897.00, 216.00, 0.00) | 0
+[00:08:37] [NGOW] PLAYER | team=队伍1 | name=Kissshot | ai=假 | contrib=245 | push=243
+[00:08:37] [NGOW]   HERO | hero=渣客女王 | sec=122 | K/D/FB=16/2/7
+[00:08:37] [NGOW]   STAT | dmg=4692.52 | heal=0 | taken=6183.83
+[00:08:37] [NGOW]   STAT2 | blk=0 | recv=3598.24 | ast=0 | ult=1/1 | acc=0.35
+[00:08:37] [NGOW]   HERO | hero=D.Va | sec=324 | K/D/FB=38/0/13
+[00:08:37] [NGOW]   STAT | dmg=9880.90 | heal=0 | taken=16014.16
+[00:08:37] [NGOW]   STAT2 | blk=13375.63 | recv=11883.09 | ast=0 | ult=2/5 | acc=0.24
+[00:08:37] [NGOW] PLAYER | team=队伍1 | name=Stalk3r | ai=真 | contrib=187 | push=159
+[00:08:37] [NGOW]   HERO | hero=索杰恩 | sec=446 | K/D/FB=28/10/16
+[00:08:37] [NGOW]   STAT | dmg=10180.47 | heal=0 | taken=4481.30
+[00:08:37] [NGOW]   STAT2 | blk=0 | recv=1817.90 | ast=0 | ult=3/3 | acc=0.52
+[00:08:37] [NGOW] PLAYER | team=队伍1 | name=LIP | ai=真 | contrib=171 | push=165
+[00:08:37] [NGOW]   HERO | hero=死神 | sec=446 | K/D/FB=37/10/14
+[00:08:37] [NGOW]   STAT | dmg=10216.14 | heal=0 | taken=9012.55
+[00:08:37] [NGOW]   STAT2 | blk=0 | recv=5897.42 | ast=0 | ult=6/6 | acc=0.28
+[00:08:37] [NGOW] PLAYER | team=队伍1 | name=Lukemino | ai=真 | contrib=189 | push=171
+[00:08:37] [NGOW]   HERO | hero=卢西奥 | sec=446 | K/D/FB=24/9/5
+[00:08:37] [NGOW]   STAT | dmg=4870.84 | heal=6246.08 | taken=5964.44
+[00:08:37] [NGOW]   STAT2 | blk=0 | recv=3210.99 | ast=28 | ult=3/3 | acc=0.34
+[00:08:37] [NGOW] PLAYER | team=队伍1 | name=Landon | ai=真 | contrib=209 | push=195
+[00:08:37] [NGOW]   HERO | hero=雾子 | sec=446 | K/D/FB=24/7/3
+[00:08:37] [NGOW]   STAT | dmg=5016.08 | heal=12800.69 | taken=5669.04
+[00:08:37] [NGOW]   STAT2 | blk=0 | recv=3153.63 | ast=39 | ult=4/6 | acc=0.48
+[00:08:37] [NGOW] PLAYER | team=队伍2 | name=Void | ai=真 | contrib=49 | push=117
+[00:08:37] [NGOW]   HERO | hero=渣客女王 | sec=446 | K/D/FB=22/13/11
+[00:08:37] [NGOW]   STAT | dmg=12695.48 | heal=0 | taken=18891.37
+[00:08:37] [NGOW]   STAT2 | blk=0 | recv=7702.84 | ast=0 | ult=3/3 | acc=0.42
+[00:08:37] [NGOW] PLAYER | team=队伍2 | name=Kevster | ai=真 | contrib=44 | push=112
+[00:08:37] [NGOW]   HERO | hero=死神 | sec=446 | K/D/FB=16/12/10
+[00:08:37] [NGOW]   STAT | dmg=11075.74 | heal=0 | taken=7711.21
+[00:08:37] [NGOW]   STAT2 | blk=0 | recv=3637.95 | ast=0 | ult=5/4 | acc=0.37
+[00:08:38] [NGOW] PLAYER | team=队伍2 | name=LBBD7 | ai=真 | contrib=43 | push=99
+[00:08:38] [NGOW]   HERO | hero=索杰恩 | sec=446 | K/D/FB=20/13/6
+[00:08:38] [NGOW]   STAT | dmg=10481.92 | heal=0 | taken=6383.60
+[00:08:38] [NGOW]   STAT2 | blk=0 | recv=2680.24 | ast=0 | ult=3/3 | acc=0.55
+[00:08:38] [NGOW] PLAYER | team=队伍2 | name=Bliss | ai=真 | contrib=46 | push=103
+[00:08:38] [NGOW]   HERO | hero=卢西奥 | sec=446 | K/D/FB=15/13/3
+[00:08:38] [NGOW]   STAT | dmg=4060.76 | heal=4223.07 | taken=5430.45
+[00:08:38] [NGOW]   STAT2 | blk=0 | recv=2043.86 | ast=11 | ult=2/2 | acc=0.31
+[00:08:38] [NGOW] PLAYER | team=队伍2 | name=skewed | ai=真 | contrib=35 | push=113
+[00:08:38] [NGOW]   HERO | hero=雾子 | sec=446 | K/D/FB=18/11/5
+[00:08:38] [NGOW]   STAT | dmg=8487.90 | heal=7322.43 | taken=6440.33
+[00:08:38] [NGOW]   STAT2 | blk=0 | recv=2560.13 | ast=25 | ult=4/8 | acc=0.57
