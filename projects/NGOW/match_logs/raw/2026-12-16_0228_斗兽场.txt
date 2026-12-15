@@ -1,0 +1,46 @@
+# META | time=2026-12-16T02:28:05 | commit=6ca2667 | dirty=True | app_sha=b2798548 | patch=snapshots/b2798548.patch
+[00:07:33] [NGOW] MATCH | map=斗兽场 | obj=0 | dur=392 | score=1002:265
+[00:07:33] [NGOW] FLOW | (0.00, 97.00, 0.00) | (18.00, 140.00, 0.00) | (89.00, 140.00, 0.00)
+[00:07:33] [NGOW] FLOW | (251.00, 140.00, 0.00) | (486.00, 140.00, 0.00) | (653.00, 140.00, 0.00)
+[00:07:33] [NGOW] FLOW | (769.00, 140.00, 0.00) | (832.00, 142.00, 2.00) | (832.00, 201.00, 3.00)
+[00:07:33] [NGOW] FLOW | (849.00, 253.00, 0.00) | (892.00, 254.00, 4.00) | (896.00, 265.00, 6.00)
+[00:07:33] [NGOW] PLAYER | team=队伍1 | name=Kissshot | ai=假 | contrib=244 | push=222
+[00:07:33] [NGOW]   HERO | hero=D.Va | sec=383 | K/D/FB=34/1/19 | solo=4 | mk=0
+[00:07:33] [NGOW]   STAT | dmg=10796.98 | heal=0 | taken=14161.16
+[00:07:33] [NGOW]   STAT2 | blk=10347.63 | recv=10195.92 | ast=0 | ult=3/3 | acc=0.29 | crit=0.10
+[00:07:33] [NGOW] PLAYER | team=队伍1 | name=Youbi | ai=真 | contrib=181 | push=149
+[00:07:33] [NGOW]   HERO | hero=秩序之光 | sec=383 | K/D/FB=21/5/9 | solo=0 | mk=0
+[00:07:33] [NGOW]   STAT | dmg=3693.52 | heal=0 | taken=2835.25
+[00:07:33] [NGOW]   STAT2 | blk=2641.04 | recv=1051.56 | ast=0 | ult=2/1 | acc=0.33 | crit=0
+[00:07:33] [NGOW] PLAYER | team=队伍1 | name=Quartz | ai=真 | contrib=177 | push=146
+[00:07:33] [NGOW]   HERO | hero=索杰恩 | sec=383 | K/D/FB=29/5/10 | solo=1 | mk=0
+[00:07:33] [NGOW]   STAT | dmg=7225.98 | heal=0 | taken=2724.24
+[00:07:33] [NGOW]   STAT2 | blk=0 | recv=1364.98 | ast=0 | ult=2/2 | acc=0.52 | crit=0.24
+[00:07:33] [NGOW] PLAYER | team=队伍1 | name=Lukemino | ai=真 | contrib=210 | push=167
+[00:07:33] [NGOW]   HERO | hero=卢西奥 | sec=383 | K/D/FB=15/4/3 | solo=0 | mk=0
+[00:07:33] [NGOW]   STAT | dmg=3092.98 | heal=5295.39 | taken=4018.87
+[00:07:33] [NGOW]   STAT2 | blk=0 | recv=2585.05 | ast=20 | ult=2/2 | acc=0.27 | crit=0.28
+[00:07:33] [NGOW] PLAYER | team=队伍1 | name=Landon | ai=真 | contrib=191 | push=154
+[00:07:33] [NGOW]   HERO | hero=雾子 | sec=383 | K/D/FB=16/5/2 | solo=0 | mk=0
+[00:07:33] [NGOW]   STAT | dmg=3153.50 | heal=6696.34 | taken=2483.49
+[00:07:33] [NGOW]   STAT2 | blk=0 | recv=937.62 | ast=29 | ult=2/4 | acc=0.47 | crit=0.31
+[00:07:33] [NGOW] PLAYER | team=队伍2 | name=Hanbin | ai=真 | contrib=67 | push=115
+[00:07:33] [NGOW]   HERO | hero=渣客女王 | sec=383 | K/D/FB=13/7/6 | solo=0 | mk=0
+[00:07:33] [NGOW]   STAT | dmg=7045.14 | heal=795.90 | taken=9839.55
+[00:07:33] [NGOW]   STAT2 | blk=0 | recv=3745.93 | ast=0 | ult=2/1 | acc=0.48 | crit=0.16
+[00:07:33] [NGOW] PLAYER | team=队伍2 | name=SeonJun | ai=真 | contrib=59 | push=99
+[00:07:33] [NGOW]   HERO | hero=死神 | sec=383 | K/D/FB=14/9/6 | solo=0 | mk=0
+[00:07:33] [NGOW]   STAT | dmg=7834.00 | heal=1411.43 | taken=5879.37
+[00:07:33] [NGOW]   STAT2 | blk=0 | recv=2787.37 | ast=0 | ult=3/3 | acc=0.46 | crit=0.17
+[00:07:33] [NGOW] PLAYER | team=队伍2 | name=Shy | ai=真 | contrib=54 | push=90
+[00:07:33] [NGOW]   HERO | hero=索杰恩 | sec=383 | K/D/FB=6/9/4 | solo=0 | mk=0
+[00:07:33] [NGOW]   STAT | dmg=5438.08 | heal=0 | taken=4304.98
+[00:07:33] [NGOW]   STAT2 | blk=0 | recv=1554.94 | ast=0 | ult=2/1 | acc=0.64 | crit=0.11
+[00:07:33] [NGOW] PLAYER | team=队伍2 | name=Lengsa | ai=真 | contrib=36 | push=83
+[00:07:33] [NGOW]   HERO | hero=卢西奥 | sec=383 | K/D/FB=9/10/0 | solo=1 | mk=0
+[00:07:33] [NGOW]   STAT | dmg=1769.49 | heal=3039.26 | taken=3543.74
+[00:07:33] [NGOW]   STAT2 | blk=0 | recv=1112.48 | ast=8 | ult=2/1 | acc=0.27 | crit=0.06
+[00:07:33] [NGOW] PLAYER | team=队伍2 | name=Cjay | ai=真 | contrib=49 | push=81
+[00:07:33] [NGOW]   HERO | hero=雾子 | sec=383 | K/D/FB=11/8/3 | solo=0 | mk=0
+[00:07:33] [NGOW]   STAT | dmg=3553.74 | heal=3494.50 | taken=4396.32
+[00:07:33] [NGOW]   STAT2 | blk=0 | recv=1969.11 | ast=6 | ult=1/2 | acc=0.64 | crit=0.26
