@@ -48,12 +48,14 @@ python projects/NGOW/tools/watch_match_logs.py
 
 ```text
 [NGOW] MATCH | map=<地图> | obj=<目标点索引> | dur=<对局秒数> | score=<队1分>:<队2分>
+[NGOW] FLOW | (<队1分>, <队2分>, <争夺秒>) | ...（每行最多3个30s采样点，末尾不足补0）
 [NGOW] PLAYER | team=<队伍> | name=<玩家名> | ai=<是否AI> | contrib=<实际推进贡献> | push=<推进意愿累计>
 [NGOW]   HERO | hero=<英雄> | sec=<秒数> | K/D/FB=<消灭>/<阵亡>/<最后一击>
 [NGOW]   STAT | dmg=<对英雄伤害> | heal=<治疗量> | taken=<承受伤害>
 [NGOW]   STAT2 | blk=<阻挡伤害> | recv=<受到治疗> | ast=<助攻(攻+防)> | ult=<获得/使用大招> | acc=<武器命中率>
 ```
 
+- `FLOW` 紧跟在 `MATCH` 之后，按每 30 秒采集 1 个 `矢量(队1分, 队2分, 本段争夺秒数)`，每行输出 3 个点（覆盖 90s），供解析脚本还原比分曲线、最大落后/领先极值与领跑节点分布。
 - `HERO`/`STAT`/`STAT2` 紧跟在对应玩家的 `PLAYER` 行之后，按队伍 1 → 队伍 2 顺序输出。
 - `contrib` 为本队得分按战线份额归属的实际贡献，`push` 为全对局每拍推进度累计（含争夺与劣势拍），两者比值 `contrib / push` 可反映推进转化率。
 - 解析脚本：`python projects/NGOW/tools/parse_match_log.py projects/NGOW/match_logs/raw/<文件>.txt`
