@@ -6,18 +6,41 @@
 
 ```text
 match_logs/
-├── README.md   ← 采集流程与日志格式说明
-├── raw/        ← 查看器原始日志（.txt）
-├── parsed/     ← 结构化解析结果（.json）
-└── reports/    ← 分析报告（.md）
+├── README.md        ← 采集流程与日志格式说明
+├── raw/             ← 查看器原始日志（.txt，首行附带 # META 代码版本记录）
+├── parsed/          ← 按需解析输出（仅在显式跑 parse_match_log.py 时生成）
+├── snapshots/       ← 未提交代码测试时自动留存的 app.ow diff（.patch）
+└── reports/         ← 分析报告（.md）
 ```
 
-## 采集流程
+建议命名：`YYYY-MM-DD_HHMM_<地图名>.txt`（如 `raw/2026-12-15_2130_埃斯佩兰萨.txt`）。
+
+---
+
+## 全自动采集（推荐，零切屏 / 零轮询 / 零 token）
+
+开玩前双击 [`tools/start_log_watcher.bat`](../tools/start_log_watcher.bat)（或运行 [`tools/watch_match_logs.py`](../tools/watch_match_logs.py)）：
+
+```bash
+python projects/NGOW/tools/watch_match_logs.py
+```
+
+1. 双击直接进入后台监听（**零交互**，通过 Windows 内核 `AddClipboardFormatListener` 事件驱动唤醒，平时 `0%` CPU、无轮询；仅归档原始 `.txt` 到 `raw/`，首行写入 `# META | time=... | commit=...`；若 `app.ow` 有未提交修改，自动在 `snapshots/` 保存 `.patch` 快照）。
+2. 只有当 **`Overwatch.exe` 处于前台**、剪贴板发生变化、且内容符合 `[NGOW]` 日志格式时才会触发采集（挂游戏在后台干别的不会误触发）。
+3. 全屏打完后在查看器**点一次「复制」**：自动去重保存进 `raw/`，**听到两声提示音（哔-哔）**即表示完成，直接长按 `F` 1.5 秒结算即可。
+4. 忘记开后台监听时可用一次性补录：
+   ```bash
+   python projects/NGOW/tools/watch_match_logs.py --once clip
+   ```
+
+---
+
+## 游戏内采集流程
 
 1. 房间 `地图工坊设置` → `对局记录` → 开启 `开启对局记录`（默认关）。
 2. 正常对局：仅记录开局后使用过的英雄与秒数（过滤 `< 20s`，仅用过 1 位英雄不受限）。
-3. 达到 1000 分或时间到后进入收尾模式（`sys_tug[14] = 4`）：比分锁死、时间暂停，日志分多条写入查看器（约 2.2 秒完成）。
-4. 主机打开查看器复制日志，**长按互动键 1.5 秒**结算比赛；将日志存进 `raw/` 或直接贴给 Agent。
+3. 达到 1000 分或时间到后进入收尾模式（`sys_tug[14] = 4`）：比分锁死、慢动作 `0.2x`，日志分多条写入查看器（约 2.4 秒完成）。
+4. 主机打开查看器点击复制（后台监听会自动响铃归档），**长按互动键 1.5 秒**结算比赛。
 
 ## 日志格式
 
