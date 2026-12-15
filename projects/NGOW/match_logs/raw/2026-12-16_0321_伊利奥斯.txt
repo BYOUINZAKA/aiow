@@ -1,0 +1,51 @@
+# META | time=2026-12-16T03:21:49 | commit=b7098e5 | dirty=False | app_sha=0f38a701
+[00:10:29] [NGOW] MATCH | map=伊利奥斯 | obj=2 | dur=568 | score=789:252
+[00:10:29] [NGOW] FLOW | (169.00, 0.00, 0.00) | (195.00, 23.00, 2.00) | (203.00, 23.00, 24.00)
+[00:10:29] [NGOW] FLOW | (263.00, 23.00, 0.00) | (280.00, 27.00, 11.00) | (280.00, 43.00, 14.00)
+[00:10:29] [NGOW] FLOW | (318.00, 44.00, 1.00) | (332.00, 61.00, 2.00) | (332.00, 107.00, 7.00)
+[00:10:29] [NGOW] FLOW | (332.00, 136.00, 2.00) | (380.00, 136.00, 0.00) | (487.00, 136.00, 0.00)
+[00:10:29] [NGOW] FLOW | (504.00, 145.00, 0.00) | (549.00, 147.00, 15.00) | (692.00, 147.00, 0.00)
+[00:10:29] [NGOW] FLOW | (758.00, 149.00, 0.00) | (758.00, 208.00, 5.00) | (758.00, 252.00, 0.00)
+[00:10:29] [NGOW] PLAYER | team=队伍1 | name=Kissshot | ai=假 | contrib=149 | push=214
+[00:10:29] [NGOW]   HERO | hero=猎空 | sec=261 | K/D/FB=12/5/5 | solo=2 | mk=3
+[00:10:29] [NGOW]   STAT | dmg=5349.37 | heal=471.70 | taken=3324.98
+[00:10:29] [NGOW]   STAT2 | blk=0 | recv=1156.51 | ast=0 | ult=4/3 | acc=0.29 | crit=0.09
+[00:10:29] [NGOW]   HERO | hero=死神 | sec=294 | K/D/FB=17/7/9 | solo=1 | mk=3
+[00:10:29] [NGOW]   STAT | dmg=6031.28 | heal=692.00 | taken=4430.03
+[00:10:29] [NGOW]   STAT2 | blk=0 | recv=2197.88 | ast=0 | ult=3/2 | acc=0.31 | crit=0.08
+[00:10:29] [NGOW] PLAYER | team=队伍1 | name=BERNAR | ai=真 | contrib=167 | push=208
+[00:10:29] [NGOW]   HERO | hero=查莉娅 | sec=555 | K/D/FB=32/7/9 | solo=2 | mk=0
+[00:10:29] [NGOW]   STAT | dmg=10774.26 | heal=0 | taken=12613.46
+[00:10:29] [NGOW]   STAT2 | blk=5299.11 | recv=8000.08 | ast=24 | ult=4/4 | acc=0.49 | crit=0
+[00:10:29] [NGOW] PLAYER | team=队伍1 | name=LBBD7 | ai=真 | contrib=188 | push=206
+[00:10:29] [NGOW]   HERO | hero=索杰恩 | sec=555 | K/D/FB=33/8/19 | solo=2 | mk=0
+[00:10:29] [NGOW]   STAT | dmg=8903.35 | heal=0 | taken=4442.54
+[00:10:29] [NGOW]   STAT2 | blk=0 | recv=2054.70 | ast=0 | ult=3/3 | acc=0.49 | crit=0.31
+[00:10:29] [NGOW] PLAYER | team=队伍1 | name=CH0R0NG | ai=真 | contrib=121 | push=167
+[00:10:29] [NGOW]   HERO | hero=卢西奥 | sec=555 | K/D/FB=17/11/3 | solo=0 | mk=0
+[00:10:29] [NGOW]   STAT | dmg=3620.85 | heal=5256.50 | taken=5774.07
+[00:10:29] [NGOW]   STAT2 | blk=0 | recv=2615.78 | ast=16 | ult=2/2 | acc=0.29 | crit=0.25
+[00:10:29] [NGOW] PLAYER | team=队伍1 | name=UltraViolet | ai=真 | contrib=164 | push=197
+[00:10:29] [NGOW]   HERO | hero=雾子 | sec=555 | K/D/FB=22/8/7 | solo=0 | mk=0
+[00:10:29] [NGOW]   STAT | dmg=6786.60 | heal=7506.12 | taken=5904.27
+[00:10:29] [NGOW]   STAT2 | blk=0 | recv=3195.39 | ast=25 | ult=3/6 | acc=0.51 | crit=0.31
+[00:10:29] [NGOW] PLAYER | team=队伍2 | name=KNIFE | ai=真 | contrib=62 | push=164
+[00:10:29] [NGOW]   HERO | hero=猎空 | sec=555 | K/D/FB=27/8/10 | solo=2 | mk=0
+[00:10:29] [NGOW]   STAT | dmg=8894.21 | heal=1197.05 | taken=5768.99
+[00:10:29] [NGOW]   STAT2 | blk=0 | recv=1952.46 | ast=0 | ult=4/4 | acc=0.37 | crit=0.31
+[00:10:29] [NGOW] PLAYER | team=队伍2 | name=Fate | ai=真 | contrib=59 | push=153
+[00:10:29] [NGOW]   HERO | hero=温斯顿 | sec=555 | K/D/FB=18/10/3 | solo=0 | mk=0
+[00:10:29] [NGOW]   STAT | dmg=8355.13 | heal=0 | taken=16985.13
+[00:10:29] [NGOW]   STAT2 | blk=7778.01 | recv=5450.37 | ast=0 | ult=3/3 | acc=0.28 | crit=0
+[00:10:29] [NGOW] PLAYER | team=队伍2 | name=TR33 | ai=真 | contrib=40 | push=149
+[00:10:29] [NGOW]   HERO | hero=索杰恩 | sec=555 | K/D/FB=23/12/13 | solo=4 | mk=0
+[00:10:29] [NGOW]   STAT | dmg=8414.25 | heal=0 | taken=6060.52
+[00:10:29] [NGOW]   STAT2 | blk=0 | recv=2517.99 | ast=0 | ult=3/3 | acc=0.43 | crit=0.29
+[00:10:29] [NGOW] PLAYER | team=队伍2 | name=LeeSooMin | ai=真 | contrib=44 | push=126
+[00:10:29] [NGOW]   HERO | hero=卢西奥 | sec=555 | K/D/FB=13/13/4 | solo=0 | mk=0
+[00:10:29] [NGOW]   STAT | dmg=3517.43 | heal=6355.29 | taken=6659.96
+[00:10:29] [NGOW]   STAT2 | blk=0 | recv=3455.47 | ast=17 | ult=3/2 | acc=0.26 | crit=0.28
+[00:10:29] [NGOW] PLAYER | team=队伍2 | name=Maka | ai=真 | contrib=47 | push=140
+[00:10:29] [NGOW]   HERO | hero=雾子 | sec=555 | K/D/FB=23/11/16 | solo=0 | mk=0
+[00:10:29] [NGOW]   STAT | dmg=7227.85 | heal=6510.06 | taken=6616.14
+[00:10:29] [NGOW]   STAT2 | blk=0 | recv=2913.94 | ast=18 | ult=3/4 | acc=0.51 | crit=0.40

@@ -1,0 +1,46 @@
+# META | time=2026-12-16T03:28:32 | commit=b7098e5 | dirty=False | app_sha=0f38a701
+[00:06:09] [NGOW] MATCH | map=绿洲城 | obj=1 | dur=308 | score=1007:83
+[00:06:09] [NGOW] FLOW | (126.00, 0.00, 0.00) | (214.00, 0.00, 0.00) | (304.00, 0.00, 0.00)
+[00:06:09] [NGOW] FLOW | (404.00, 0.00, 0.00) | (549.00, 0.00, 0.00) | (662.00, 0.00, 0.00)
+[00:06:09] [NGOW] FLOW | (662.00, 52.00, 0.00) | (672.00, 83.00, 0.00) | (780.00, 83.00, 0.00)
+[00:06:09] [NGOW] FLOW | (999.00, 83.00, 0.00) | 0 | 0
+[00:06:09] [NGOW] PLAYER | team=队伍1 | name=Kissshot | ai=假 | contrib=265 | push=192
+[00:06:09] [NGOW]   HERO | hero=D.Va | sec=301 | K/D/FB=35/1/15 | solo=2 | mk=4
+[00:06:09] [NGOW]   STAT | dmg=10291.65 | heal=0 | taken=12611.36
+[00:06:09] [NGOW]   STAT2 | blk=8843.50 | recv=8978.56 | ast=0 | ult=4/5 | acc=0.34 | crit=0.09
+[00:06:09] [NGOW] PLAYER | team=队伍1 | name=Leave | ai=真 | contrib=187 | push=129
+[00:06:09] [NGOW]   HERO | hero=猎空 | sec=301 | K/D/FB=20/5/9 | solo=0 | mk=0
+[00:06:09] [NGOW]   STAT | dmg=4588.90 | heal=377.41 | taken=2298.03
+[00:06:09] [NGOW]   STAT2 | blk=0 | recv=589.99 | ast=0 | ult=2/2 | acc=0.45 | crit=0.29
+[00:06:09] [NGOW] PLAYER | team=队伍1 | name=TR33 | ai=真 | contrib=191 | push=128
+[00:06:09] [NGOW]   HERO | hero=索杰恩 | sec=301 | K/D/FB=23/5/10 | solo=0 | mk=0
+[00:06:09] [NGOW]   STAT | dmg=4433.75 | heal=0 | taken=2850.42
+[00:06:09] [NGOW]   STAT2 | blk=0 | recv=1284.18 | ast=0 | ult=2/2 | acc=0.53 | crit=0.32
+[00:06:09] [NGOW] PLAYER | team=队伍1 | name=CH0R0NG | ai=真 | contrib=185 | push=121
+[00:06:09] [NGOW]   HERO | hero=卢西奥 | sec=301 | K/D/FB=9/6/3 | solo=0 | mk=0
+[00:06:09] [NGOW]   STAT | dmg=1807.49 | heal=3555.96 | taken=2775.68
+[00:06:09] [NGOW]   STAT2 | blk=0 | recv=948.19 | ast=9 | ult=1/1 | acc=0.26 | crit=0.27
+[00:06:09] [NGOW] PLAYER | team=队伍1 | name=UltraViolet | ai=真 | contrib=180 | push=136
+[00:06:09] [NGOW]   HERO | hero=雾子 | sec=301 | K/D/FB=17/4/2 | solo=1 | mk=0
+[00:06:09] [NGOW]   STAT | dmg=3370.90 | heal=6244.14 | taken=3011.14
+[00:06:09] [NGOW]   STAT2 | blk=0 | recv=1711.14 | ast=27 | ult=2/4 | acc=0.54 | crit=0.33
+[00:06:09] [NGOW] PLAYER | team=队伍2 | name=Fleta | ai=真 | contrib=16 | push=50
+[00:06:09] [NGOW]   HERO | hero=猎空 | sec=301 | K/D/FB=14/8/8 | solo=0 | mk=0
+[00:06:09] [NGOW]   STAT | dmg=6242.63 | heal=621.21 | taken=3414.72
+[00:06:09] [NGOW]   STAT2 | blk=0 | recv=805.00 | ast=0 | ult=1/1 | acc=0.61 | crit=0.14
+[00:06:09] [NGOW] PLAYER | team=队伍2 | name=Fate | ai=真 | contrib=20 | push=55
+[00:06:09] [NGOW]   HERO | hero=温斯顿 | sec=301 | K/D/FB=4/8/2 | solo=0 | mk=0
+[00:06:09] [NGOW]   STAT | dmg=4135.39 | heal=0 | taken=9727.94
+[00:06:09] [NGOW]   STAT2 | blk=4938.60 | recv=2568.12 | ast=0 | ult=1/1 | acc=0.24 | crit=0
+[00:06:09] [NGOW] PLAYER | team=队伍2 | name=Kronik | ai=真 | contrib=19 | push=48
+[00:06:09] [NGOW]   HERO | hero=索杰恩 | sec=301 | K/D/FB=15/8/6 | solo=3 | mk=0
+[00:06:09] [NGOW]   STAT | dmg=6741.29 | heal=0 | taken=3803.33
+[00:06:09] [NGOW]   STAT2 | blk=0 | recv=1356.24 | ast=0 | ult=2/2 | acc=0.62 | crit=0.16
+[00:06:09] [NGOW] PLAYER | team=队伍2 | name=ChiYo | ai=真 | contrib=14 | push=52
+[00:06:09] [NGOW]   HERO | hero=卢西奥 | sec=301 | K/D/FB=5/8/0 | solo=0 | mk=0
+[00:06:09] [NGOW]   STAT | dmg=2908.77 | heal=4194.98 | taken=5415.91
+[00:06:09] [NGOW]   STAT2 | blk=0 | recv=3206.29 | ast=4 | ult=2/1 | acc=0.34 | crit=0.12
+[00:06:09] [NGOW] PLAYER | team=队伍2 | name=vigilante | ai=真 | contrib=15 | push=41
+[00:06:09] [NGOW]   HERO | hero=雾子 | sec=301 | K/D/FB=10/8/4 | solo=0 | mk=0
+[00:06:09] [NGOW]   STAT | dmg=3172.58 | heal=3319.51 | taken=3512.45
+[00:06:09] [NGOW]   STAT2 | blk=0 | recv=1302.53 | ast=6 | ult=2/4 | acc=0.53 | crit=0.20

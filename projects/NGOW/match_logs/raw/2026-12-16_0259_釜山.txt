@@ -1,0 +1,44 @@
+# META | time=2026-12-16T02:59:13 | commit=b7098e5 | dirty=False | app_sha=0f38a701
+[00:04:26] [NGOW] MATCH | map=釜山 | obj=0 | dur=206 | score=1001:63
+[00:04:26] [NGOW] FLOW | (144.00, 0.00, 0.00) | (379.00, 0.00, 0.00) | (593.00, 0.00, 0.00)
+[00:04:26] [NGOW] FLOW | (673.00, 19.00, 0.00) | (686.00, 63.00, 1.00) | (840.00, 63.00, 0.00)
+[00:04:26] [NGOW] PLAYER | team=队伍1 | name=Kissshot | ai=假 | contrib=215 | push=131
+[00:04:26] [NGOW]   HERO | hero=斩仇 | sec=201 | K/D/FB=30/1/15 | solo=0 | mk=4
+[00:04:26] [NGOW]   STAT | dmg=8488.81 | heal=0 | taken=4689.38
+[00:04:26] [NGOW]   STAT2 | blk=0 | recv=3795.99 | ast=0 | ult=3/3 | acc=0 | crit=0
+[00:04:26] [NGOW] PLAYER | team=队伍1 | name=SOMEONE | ai=真 | contrib=214 | push=127
+[00:04:26] [NGOW]   HERO | hero=查莉娅 | sec=201 | K/D/FB=28/1/11 | solo=0 | mk=0
+[00:04:26] [NGOW]   STAT | dmg=6235.90 | heal=0 | taken=7139.13
+[00:04:26] [NGOW]   STAT2 | blk=2587.23 | recv=6718.17 | ast=20 | ult=2/2 | acc=0.44 | crit=0
+[00:04:26] [NGOW] PLAYER | team=队伍1 | name=MER1T | ai=真 | contrib=170 | push=107
+[00:04:26] [NGOW]   HERO | hero=索杰恩 | sec=201 | K/D/FB=27/2/5 | solo=0 | mk=0
+[00:04:26] [NGOW]   STAT | dmg=4794.12 | heal=0 | taken=1169.89
+[00:04:26] [NGOW]   STAT2 | blk=0 | recv=602.49 | ast=0 | ult=2/2 | acc=0.64 | crit=0.18
+[00:04:26] [NGOW] PLAYER | team=队伍1 | name=FunnyAstro | ai=真 | contrib=199 | push=119
+[00:04:26] [NGOW]   HERO | hero=卢西奥 | sec=201 | K/D/FB=18/2/3 | solo=0 | mk=0
+[00:04:26] [NGOW]   STAT | dmg=2148.55 | heal=3982.58 | taken=1651.80
+[00:04:26] [NGOW]   STAT2 | blk=0 | recv=813.23 | ast=20 | ult=1/1 | acc=0.44 | crit=0.10
+[00:04:27] [NGOW] PLAYER | team=队伍1 | name=vigilante | ai=真 | contrib=203 | push=122
+[00:04:27] [NGOW]   HERO | hero=雾子 | sec=201 | K/D/FB=16/1/4 | solo=0 | mk=0
+[00:04:27] [NGOW]   STAT | dmg=1963.40 | heal=6936.55 | taken=1301.31
+[00:04:27] [NGOW]   STAT2 | blk=0 | recv=906.41 | ast=33 | ult=2/4 | acc=0.51 | crit=0.12
+[00:04:27] [NGOW] PLAYER | team=队伍2 | name=Kellan | ai=真 | contrib=14 | push=33
+[00:04:27] [NGOW]   HERO | hero=拉玛刹 | sec=201 | K/D/FB=6/7/2 | solo=0 | mk=0
+[00:04:27] [NGOW]   STAT | dmg=3596.10 | heal=0 | taken=9293.54
+[00:04:27] [NGOW]   STAT2 | blk=2725.93 | recv=2989.50 | ast=3 | ult=1/1 | acc=0.26 | crit=0.27
+[00:04:27] [NGOW] PLAYER | team=队伍2 | name=Kevster | ai=真 | contrib=10 | push=23
+[00:04:27] [NGOW]   HERO | hero=死神 | sec=201 | K/D/FB=5/9/0 | solo=0 | mk=0
+[00:04:27] [NGOW]   STAT | dmg=4177.99 | heal=860.74 | taken=4714.11
+[00:04:27] [NGOW]   STAT2 | blk=0 | recv=1964.11 | ast=0 | ult=2/2 | acc=0.28 | crit=0.28
+[00:04:27] [NGOW] PLAYER | team=队伍2 | name=Kronik | ai=真 | contrib=13 | push=23
+[00:04:27] [NGOW]   HERO | hero=索杰恩 | sec=201 | K/D/FB=6/9/5 | solo=0 | mk=0
+[00:04:27] [NGOW]   STAT | dmg=3084.53 | heal=0 | taken=3162.92
+[00:04:27] [NGOW]   STAT2 | blk=0 | recv=716.26 | ast=0 | ult=1/1 | acc=0.47 | crit=0.31
+[00:04:27] [NGOW] PLAYER | team=队伍2 | name=LeeSooMin | ai=真 | contrib=13 | push=30
+[00:04:27] [NGOW]   HERO | hero=卢西奥 | sec=201 | K/D/FB=2/8/0 | solo=0 | mk=0
+[00:04:27] [NGOW]   STAT | dmg=1940.10 | heal=2712.82 | taken=3426.77
+[00:04:27] [NGOW]   STAT2 | blk=0 | recv=1490.11 | ast=4 | ult=1/1 | acc=0.33 | crit=0.34
+[00:04:27] [NGOW] PLAYER | team=队伍2 | name=Simple | ai=真 | contrib=14 | push=28
+[00:04:27] [NGOW]   HERO | hero=雾子 | sec=201 | K/D/FB=4/7/0 | solo=0 | mk=0
+[00:04:27] [NGOW]   STAT | dmg=1910.50 | heal=3011.47 | taken=3282.66
+[00:04:27] [NGOW]   STAT2 | blk=0 | recv=1057.55 | ast=6 | ult=1/2 | acc=0.47 | crit=0.40
