@@ -1,0 +1,48 @@
+# META | time=2026-12-16T02:10:55 | commit=eeee7ba | dirty=False | app_sha=13fdf612
+[00:10:41] [NGOW] MATCH | map=伊利奥斯 | obj=0 | dur=581 | score=969:656
+[00:10:41] [NGOW] FLOW | (90.00, 0.00, 0.00) | (245.00, 0.00, 0.00) | (471.00, 0.00, 0.00)
+[00:10:41] [NGOW] FLOW | (523.00, 0.00, 0.00) | (536.00, 18.00, 8.00) | (577.00, 33.00, 2.00)
+[00:10:41] [NGOW] FLOW | (604.00, 33.00, 19.00) | (604.00, 121.00, 0.00) | (604.00, 267.00, 0.00)
+[00:10:41] [NGOW] FLOW | (618.00, 343.00, 0.00) | (703.00, 343.00, 0.00) | (762.00, 343.00, 0.00)
+[00:10:41] [NGOW] FLOW | (762.00, 364.00, 17.00) | (783.00, 410.00, 0.00) | (844.00, 410.00, 0.00)
+[00:10:41] [NGOW] FLOW | (949.00, 410.00, 0.00) | (955.00, 462.00, 2.00) | (955.00, 619.00, 0.00)
+[00:10:41] [NGOW] PLAYER | team=队伍1 | name=Kissshot | ai=假 | contrib=228 | push=267
+[00:10:41] [NGOW]   HERO | hero=D.Va | sec=567 | K/D/FB=39/5/17 | solo=3 | mk=4
+[00:10:41] [NGOW]   STAT | dmg=18242.16 | heal=0 | taken=25255.79
+[00:10:41] [NGOW]   STAT2 | blk=17562.63 | recv=14336.53 | ast=0 | ult=5/11 | acc=0.27 | crit=0.08
+[00:10:41] [NGOW] PLAYER | team=队伍1 | name=HeeSang | ai=真 | contrib=161 | push=185
+[00:10:41] [NGOW]   HERO | hero=秩序之光 | sec=567 | K/D/FB=32/12/9 | solo=1 | mk=0
+[00:10:41] [NGOW]   STAT | dmg=8957.01 | heal=0 | taken=8235.69
+[00:10:41] [NGOW]   STAT2 | blk=5386.17 | recv=3806.77 | ast=0 | ult=4/4 | acc=0.30 | crit=0
+[00:10:41] [NGOW] PLAYER | team=队伍1 | name=Stalk3r | ai=真 | contrib=192 | push=192
+[00:10:41] [NGOW]   HERO | hero=索杰恩 | sec=567 | K/D/FB=33/12/16 | solo=2 | mk=0
+[00:10:41] [NGOW]   STAT | dmg=13774.49 | heal=0 | taken=7915.57
+[00:10:41] [NGOW]   STAT2 | blk=0 | recv=4712.70 | ast=0 | ult=4/4 | acc=0.54 | crit=0.30
+[00:10:41] [NGOW] PLAYER | team=队伍1 | name=LeeSooMin | ai=真 | contrib=202 | push=208
+[00:10:41] [NGOW]   HERO | hero=卢西奥 | sec=567 | K/D/FB=23/10/3 | solo=0 | mk=0
+[00:10:41] [NGOW]   STAT | dmg=6084.22 | heal=8193.40 | taken=7523.89
+[00:10:41] [NGOW]   STAT2 | blk=0 | recv=4154.52 | ast=22 | ult=4/4 | acc=0.31 | crit=0.24
+[00:10:41] [NGOW] PLAYER | team=队伍1 | name=Fielder | ai=真 | contrib=186 | push=189
+[00:10:41] [NGOW]   HERO | hero=雾子 | sec=567 | K/D/FB=20/8/8 | solo=1 | mk=0
+[00:10:41] [NGOW]   STAT | dmg=5994.28 | heal=11397.80 | taken=5518.31
+[00:10:41] [NGOW]   STAT2 | blk=0 | recv=2634.91 | ast=32 | ult=4/6 | acc=0.51 | crit=0.34
+[00:10:42] [NGOW] PLAYER | team=队伍2 | name=Guxue | ai=真 | contrib=141 | push=197
+[00:10:42] [NGOW]   HERO | hero=渣客女王 | sec=567 | K/D/FB=26/9/9 | solo=1 | mk=0
+[00:10:42] [NGOW]   STAT | dmg=15827.42 | heal=0 | taken=19834.50
+[00:10:42] [NGOW]   STAT2 | blk=0 | recv=10114.29 | ast=0 | ult=4/4 | acc=0.54 | crit=0.16
+[00:10:42] [NGOW] PLAYER | team=队伍2 | name=Striker | ai=真 | contrib=104 | push=153
+[00:10:42] [NGOW]   HERO | hero=死神 | sec=567 | K/D/FB=24/13/13 | solo=2 | mk=0
+[00:10:42] [NGOW]   STAT | dmg=10567.60 | heal=0 | taken=10254.08
+[00:10:42] [NGOW]   STAT2 | blk=0 | recv=5197.91 | ast=0 | ult=8/7 | acc=0.34 | crit=0.14
+[00:10:42] [NGOW] PLAYER | team=队伍2 | name=LIP | ai=真 | contrib=121 | push=151
+[00:10:42] [NGOW]   HERO | hero=索杰恩 | sec=567 | K/D/FB=28/13/13 | solo=0 | mk=0
+[00:10:42] [NGOW]   STAT | dmg=13707.83 | heal=0 | taken=6835.85
+[00:10:42] [NGOW]   STAT2 | blk=0 | recv=2761.00 | ast=0 | ult=4/4 | acc=0.62 | crit=0.17
+[00:10:42] [NGOW] PLAYER | team=队伍2 | name=Kellex | ai=真 | contrib=142 | push=185
+[00:10:42] [NGOW]   HERO | hero=卢西奥 | sec=567 | K/D/FB=18/11/1 | solo=0 | mk=0
+[00:10:42] [NGOW]   STAT | dmg=5971.52 | heal=6169.27 | taken=6466.11
+[00:10:42] [NGOW]   STAT2 | blk=0 | recv=2879.95 | ast=27 | ult=4/4 | acc=0.35 | crit=0.10
+[00:10:42] [NGOW] PLAYER | team=队伍2 | name=Viol2t | ai=真 | contrib=148 | push=197
+[00:10:42] [NGOW]   HERO | hero=雾子 | sec=567 | K/D/FB=24/9/10 | solo=0 | mk=0
+[00:10:42] [NGOW]   STAT | dmg=8064.81 | heal=11204.51 | taken=9705.37
+[00:10:42] [NGOW]   STAT2 | blk=0 | recv=5562.21 | ast=32 | ult=4/8 | acc=0.48 | crit=0.24

@@ -1,0 +1,45 @@
+# META | time=2026-12-16T01:58:32 | commit=eeee7ba | dirty=False | app_sha=13fdf612
+[00:05:56] [NGOW] MATCH | map=漓江塔 | obj=2 | dur=296 | score=1000:103
+[00:05:56] [NGOW] FLOW | (39.00, 12.00, 0.00) | (117.00, 12.00, 0.00) | (304.00, 12.00, 0.00)
+[00:05:56] [NGOW] FLOW | (445.00, 12.00, 0.00) | (537.00, 15.00, 0.00) | (537.00, 93.00, 0.00)
+[00:05:56] [NGOW] FLOW | (582.00, 103.00, 0.00) | (750.00, 103.00, 0.00) | (932.00, 103.00, 0.00)
+[00:05:56] [NGOW] PLAYER | team=队伍1 | name=Kissshot | ai=假 | contrib=210 | push=139
+[00:05:56] [NGOW]   HERO | hero=索杰恩 | sec=289 | K/D/FB=39/5/18 | solo=1 | mk=4
+[00:05:56] [NGOW]   STAT | dmg=9667.35 | heal=0 | taken=4516.32
+[00:05:56] [NGOW]   STAT2 | blk=0 | recv=2546.18 | ast=0 | ult=3/3 | acc=0.29 | crit=0.16
+[00:05:56] [NGOW] PLAYER | team=队伍1 | name=Hanbin | ai=真 | contrib=213 | push=149
+[00:05:56] [NGOW]   HERO | hero=渣客女王 | sec=289 | K/D/FB=36/4/9 | solo=0 | mk=0
+[00:05:56] [NGOW]   STAT | dmg=8687.29 | heal=0 | taken=9624.27
+[00:05:56] [NGOW]   STAT2 | blk=0 | recv=5202.83 | ast=0 | ult=2/2 | acc=0.42 | crit=0.40
+[00:05:56] [NGOW] PLAYER | team=队伍1 | name=SeonJun | ai=真 | contrib=182 | push=142
+[00:05:56] [NGOW]   HERO | hero=死神 | sec=289 | K/D/FB=34/4/15 | solo=0 | mk=0
+[00:05:56] [NGOW]   STAT | dmg=6904.60 | heal=0 | taken=5704.06
+[00:05:56] [NGOW]   STAT2 | blk=0 | recv=3889.54 | ast=0 | ult=5/5 | acc=0.25 | crit=0.27
+[00:05:57] [NGOW] PLAYER | team=队伍1 | name=ChiYo | ai=真 | contrib=176 | push=123
+[00:05:57] [NGOW]   HERO | hero=卢西奥 | sec=289 | K/D/FB=19/6/5 | solo=0 | mk=0
+[00:05:57] [NGOW]   STAT | dmg=2492.92 | heal=3640.95 | taken=4120.30
+[00:05:57] [NGOW]   STAT2 | blk=0 | recv=1370.76 | ast=27 | ult=2/2 | acc=0.27 | crit=0.18
+[00:05:57] [NGOW] PLAYER | team=队伍1 | name=shu | ai=真 | contrib=220 | push=158
+[00:05:57] [NGOW]   HERO | hero=雾子 | sec=289 | K/D/FB=26/2/5 | solo=0 | mk=0
+[00:05:57] [NGOW]   STAT | dmg=5543.32 | heal=7193.00 | taken=3864.77
+[00:05:57] [NGOW]   STAT2 | blk=0 | recv=2546.45 | ast=51 | ult=3/6 | acc=0.50 | crit=0.40
+[00:05:57] [NGOW] PLAYER | team=队伍2 | name=Sunzo | ai=真 | contrib=20 | push=56
+[00:05:57] [NGOW]   HERO | hero=渣客女王 | sec=289 | K/D/FB=7/11/2 | solo=0 | mk=0
+[00:05:57] [NGOW]   STAT | dmg=6711.76 | heal=0 | taken=13688.86
+[00:05:57] [NGOW]   STAT2 | blk=0 | recv=4477.49 | ast=0 | ult=2/2 | acc=0.37 | crit=0.30
+[00:05:57] [NGOW] PLAYER | team=队伍2 | name=LIP | ai=真 | contrib=29 | push=63
+[00:05:57] [NGOW]   HERO | hero=死神 | sec=289 | K/D/FB=13/10/7 | solo=0 | mk=0
+[00:05:57] [NGOW]   STAT | dmg=7393.38 | heal=0 | taken=5591.49
+[00:05:57] [NGOW]   STAT2 | blk=0 | recv=2326.26 | ast=0 | ult=3/3 | acc=0.28 | crit=0.29
+[00:05:57] [NGOW] PLAYER | team=队伍2 | name=Kronik | ai=真 | contrib=16 | push=46
+[00:05:57] [NGOW]   HERO | hero=索杰恩 | sec=289 | K/D/FB=14/10/7 | solo=0 | mk=0
+[00:05:57] [NGOW]   STAT | dmg=5928.85 | heal=0 | taken=3951.94
+[00:05:57] [NGOW]   STAT2 | blk=0 | recv=1143.17 | ast=0 | ult=2/2 | acc=0.45 | crit=0.34
+[00:05:57] [NGOW] PLAYER | team=队伍2 | name=Mewtwo | ai=真 | contrib=15 | push=37
+[00:05:57] [NGOW]   HERO | hero=卢西奥 | sec=289 | K/D/FB=8/13/1 | solo=0 | mk=0
+[00:05:57] [NGOW]   STAT | dmg=2049.57 | heal=1674.57 | taken=5222.32
+[00:05:57] [NGOW]   STAT2 | blk=0 | recv=1544.65 | ast=10 | ult=1/1 | acc=0.20 | crit=0.24
+[00:05:57] [NGOW] PLAYER | team=队伍2 | name=Maka | ai=真 | contrib=24 | push=61
+[00:05:57] [NGOW]   HERO | hero=雾子 | sec=289 | K/D/FB=9/10/3 | solo=1 | mk=0
+[00:05:57] [NGOW]   STAT | dmg=5011.75 | heal=3543.27 | taken=5099.06
+[00:05:57] [NGOW]   STAT2 | blk=0 | recv=1681.37 | ast=12 | ult=2/4 | acc=0.48 | crit=0.26
