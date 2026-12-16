@@ -1,0 +1,1693 @@
+{
+  "map": "伊利奥斯",
+  "obj": 0,
+  "duration": 528,
+  "score": {
+    "team1": 1002,
+    "team2": 640
+  },
+  "flow": [
+    {
+      "sec": 30,
+      "team1": 35,
+      "team2": 4,
+      "diff": 31,
+      "contest_sec": 2,
+      "snap": [
+        {
+          "name": "Kissshot",
+          "hero": "源氏",
+          "elim": 2,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "Kronik",
+          "hero": "索杰恩",
+          "elim": 2,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "Maka",
+          "hero": "雾子",
+          "elim": 2,
+          "assists": 2,
+          "death": 1
+        },
+        {
+          "name": "LeeSooMin",
+          "hero": "天使",
+          "elim": 0,
+          "assists": 1,
+          "death": 1
+        },
+        {
+          "name": "Guxue",
+          "hero": "奥丽莎",
+          "elim": 1,
+          "assists": 0,
+          "death": 0
+        },
+        {
+          "name": "Simple",
+          "hero": "雾子",
+          "elim": 3,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "Lengsa",
+          "hero": "卢西奥",
+          "elim": 1,
+          "assists": 2,
+          "death": 0
+        },
+        {
+          "name": "LBBD7",
+          "hero": "索杰恩",
+          "elim": 4,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "Striker",
+          "hero": "死神",
+          "elim": 2,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "BERNAR",
+          "hero": "渣客女王",
+          "elim": 2,
+          "assists": 0,
+          "death": 1
+        }
+      ]
+    },
+    {
+      "sec": 60,
+      "team1": 99,
+      "team2": 4,
+      "diff": 95,
+      "contest_sec": 2,
+      "snap": [
+        {
+          "name": "Kissshot",
+          "hero": "源氏",
+          "elim": 7,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "Kronik",
+          "hero": "索杰恩",
+          "elim": 7,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "Maka",
+          "hero": "雾子",
+          "elim": 4,
+          "assists": 6,
+          "death": 2
+        },
+        {
+          "name": "LeeSooMin",
+          "hero": "天使",
+          "elim": 0,
+          "assists": 5,
+          "death": 2
+        },
+        {
+          "name": "Guxue",
+          "hero": "奥丽莎",
+          "elim": 7,
+          "assists": 1,
+          "death": 1
+        },
+        {
+          "name": "Simple",
+          "hero": "雾子",
+          "elim": 5,
+          "assists": 2,
+          "death": 3
+        },
+        {
+          "name": "Lengsa",
+          "hero": "卢西奥",
+          "elim": 3,
+          "assists": 5,
+          "death": 1
+        },
+        {
+          "name": "LBBD7",
+          "hero": "索杰恩",
+          "elim": 5,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "Striker",
+          "hero": "死神",
+          "elim": 5,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "BERNAR",
+          "hero": "渣客女王",
+          "elim": 3,
+          "assists": 0,
+          "death": 2
+        }
+      ]
+    },
+    {
+      "sec": 90,
+      "team1": 131,
+      "team2": 13,
+      "diff": 118,
+      "contest_sec": 4,
+      "snap": [
+        {
+          "name": "Kissshot",
+          "hero": "源氏",
+          "elim": 7,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "Kronik",
+          "hero": "索杰恩",
+          "elim": 7,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "Maka",
+          "hero": "雾子",
+          "elim": 4,
+          "assists": 6,
+          "death": 2
+        },
+        {
+          "name": "LeeSooMin",
+          "hero": "天使",
+          "elim": 0,
+          "assists": 5,
+          "death": 3
+        },
+        {
+          "name": "Guxue",
+          "hero": "奥丽莎",
+          "elim": 7,
+          "assists": 1,
+          "death": 2
+        },
+        {
+          "name": "Simple",
+          "hero": "雾子",
+          "elim": 6,
+          "assists": 3,
+          "death": 3
+        },
+        {
+          "name": "Lengsa",
+          "hero": "卢西奥",
+          "elim": 5,
+          "assists": 6,
+          "death": 1
+        },
+        {
+          "name": "LBBD7",
+          "hero": "索杰恩",
+          "elim": 8,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "Striker",
+          "hero": "死神",
+          "elim": 6,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "BERNAR",
+          "hero": "渣客女王",
+          "elim": 6,
+          "assists": 0,
+          "death": 2
+        }
+      ]
+    },
+    {
+      "sec": 120,
+      "team1": 131,
+      "team2": 132,
+      "diff": -1,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "Kissshot",
+          "hero": "源氏",
+          "elim": 8,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "Kronik",
+          "hero": "索杰恩",
+          "elim": 7,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "Maka",
+          "hero": "雾子",
+          "elim": 5,
+          "assists": 7,
+          "death": 3
+        },
+        {
+          "name": "LeeSooMin",
+          "hero": "天使",
+          "elim": 0,
+          "assists": 5,
+          "death": 4
+        },
+        {
+          "name": "Guxue",
+          "hero": "奥丽莎",
+          "elim": 7,
+          "assists": 1,
+          "death": 3
+        },
+        {
+          "name": "Simple",
+          "hero": "雾子",
+          "elim": 10,
+          "assists": 10,
+          "death": 3
+        },
+        {
+          "name": "Lengsa",
+          "hero": "卢西奥",
+          "elim": 9,
+          "assists": 11,
+          "death": 1
+        },
+        {
+          "name": "LBBD7",
+          "hero": "索杰恩",
+          "elim": 12,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "Striker",
+          "hero": "死神",
+          "elim": 8,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "BERNAR",
+          "hero": "渣客女王",
+          "elim": 12,
+          "assists": 0,
+          "death": 2
+        }
+      ]
+    },
+    {
+      "sec": 150,
+      "team1": 133,
+      "team2": 316,
+      "diff": -183,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "Kissshot",
+          "hero": "源氏",
+          "elim": 12,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "Kronik",
+          "hero": "索杰恩",
+          "elim": 11,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "Maka",
+          "hero": "雾子",
+          "elim": 7,
+          "assists": 12,
+          "death": 4
+        },
+        {
+          "name": "LeeSooMin",
+          "hero": "天使",
+          "elim": 0,
+          "assists": 15,
+          "death": 5
+        },
+        {
+          "name": "Guxue",
+          "hero": "奥丽莎",
+          "elim": 11,
+          "assists": 1,
+          "death": 4
+        },
+        {
+          "name": "Simple",
+          "hero": "雾子",
+          "elim": 12,
+          "assists": 16,
+          "death": 4
+        },
+        {
+          "name": "Lengsa",
+          "hero": "卢西奥",
+          "elim": 13,
+          "assists": 14,
+          "death": 2
+        },
+        {
+          "name": "LBBD7",
+          "hero": "索杰恩",
+          "elim": 18,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "Striker",
+          "hero": "死神",
+          "elim": 8,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "BERNAR",
+          "hero": "渣客女王",
+          "elim": 18,
+          "assists": 0,
+          "death": 3
+        }
+      ]
+    },
+    {
+      "sec": 180,
+      "team1": 182,
+      "team2": 316,
+      "diff": -134,
+      "contest_sec": 2,
+      "snap": [
+        {
+          "name": "Kissshot",
+          "hero": "源氏",
+          "elim": 12,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "Kronik",
+          "hero": "索杰恩",
+          "elim": 11,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "Maka",
+          "hero": "雾子",
+          "elim": 8,
+          "assists": 13,
+          "death": 5
+        },
+        {
+          "name": "LeeSooMin",
+          "hero": "天使",
+          "elim": 1,
+          "assists": 17,
+          "death": 6
+        },
+        {
+          "name": "Guxue",
+          "hero": "奥丽莎",
+          "elim": 12,
+          "assists": 2,
+          "death": 4
+        },
+        {
+          "name": "Simple",
+          "hero": "雾子",
+          "elim": 12,
+          "assists": 16,
+          "death": 4
+        },
+        {
+          "name": "Lengsa",
+          "hero": "卢西奥",
+          "elim": 14,
+          "assists": 14,
+          "death": 2
+        },
+        {
+          "name": "LBBD7",
+          "hero": "索杰恩",
+          "elim": 20,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "Striker",
+          "hero": "死神",
+          "elim": 8,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "BERNAR",
+          "hero": "渣客女王",
+          "elim": 20,
+          "assists": 0,
+          "death": 4
+        }
+      ]
+    },
+    {
+      "sec": 210,
+      "team1": 185,
+      "team2": 336,
+      "diff": -151,
+      "contest_sec": 4,
+      "snap": [
+        {
+          "name": "Kissshot",
+          "hero": "源氏",
+          "elim": 14,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "Kronik",
+          "hero": "索杰恩",
+          "elim": 11,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "Maka",
+          "hero": "雾子",
+          "elim": 8,
+          "assists": 13,
+          "death": 5
+        },
+        {
+          "name": "LeeSooMin",
+          "hero": "天使",
+          "elim": 1,
+          "assists": 17,
+          "death": 6
+        },
+        {
+          "name": "Guxue",
+          "hero": "奥丽莎",
+          "elim": 13,
+          "assists": 2,
+          "death": 5
+        },
+        {
+          "name": "Simple",
+          "hero": "雾子",
+          "elim": 13,
+          "assists": 16,
+          "death": 4
+        },
+        {
+          "name": "Lengsa",
+          "hero": "卢西奥",
+          "elim": 15,
+          "assists": 15,
+          "death": 3
+        },
+        {
+          "name": "LBBD7",
+          "hero": "索杰恩",
+          "elim": 22,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "Striker",
+          "hero": "死神",
+          "elim": 8,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "BERNAR",
+          "hero": "渣客女王",
+          "elim": 20,
+          "assists": 0,
+          "death": 4
+        }
+      ]
+    },
+    {
+      "sec": 240,
+      "team1": 221,
+      "team2": 342,
+      "diff": -121,
+      "contest_sec": 5,
+      "snap": [
+        {
+          "name": "Kissshot",
+          "hero": "源氏",
+          "elim": 17,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "Kronik",
+          "hero": "索杰恩",
+          "elim": 13,
+          "assists": 0,
+          "death": 7
+        },
+        {
+          "name": "Maka",
+          "hero": "雾子",
+          "elim": 9,
+          "assists": 16,
+          "death": 6
+        },
+        {
+          "name": "LeeSooMin",
+          "hero": "天使",
+          "elim": 1,
+          "assists": 21,
+          "death": 7
+        },
+        {
+          "name": "Guxue",
+          "hero": "奥丽莎",
+          "elim": 14,
+          "assists": 2,
+          "death": 5
+        },
+        {
+          "name": "Simple",
+          "hero": "雾子",
+          "elim": 14,
+          "assists": 18,
+          "death": 5
+        },
+        {
+          "name": "Lengsa",
+          "hero": "卢西奥",
+          "elim": 15,
+          "assists": 15,
+          "death": 4
+        },
+        {
+          "name": "LBBD7",
+          "hero": "索杰恩",
+          "elim": 24,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "Striker",
+          "hero": "死神",
+          "elim": 9,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "BERNAR",
+          "hero": "渣客女王",
+          "elim": 22,
+          "assists": 0,
+          "death": 5
+        }
+      ]
+    },
+    {
+      "sec": 270,
+      "team1": 308,
+      "team2": 346,
+      "diff": -38,
+      "contest_sec": 3,
+      "snap": [
+        {
+          "name": "Kissshot",
+          "hero": "源氏",
+          "elim": 20,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "Kronik",
+          "hero": "索杰恩",
+          "elim": 13,
+          "assists": 0,
+          "death": 8
+        },
+        {
+          "name": "Maka",
+          "hero": "雾子",
+          "elim": 10,
+          "assists": 22,
+          "death": 7
+        },
+        {
+          "name": "LeeSooMin",
+          "hero": "天使",
+          "elim": 1,
+          "assists": 21,
+          "death": 8
+        },
+        {
+          "name": "Guxue",
+          "hero": "奥丽莎",
+          "elim": 17,
+          "assists": 2,
+          "death": 5
+        },
+        {
+          "name": "Simple",
+          "hero": "雾子",
+          "elim": 15,
+          "assists": 21,
+          "death": 6
+        },
+        {
+          "name": "Lengsa",
+          "hero": "卢西奥",
+          "elim": 15,
+          "assists": 16,
+          "death": 5
+        },
+        {
+          "name": "LBBD7",
+          "hero": "索杰恩",
+          "elim": 25,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "Striker",
+          "hero": "死神",
+          "elim": 12,
+          "assists": 0,
+          "death": 7
+        },
+        {
+          "name": "BERNAR",
+          "hero": "渣客女王",
+          "elim": 25,
+          "assists": 0,
+          "death": 5
+        }
+      ]
+    },
+    {
+      "sec": 300,
+      "team1": 308,
+      "team2": 469,
+      "diff": -161,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "Kissshot",
+          "hero": "源氏",
+          "elim": 21,
+          "assists": 0,
+          "death": 7
+        },
+        {
+          "name": "Kronik",
+          "hero": "索杰恩",
+          "elim": 14,
+          "assists": 0,
+          "death": 9
+        },
+        {
+          "name": "Maka",
+          "hero": "雾子",
+          "elim": 11,
+          "assists": 23,
+          "death": 7
+        },
+        {
+          "name": "LeeSooMin",
+          "hero": "天使",
+          "elim": 1,
+          "assists": 23,
+          "death": 8
+        },
+        {
+          "name": "Guxue",
+          "hero": "奥丽莎",
+          "elim": 17,
+          "assists": 2,
+          "death": 7
+        },
+        {
+          "name": "Simple",
+          "hero": "雾子",
+          "elim": 17,
+          "assists": 23,
+          "death": 6
+        },
+        {
+          "name": "Lengsa",
+          "hero": "卢西奥",
+          "elim": 18,
+          "assists": 16,
+          "death": 5
+        },
+        {
+          "name": "LBBD7",
+          "hero": "索杰恩",
+          "elim": 28,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "Striker",
+          "hero": "死神",
+          "elim": 13,
+          "assists": 0,
+          "death": 7
+        },
+        {
+          "name": "BERNAR",
+          "hero": "渣客女王",
+          "elim": 27,
+          "assists": 0,
+          "death": 5
+        }
+      ]
+    },
+    {
+      "sec": 330,
+      "team1": 309,
+      "team2": 581,
+      "diff": -272,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "Kissshot",
+          "hero": "源氏",
+          "elim": 23,
+          "assists": 0,
+          "death": 8
+        },
+        {
+          "name": "Kronik",
+          "hero": "索杰恩",
+          "elim": 18,
+          "assists": 0,
+          "death": 9
+        },
+        {
+          "name": "Maka",
+          "hero": "雾子",
+          "elim": 13,
+          "assists": 25,
+          "death": 8
+        },
+        {
+          "name": "LeeSooMin",
+          "hero": "天使",
+          "elim": 1,
+          "assists": 31,
+          "death": 9
+        },
+        {
+          "name": "Guxue",
+          "hero": "奥丽莎",
+          "elim": 17,
+          "assists": 2,
+          "death": 8
+        },
+        {
+          "name": "Simple",
+          "hero": "雾子",
+          "elim": 19,
+          "assists": 27,
+          "death": 7
+        },
+        {
+          "name": "Lengsa",
+          "hero": "卢西奥",
+          "elim": 20,
+          "assists": 20,
+          "death": 6
+        },
+        {
+          "name": "LBBD7",
+          "hero": "索杰恩",
+          "elim": 28,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "Striker",
+          "hero": "死神",
+          "elim": 16,
+          "assists": 0,
+          "death": 8
+        },
+        {
+          "name": "BERNAR",
+          "hero": "渣客女王",
+          "elim": 30,
+          "assists": 0,
+          "death": 6
+        }
+      ]
+    },
+    {
+      "sec": 360,
+      "team1": 383,
+      "team2": 581,
+      "diff": -198,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "Kissshot",
+          "hero": "源氏",
+          "elim": 27,
+          "assists": 0,
+          "death": 8
+        },
+        {
+          "name": "Kronik",
+          "hero": "索杰恩",
+          "elim": 22,
+          "assists": 0,
+          "death": 9
+        },
+        {
+          "name": "Maka",
+          "hero": "雾子",
+          "elim": 15,
+          "assists": 29,
+          "death": 8
+        },
+        {
+          "name": "LeeSooMin",
+          "hero": "天使",
+          "elim": 1,
+          "assists": 37,
+          "death": 9
+        },
+        {
+          "name": "Guxue",
+          "hero": "奥丽莎",
+          "elim": 20,
+          "assists": 2,
+          "death": 8
+        },
+        {
+          "name": "Simple",
+          "hero": "雾子",
+          "elim": 19,
+          "assists": 27,
+          "death": 8
+        },
+        {
+          "name": "Lengsa",
+          "hero": "卢西奥",
+          "elim": 20,
+          "assists": 20,
+          "death": 7
+        },
+        {
+          "name": "LBBD7",
+          "hero": "索杰恩",
+          "elim": 28,
+          "assists": 0,
+          "death": 7
+        },
+        {
+          "name": "Striker",
+          "hero": "死神",
+          "elim": 16,
+          "assists": 0,
+          "death": 9
+        },
+        {
+          "name": "BERNAR",
+          "hero": "渣客女王",
+          "elim": 30,
+          "assists": 0,
+          "death": 6
+        }
+      ]
+    },
+    {
+      "sec": 390,
+      "team1": 558,
+      "team2": 581,
+      "diff": -23,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "Kissshot",
+          "hero": "源氏",
+          "elim": 33,
+          "assists": 0,
+          "death": 8
+        },
+        {
+          "name": "Kronik",
+          "hero": "索杰恩",
+          "elim": 26,
+          "assists": 0,
+          "death": 11
+        },
+        {
+          "name": "Maka",
+          "hero": "雾子",
+          "elim": 19,
+          "assists": 35,
+          "death": 8
+        },
+        {
+          "name": "LeeSooMin",
+          "hero": "天使",
+          "elim": 2,
+          "assists": 49,
+          "death": 9
+        },
+        {
+          "name": "Guxue",
+          "hero": "奥丽莎",
+          "elim": 26,
+          "assists": 5,
+          "death": 8
+        },
+        {
+          "name": "Simple",
+          "hero": "雾子",
+          "elim": 21,
+          "assists": 27,
+          "death": 9
+        },
+        {
+          "name": "Lengsa",
+          "hero": "卢西奥",
+          "elim": 20,
+          "assists": 21,
+          "death": 8
+        },
+        {
+          "name": "LBBD7",
+          "hero": "索杰恩",
+          "elim": 30,
+          "assists": 0,
+          "death": 9
+        },
+        {
+          "name": "Striker",
+          "hero": "死神",
+          "elim": 16,
+          "assists": 0,
+          "death": 10
+        },
+        {
+          "name": "BERNAR",
+          "hero": "渣客女王",
+          "elim": 31,
+          "assists": 0,
+          "death": 8
+        }
+      ]
+    },
+    {
+      "sec": 420,
+      "team1": 774,
+      "team2": 581,
+      "diff": 193,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "Kissshot",
+          "hero": "源氏",
+          "elim": 37,
+          "assists": 0,
+          "death": 8
+        },
+        {
+          "name": "Kronik",
+          "hero": "索杰恩",
+          "elim": 27,
+          "assists": 0,
+          "death": 11
+        },
+        {
+          "name": "Maka",
+          "hero": "雾子",
+          "elim": 23,
+          "assists": 41,
+          "death": 8
+        },
+        {
+          "name": "LeeSooMin",
+          "hero": "天使",
+          "elim": 2,
+          "assists": 59,
+          "death": 10
+        },
+        {
+          "name": "Guxue",
+          "hero": "奥丽莎",
+          "elim": 31,
+          "assists": 6,
+          "death": 8
+        },
+        {
+          "name": "Simple",
+          "hero": "雾子",
+          "elim": 22,
+          "assists": 28,
+          "death": 9
+        },
+        {
+          "name": "Lengsa",
+          "hero": "卢西奥",
+          "elim": 21,
+          "assists": 22,
+          "death": 9
+        },
+        {
+          "name": "LBBD7",
+          "hero": "索杰恩",
+          "elim": 31,
+          "assists": 0,
+          "death": 10
+        },
+        {
+          "name": "Striker",
+          "hero": "死神",
+          "elim": 16,
+          "assists": 0,
+          "death": 12
+        },
+        {
+          "name": "BERNAR",
+          "hero": "渣客女王",
+          "elim": 32,
+          "assists": 0,
+          "death": 9
+        }
+      ]
+    },
+    {
+      "sec": 450,
+      "team1": 921,
+      "team2": 581,
+      "diff": 340,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "Kissshot",
+          "hero": "源氏",
+          "elim": 42,
+          "assists": 0,
+          "death": 9
+        },
+        {
+          "name": "Kronik",
+          "hero": "索杰恩",
+          "elim": 30,
+          "assists": 0,
+          "death": 12
+        },
+        {
+          "name": "Maka",
+          "hero": "雾子",
+          "elim": 25,
+          "assists": 44,
+          "death": 8
+        },
+        {
+          "name": "LeeSooMin",
+          "hero": "天使",
+          "elim": 2,
+          "assists": 59,
+          "death": 10
+        },
+        {
+          "name": "Guxue",
+          "hero": "奥丽莎",
+          "elim": 34,
+          "assists": 8,
+          "death": 8
+        },
+        {
+          "name": "Simple",
+          "hero": "雾子",
+          "elim": 23,
+          "assists": 29,
+          "death": 10
+        },
+        {
+          "name": "Lengsa",
+          "hero": "卢西奥",
+          "elim": 22,
+          "assists": 23,
+          "death": 10
+        },
+        {
+          "name": "LBBD7",
+          "hero": "索杰恩",
+          "elim": 33,
+          "assists": 0,
+          "death": 11
+        },
+        {
+          "name": "Striker",
+          "hero": "死神",
+          "elim": 16,
+          "assists": 0,
+          "death": 13
+        },
+        {
+          "name": "BERNAR",
+          "hero": "渣客女王",
+          "elim": 33,
+          "assists": 0,
+          "death": 10
+        }
+      ]
+    },
+    {
+      "sec": 480,
+      "team1": 947,
+      "team2": 616,
+      "diff": 331,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "Kissshot",
+          "hero": "源氏",
+          "elim": 42,
+          "assists": 0,
+          "death": 10
+        },
+        {
+          "name": "Kronik",
+          "hero": "索杰恩",
+          "elim": 30,
+          "assists": 0,
+          "death": 13
+        },
+        {
+          "name": "Maka",
+          "hero": "雾子",
+          "elim": 25,
+          "assists": 44,
+          "death": 9
+        },
+        {
+          "name": "LeeSooMin",
+          "hero": "天使",
+          "elim": 2,
+          "assists": 59,
+          "death": 11
+        },
+        {
+          "name": "Guxue",
+          "hero": "奥丽莎",
+          "elim": 34,
+          "assists": 8,
+          "death": 9
+        },
+        {
+          "name": "Simple",
+          "hero": "雾子",
+          "elim": 26,
+          "assists": 34,
+          "death": 10
+        },
+        {
+          "name": "Lengsa",
+          "hero": "卢西奥",
+          "elim": 26,
+          "assists": 26,
+          "death": 10
+        },
+        {
+          "name": "LBBD7",
+          "hero": "索杰恩",
+          "elim": 35,
+          "assists": 0,
+          "death": 11
+        },
+        {
+          "name": "Striker",
+          "hero": "死神",
+          "elim": 18,
+          "assists": 0,
+          "death": 13
+        },
+        {
+          "name": "BERNAR",
+          "hero": "渣客女王",
+          "elim": 37,
+          "assists": 0,
+          "death": 10
+        }
+      ]
+    },
+    {
+      "sec": 510,
+      "team1": 977,
+      "team2": 640,
+      "diff": 337,
+      "contest_sec": 5,
+      "snap": [
+        {
+          "name": "Kissshot",
+          "hero": "源氏",
+          "elim": 44,
+          "assists": 0,
+          "death": 10
+        },
+        {
+          "name": "Kronik",
+          "hero": "索杰恩",
+          "elim": 33,
+          "assists": 0,
+          "death": 13
+        },
+        {
+          "name": "Maka",
+          "hero": "雾子",
+          "elim": 26,
+          "assists": 49,
+          "death": 9
+        },
+        {
+          "name": "LeeSooMin",
+          "hero": "天使",
+          "elim": 3,
+          "assists": 67,
+          "death": 11
+        },
+        {
+          "name": "Guxue",
+          "hero": "奥丽莎",
+          "elim": 37,
+          "assists": 10,
+          "death": 10
+        },
+        {
+          "name": "Simple",
+          "hero": "雾子",
+          "elim": 27,
+          "assists": 34,
+          "death": 10
+        },
+        {
+          "name": "Lengsa",
+          "hero": "卢西奥",
+          "elim": 27,
+          "assists": 27,
+          "death": 11
+        },
+        {
+          "name": "LBBD7",
+          "hero": "索杰恩",
+          "elim": 35,
+          "assists": 0,
+          "death": 12
+        },
+        {
+          "name": "Striker",
+          "hero": "死神",
+          "elim": 18,
+          "assists": 0,
+          "death": 14
+        },
+        {
+          "name": "BERNAR",
+          "hero": "渣客女王",
+          "elim": 38,
+          "assists": 0,
+          "death": 11
+        }
+      ]
+    }
+  ],
+  "players": [
+    {
+      "team": 1,
+      "name": "Guxue",
+      "is_ai": true,
+      "score_contrib": 225,
+      "push_total": 206,
+      "contrib_ratio": 1.092,
+      "heroes": [
+        {
+          "hero": "奥丽莎",
+          "sec": 516,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 38,
+          "death": 10,
+          "final_blow": 9,
+          "hero_dmg": 12662.2,
+          "healing": 0.0,
+          "dmg_taken": 14352.6,
+          "dmg_blocked": 0.0,
+          "heal_received": 6111.7,
+          "barrier_dmg": 0.0,
+          "off_assists": 10,
+          "def_assists": 0,
+          "assists": 10,
+          "ult_earned": 3,
+          "ult_used": 3,
+          "accuracy_pct": 57.0,
+          "crit_accuracy_pct": 34.0
+        }
+      ]
+    },
+    {
+      "team": 1,
+      "name": "Kronik",
+      "is_ai": true,
+      "score_contrib": 132,
+      "push_total": 154,
+      "contrib_ratio": 0.857,
+      "heroes": [
+        {
+          "hero": "索杰恩",
+          "sec": 516,
+          "solo_kills": 3,
+          "multikills": 0,
+          "elim": 35,
+          "death": 13,
+          "final_blow": 18,
+          "hero_dmg": 13935.0,
+          "healing": 0.0,
+          "dmg_taken": 6838.0,
+          "dmg_blocked": 0.0,
+          "heal_received": 3387.6,
+          "barrier_dmg": 0.0,
+          "off_assists": 0,
+          "def_assists": 0,
+          "assists": 0,
+          "ult_earned": 4,
+          "ult_used": 4,
+          "accuracy_pct": 53.0,
+          "crit_accuracy_pct": 35.0
+        }
+      ]
+    },
+    {
+      "team": 1,
+      "name": "Kissshot",
+      "is_ai": false,
+      "score_contrib": 247,
+      "push_total": 224,
+      "contrib_ratio": 1.103,
+      "heroes": [
+        {
+          "hero": "源氏",
+          "sec": 516,
+          "solo_kills": 0,
+          "multikills": 4,
+          "elim": 46,
+          "death": 10,
+          "final_blow": 29,
+          "hero_dmg": 15098.1,
+          "healing": 0.0,
+          "dmg_taken": 11586.1,
+          "dmg_blocked": 0.0,
+          "heal_received": 6720.0,
+          "barrier_dmg": 0.0,
+          "off_assists": 0,
+          "def_assists": 0,
+          "assists": 0,
+          "ult_earned": 5,
+          "ult_used": 5,
+          "accuracy_pct": 27.0,
+          "crit_accuracy_pct": 16.0
+        }
+      ]
+    },
+    {
+      "team": 1,
+      "name": "LeeSooMin",
+      "is_ai": true,
+      "score_contrib": 177,
+      "push_total": 163,
+      "contrib_ratio": 1.086,
+      "heroes": [
+        {
+          "hero": "天使",
+          "sec": 516,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 3,
+          "death": 11,
+          "final_blow": 0,
+          "hero_dmg": 247.0,
+          "healing": 4121.0,
+          "dmg_taken": 6405.1,
+          "dmg_blocked": 0.0,
+          "heal_received": 2211.7,
+          "barrier_dmg": 0.0,
+          "off_assists": 35,
+          "def_assists": 34,
+          "assists": 69,
+          "ult_earned": 3,
+          "ult_used": 3,
+          "accuracy_pct": 0.0,
+          "crit_accuracy_pct": 0.0
+        }
+      ]
+    },
+    {
+      "team": 1,
+      "name": "Maka",
+      "is_ai": true,
+      "score_contrib": 221,
+      "push_total": 199,
+      "contrib_ratio": 1.111,
+      "heroes": [
+        {
+          "hero": "雾子",
+          "sec": 516,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 27,
+          "death": 9,
+          "final_blow": 4,
+          "hero_dmg": 7361.9,
+          "healing": 12427.2,
+          "dmg_taken": 5693.1,
+          "dmg_blocked": 0.0,
+          "heal_received": 2765.0,
+          "barrier_dmg": 0.0,
+          "off_assists": 8,
+          "def_assists": 41,
+          "assists": 49,
+          "ult_earned": 4,
+          "ult_used": 8,
+          "accuracy_pct": 48.0,
+          "crit_accuracy_pct": 34.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "BERNAR",
+      "is_ai": true,
+      "score_contrib": 143,
+      "push_total": 167,
+      "contrib_ratio": 0.856,
+      "heroes": [
+        {
+          "hero": "渣客女王",
+          "sec": 516,
+          "solo_kills": 1,
+          "multikills": 0,
+          "elim": 38,
+          "death": 11,
+          "final_blow": 16,
+          "hero_dmg": 12271.4,
+          "healing": 2321.5,
+          "dmg_taken": 19904.8,
+          "dmg_blocked": 0.0,
+          "heal_received": 9206.4,
+          "barrier_dmg": 0.0,
+          "off_assists": 0,
+          "def_assists": 0,
+          "assists": 0,
+          "ult_earned": 4,
+          "ult_used": 3,
+          "accuracy_pct": 41.0,
+          "crit_accuracy_pct": 32.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "Striker",
+      "is_ai": true,
+      "score_contrib": 106,
+      "push_total": 141,
+      "contrib_ratio": 0.752,
+      "heroes": [
+        {
+          "hero": "死神",
+          "sec": 516,
+          "solo_kills": 2,
+          "multikills": 0,
+          "elim": 18,
+          "death": 15,
+          "final_blow": 7,
+          "hero_dmg": 8822.5,
+          "healing": 1453.9,
+          "dmg_taken": 9446.8,
+          "dmg_blocked": 0.0,
+          "heal_received": 4242.9,
+          "barrier_dmg": 0.0,
+          "off_assists": 0,
+          "def_assists": 0,
+          "assists": 0,
+          "ult_earned": 7,
+          "ult_used": 6,
+          "accuracy_pct": 33.0,
+          "crit_accuracy_pct": 27.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "LBBD7",
+      "is_ai": true,
+      "score_contrib": 118,
+      "push_total": 147,
+      "contrib_ratio": 0.803,
+      "heroes": [
+        {
+          "hero": "索杰恩",
+          "sec": 516,
+          "solo_kills": 1,
+          "multikills": 0,
+          "elim": 35,
+          "death": 12,
+          "final_blow": 17,
+          "hero_dmg": 12167.0,
+          "healing": 0.0,
+          "dmg_taken": 6515.3,
+          "dmg_blocked": 0.0,
+          "heal_received": 2627.9,
+          "barrier_dmg": 0.0,
+          "off_assists": 0,
+          "def_assists": 0,
+          "assists": 0,
+          "ult_earned": 4,
+          "ult_used": 4,
+          "accuracy_pct": 53.0,
+          "crit_accuracy_pct": 35.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "Lengsa",
+      "is_ai": true,
+      "score_contrib": 141,
+      "push_total": 154,
+      "contrib_ratio": 0.916,
+      "heroes": [
+        {
+          "hero": "卢西奥",
+          "sec": 516,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 27,
+          "death": 11,
+          "final_blow": 6,
+          "hero_dmg": 4486.2,
+          "healing": 6591.9,
+          "dmg_taken": 6975.8,
+          "dmg_blocked": 0.0,
+          "heal_received": 3513.3,
+          "barrier_dmg": 0.0,
+          "off_assists": 6,
+          "def_assists": 21,
+          "assists": 27,
+          "ult_earned": 3,
+          "ult_used": 3,
+          "accuracy_pct": 30.0,
+          "crit_accuracy_pct": 25.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "Simple",
+      "is_ai": true,
+      "score_contrib": 133,
+      "push_total": 158,
+      "contrib_ratio": 0.842,
+      "heroes": [
+        {
+          "hero": "雾子",
+          "sec": 516,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 27,
+          "death": 11,
+          "final_blow": 7,
+          "hero_dmg": 7143.1,
+          "healing": 9033.9,
+          "dmg_taken": 6514.6,
+          "dmg_blocked": 0.0,
+          "heal_received": 2544.6,
+          "barrier_dmg": 0.0,
+          "off_assists": 4,
+          "def_assists": 30,
+          "assists": 34,
+          "ult_earned": 4,
+          "ult_used": 8,
+          "accuracy_pct": 56.0,
+          "crit_accuracy_pct": 33.0
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "time": "2026-12-17T01:53:40",
+    "commit": "ea746e0",
+    "dirty": false,
+    "app_sha": "29b8c50b"
+  },
+  "flow_summary": {
+    "max_lead_t1": 340,
+    "max_lead_t2": 272,
+    "lead_samples": {
+      "team1": 7,
+      "team2": 10,
+      "tied": 0
+    },
+    "total_contest_sec": 27,
+    "hero_swaps": []
+  }
+}
