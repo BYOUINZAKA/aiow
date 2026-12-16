@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """NGOW 对局日志全自动后台采集归档器（Windows 事件驱动版）。
 
-零交互、零轮询（0% 空载 CPU），仅归档原始日志文件（raw/*.txt）：
+零交互、零轮询（0% 空载 CPU），同步归档原始日志（raw/*.txt）与解析结构（parsed/*.json）：
 - 通过 Win32 AddClipboardFormatListener 注册内核级剪贴板事件（WM_CLIPBOARDUPDATE），
   平时完全休眠于 GetMessageW，仅在剪贴板变化瞬间唤醒；
 - 仅当「Overwatch.exe 在前台」且「剪贴板内容符合 [NGOW] 日志格式」时触发采集；
-- 按 [NGOW] 行内容 SHA-1 去重，保留原始文本并首行附带 # META 代码版本标记；
+- 按 [NGOW] 行内容 SHA-1 去重，保留原始文本并首行附带 # META 代码版本标记，同时写入解析后的 .json；
 - 若 app.ow 存在未提交改动，自动在 snapshots/ 保存 .patch 快照（按哈希去重）；
 - 采集成功播放提示音，无需切出游戏即可确认。
 """
@@ -15,6 +15,7 @@ from __future__ import annotations
 import argparse
 import ctypes
 import hashlib
+import json
 import re
 import subprocess
 import sys
@@ -30,6 +31,7 @@ REPO_ROOT = PROJECT_DIR.parent.parent
 APP_OW = PROJECT_DIR / "app.ow"
 LOGS_DIR = PROJECT_DIR / "match_logs"
 RAW_DIR = LOGS_DIR / "raw"
+PARSED_DIR = LOGS_DIR / "parsed"
 SNAPSHOTS_DIR = LOGS_DIR / "snapshots"
 
 if str(TOOLS_DIR) not in sys.path:
@@ -38,7 +40,7 @@ if str(TOOLS_DIR) not in sys.path:
 from parse_match_log import format_summary, parse_log  # noqa: E402
 
 NGOW_LINE_RE = re.compile(r"(\[NGOW\].+)$")
-MAP_RE = re.compile(r"\[NGOW\]\s*MATCH\s*\|[^|]*\bmap=([^|\r\n]+)")
+MAP_RE = re.compile(r"\[NGOW\]\s*(?:MATCH\s*\|[^|]*\bmap=|M\|)([^|\r\n]+)")
 INVALID_FILENAME_RE = re.compile(r'[<>:"/\\|?*\s]+')
 
 CF_UNICODETEXT = 13
@@ -215,9 +217,9 @@ def extract_ngow_lines(text: str) -> list[str]:
 
 
 def is_valid_match_log(ngow_lines: list[str]) -> bool:
-    return any(line.startswith("[NGOW] MATCH") for line in ngow_lines) and any(
-        line.startswith("[NGOW] PLAYER") for line in ngow_lines
-    )
+    has_match = any(line.startswith(("[NGOW] MATCH", "[NGOW] M|")) for line in ngow_lines)
+    has_player = any(line.startswith(("[NGOW] PLAYER", "[NGOW] P|")) for line in ngow_lines)
+    return has_match and has_player
 
 
 def log_digest(ngow_lines: list[str]) -> str:
@@ -277,23 +279,23 @@ def get_workspace_build_info() -> dict[str, Any]:
     return info
 
 
-def next_raw_path(map_name: str | None, now: datetime) -> Path:
+def next_log_stem(map_name: str | None, now: datetime) -> str:
     safe_map = INVALID_FILENAME_RE.sub("_", (map_name or "未知地图").strip()).strip("_") or "未知地图"
     base = f"{now.strftime('%Y-%m-%d_%H%M')}_{safe_map}"
-    candidate = RAW_DIR / f"{base}.txt"
+    stem = base
     idx = 2
-    while candidate.exists():
-        candidate = RAW_DIR / f"{base}_{idx}.txt"
+    while (RAW_DIR / f"{stem}.txt").exists() or (PARSED_DIR / f"{stem}.json").exists():
+        stem = f"{base}_{idx}"
         idx += 1
-    return candidate
+    return stem
 
 
-def archive_raw(
+def archive_match(
     raw_text: str,
     build_info: dict[str, Any],
     seen_digests: set[str],
     now: datetime | None = None,
-) -> tuple[Path, dict[str, Any]] | None:
+) -> tuple[Path, Path, dict[str, Any]] | None:
     ngow_lines = extract_ngow_lines(raw_text)
     if not is_valid_match_log(ngow_lines):
         return None
@@ -307,7 +309,10 @@ def archive_raw(
     map_name = m_map.group(1).strip() if m_map else None
 
     RAW_DIR.mkdir(parents=True, exist_ok=True)
-    raw_path = next_raw_path(map_name, now)
+    PARSED_DIR.mkdir(parents=True, exist_ok=True)
+    stem = next_log_stem(map_name, now)
+    raw_path = RAW_DIR / f"{stem}.txt"
+    parsed_path = PARSED_DIR / f"{stem}.json"
 
     meta_parts = [
         f"time={now.isoformat(timespec='seconds')}",
@@ -320,9 +325,28 @@ def archive_raw(
         meta_parts.append(f"patch={build_info['patch']}")
 
     content = f"# META | {' | '.join(meta_parts)}\n{raw_text.rstrip()}\n"
+    parsed = parse_log(content)
+
     raw_path.write_text(content, encoding="utf-8")
+    parsed_path.write_text(json.dumps(parsed, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     seen_digests.add(digest)
-    return raw_path, parse_log(raw_text)
+    return raw_path, parsed_path, parsed
+
+
+def backfill_parsed(overwrite: bool = False) -> tuple[int, int]:
+    if not RAW_DIR.exists():
+        return (0, 0)
+    PARSED_DIR.mkdir(parents=True, exist_ok=True)
+    created, skipped = 0, 0
+    for raw_path in sorted(RAW_DIR.glob("*.txt")):
+        parsed_path = PARSED_DIR / f"{raw_path.stem}.json"
+        if parsed_path.exists() and not overwrite:
+            skipped += 1
+            continue
+        parsed = parse_log(raw_path.read_text(encoding="utf-8", errors="ignore"))
+        parsed_path.write_text(json.dumps(parsed, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        created += 1
+    return (created, skipped)
 
 
 def run_event_watcher(target_exe: str, any_window: bool, quiet: bool, seen_digests: set[str]) -> int:
@@ -342,12 +366,12 @@ def run_event_watcher(target_exe: str, any_window: bool, quiet: bool, seen_diges
             if not quiet:
                 beep_duplicate()
             return
-        res = archive_raw(text, get_workspace_build_info(), seen_digests)
+        res = archive_match(text, get_workspace_build_info(), seen_digests)
         if res is not None:
-            raw_path, parsed = res
+            raw_path, _parsed_path, parsed = res
             if not quiet:
                 beep_success()
-            print(f"[{datetime.now().strftime('%H:%M:%S')}] 已归档 -> {raw_path.name}")
+            print(f"[{datetime.now().strftime('%H:%M:%S')}] 已归档 -> {raw_path.stem} (.txt/.json)")
             print(format_summary(parsed))
             print("-" * 50)
 
@@ -411,12 +435,18 @@ def run_event_watcher(target_exe: str, any_window: bool, quiet: bool, seen_diges
 
 
 def main() -> int:
-    ap = argparse.ArgumentParser(description="NGOW 对局日志全自动事件驱动归档（仅存原始 .txt）")
+    ap = argparse.ArgumentParser(description="NGOW 对局日志全自动事件驱动归档（raw/.txt + parsed/.json）")
     ap.add_argument("--any-window", action="store_true", help="不限制前台必须为 Overwatch.exe（调试用）")
     ap.add_argument("--process", default="overwatch.exe", help="前台进程名过滤（默认 overwatch.exe）")
     ap.add_argument("--quiet", action="store_true", help="采集成功时不播放提示音")
     ap.add_argument("--once", help="一次性归档指定文件（传 '-' 读 stdin，传 'clip' 读剪贴板）并退出")
+    ap.add_argument("--backfill", action="store_true", help="将 raw/*.txt 批量补齐解析为 parsed/*.json 并退出")
     args = ap.parse_args()
+
+    if args.backfill:
+        created, skipped = backfill_parsed(overwrite=False)
+        print(f"历史日志回填完成: 新建 {created} 份，已存在跳过 {skipped} 份。")
+        return 0
 
     seen_digests = load_existing_digests()
 
@@ -428,13 +458,13 @@ def main() -> int:
         else:
             raw = Path(args.once).read_text(encoding="utf-8")
 
-        res = archive_raw(raw, get_workspace_build_info(), seen_digests)
+        res = archive_match(raw, get_workspace_build_info(), seen_digests)
         if res is None:
             print("未检测到有效的 [NGOW] 对局日志，或该日志已归档过（去重跳过）。")
             return 1
-        raw_path, parsed = res
+        raw_path, parsed_path, parsed = res
         print(format_summary(parsed))
-        print(f"\n已归档原始文件: {raw_path}")
+        print(f"\n已归档:\n  RAW:    {raw_path}\n  PARSED: {parsed_path}")
         return 0
 
     if sys.platform != "win32":
@@ -442,10 +472,10 @@ def main() -> int:
         return 2
 
     build_info = get_workspace_build_info()
-    print("=== NGOW 对局日志自动采集器运行中（事件驱动惰性监听 · 仅存 raw/）===")
+    print("=== NGOW 对局日志自动采集器运行中（事件驱动惰性监听 · raw/ + parsed/）===")
     print(f"前台过滤: {'任意窗口' if args.any_window else args.process.lower()} | 已有历史归档: {len(seen_digests)} 局")
     print(f"当前代码: commit={build_info['commit']} | dirty={build_info['dirty']}")
-    print("进入游戏打完后，在查看器点「复制」即可自动保存至 raw/ 并响铃提示，按 Ctrl+C 退出。\n")
+    print("进入游戏打完后，在查看器点「复制」即可自动保存至 raw/ 与 parsed/ 并响铃提示，按 Ctrl+C 退出。\n")
 
     return run_event_watcher(args.process.lower(), args.any_window, args.quiet, seen_digests)
 

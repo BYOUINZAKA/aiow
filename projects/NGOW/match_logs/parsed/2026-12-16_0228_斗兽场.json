@@ -1,0 +1,405 @@
+{
+  "map": "斗兽场",
+  "obj": 0,
+  "duration": 392,
+  "score": {
+    "team1": 1002,
+    "team2": 265
+  },
+  "flow": [
+    {
+      "sec": 30,
+      "team1": 0,
+      "team2": 97,
+      "diff": -97,
+      "contest_sec": 0
+    },
+    {
+      "sec": 60,
+      "team1": 18,
+      "team2": 140,
+      "diff": -122,
+      "contest_sec": 0
+    },
+    {
+      "sec": 90,
+      "team1": 89,
+      "team2": 140,
+      "diff": -51,
+      "contest_sec": 0
+    },
+    {
+      "sec": 120,
+      "team1": 251,
+      "team2": 140,
+      "diff": 111,
+      "contest_sec": 0
+    },
+    {
+      "sec": 150,
+      "team1": 486,
+      "team2": 140,
+      "diff": 346,
+      "contest_sec": 0
+    },
+    {
+      "sec": 180,
+      "team1": 653,
+      "team2": 140,
+      "diff": 513,
+      "contest_sec": 0
+    },
+    {
+      "sec": 210,
+      "team1": 769,
+      "team2": 140,
+      "diff": 629,
+      "contest_sec": 0
+    },
+    {
+      "sec": 240,
+      "team1": 832,
+      "team2": 142,
+      "diff": 690,
+      "contest_sec": 2
+    },
+    {
+      "sec": 270,
+      "team1": 832,
+      "team2": 201,
+      "diff": 631,
+      "contest_sec": 3
+    },
+    {
+      "sec": 300,
+      "team1": 849,
+      "team2": 253,
+      "diff": 596,
+      "contest_sec": 0
+    },
+    {
+      "sec": 330,
+      "team1": 892,
+      "team2": 254,
+      "diff": 638,
+      "contest_sec": 4
+    },
+    {
+      "sec": 360,
+      "team1": 896,
+      "team2": 265,
+      "diff": 631,
+      "contest_sec": 6
+    }
+  ],
+  "players": [
+    {
+      "team": 1,
+      "name": "Kissshot",
+      "is_ai": false,
+      "score_contrib": 244,
+      "push_total": 222,
+      "contrib_ratio": 1.099,
+      "heroes": [
+        {
+          "hero": "D.Va",
+          "sec": 383,
+          "elim": 34,
+          "death": 1,
+          "final_blow": 19,
+          "solo_kills": 4,
+          "multikills": 0,
+          "hero_dmg": 10797.0,
+          "healing": 0.0,
+          "dmg_taken": 14161.2,
+          "dmg_blocked": 10347.6,
+          "heal_received": 10195.9,
+          "assists": 0,
+          "ult_earned": 3,
+          "ult_used": 3,
+          "accuracy_pct": 29.0,
+          "crit_accuracy_pct": 10.0
+        }
+      ]
+    },
+    {
+      "team": 1,
+      "name": "Youbi",
+      "is_ai": true,
+      "score_contrib": 181,
+      "push_total": 149,
+      "contrib_ratio": 1.215,
+      "heroes": [
+        {
+          "hero": "秩序之光",
+          "sec": 383,
+          "elim": 21,
+          "death": 5,
+          "final_blow": 9,
+          "solo_kills": 0,
+          "multikills": 0,
+          "hero_dmg": 3693.5,
+          "healing": 0.0,
+          "dmg_taken": 2835.2,
+          "dmg_blocked": 2641.0,
+          "heal_received": 1051.6,
+          "assists": 0,
+          "ult_earned": 2,
+          "ult_used": 1,
+          "accuracy_pct": 33.0,
+          "crit_accuracy_pct": 0.0
+        }
+      ]
+    },
+    {
+      "team": 1,
+      "name": "Quartz",
+      "is_ai": true,
+      "score_contrib": 177,
+      "push_total": 146,
+      "contrib_ratio": 1.212,
+      "heroes": [
+        {
+          "hero": "索杰恩",
+          "sec": 383,
+          "elim": 29,
+          "death": 5,
+          "final_blow": 10,
+          "solo_kills": 1,
+          "multikills": 0,
+          "hero_dmg": 7226.0,
+          "healing": 0.0,
+          "dmg_taken": 2724.2,
+          "dmg_blocked": 0.0,
+          "heal_received": 1365.0,
+          "assists": 0,
+          "ult_earned": 2,
+          "ult_used": 2,
+          "accuracy_pct": 52.0,
+          "crit_accuracy_pct": 24.0
+        }
+      ]
+    },
+    {
+      "team": 1,
+      "name": "Lukemino",
+      "is_ai": true,
+      "score_contrib": 210,
+      "push_total": 167,
+      "contrib_ratio": 1.257,
+      "heroes": [
+        {
+          "hero": "卢西奥",
+          "sec": 383,
+          "elim": 15,
+          "death": 4,
+          "final_blow": 3,
+          "solo_kills": 0,
+          "multikills": 0,
+          "hero_dmg": 3093.0,
+          "healing": 5295.4,
+          "dmg_taken": 4018.9,
+          "dmg_blocked": 0.0,
+          "heal_received": 2585.1,
+          "assists": 20,
+          "ult_earned": 2,
+          "ult_used": 2,
+          "accuracy_pct": 27.0,
+          "crit_accuracy_pct": 28.0
+        }
+      ]
+    },
+    {
+      "team": 1,
+      "name": "Landon",
+      "is_ai": true,
+      "score_contrib": 191,
+      "push_total": 154,
+      "contrib_ratio": 1.24,
+      "heroes": [
+        {
+          "hero": "雾子",
+          "sec": 383,
+          "elim": 16,
+          "death": 5,
+          "final_blow": 2,
+          "solo_kills": 0,
+          "multikills": 0,
+          "hero_dmg": 3153.5,
+          "healing": 6696.3,
+          "dmg_taken": 2483.5,
+          "dmg_blocked": 0.0,
+          "heal_received": 937.6,
+          "assists": 29,
+          "ult_earned": 2,
+          "ult_used": 4,
+          "accuracy_pct": 47.0,
+          "crit_accuracy_pct": 31.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "Hanbin",
+      "is_ai": true,
+      "score_contrib": 67,
+      "push_total": 115,
+      "contrib_ratio": 0.583,
+      "heroes": [
+        {
+          "hero": "渣客女王",
+          "sec": 383,
+          "elim": 13,
+          "death": 7,
+          "final_blow": 6,
+          "solo_kills": 0,
+          "multikills": 0,
+          "hero_dmg": 7045.1,
+          "healing": 795.9,
+          "dmg_taken": 9839.5,
+          "dmg_blocked": 0.0,
+          "heal_received": 3745.9,
+          "assists": 0,
+          "ult_earned": 2,
+          "ult_used": 1,
+          "accuracy_pct": 48.0,
+          "crit_accuracy_pct": 16.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "SeonJun",
+      "is_ai": true,
+      "score_contrib": 59,
+      "push_total": 99,
+      "contrib_ratio": 0.596,
+      "heroes": [
+        {
+          "hero": "死神",
+          "sec": 383,
+          "elim": 14,
+          "death": 9,
+          "final_blow": 6,
+          "solo_kills": 0,
+          "multikills": 0,
+          "hero_dmg": 7834.0,
+          "healing": 1411.4,
+          "dmg_taken": 5879.4,
+          "dmg_blocked": 0.0,
+          "heal_received": 2787.4,
+          "assists": 0,
+          "ult_earned": 3,
+          "ult_used": 3,
+          "accuracy_pct": 46.0,
+          "crit_accuracy_pct": 17.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "Shy",
+      "is_ai": true,
+      "score_contrib": 54,
+      "push_total": 90,
+      "contrib_ratio": 0.6,
+      "heroes": [
+        {
+          "hero": "索杰恩",
+          "sec": 383,
+          "elim": 6,
+          "death": 9,
+          "final_blow": 4,
+          "solo_kills": 0,
+          "multikills": 0,
+          "hero_dmg": 5438.1,
+          "healing": 0.0,
+          "dmg_taken": 4305.0,
+          "dmg_blocked": 0.0,
+          "heal_received": 1554.9,
+          "assists": 0,
+          "ult_earned": 2,
+          "ult_used": 1,
+          "accuracy_pct": 64.0,
+          "crit_accuracy_pct": 11.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "Lengsa",
+      "is_ai": true,
+      "score_contrib": 36,
+      "push_total": 83,
+      "contrib_ratio": 0.434,
+      "heroes": [
+        {
+          "hero": "卢西奥",
+          "sec": 383,
+          "elim": 9,
+          "death": 10,
+          "final_blow": 0,
+          "solo_kills": 1,
+          "multikills": 0,
+          "hero_dmg": 1769.5,
+          "healing": 3039.3,
+          "dmg_taken": 3543.7,
+          "dmg_blocked": 0.0,
+          "heal_received": 1112.5,
+          "assists": 8,
+          "ult_earned": 2,
+          "ult_used": 1,
+          "accuracy_pct": 27.0,
+          "crit_accuracy_pct": 6.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "Cjay",
+      "is_ai": true,
+      "score_contrib": 49,
+      "push_total": 81,
+      "contrib_ratio": 0.605,
+      "heroes": [
+        {
+          "hero": "雾子",
+          "sec": 383,
+          "elim": 11,
+          "death": 8,
+          "final_blow": 3,
+          "solo_kills": 0,
+          "multikills": 0,
+          "hero_dmg": 3553.7,
+          "healing": 3494.5,
+          "dmg_taken": 4396.3,
+          "dmg_blocked": 0.0,
+          "heal_received": 1969.1,
+          "assists": 6,
+          "ult_earned": 1,
+          "ult_used": 2,
+          "accuracy_pct": 64.0,
+          "crit_accuracy_pct": 26.0
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "time": "2026-12-16T02:28:05",
+    "commit": "6ca2667",
+    "dirty": true,
+    "app_sha": "b2798548",
+    "patch": "snapshots/b2798548.patch"
+  },
+  "flow_summary": {
+    "max_lead_t1": 690,
+    "max_lead_t2": 122,
+    "lead_samples": {
+      "team1": 9,
+      "team2": 3,
+      "tied": 0
+    },
+    "total_contest_sec": 15,
+    "hero_swaps": []
+  }
+}

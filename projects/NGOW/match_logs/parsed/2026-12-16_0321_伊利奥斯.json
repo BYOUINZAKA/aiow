@@ -1,0 +1,465 @@
+{
+  "map": "伊利奥斯",
+  "obj": 2,
+  "duration": 568,
+  "score": {
+    "team1": 789,
+    "team2": 252
+  },
+  "flow": [
+    {
+      "sec": 30,
+      "team1": 169,
+      "team2": 0,
+      "diff": 169,
+      "contest_sec": 0
+    },
+    {
+      "sec": 60,
+      "team1": 195,
+      "team2": 23,
+      "diff": 172,
+      "contest_sec": 2
+    },
+    {
+      "sec": 90,
+      "team1": 203,
+      "team2": 23,
+      "diff": 180,
+      "contest_sec": 24
+    },
+    {
+      "sec": 120,
+      "team1": 263,
+      "team2": 23,
+      "diff": 240,
+      "contest_sec": 0
+    },
+    {
+      "sec": 150,
+      "team1": 280,
+      "team2": 27,
+      "diff": 253,
+      "contest_sec": 11
+    },
+    {
+      "sec": 180,
+      "team1": 280,
+      "team2": 43,
+      "diff": 237,
+      "contest_sec": 14
+    },
+    {
+      "sec": 210,
+      "team1": 318,
+      "team2": 44,
+      "diff": 274,
+      "contest_sec": 1
+    },
+    {
+      "sec": 240,
+      "team1": 332,
+      "team2": 61,
+      "diff": 271,
+      "contest_sec": 2
+    },
+    {
+      "sec": 270,
+      "team1": 332,
+      "team2": 107,
+      "diff": 225,
+      "contest_sec": 7
+    },
+    {
+      "sec": 300,
+      "team1": 332,
+      "team2": 136,
+      "diff": 196,
+      "contest_sec": 2
+    },
+    {
+      "sec": 330,
+      "team1": 380,
+      "team2": 136,
+      "diff": 244,
+      "contest_sec": 0
+    },
+    {
+      "sec": 360,
+      "team1": 487,
+      "team2": 136,
+      "diff": 351,
+      "contest_sec": 0
+    },
+    {
+      "sec": 390,
+      "team1": 504,
+      "team2": 145,
+      "diff": 359,
+      "contest_sec": 0
+    },
+    {
+      "sec": 420,
+      "team1": 549,
+      "team2": 147,
+      "diff": 402,
+      "contest_sec": 15
+    },
+    {
+      "sec": 450,
+      "team1": 692,
+      "team2": 147,
+      "diff": 545,
+      "contest_sec": 0
+    },
+    {
+      "sec": 480,
+      "team1": 758,
+      "team2": 149,
+      "diff": 609,
+      "contest_sec": 0
+    },
+    {
+      "sec": 510,
+      "team1": 758,
+      "team2": 208,
+      "diff": 550,
+      "contest_sec": 5
+    },
+    {
+      "sec": 540,
+      "team1": 758,
+      "team2": 252,
+      "diff": 506,
+      "contest_sec": 0
+    }
+  ],
+  "players": [
+    {
+      "team": 1,
+      "name": "Kissshot",
+      "is_ai": false,
+      "score_contrib": 149,
+      "push_total": 214,
+      "contrib_ratio": 0.696,
+      "heroes": [
+        {
+          "hero": "猎空",
+          "sec": 261,
+          "elim": 12,
+          "death": 5,
+          "final_blow": 5,
+          "solo_kills": 2,
+          "multikills": 3,
+          "hero_dmg": 5349.4,
+          "healing": 471.7,
+          "dmg_taken": 3325.0,
+          "dmg_blocked": 0.0,
+          "heal_received": 1156.5,
+          "assists": 0,
+          "ult_earned": 4,
+          "ult_used": 3,
+          "accuracy_pct": 29.0,
+          "crit_accuracy_pct": 9.0
+        },
+        {
+          "hero": "死神",
+          "sec": 294,
+          "elim": 17,
+          "death": 7,
+          "final_blow": 9,
+          "solo_kills": 1,
+          "multikills": 3,
+          "hero_dmg": 6031.3,
+          "healing": 692.0,
+          "dmg_taken": 4430.0,
+          "dmg_blocked": 0.0,
+          "heal_received": 2197.9,
+          "assists": 0,
+          "ult_earned": 3,
+          "ult_used": 2,
+          "accuracy_pct": 31.0,
+          "crit_accuracy_pct": 8.0
+        }
+      ]
+    },
+    {
+      "team": 1,
+      "name": "BERNAR",
+      "is_ai": true,
+      "score_contrib": 167,
+      "push_total": 208,
+      "contrib_ratio": 0.803,
+      "heroes": [
+        {
+          "hero": "查莉娅",
+          "sec": 555,
+          "elim": 32,
+          "death": 7,
+          "final_blow": 9,
+          "solo_kills": 2,
+          "multikills": 0,
+          "hero_dmg": 10774.3,
+          "healing": 0.0,
+          "dmg_taken": 12613.5,
+          "dmg_blocked": 5299.1,
+          "heal_received": 8000.1,
+          "assists": 24,
+          "ult_earned": 4,
+          "ult_used": 4,
+          "accuracy_pct": 49.0,
+          "crit_accuracy_pct": 0.0
+        }
+      ]
+    },
+    {
+      "team": 1,
+      "name": "LBBD7",
+      "is_ai": true,
+      "score_contrib": 188,
+      "push_total": 206,
+      "contrib_ratio": 0.913,
+      "heroes": [
+        {
+          "hero": "索杰恩",
+          "sec": 555,
+          "elim": 33,
+          "death": 8,
+          "final_blow": 19,
+          "solo_kills": 2,
+          "multikills": 0,
+          "hero_dmg": 8903.4,
+          "healing": 0.0,
+          "dmg_taken": 4442.5,
+          "dmg_blocked": 0.0,
+          "heal_received": 2054.7,
+          "assists": 0,
+          "ult_earned": 3,
+          "ult_used": 3,
+          "accuracy_pct": 49.0,
+          "crit_accuracy_pct": 31.0
+        }
+      ]
+    },
+    {
+      "team": 1,
+      "name": "CH0R0NG",
+      "is_ai": true,
+      "score_contrib": 121,
+      "push_total": 167,
+      "contrib_ratio": 0.725,
+      "heroes": [
+        {
+          "hero": "卢西奥",
+          "sec": 555,
+          "elim": 17,
+          "death": 11,
+          "final_blow": 3,
+          "solo_kills": 0,
+          "multikills": 0,
+          "hero_dmg": 3620.8,
+          "healing": 5256.5,
+          "dmg_taken": 5774.1,
+          "dmg_blocked": 0.0,
+          "heal_received": 2615.8,
+          "assists": 16,
+          "ult_earned": 2,
+          "ult_used": 2,
+          "accuracy_pct": 29.0,
+          "crit_accuracy_pct": 25.0
+        }
+      ]
+    },
+    {
+      "team": 1,
+      "name": "UltraViolet",
+      "is_ai": true,
+      "score_contrib": 164,
+      "push_total": 197,
+      "contrib_ratio": 0.832,
+      "heroes": [
+        {
+          "hero": "雾子",
+          "sec": 555,
+          "elim": 22,
+          "death": 8,
+          "final_blow": 7,
+          "solo_kills": 0,
+          "multikills": 0,
+          "hero_dmg": 6786.6,
+          "healing": 7506.1,
+          "dmg_taken": 5904.3,
+          "dmg_blocked": 0.0,
+          "heal_received": 3195.4,
+          "assists": 25,
+          "ult_earned": 3,
+          "ult_used": 6,
+          "accuracy_pct": 51.0,
+          "crit_accuracy_pct": 31.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "KNIFE",
+      "is_ai": true,
+      "score_contrib": 62,
+      "push_total": 164,
+      "contrib_ratio": 0.378,
+      "heroes": [
+        {
+          "hero": "猎空",
+          "sec": 555,
+          "elim": 27,
+          "death": 8,
+          "final_blow": 10,
+          "solo_kills": 2,
+          "multikills": 0,
+          "hero_dmg": 8894.2,
+          "healing": 1197.0,
+          "dmg_taken": 5769.0,
+          "dmg_blocked": 0.0,
+          "heal_received": 1952.5,
+          "assists": 0,
+          "ult_earned": 4,
+          "ult_used": 4,
+          "accuracy_pct": 37.0,
+          "crit_accuracy_pct": 31.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "Fate",
+      "is_ai": true,
+      "score_contrib": 59,
+      "push_total": 153,
+      "contrib_ratio": 0.386,
+      "heroes": [
+        {
+          "hero": "温斯顿",
+          "sec": 555,
+          "elim": 18,
+          "death": 10,
+          "final_blow": 3,
+          "solo_kills": 0,
+          "multikills": 0,
+          "hero_dmg": 8355.1,
+          "healing": 0.0,
+          "dmg_taken": 16985.1,
+          "dmg_blocked": 7778.0,
+          "heal_received": 5450.4,
+          "assists": 0,
+          "ult_earned": 3,
+          "ult_used": 3,
+          "accuracy_pct": 28.0,
+          "crit_accuracy_pct": 0.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "TR33",
+      "is_ai": true,
+      "score_contrib": 40,
+      "push_total": 149,
+      "contrib_ratio": 0.268,
+      "heroes": [
+        {
+          "hero": "索杰恩",
+          "sec": 555,
+          "elim": 23,
+          "death": 12,
+          "final_blow": 13,
+          "solo_kills": 4,
+          "multikills": 0,
+          "hero_dmg": 8414.2,
+          "healing": 0.0,
+          "dmg_taken": 6060.5,
+          "dmg_blocked": 0.0,
+          "heal_received": 2518.0,
+          "assists": 0,
+          "ult_earned": 3,
+          "ult_used": 3,
+          "accuracy_pct": 43.0,
+          "crit_accuracy_pct": 29.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "LeeSooMin",
+      "is_ai": true,
+      "score_contrib": 44,
+      "push_total": 126,
+      "contrib_ratio": 0.349,
+      "heroes": [
+        {
+          "hero": "卢西奥",
+          "sec": 555,
+          "elim": 13,
+          "death": 13,
+          "final_blow": 4,
+          "solo_kills": 0,
+          "multikills": 0,
+          "hero_dmg": 3517.4,
+          "healing": 6355.3,
+          "dmg_taken": 6660.0,
+          "dmg_blocked": 0.0,
+          "heal_received": 3455.5,
+          "assists": 17,
+          "ult_earned": 3,
+          "ult_used": 2,
+          "accuracy_pct": 26.0,
+          "crit_accuracy_pct": 28.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "Maka",
+      "is_ai": true,
+      "score_contrib": 47,
+      "push_total": 140,
+      "contrib_ratio": 0.336,
+      "heroes": [
+        {
+          "hero": "雾子",
+          "sec": 555,
+          "elim": 23,
+          "death": 11,
+          "final_blow": 16,
+          "solo_kills": 0,
+          "multikills": 0,
+          "hero_dmg": 7227.9,
+          "healing": 6510.1,
+          "dmg_taken": 6616.1,
+          "dmg_blocked": 0.0,
+          "heal_received": 2913.9,
+          "assists": 18,
+          "ult_earned": 3,
+          "ult_used": 4,
+          "accuracy_pct": 51.0,
+          "crit_accuracy_pct": 40.0
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "time": "2026-12-16T03:21:49",
+    "commit": "b7098e5",
+    "dirty": false,
+    "app_sha": "0f38a701"
+  },
+  "flow_summary": {
+    "max_lead_t1": 609,
+    "max_lead_t2": 0,
+    "lead_samples": {
+      "team1": 18,
+      "team2": 0,
+      "tied": 0
+    },
+    "total_contest_sec": 83,
+    "hero_swaps": []
+  }
+}
