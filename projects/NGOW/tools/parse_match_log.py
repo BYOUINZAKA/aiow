@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
-"""NGOW 对局查看器日志解析器（[NGOW] MATCH / FLOW / PLAYER / HERO / STAT / STAT2）。"""
+"""NGOW 对局查看器日志解析器。
+
+同时兼容：
+- 新版紧凑格式（[NGOW] F / N / M / P / H / S / S2）
+- 旧版键值格式（[NGOW] MATCH / FLOW / PLAYER / HERO / STAT / STAT2）
+"""
 
 from __future__ import annotations
 
@@ -12,6 +17,10 @@ from typing import Any
 
 LINE_RE = re.compile(r"\[NGOW\]\s*(\w+)\s*\|\s*(.+)$")
 VEC_RE = re.compile(r"^\(\s*(-?\d+(?:\.\d+)?)\s*,\s*(-?\d+(?:\.\d+)?)\s*,\s*(-?\d+(?:\.\d+)?)\s*\)$")
+SNAP_RE = re.compile(
+    r"^(.+):([^:(]+)\(\s*(-?\d+(?:\.\d+)?)\s*,\s*(-?\d+(?:\.\d+)?)\s*,\s*(-?\d+(?:\.\d+)?)\s*\)$"
+)
+META_RE = re.compile(r"^#\s*META\s*\|\s*(.+)$")
 
 
 def _num(val: str | None, default: float = 0.0) -> float:
@@ -27,6 +36,13 @@ def _int(val: str | None, default: int = 0) -> int:
     return int(round(_num(val, float(default))))
 
 
+def _vec(seg: str) -> tuple[float, float, float] | None:
+    vm = VEC_RE.match(seg.strip())
+    if not vm:
+        return None
+    return (_num(vm.group(1)), _num(vm.group(2)), _num(vm.group(3)))
+
+
 def _kv(body: str) -> dict[str, str]:
     out: dict[str, str] = {}
     for seg in body.split("|"):
@@ -36,23 +52,66 @@ def _kv(body: str) -> dict[str, str]:
     return out
 
 
+def _detect_swaps(flow: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    last_hero: dict[str, str] = {}
+    swaps: list[dict[str, Any]] = []
+    for pt in flow:
+        for s in pt.get("snap") or []:
+            name, hero = s["name"], s["hero"]
+            prev = last_hero.get(name)
+            if prev is not None and prev != hero:
+                swaps.append({"sec": pt["sec"], "name": name, "from": prev, "to": hero})
+            last_hero[name] = hero
+    return swaps
+
+
 def parse_log(text: str) -> dict[str, Any]:
-    match: dict[str, Any] = {"map": None, "obj": 0, "duration": 0, "score": {"team1": 0, "team2": 0}, "flow": [], "players": []}
+    match: dict[str, Any] = {
+        "map": None,
+        "obj": 0,
+        "duration": 0,
+        "score": {"team1": 0, "team2": 0},
+        "flow": [],
+        "players": [],
+    }
     cur_p: dict[str, Any] | None = None
     cur_h: dict[str, Any] | None = None
 
     for raw in text.splitlines():
-        m = LINE_RE.search(raw.strip())
+        stripped = raw.strip()
+        if not stripped:
+            continue
+        meta_m = META_RE.match(stripped)
+        if meta_m:
+            mkv = _kv(meta_m.group(1))
+            meta_obj: dict[str, Any] = {}
+            if "time" in mkv:
+                meta_obj["time"] = mkv["time"]
+            if "commit" in mkv:
+                meta_obj["commit"] = mkv["commit"]
+            if "dirty" in mkv:
+                meta_obj["dirty"] = mkv["dirty"].lower() in ("true", "1", "yes")
+            if "app_sha" in mkv:
+                meta_obj["app_sha"] = mkv["app_sha"]
+            if "patch" in mkv:
+                meta_obj["patch"] = mkv["patch"]
+            if meta_obj:
+                match["meta"] = meta_obj
+            continue
+
+        m = LINE_RE.search(stripped)
         if not m:
             continue
         tag, body = m.group(1).upper(), m.group(2)
+        parts = [seg.strip() for seg in body.split("|")]
 
+        # --- 30s 走势与全员快照 ---
         if tag == "FLOW":
-            for seg in body.split("|"):
-                vm = VEC_RE.match(seg.strip())
-                if not vm:
+            for seg in parts:
+                v = _vec(seg)
+                if not v:
                     continue
-                s1, s2, contest = _int(vm.group(1)), _int(vm.group(2)), _int(vm.group(3))
+                s1, s2, contest = int(round(v[0])), int(round(v[1])), int(round(v[2]))
                 sec = (len(match["flow"]) + 1) * 30
                 match["flow"].append({
                     "sec": sec,
@@ -63,6 +122,107 @@ def parse_log(text: str) -> dict[str, Any]:
                 })
             continue
 
+        if tag == "F" and len(parts) >= 3:
+            s1, s2, contest = _int(parts[0]), _int(parts[1]), _int(parts[2])
+            sec = (len(match["flow"]) + 1) * 30
+            match["flow"].append({
+                "sec": sec,
+                "team1": s1,
+                "team2": s2,
+                "diff": s1 - s2,
+                "contest_sec": contest,
+                "snap": [],
+            })
+            continue
+
+        if tag == "N" and match["flow"]:
+            snap_list = match["flow"][-1].setdefault("snap", [])
+            for seg in parts:
+                sm = SNAP_RE.match(seg)
+                if not sm:
+                    continue
+                snap_list.append({
+                    "name": sm.group(1).strip(),
+                    "hero": sm.group(2).strip(),
+                    "elim": _int(sm.group(3)),
+                    "assists": _int(sm.group(4)),
+                    "death": _int(sm.group(5)),
+                })
+            continue
+
+        # --- 新版紧凑终局格式（M / P / H / S / S2）---
+        if tag == "M" and len(parts) >= 3:
+            v1, v2 = _vec(parts[1]), _vec(parts[2])
+            match["map"] = parts[0]
+            if v1:
+                match["obj"] = int(round(v1[0]))
+                match["duration"] = int(round(v1[1]))
+            if v2:
+                match["score"] = {"team1": int(round(v2[0])), "team2": int(round(v2[1]))}
+            continue
+
+        if tag == "P" and len(parts) >= 3:
+            v1, v2 = _vec(parts[1]), _vec(parts[2])
+            team = int(round(v1[0])) if v1 else 0
+            is_ai = bool(round(v1[1])) if v1 else False
+            contrib = int(round(v2[0])) if v2 else 0
+            push = int(round(v2[1])) if v2 else 0
+            cur_p = {
+                "team": team,
+                "name": parts[0],
+                "is_ai": is_ai,
+                "score_contrib": contrib,
+                "push_total": push,
+                "contrib_ratio": round(contrib / push, 3) if push > 0 else 0.0,
+                "heroes": [],
+            }
+            cur_h = None
+            match["players"].append(cur_p)
+            continue
+
+        if tag == "H" and cur_p is not None and len(parts) >= 3:
+            v1, v2 = _vec(parts[1]), _vec(parts[2])
+            cur_h = {
+                "hero": parts[0],
+                "sec": int(round(v1[0])) if v1 else 0,
+                "solo_kills": int(round(v1[1])) if v1 else 0,
+                "multikills": int(round(v1[2])) if v1 else 0,
+                "elim": int(round(v2[0])) if v2 else 0,
+                "death": int(round(v2[1])) if v2 else 0,
+                "final_blow": int(round(v2[2])) if v2 else 0,
+            }
+            cur_p["heroes"].append(cur_h)
+            continue
+
+        if tag == "S" and cur_h is not None and len(parts) >= 3:
+            v1, v2, v3 = _vec(parts[0]), _vec(parts[1]), _vec(parts[2])
+            if v1:
+                cur_h["hero_dmg"] = round(v1[0], 1)
+                cur_h["healing"] = round(v1[1], 1)
+                cur_h["dmg_taken"] = round(v1[2], 1)
+            if v2:
+                cur_h["dmg_blocked"] = round(v2[0], 1)
+                cur_h["heal_received"] = round(v2[1], 1)
+                cur_h["barrier_dmg"] = round(v2[2], 1)
+            if v3:
+                off_a, def_a = int(round(v3[0])), int(round(v3[1]))
+                cur_h["off_assists"] = off_a
+                cur_h["def_assists"] = def_a
+                cur_h["assists"] = off_a + def_a
+            continue
+
+        if tag == "S2" and cur_h is not None and len(parts) >= 3:
+            v1 = _vec(parts[0])
+            acc = _num(parts[1])
+            crit = _num(parts[2])
+            if v1:
+                cur_h["ult_earned"] = int(round(v1[0]))
+                cur_h["ult_used"] = int(round(v1[1]))
+            cur_h["accuracy_pct"] = round(acc * 100 if 0 < acc <= 1.0 else acc, 1)
+            cur_h["crit_accuracy_pct"] = round(crit * 100 if 0 < crit <= 1.0 else crit, 1)
+            continue
+
+        # --- 旧版键值格式（MATCH / PLAYER / HERO / STAT / STAT2）---
         kv = _kv(body)
 
         if tag == "MATCH":
@@ -120,6 +280,7 @@ def parse_log(text: str) -> dict[str, Any]:
 
     if match["flow"]:
         diffs = [pt["diff"] for pt in match["flow"]]
+        swaps = _detect_swaps(match["flow"])
         match["flow_summary"] = {
             "max_lead_t1": max(0, max(diffs)),
             "max_lead_t2": max(0, -min(diffs)),
@@ -129,6 +290,7 @@ def parse_log(text: str) -> dict[str, Any]:
                 "tied": sum(1 for d in diffs if d == 0),
             },
             "total_contest_sec": sum(pt["contest_sec"] for pt in match["flow"]),
+            "hero_swaps": swaps,
         }
 
     return match
@@ -146,6 +308,9 @@ def format_summary(match: dict[str, Any]) -> str:
             f"领跑节点(队1/队2/平)={fs['lead_samples']['team1']}/{fs['lead_samples']['team2']}/{fs['lead_samples']['tied']} | "
             f"采样争夺累计={fs['total_contest_sec']}s"
         )
+        if fs.get("hero_swaps"):
+            swap_txt = "、".join(f"{sw['sec']}s {sw['name']}({sw['from']}→{sw['to']})" for sw in fs["hero_swaps"])
+            lines.append(f"换英雄节点: {swap_txt}")
     lines.append("")
     for team in (1, 2):
         lines.append(f"=== 队伍 {team} ===")
@@ -155,10 +320,16 @@ def format_summary(match: dict[str, Any]) -> str:
                 f"  [{role}] {p['name']} | 实际贡献={p['score_contrib']} | 推进累计={p['push_total']} (转化={p['contrib_ratio']:.2f})"
             )
             for h in p["heroes"]:
+                ast_str = (
+                    f"助={h['off_assists']}+{h['def_assists']}"
+                    if "off_assists" in h
+                    else f"助={h.get('assists', 0)}"
+                )
+                bar_str = f" 破盾={h['barrier_dmg']:.0f}" if "barrier_dmg" in h else ""
                 lines.append(
                     f"      - {h['hero']} ({h['sec']}s): "
-                    f"K/D={h.get('elim',0)}/{h.get('death',0)} (FB={h.get('final_blow',0)}, 单={h.get('solo_kills',0)}, 多={h.get('multikills',0)}, 助={h.get('assists',0)}) | "
-                    f"伤={h.get('hero_dmg',0):.0f} 疗={h.get('healing',0):.0f} 承={h.get('dmg_taken',0):.0f} "
+                    f"K/D={h.get('elim',0)}/{h.get('death',0)} (FB={h.get('final_blow',0)}, 单={h.get('solo_kills',0)}, 多={h.get('multikills',0)}, {ast_str}) | "
+                    f"伤={h.get('hero_dmg',0):.0f}{bar_str} 疗={h.get('healing',0):.0f} 承={h.get('dmg_taken',0):.0f} "
                     f"挡={h.get('dmg_blocked',0):.0f} 受疗={h.get('heal_received',0):.0f} | "
                     f"大={h.get('ult_used',0)}/{h.get('ult_earned',0)} 命={h.get('accuracy_pct',0):.1f}% 暴={h.get('crit_accuracy_pct',0):.1f}%"
                 )
