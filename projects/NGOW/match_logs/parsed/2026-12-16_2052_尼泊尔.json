@@ -1,0 +1,1457 @@
+{
+  "map": "尼泊尔",
+  "obj": 2,
+  "duration": 449,
+  "score": {
+    "team1": 500,
+    "team2": 1003
+  },
+  "flow": [
+    {
+      "sec": 30,
+      "team1": 0,
+      "team2": 137,
+      "diff": -137,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "UltraViolet",
+          "hero": "禅雅塔",
+          "elim": 1,
+          "assists": 1,
+          "death": 2
+        },
+        {
+          "name": "Kellex",
+          "hero": "布丽吉塔",
+          "elim": 1,
+          "assists": 2,
+          "death": 2
+        },
+        {
+          "name": "KNIFE",
+          "hero": "卡西迪",
+          "elim": 2,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "ZEST",
+          "hero": "源氏",
+          "elim": 1,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "Fearless",
+          "hero": "奥丽莎",
+          "elim": 1,
+          "assists": 1,
+          "death": 1
+        },
+        {
+          "name": "Kissshot",
+          "hero": "索杰恩",
+          "elim": 7,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "shu",
+          "hero": "雾子",
+          "elim": 5,
+          "assists": 5,
+          "death": 0
+        },
+        {
+          "name": "Mewtwo",
+          "hero": "卢西奥",
+          "elim": 7,
+          "assists": 8,
+          "death": 0
+        },
+        {
+          "name": "Striker",
+          "hero": "死神",
+          "elim": 2,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "Sunzo",
+          "hero": "渣客女王",
+          "elim": 7,
+          "assists": 0,
+          "death": 0
+        }
+      ]
+    },
+    {
+      "sec": 60,
+      "team1": 18,
+      "team2": 213,
+      "diff": -195,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "UltraViolet",
+          "hero": "禅雅塔",
+          "elim": 5,
+          "assists": 5,
+          "death": 2
+        },
+        {
+          "name": "Kellex",
+          "hero": "布丽吉塔",
+          "elim": 4,
+          "assists": 8,
+          "death": 2
+        },
+        {
+          "name": "KNIFE",
+          "hero": "卡西迪",
+          "elim": 4,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "ZEST",
+          "hero": "源氏",
+          "elim": 4,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "Fearless",
+          "hero": "奥丽莎",
+          "elim": 1,
+          "assists": 1,
+          "death": 2
+        },
+        {
+          "name": "Kissshot",
+          "hero": "索杰恩",
+          "elim": 7,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "shu",
+          "hero": "雾子",
+          "elim": 7,
+          "assists": 7,
+          "death": 1
+        },
+        {
+          "name": "Mewtwo",
+          "hero": "卢西奥",
+          "elim": 9,
+          "assists": 11,
+          "death": 1
+        },
+        {
+          "name": "Striker",
+          "hero": "死神",
+          "elim": 4,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "Sunzo",
+          "hero": "渣客女王",
+          "elim": 9,
+          "assists": 0,
+          "death": 1
+        }
+      ]
+    },
+    {
+      "sec": 90,
+      "team1": 148,
+      "team2": 213,
+      "diff": -65,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "UltraViolet",
+          "hero": "禅雅塔",
+          "elim": 8,
+          "assists": 13,
+          "death": 3
+        },
+        {
+          "name": "Kellex",
+          "hero": "布丽吉塔",
+          "elim": 5,
+          "assists": 11,
+          "death": 2
+        },
+        {
+          "name": "KNIFE",
+          "hero": "卡西迪",
+          "elim": 6,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "ZEST",
+          "hero": "源氏",
+          "elim": 7,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "Fearless",
+          "hero": "奥丽莎",
+          "elim": 3,
+          "assists": 1,
+          "death": 3
+        },
+        {
+          "name": "Kissshot",
+          "hero": "索杰恩",
+          "elim": 9,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "shu",
+          "hero": "雾子",
+          "elim": 7,
+          "assists": 8,
+          "death": 2
+        },
+        {
+          "name": "Mewtwo",
+          "hero": "卢西奥",
+          "elim": 9,
+          "assists": 13,
+          "death": 2
+        },
+        {
+          "name": "Striker",
+          "hero": "死神",
+          "elim": 4,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "Sunzo",
+          "hero": "渣客女王",
+          "elim": 10,
+          "assists": 0,
+          "death": 1
+        }
+      ]
+    },
+    {
+      "sec": 120,
+      "team1": 162,
+      "team2": 253,
+      "diff": -91,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "UltraViolet",
+          "hero": "禅雅塔",
+          "elim": 8,
+          "assists": 13,
+          "death": 3
+        },
+        {
+          "name": "Kellex",
+          "hero": "布丽吉塔",
+          "elim": 5,
+          "assists": 11,
+          "death": 3
+        },
+        {
+          "name": "KNIFE",
+          "hero": "卡西迪",
+          "elim": 6,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "ZEST",
+          "hero": "源氏",
+          "elim": 7,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "Fearless",
+          "hero": "奥丽莎",
+          "elim": 3,
+          "assists": 1,
+          "death": 3
+        },
+        {
+          "name": "Kissshot",
+          "hero": "索杰恩",
+          "elim": 12,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "shu",
+          "hero": "雾子",
+          "elim": 8,
+          "assists": 9,
+          "death": 2
+        },
+        {
+          "name": "Mewtwo",
+          "hero": "卢西奥",
+          "elim": 11,
+          "assists": 16,
+          "death": 2
+        },
+        {
+          "name": "Striker",
+          "hero": "死神",
+          "elim": 7,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "Sunzo",
+          "hero": "渣客女王",
+          "elim": 12,
+          "assists": 0,
+          "death": 1
+        }
+      ]
+    },
+    {
+      "sec": 150,
+      "team1": 162,
+      "team2": 359,
+      "diff": -197,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "UltraViolet",
+          "hero": "禅雅塔",
+          "elim": 10,
+          "assists": 16,
+          "death": 5
+        },
+        {
+          "name": "Kellex",
+          "hero": "布丽吉塔",
+          "elim": 6,
+          "assists": 14,
+          "death": 4
+        },
+        {
+          "name": "KNIFE",
+          "hero": "卡西迪",
+          "elim": 7,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "ZEST",
+          "hero": "源氏",
+          "elim": 8,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "Fearless",
+          "hero": "奥丽莎",
+          "elim": 5,
+          "assists": 2,
+          "death": 4
+        },
+        {
+          "name": "Kissshot",
+          "hero": "索杰恩",
+          "elim": 17,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "shu",
+          "hero": "雾子",
+          "elim": 9,
+          "assists": 15,
+          "death": 3
+        },
+        {
+          "name": "Mewtwo",
+          "hero": "卢西奥",
+          "elim": 14,
+          "assists": 20,
+          "death": 2
+        },
+        {
+          "name": "Striker",
+          "hero": "死神",
+          "elim": 13,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "Sunzo",
+          "hero": "渣客女王",
+          "elim": 16,
+          "assists": 0,
+          "death": 1
+        }
+      ]
+    },
+    {
+      "sec": 180,
+      "team1": 173,
+      "team2": 393,
+      "diff": -220,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "UltraViolet",
+          "hero": "禅雅塔",
+          "elim": 12,
+          "assists": 18,
+          "death": 5
+        },
+        {
+          "name": "Kellex",
+          "hero": "布丽吉塔",
+          "elim": 8,
+          "assists": 18,
+          "death": 5
+        },
+        {
+          "name": "KNIFE",
+          "hero": "卡西迪",
+          "elim": 10,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "ZEST",
+          "hero": "源氏",
+          "elim": 11,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "Fearless",
+          "hero": "奥丽莎",
+          "elim": 7,
+          "assists": 2,
+          "death": 5
+        },
+        {
+          "name": "Kissshot",
+          "hero": "索杰恩",
+          "elim": 19,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "shu",
+          "hero": "雾子",
+          "elim": 10,
+          "assists": 16,
+          "death": 4
+        },
+        {
+          "name": "Mewtwo",
+          "hero": "卢西奥",
+          "elim": 14,
+          "assists": 20,
+          "death": 3
+        },
+        {
+          "name": "Striker",
+          "hero": "死神",
+          "elim": 13,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "Sunzo",
+          "hero": "渣客女王",
+          "elim": 17,
+          "assists": 0,
+          "death": 2
+        }
+      ]
+    },
+    {
+      "sec": 210,
+      "team1": 291,
+      "team2": 393,
+      "diff": -102,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "UltraViolet",
+          "hero": "禅雅塔",
+          "elim": 18,
+          "assists": 22,
+          "death": 5
+        },
+        {
+          "name": "Kellex",
+          "hero": "布丽吉塔",
+          "elim": 12,
+          "assists": 26,
+          "death": 5
+        },
+        {
+          "name": "KNIFE",
+          "hero": "卡西迪",
+          "elim": 13,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "ZEST",
+          "hero": "源氏",
+          "elim": 13,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "Fearless",
+          "hero": "奥丽莎",
+          "elim": 8,
+          "assists": 2,
+          "death": 5
+        },
+        {
+          "name": "Kissshot",
+          "hero": "索杰恩",
+          "elim": 20,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "shu",
+          "hero": "雾子",
+          "elim": 11,
+          "assists": 16,
+          "death": 5
+        },
+        {
+          "name": "Mewtwo",
+          "hero": "卢西奥",
+          "elim": 14,
+          "assists": 20,
+          "death": 5
+        },
+        {
+          "name": "Striker",
+          "hero": "死神",
+          "elim": 13,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "Sunzo",
+          "hero": "渣客女王",
+          "elim": 18,
+          "assists": 0,
+          "death": 3
+        }
+      ]
+    },
+    {
+      "sec": 240,
+      "team1": 464,
+      "team2": 393,
+      "diff": 71,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "UltraViolet",
+          "hero": "禅雅塔",
+          "elim": 19,
+          "assists": 24,
+          "death": 6
+        },
+        {
+          "name": "Kellex",
+          "hero": "布丽吉塔",
+          "elim": 13,
+          "assists": 28,
+          "death": 6
+        },
+        {
+          "name": "KNIFE",
+          "hero": "卡西迪",
+          "elim": 14,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "ZEST",
+          "hero": "源氏",
+          "elim": 14,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "Fearless",
+          "hero": "奥丽莎",
+          "elim": 9,
+          "assists": 3,
+          "death": 5
+        },
+        {
+          "name": "Kissshot",
+          "hero": "索杰恩",
+          "elim": 22,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "shu",
+          "hero": "雾子",
+          "elim": 12,
+          "assists": 18,
+          "death": 6
+        },
+        {
+          "name": "Mewtwo",
+          "hero": "卢西奥",
+          "elim": 16,
+          "assists": 22,
+          "death": 5
+        },
+        {
+          "name": "Striker",
+          "hero": "死神",
+          "elim": 14,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "Sunzo",
+          "hero": "渣客女王",
+          "elim": 20,
+          "assists": 0,
+          "death": 3
+        }
+      ]
+    },
+    {
+      "sec": 270,
+      "team1": 468,
+      "team2": 448,
+      "diff": 20,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "UltraViolet",
+          "hero": "禅雅塔",
+          "elim": 19,
+          "assists": 24,
+          "death": 7
+        },
+        {
+          "name": "Kellex",
+          "hero": "布丽吉塔",
+          "elim": 13,
+          "assists": 28,
+          "death": 7
+        },
+        {
+          "name": "KNIFE",
+          "hero": "卡西迪",
+          "elim": 14,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "ZEST",
+          "hero": "源氏",
+          "elim": 14,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "Fearless",
+          "hero": "奥丽莎",
+          "elim": 9,
+          "assists": 3,
+          "death": 6
+        },
+        {
+          "name": "Kissshot",
+          "hero": "索杰恩",
+          "elim": 26,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "shu",
+          "hero": "雾子",
+          "elim": 12,
+          "assists": 21,
+          "death": 6
+        },
+        {
+          "name": "Mewtwo",
+          "hero": "卢西奥",
+          "elim": 17,
+          "assists": 23,
+          "death": 5
+        },
+        {
+          "name": "Striker",
+          "hero": "死神",
+          "elim": 17,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "Sunzo",
+          "hero": "渣客女王",
+          "elim": 24,
+          "assists": 0,
+          "death": 3
+        }
+      ]
+    },
+    {
+      "sec": 300,
+      "team1": 468,
+      "team2": 586,
+      "diff": -118,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "UltraViolet",
+          "hero": "禅雅塔",
+          "elim": 20,
+          "assists": 26,
+          "death": 7
+        },
+        {
+          "name": "Kellex",
+          "hero": "布丽吉塔",
+          "elim": 13,
+          "assists": 29,
+          "death": 8
+        },
+        {
+          "name": "KNIFE",
+          "hero": "卡西迪",
+          "elim": 15,
+          "assists": 0,
+          "death": 7
+        },
+        {
+          "name": "ZEST",
+          "hero": "源氏",
+          "elim": 14,
+          "assists": 0,
+          "death": 8
+        },
+        {
+          "name": "Fearless",
+          "hero": "奥丽莎",
+          "elim": 9,
+          "assists": 3,
+          "death": 7
+        },
+        {
+          "name": "Kissshot",
+          "hero": "索杰恩",
+          "elim": 28,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "shu",
+          "hero": "雾子",
+          "elim": 15,
+          "assists": 28,
+          "death": 6
+        },
+        {
+          "name": "Mewtwo",
+          "hero": "卢西奥",
+          "elim": 18,
+          "assists": 25,
+          "death": 5
+        },
+        {
+          "name": "Striker",
+          "hero": "死神",
+          "elim": 22,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "Sunzo",
+          "hero": "渣客女王",
+          "elim": 29,
+          "assists": 0,
+          "death": 3
+        }
+      ]
+    },
+    {
+      "sec": 330,
+      "team1": 468,
+      "team2": 765,
+      "diff": -297,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "UltraViolet",
+          "hero": "禅雅塔",
+          "elim": 20,
+          "assists": 26,
+          "death": 9
+        },
+        {
+          "name": "Kellex",
+          "hero": "布丽吉塔",
+          "elim": 14,
+          "assists": 31,
+          "death": 9
+        },
+        {
+          "name": "KNIFE",
+          "hero": "卡西迪",
+          "elim": 16,
+          "assists": 0,
+          "death": 8
+        },
+        {
+          "name": "ZEST",
+          "hero": "源氏",
+          "elim": 15,
+          "assists": 0,
+          "death": 9
+        },
+        {
+          "name": "Fearless",
+          "hero": "奥丽莎",
+          "elim": 10,
+          "assists": 3,
+          "death": 9
+        },
+        {
+          "name": "Kissshot",
+          "hero": "索杰恩",
+          "elim": 31,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "shu",
+          "hero": "雾子",
+          "elim": 18,
+          "assists": 34,
+          "death": 6
+        },
+        {
+          "name": "Mewtwo",
+          "hero": "卢西奥",
+          "elim": 23,
+          "assists": 29,
+          "death": 5
+        },
+        {
+          "name": "Striker",
+          "hero": "死神",
+          "elim": 26,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "Sunzo",
+          "hero": "渣客女王",
+          "elim": 32,
+          "assists": 0,
+          "death": 4
+        }
+      ]
+    },
+    {
+      "sec": 360,
+      "team1": 468,
+      "team2": 864,
+      "diff": -396,
+      "contest_sec": 1,
+      "snap": [
+        {
+          "name": "UltraViolet",
+          "hero": "禅雅塔",
+          "elim": 22,
+          "assists": 30,
+          "death": 9
+        },
+        {
+          "name": "Kellex",
+          "hero": "布丽吉塔",
+          "elim": 15,
+          "assists": 32,
+          "death": 10
+        },
+        {
+          "name": "KNIFE",
+          "hero": "卡西迪",
+          "elim": 17,
+          "assists": 0,
+          "death": 9
+        },
+        {
+          "name": "ZEST",
+          "hero": "源氏",
+          "elim": 16,
+          "assists": 0,
+          "death": 10
+        },
+        {
+          "name": "Fearless",
+          "hero": "奥丽莎",
+          "elim": 12,
+          "assists": 3,
+          "death": 9
+        },
+        {
+          "name": "Kissshot",
+          "hero": "索杰恩",
+          "elim": 34,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "shu",
+          "hero": "雾子",
+          "elim": 20,
+          "assists": 37,
+          "death": 7
+        },
+        {
+          "name": "Mewtwo",
+          "hero": "卢西奥",
+          "elim": 26,
+          "assists": 31,
+          "death": 6
+        },
+        {
+          "name": "Striker",
+          "hero": "死神",
+          "elim": 28,
+          "assists": 0,
+          "death": 7
+        },
+        {
+          "name": "Sunzo",
+          "hero": "渣客女王",
+          "elim": 32,
+          "assists": 0,
+          "death": 4
+        }
+      ]
+    },
+    {
+      "sec": 390,
+      "team1": 497,
+      "team2": 865,
+      "diff": -368,
+      "contest_sec": 3,
+      "snap": [
+        {
+          "name": "UltraViolet",
+          "hero": "禅雅塔",
+          "elim": 24,
+          "assists": 38,
+          "death": 9
+        },
+        {
+          "name": "Kellex",
+          "hero": "布丽吉塔",
+          "elim": 17,
+          "assists": 35,
+          "death": 11
+        },
+        {
+          "name": "KNIFE",
+          "hero": "卡西迪",
+          "elim": 17,
+          "assists": 0,
+          "death": 10
+        },
+        {
+          "name": "ZEST",
+          "hero": "源氏",
+          "elim": 20,
+          "assists": 0,
+          "death": 10
+        },
+        {
+          "name": "Fearless",
+          "hero": "奥丽莎",
+          "elim": 15,
+          "assists": 3,
+          "death": 9
+        },
+        {
+          "name": "Kissshot",
+          "hero": "索杰恩",
+          "elim": 36,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "shu",
+          "hero": "雾子",
+          "elim": 20,
+          "assists": 37,
+          "death": 8
+        },
+        {
+          "name": "Mewtwo",
+          "hero": "卢西奥",
+          "elim": 26,
+          "assists": 31,
+          "death": 7
+        },
+        {
+          "name": "Striker",
+          "hero": "死神",
+          "elim": 29,
+          "assists": 0,
+          "death": 8
+        },
+        {
+          "name": "Sunzo",
+          "hero": "渣客女王",
+          "elim": 32,
+          "assists": 0,
+          "death": 5
+        }
+      ]
+    },
+    {
+      "sec": 420,
+      "team1": 500,
+      "team2": 937,
+      "diff": -437,
+      "contest_sec": 4,
+      "snap": [
+        {
+          "name": "UltraViolet",
+          "hero": "禅雅塔",
+          "elim": 24,
+          "assists": 38,
+          "death": 10
+        },
+        {
+          "name": "Kellex",
+          "hero": "布丽吉塔",
+          "elim": 17,
+          "assists": 35,
+          "death": 12
+        },
+        {
+          "name": "KNIFE",
+          "hero": "卡西迪",
+          "elim": 17,
+          "assists": 0,
+          "death": 11
+        },
+        {
+          "name": "ZEST",
+          "hero": "源氏",
+          "elim": 20,
+          "assists": 0,
+          "death": 11
+        },
+        {
+          "name": "Fearless",
+          "hero": "奥丽莎",
+          "elim": 15,
+          "assists": 3,
+          "death": 10
+        },
+        {
+          "name": "Kissshot",
+          "hero": "索杰恩",
+          "elim": 40,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "shu",
+          "hero": "雾子",
+          "elim": 22,
+          "assists": 40,
+          "death": 8
+        },
+        {
+          "name": "Mewtwo",
+          "hero": "卢西奥",
+          "elim": 26,
+          "assists": 31,
+          "death": 7
+        },
+        {
+          "name": "Striker",
+          "hero": "死神",
+          "elim": 34,
+          "assists": 0,
+          "death": 8
+        },
+        {
+          "name": "Sunzo",
+          "hero": "渣客女王",
+          "elim": 37,
+          "assists": 0,
+          "death": 5
+        }
+      ]
+    }
+  ],
+  "players": [
+    {
+      "team": 1,
+      "name": "Fearless",
+      "is_ai": true,
+      "score_contrib": 107,
+      "push_total": 126,
+      "contrib_ratio": 0.849,
+      "heroes": [
+        {
+          "hero": "奥丽莎",
+          "sec": 438,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 15,
+          "death": 11,
+          "final_blow": 9,
+          "hero_dmg": 11744.9,
+          "healing": 0.0,
+          "dmg_taken": 12158.1,
+          "dmg_blocked": 0.0,
+          "heal_received": 2870.9,
+          "barrier_dmg": 0.0,
+          "off_assists": 3,
+          "def_assists": 0,
+          "assists": 3,
+          "ult_earned": 3,
+          "ult_used": 3,
+          "accuracy_pct": 44.0,
+          "crit_accuracy_pct": 38.0
+        }
+      ]
+    },
+    {
+      "team": 1,
+      "name": "ZEST",
+      "is_ai": true,
+      "score_contrib": 89,
+      "push_total": 121,
+      "contrib_ratio": 0.736,
+      "heroes": [
+        {
+          "hero": "源氏",
+          "sec": 438,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 20,
+          "death": 11,
+          "final_blow": 7,
+          "hero_dmg": 9254.7,
+          "healing": 0.0,
+          "dmg_taken": 6587.5,
+          "dmg_blocked": 0.0,
+          "heal_received": 1685.3,
+          "barrier_dmg": 0.0,
+          "off_assists": 0,
+          "def_assists": 0,
+          "assists": 0,
+          "ult_earned": 3,
+          "ult_used": 3,
+          "accuracy_pct": 28.0,
+          "crit_accuracy_pct": 28.0
+        }
+      ]
+    },
+    {
+      "team": 1,
+      "name": "KNIFE",
+      "is_ai": true,
+      "score_contrib": 109,
+      "push_total": 121,
+      "contrib_ratio": 0.901,
+      "heroes": [
+        {
+          "hero": "卡西迪",
+          "sec": 438,
+          "solo_kills": 1,
+          "multikills": 0,
+          "elim": 17,
+          "death": 11,
+          "final_blow": 9,
+          "hero_dmg": 6728.2,
+          "healing": 0.0,
+          "dmg_taken": 6416.0,
+          "dmg_blocked": 0.0,
+          "heal_received": 1960.2,
+          "barrier_dmg": 0.0,
+          "off_assists": 0,
+          "def_assists": 0,
+          "assists": 0,
+          "ult_earned": 3,
+          "ult_used": 2,
+          "accuracy_pct": 31.0,
+          "crit_accuracy_pct": 19.0
+        }
+      ]
+    },
+    {
+      "team": 1,
+      "name": "Kellex",
+      "is_ai": true,
+      "score_contrib": 105,
+      "push_total": 111,
+      "contrib_ratio": 0.946,
+      "heroes": [
+        {
+          "hero": "布丽吉塔",
+          "sec": 438,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 17,
+          "death": 12,
+          "final_blow": 0,
+          "hero_dmg": 3486.3,
+          "healing": 6584.7,
+          "dmg_taken": 7447.6,
+          "dmg_blocked": 6521.6,
+          "heal_received": 2591.7,
+          "barrier_dmg": 0.0,
+          "off_assists": 14,
+          "def_assists": 21,
+          "assists": 35,
+          "ult_earned": 3,
+          "ult_used": 3,
+          "accuracy_pct": 0.0,
+          "crit_accuracy_pct": 0.0
+        }
+      ]
+    },
+    {
+      "team": 1,
+      "name": "UltraViolet",
+      "is_ai": true,
+      "score_contrib": 91,
+      "push_total": 112,
+      "contrib_ratio": 0.812,
+      "heroes": [
+        {
+          "hero": "禅雅塔",
+          "sec": 438,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 24,
+          "death": 11,
+          "final_blow": 8,
+          "hero_dmg": 7422.2,
+          "healing": 4146.4,
+          "dmg_taken": 7107.5,
+          "dmg_blocked": 0.0,
+          "heal_received": 3067.4,
+          "barrier_dmg": 0.0,
+          "off_assists": 16,
+          "def_assists": 22,
+          "assists": 38,
+          "ult_earned": 3,
+          "ult_used": 3,
+          "accuracy_pct": 39.0,
+          "crit_accuracy_pct": 33.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "Sunzo",
+      "is_ai": true,
+      "score_contrib": 206,
+      "push_total": 177,
+      "contrib_ratio": 1.164,
+      "heroes": [
+        {
+          "hero": "渣客女王",
+          "sec": 438,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 39,
+          "death": 5,
+          "final_blow": 8,
+          "hero_dmg": 8708.7,
+          "healing": 1578.6,
+          "dmg_taken": 15231.4,
+          "dmg_blocked": 0.0,
+          "heal_received": 8727.2,
+          "barrier_dmg": 1017.3,
+          "off_assists": 0,
+          "def_assists": 0,
+          "assists": 0,
+          "ult_earned": 3,
+          "ult_used": 2,
+          "accuracy_pct": 52.0,
+          "crit_accuracy_pct": 32.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "Striker",
+      "is_ai": true,
+      "score_contrib": 185,
+      "push_total": 158,
+      "contrib_ratio": 1.171,
+      "heroes": [
+        {
+          "hero": "死神",
+          "sec": 438,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 35,
+          "death": 8,
+          "final_blow": 16,
+          "hero_dmg": 7691.5,
+          "healing": 1103.4,
+          "dmg_taken": 6803.6,
+          "dmg_blocked": 0.0,
+          "heal_received": 3566.9,
+          "barrier_dmg": 1319.4,
+          "off_assists": 0,
+          "def_assists": 0,
+          "assists": 0,
+          "ult_earned": 7,
+          "ult_used": 7,
+          "accuracy_pct": 34.0,
+          "crit_accuracy_pct": 28.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "Kissshot",
+      "is_ai": false,
+      "score_contrib": 199,
+      "push_total": 176,
+      "contrib_ratio": 1.131,
+      "heroes": [
+        {
+          "hero": "索杰恩",
+          "sec": 438,
+          "solo_kills": 2,
+          "multikills": 4,
+          "elim": 42,
+          "death": 5,
+          "final_blow": 22,
+          "hero_dmg": 15941.1,
+          "healing": 0.0,
+          "dmg_taken": 5640.0,
+          "dmg_blocked": 0.0,
+          "heal_received": 3740.5,
+          "barrier_dmg": 3222.7,
+          "off_assists": 0,
+          "def_assists": 0,
+          "assists": 0,
+          "ult_earned": 4,
+          "ult_used": 4,
+          "accuracy_pct": 40.0,
+          "crit_accuracy_pct": 18.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "Mewtwo",
+      "is_ai": true,
+      "score_contrib": 224,
+      "push_total": 177,
+      "contrib_ratio": 1.266,
+      "heroes": [
+        {
+          "hero": "卢西奥",
+          "sec": 438,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 27,
+          "death": 7,
+          "final_blow": 3,
+          "hero_dmg": 3202.1,
+          "healing": 6042.8,
+          "dmg_taken": 4763.0,
+          "dmg_blocked": 0.0,
+          "heal_received": 2130.6,
+          "barrier_dmg": 553.0,
+          "off_assists": 11,
+          "def_assists": 22,
+          "assists": 33,
+          "ult_earned": 3,
+          "ult_used": 2,
+          "accuracy_pct": 31.0,
+          "crit_accuracy_pct": 21.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "shu",
+      "is_ai": true,
+      "score_contrib": 191,
+      "push_total": 154,
+      "contrib_ratio": 1.24,
+      "heroes": [
+        {
+          "hero": "雾子",
+          "sec": 438,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 24,
+          "death": 8,
+          "final_blow": 6,
+          "hero_dmg": 3902.2,
+          "healing": 8980.2,
+          "dmg_taken": 6198.2,
+          "dmg_blocked": 0.0,
+          "heal_received": 2556.2,
+          "barrier_dmg": 420.0,
+          "off_assists": 8,
+          "def_assists": 35,
+          "assists": 43,
+          "ult_earned": 3,
+          "ult_used": 6,
+          "accuracy_pct": 54.0,
+          "crit_accuracy_pct": 33.0
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "time": "2026-12-16T20:52:46",
+    "commit": "933429f",
+    "dirty": true,
+    "app_sha": "7e290d36",
+    "patch": "snapshots/7e290d36.patch"
+  },
+  "flow_summary": {
+    "max_lead_t1": 71,
+    "max_lead_t2": 437,
+    "lead_samples": {
+      "team1": 2,
+      "team2": 12,
+      "tied": 0
+    },
+    "total_contest_sec": 8,
+    "hero_swaps": []
+  }
+}

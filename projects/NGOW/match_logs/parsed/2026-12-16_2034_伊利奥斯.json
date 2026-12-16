@@ -1,0 +1,1377 @@
+{
+  "map": "伊利奥斯",
+  "obj": 0,
+  "duration": 411,
+  "score": {
+    "team1": 1005,
+    "team2": 446
+  },
+  "flow": [
+    {
+      "sec": 30,
+      "team1": 143,
+      "team2": 0,
+      "diff": 143,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "Viol2t",
+          "hero": "禅雅塔",
+          "elim": 7,
+          "assists": 17,
+          "death": 0
+        },
+        {
+          "name": "Fielder",
+          "hero": "布丽吉塔",
+          "elim": 8,
+          "assists": 8,
+          "death": 1
+        },
+        {
+          "name": "LBBD7",
+          "hero": "卡西迪",
+          "elim": 5,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "WhoRU",
+          "hero": "源氏",
+          "elim": 3,
+          "assists": 0,
+          "death": 0
+        },
+        {
+          "name": "BERNAR",
+          "hero": "奥丽莎",
+          "elim": 6,
+          "assists": 1,
+          "death": 1
+        },
+        {
+          "name": "shu",
+          "hero": "雾子",
+          "elim": 3,
+          "assists": 2,
+          "death": 2
+        },
+        {
+          "name": "Mewtwo",
+          "hero": "卢西奥",
+          "elim": 2,
+          "assists": 1,
+          "death": 2
+        },
+        {
+          "name": "Quartz",
+          "hero": "索杰恩",
+          "elim": 1,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "Kevster",
+          "hero": "死神",
+          "elim": 3,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "Sunzo",
+          "hero": "渣客女王",
+          "elim": 2,
+          "assists": 0,
+          "death": 2
+        }
+      ]
+    },
+    {
+      "sec": 60,
+      "team1": 152,
+      "team2": 47,
+      "diff": 105,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "Viol2t",
+          "hero": "禅雅塔",
+          "elim": 7,
+          "assists": 17,
+          "death": 1
+        },
+        {
+          "name": "Fielder",
+          "hero": "布丽吉塔",
+          "elim": 8,
+          "assists": 8,
+          "death": 2
+        },
+        {
+          "name": "LBBD7",
+          "hero": "卡西迪",
+          "elim": 5,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "WhoRU",
+          "hero": "源氏",
+          "elim": 3,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "BERNAR",
+          "hero": "奥丽莎",
+          "elim": 6,
+          "assists": 1,
+          "death": 1
+        },
+        {
+          "name": "shu",
+          "hero": "雾子",
+          "elim": 6,
+          "assists": 4,
+          "death": 2
+        },
+        {
+          "name": "Mewtwo",
+          "hero": "卢西奥",
+          "elim": 5,
+          "assists": 2,
+          "death": 2
+        },
+        {
+          "name": "Quartz",
+          "hero": "索杰恩",
+          "elim": 5,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "Kevster",
+          "hero": "死神",
+          "elim": 5,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "Sunzo",
+          "hero": "渣客女王",
+          "elim": 6,
+          "assists": 0,
+          "death": 2
+        }
+      ]
+    },
+    {
+      "sec": 90,
+      "team1": 152,
+      "team2": 189,
+      "diff": -37,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "Viol2t",
+          "hero": "禅雅塔",
+          "elim": 7,
+          "assists": 17,
+          "death": 2
+        },
+        {
+          "name": "Fielder",
+          "hero": "布丽吉塔",
+          "elim": 8,
+          "assists": 8,
+          "death": 3
+        },
+        {
+          "name": "LBBD7",
+          "hero": "卡西迪",
+          "elim": 5,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "WhoRU",
+          "hero": "源氏",
+          "elim": 3,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "BERNAR",
+          "hero": "奥丽莎",
+          "elim": 6,
+          "assists": 1,
+          "death": 2
+        },
+        {
+          "name": "shu",
+          "hero": "雾子",
+          "elim": 8,
+          "assists": 8,
+          "death": 2
+        },
+        {
+          "name": "Mewtwo",
+          "hero": "卢西奥",
+          "elim": 9,
+          "assists": 4,
+          "death": 2
+        },
+        {
+          "name": "Quartz",
+          "hero": "索杰恩",
+          "elim": 7,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "Kevster",
+          "hero": "死神",
+          "elim": 10,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "Sunzo",
+          "hero": "渣客女王",
+          "elim": 9,
+          "assists": 0,
+          "death": 2
+        }
+      ]
+    },
+    {
+      "sec": 120,
+      "team1": 181,
+      "team2": 230,
+      "diff": -49,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "Viol2t",
+          "hero": "禅雅塔",
+          "elim": 11,
+          "assists": 27,
+          "death": 2
+        },
+        {
+          "name": "Fielder",
+          "hero": "布丽吉塔",
+          "elim": 9,
+          "assists": 8,
+          "death": 4
+        },
+        {
+          "name": "LBBD7",
+          "hero": "卡西迪",
+          "elim": 7,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "WhoRU",
+          "hero": "源氏",
+          "elim": 7,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "BERNAR",
+          "hero": "奥丽莎",
+          "elim": 8,
+          "assists": 1,
+          "death": 2
+        },
+        {
+          "name": "shu",
+          "hero": "雾子",
+          "elim": 8,
+          "assists": 8,
+          "death": 3
+        },
+        {
+          "name": "Mewtwo",
+          "hero": "卢西奥",
+          "elim": 9,
+          "assists": 4,
+          "death": 4
+        },
+        {
+          "name": "Quartz",
+          "hero": "索杰恩",
+          "elim": 8,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "Kevster",
+          "hero": "死神",
+          "elim": 10,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "Sunzo",
+          "hero": "渣客女王",
+          "elim": 10,
+          "assists": 0,
+          "death": 3
+        }
+      ]
+    },
+    {
+      "sec": 150,
+      "team1": 333,
+      "team2": 230,
+      "diff": 103,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "Viol2t",
+          "hero": "禅雅塔",
+          "elim": 15,
+          "assists": 37,
+          "death": 2
+        },
+        {
+          "name": "Fielder",
+          "hero": "布丽吉塔",
+          "elim": 14,
+          "assists": 16,
+          "death": 4
+        },
+        {
+          "name": "LBBD7",
+          "hero": "卡西迪",
+          "elim": 13,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "WhoRU",
+          "hero": "源氏",
+          "elim": 12,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "BERNAR",
+          "hero": "奥丽莎",
+          "elim": 11,
+          "assists": 1,
+          "death": 2
+        },
+        {
+          "name": "shu",
+          "hero": "雾子",
+          "elim": 9,
+          "assists": 8,
+          "death": 5
+        },
+        {
+          "name": "Mewtwo",
+          "hero": "卢西奥",
+          "elim": 10,
+          "assists": 4,
+          "death": 5
+        },
+        {
+          "name": "Quartz",
+          "hero": "索杰恩",
+          "elim": 8,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "Kevster",
+          "hero": "死神",
+          "elim": 10,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "Sunzo",
+          "hero": "渣客女王",
+          "elim": 10,
+          "assists": 0,
+          "death": 4
+        }
+      ]
+    },
+    {
+      "sec": 180,
+      "team1": 391,
+      "team2": 247,
+      "diff": 144,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "Viol2t",
+          "hero": "禅雅塔",
+          "elim": 15,
+          "assists": 40,
+          "death": 3
+        },
+        {
+          "name": "Fielder",
+          "hero": "布丽吉塔",
+          "elim": 16,
+          "assists": 19,
+          "death": 5
+        },
+        {
+          "name": "LBBD7",
+          "hero": "卡西迪",
+          "elim": 13,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "WhoRU",
+          "hero": "源氏",
+          "elim": 13,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "BERNAR",
+          "hero": "奥丽莎",
+          "elim": 13,
+          "assists": 2,
+          "death": 3
+        },
+        {
+          "name": "shu",
+          "hero": "雾子",
+          "elim": 10,
+          "assists": 10,
+          "death": 5
+        },
+        {
+          "name": "Mewtwo",
+          "hero": "卢西奥",
+          "elim": 13,
+          "assists": 8,
+          "death": 6
+        },
+        {
+          "name": "Quartz",
+          "hero": "索杰恩",
+          "elim": 12,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "Kevster",
+          "hero": "死神",
+          "elim": 10,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "Sunzo",
+          "hero": "渣客女王",
+          "elim": 13,
+          "assists": 0,
+          "death": 4
+        }
+      ]
+    },
+    {
+      "sec": 210,
+      "team1": 391,
+      "team2": 317,
+      "diff": 74,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "Viol2t",
+          "hero": "禅雅塔",
+          "elim": 15,
+          "assists": 40,
+          "death": 4
+        },
+        {
+          "name": "Fielder",
+          "hero": "布丽吉塔",
+          "elim": 16,
+          "assists": 19,
+          "death": 6
+        },
+        {
+          "name": "LBBD7",
+          "hero": "卡西迪",
+          "elim": 14,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "WhoRU",
+          "hero": "源氏",
+          "elim": 14,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "BERNAR",
+          "hero": "奥丽莎",
+          "elim": 13,
+          "assists": 2,
+          "death": 4
+        },
+        {
+          "name": "shu",
+          "hero": "雾子",
+          "elim": 13,
+          "assists": 12,
+          "death": 5
+        },
+        {
+          "name": "Mewtwo",
+          "hero": "卢西奥",
+          "elim": 16,
+          "assists": 10,
+          "death": 7
+        },
+        {
+          "name": "Quartz",
+          "hero": "索杰恩",
+          "elim": 15,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "Kevster",
+          "hero": "死神",
+          "elim": 13,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "Sunzo",
+          "hero": "渣客女王",
+          "elim": 18,
+          "assists": 0,
+          "death": 4
+        }
+      ]
+    },
+    {
+      "sec": 240,
+      "team1": 394,
+      "team2": 341,
+      "diff": 53,
+      "contest_sec": 6,
+      "snap": [
+        {
+          "name": "Viol2t",
+          "hero": "禅雅塔",
+          "elim": 18,
+          "assists": 46,
+          "death": 4
+        },
+        {
+          "name": "Fielder",
+          "hero": "布丽吉塔",
+          "elim": 19,
+          "assists": 23,
+          "death": 7
+        },
+        {
+          "name": "LBBD7",
+          "hero": "卡西迪",
+          "elim": 14,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "WhoRU",
+          "hero": "源氏",
+          "elim": 14,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "BERNAR",
+          "hero": "奥丽莎",
+          "elim": 15,
+          "assists": 2,
+          "death": 4
+        },
+        {
+          "name": "shu",
+          "hero": "雾子",
+          "elim": 13,
+          "assists": 13,
+          "death": 6
+        },
+        {
+          "name": "Mewtwo",
+          "hero": "卢西奥",
+          "elim": 17,
+          "assists": 11,
+          "death": 7
+        },
+        {
+          "name": "Quartz",
+          "hero": "索杰恩",
+          "elim": 16,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "Kevster",
+          "hero": "死神",
+          "elim": 16,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "Sunzo",
+          "hero": "渣客女王",
+          "elim": 19,
+          "assists": 0,
+          "death": 5
+        }
+      ]
+    },
+    {
+      "sec": 270,
+      "team1": 396,
+      "team2": 387,
+      "diff": 9,
+      "contest_sec": 13,
+      "snap": [
+        {
+          "name": "Viol2t",
+          "hero": "禅雅塔",
+          "elim": 18,
+          "assists": 46,
+          "death": 5
+        },
+        {
+          "name": "Fielder",
+          "hero": "布丽吉塔",
+          "elim": 19,
+          "assists": 23,
+          "death": 8
+        },
+        {
+          "name": "LBBD7",
+          "hero": "卡西迪",
+          "elim": 14,
+          "assists": 0,
+          "death": 7
+        },
+        {
+          "name": "WhoRU",
+          "hero": "源氏",
+          "elim": 14,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "BERNAR",
+          "hero": "奥丽莎",
+          "elim": 15,
+          "assists": 2,
+          "death": 5
+        },
+        {
+          "name": "shu",
+          "hero": "雾子",
+          "elim": 15,
+          "assists": 16,
+          "death": 6
+        },
+        {
+          "name": "Mewtwo",
+          "hero": "卢西奥",
+          "elim": 20,
+          "assists": 14,
+          "death": 7
+        },
+        {
+          "name": "Quartz",
+          "hero": "索杰恩",
+          "elim": 19,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "Kevster",
+          "hero": "死神",
+          "elim": 17,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "Sunzo",
+          "hero": "渣客女王",
+          "elim": 21,
+          "assists": 0,
+          "death": 5
+        }
+      ]
+    },
+    {
+      "sec": 300,
+      "team1": 428,
+      "team2": 446,
+      "diff": -18,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "Viol2t",
+          "hero": "禅雅塔",
+          "elim": 22,
+          "assists": 52,
+          "death": 5
+        },
+        {
+          "name": "Fielder",
+          "hero": "布丽吉塔",
+          "elim": 20,
+          "assists": 24,
+          "death": 8
+        },
+        {
+          "name": "LBBD7",
+          "hero": "卡西迪",
+          "elim": 16,
+          "assists": 0,
+          "death": 8
+        },
+        {
+          "name": "WhoRU",
+          "hero": "源氏",
+          "elim": 18,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "BERNAR",
+          "hero": "奥丽莎",
+          "elim": 19,
+          "assists": 3,
+          "death": 5
+        },
+        {
+          "name": "shu",
+          "hero": "雾子",
+          "elim": 16,
+          "assists": 17,
+          "death": 7
+        },
+        {
+          "name": "Mewtwo",
+          "hero": "卢西奥",
+          "elim": 21,
+          "assists": 15,
+          "death": 8
+        },
+        {
+          "name": "Quartz",
+          "hero": "索杰恩",
+          "elim": 19,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "Kevster",
+          "hero": "死神",
+          "elim": 18,
+          "assists": 0,
+          "death": 7
+        },
+        {
+          "name": "Sunzo",
+          "hero": "渣客女王",
+          "elim": 22,
+          "assists": 0,
+          "death": 6
+        }
+      ]
+    },
+    {
+      "sec": 330,
+      "team1": 513,
+      "team2": 446,
+      "diff": 67,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "Viol2t",
+          "hero": "禅雅塔",
+          "elim": 24,
+          "assists": 56,
+          "death": 6
+        },
+        {
+          "name": "Fielder",
+          "hero": "布丽吉塔",
+          "elim": 24,
+          "assists": 29,
+          "death": 8
+        },
+        {
+          "name": "LBBD7",
+          "hero": "卡西迪",
+          "elim": 17,
+          "assists": 0,
+          "death": 8
+        },
+        {
+          "name": "WhoRU",
+          "hero": "源氏",
+          "elim": 22,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "BERNAR",
+          "hero": "奥丽莎",
+          "elim": 22,
+          "assists": 4,
+          "death": 5
+        },
+        {
+          "name": "shu",
+          "hero": "雾子",
+          "elim": 17,
+          "assists": 18,
+          "death": 8
+        },
+        {
+          "name": "Mewtwo",
+          "hero": "卢西奥",
+          "elim": 21,
+          "assists": 15,
+          "death": 9
+        },
+        {
+          "name": "Quartz",
+          "hero": "索杰恩",
+          "elim": 20,
+          "assists": 0,
+          "death": 7
+        },
+        {
+          "name": "Kevster",
+          "hero": "死神",
+          "elim": 19,
+          "assists": 0,
+          "death": 8
+        },
+        {
+          "name": "Sunzo",
+          "hero": "渣客女王",
+          "elim": 23,
+          "assists": 0,
+          "death": 7
+        }
+      ]
+    },
+    {
+      "sec": 360,
+      "team1": 687,
+      "team2": 446,
+      "diff": 241,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "Viol2t",
+          "hero": "禅雅塔",
+          "elim": 25,
+          "assists": 60,
+          "death": 6
+        },
+        {
+          "name": "Fielder",
+          "hero": "布丽吉塔",
+          "elim": 30,
+          "assists": 39,
+          "death": 8
+        },
+        {
+          "name": "LBBD7",
+          "hero": "卡西迪",
+          "elim": 23,
+          "assists": 0,
+          "death": 8
+        },
+        {
+          "name": "WhoRU",
+          "hero": "源氏",
+          "elim": 25,
+          "assists": 0,
+          "death": 7
+        },
+        {
+          "name": "BERNAR",
+          "hero": "奥丽莎",
+          "elim": 27,
+          "assists": 5,
+          "death": 5
+        },
+        {
+          "name": "shu",
+          "hero": "雾子",
+          "elim": 18,
+          "assists": 19,
+          "death": 8
+        },
+        {
+          "name": "Mewtwo",
+          "hero": "卢西奥",
+          "elim": 21,
+          "assists": 16,
+          "death": 11
+        },
+        {
+          "name": "Quartz",
+          "hero": "索杰恩",
+          "elim": 21,
+          "assists": 0,
+          "death": 9
+        },
+        {
+          "name": "Kevster",
+          "hero": "死神",
+          "elim": 20,
+          "assists": 0,
+          "death": 9
+        },
+        {
+          "name": "Sunzo",
+          "hero": "渣客女王",
+          "elim": 23,
+          "assists": 0,
+          "death": 9
+        }
+      ]
+    },
+    {
+      "sec": 390,
+      "team1": 915,
+      "team2": 446,
+      "diff": 469,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "Viol2t",
+          "hero": "禅雅塔",
+          "elim": 30,
+          "assists": 73,
+          "death": 6
+        },
+        {
+          "name": "Fielder",
+          "hero": "布丽吉塔",
+          "elim": 34,
+          "assists": 47,
+          "death": 8
+        },
+        {
+          "name": "LBBD7",
+          "hero": "卡西迪",
+          "elim": 29,
+          "assists": 0,
+          "death": 8
+        },
+        {
+          "name": "WhoRU",
+          "hero": "源氏",
+          "elim": 26,
+          "assists": 0,
+          "death": 7
+        },
+        {
+          "name": "BERNAR",
+          "hero": "奥丽莎",
+          "elim": 35,
+          "assists": 5,
+          "death": 5
+        },
+        {
+          "name": "shu",
+          "hero": "雾子",
+          "elim": 18,
+          "assists": 19,
+          "death": 10
+        },
+        {
+          "name": "Mewtwo",
+          "hero": "卢西奥",
+          "elim": 21,
+          "assists": 16,
+          "death": 13
+        },
+        {
+          "name": "Quartz",
+          "hero": "索杰恩",
+          "elim": 21,
+          "assists": 0,
+          "death": 11
+        },
+        {
+          "name": "Kevster",
+          "hero": "死神",
+          "elim": 20,
+          "assists": 0,
+          "death": 10
+        },
+        {
+          "name": "Sunzo",
+          "hero": "渣客女王",
+          "elim": 23,
+          "assists": 0,
+          "death": 10
+        }
+      ]
+    }
+  ],
+  "players": [
+    {
+      "team": 1,
+      "name": "BERNAR",
+      "is_ai": true,
+      "score_contrib": 231,
+      "push_total": 181,
+      "contrib_ratio": 1.276,
+      "heroes": [
+        {
+          "hero": "奥丽莎",
+          "sec": 401,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 38,
+          "death": 5,
+          "final_blow": 13,
+          "hero_dmg": 9257.9,
+          "healing": 0.0,
+          "dmg_taken": 9219.5,
+          "dmg_blocked": 0.0,
+          "heal_received": 3915.2,
+          "barrier_dmg": 0.0,
+          "off_assists": 6,
+          "def_assists": 0,
+          "assists": 6,
+          "ult_earned": 2,
+          "ult_used": 2,
+          "accuracy_pct": 48.0,
+          "crit_accuracy_pct": 31.0
+        }
+      ]
+    },
+    {
+      "team": 1,
+      "name": "WhoRU",
+      "is_ai": true,
+      "score_contrib": 195,
+      "push_total": 158,
+      "contrib_ratio": 1.234,
+      "heroes": [
+        {
+          "hero": "源氏",
+          "sec": 401,
+          "solo_kills": 1,
+          "multikills": 0,
+          "elim": 28,
+          "death": 8,
+          "final_blow": 13,
+          "hero_dmg": 8996.5,
+          "healing": 0.0,
+          "dmg_taken": 6943.6,
+          "dmg_blocked": 0.0,
+          "heal_received": 2306.0,
+          "barrier_dmg": 0.0,
+          "off_assists": 0,
+          "def_assists": 0,
+          "assists": 0,
+          "ult_earned": 2,
+          "ult_used": 2,
+          "accuracy_pct": 31.0,
+          "crit_accuracy_pct": 31.0
+        }
+      ]
+    },
+    {
+      "team": 1,
+      "name": "LBBD7",
+      "is_ai": true,
+      "score_contrib": 190,
+      "push_total": 149,
+      "contrib_ratio": 1.275,
+      "heroes": [
+        {
+          "hero": "卡西迪",
+          "sec": 401,
+          "solo_kills": 1,
+          "multikills": 0,
+          "elim": 32,
+          "death": 8,
+          "final_blow": 17,
+          "hero_dmg": 8816.8,
+          "healing": 0.0,
+          "dmg_taken": 5561.0,
+          "dmg_blocked": 0.0,
+          "heal_received": 1717.1,
+          "barrier_dmg": 0.0,
+          "off_assists": 0,
+          "def_assists": 0,
+          "assists": 0,
+          "ult_earned": 3,
+          "ult_used": 3,
+          "accuracy_pct": 39.0,
+          "crit_accuracy_pct": 26.0
+        }
+      ]
+    },
+    {
+      "team": 1,
+      "name": "Fielder",
+      "is_ai": true,
+      "score_contrib": 196,
+      "push_total": 155,
+      "contrib_ratio": 1.265,
+      "heroes": [
+        {
+          "hero": "布丽吉塔",
+          "sec": 401,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 37,
+          "death": 8,
+          "final_blow": 6,
+          "hero_dmg": 4087.8,
+          "healing": 6780.4,
+          "dmg_taken": 5516.6,
+          "dmg_blocked": 5690.3,
+          "heal_received": 2980.8,
+          "barrier_dmg": 0.0,
+          "off_assists": 11,
+          "def_assists": 39,
+          "assists": 50,
+          "ult_earned": 3,
+          "ult_used": 3,
+          "accuracy_pct": 0.0,
+          "crit_accuracy_pct": 0.0
+        }
+      ]
+    },
+    {
+      "team": 1,
+      "name": "Viol2t",
+      "is_ai": true,
+      "score_contrib": 193,
+      "push_total": 160,
+      "contrib_ratio": 1.206,
+      "heroes": [
+        {
+          "hero": "禅雅塔",
+          "sec": 401,
+          "solo_kills": 1,
+          "multikills": 0,
+          "elim": 32,
+          "death": 6,
+          "final_blow": 7,
+          "hero_dmg": 7425.9,
+          "healing": 4982.5,
+          "dmg_taken": 4634.5,
+          "dmg_blocked": 0.0,
+          "heal_received": 1692.6,
+          "barrier_dmg": 0.0,
+          "off_assists": 34,
+          "def_assists": 43,
+          "assists": 77,
+          "ult_earned": 3,
+          "ult_used": 3,
+          "accuracy_pct": 42.0,
+          "crit_accuracy_pct": 29.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "Sunzo",
+      "is_ai": true,
+      "score_contrib": 96,
+      "push_total": 112,
+      "contrib_ratio": 0.857,
+      "heroes": [
+        {
+          "hero": "渣客女王",
+          "sec": 401,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 23,
+          "death": 11,
+          "final_blow": 6,
+          "hero_dmg": 7935.9,
+          "healing": 1876.8,
+          "dmg_taken": 14865.8,
+          "dmg_blocked": 0.0,
+          "heal_received": 5779.3,
+          "barrier_dmg": 1344.8,
+          "off_assists": 0,
+          "def_assists": 0,
+          "assists": 0,
+          "ult_earned": 2,
+          "ult_used": 2,
+          "accuracy_pct": 42.0,
+          "crit_accuracy_pct": 27.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "Kevster",
+      "is_ai": true,
+      "score_contrib": 91,
+      "push_total": 112,
+      "contrib_ratio": 0.812,
+      "heroes": [
+        {
+          "hero": "死神",
+          "sec": 401,
+          "solo_kills": 1,
+          "multikills": 0,
+          "elim": 20,
+          "death": 11,
+          "final_blow": 10,
+          "hero_dmg": 5949.4,
+          "healing": 684.1,
+          "dmg_taken": 6435.0,
+          "dmg_blocked": 0.0,
+          "heal_received": 2446.6,
+          "barrier_dmg": 1872.1,
+          "off_assists": 0,
+          "def_assists": 0,
+          "assists": 0,
+          "ult_earned": 5,
+          "ult_used": 4,
+          "accuracy_pct": 38.0,
+          "crit_accuracy_pct": 27.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "Quartz",
+      "is_ai": true,
+      "score_contrib": 83,
+      "push_total": 102,
+      "contrib_ratio": 0.814,
+      "heroes": [
+        {
+          "hero": "索杰恩",
+          "sec": 401,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 21,
+          "death": 11,
+          "final_blow": 8,
+          "hero_dmg": 9340.2,
+          "healing": 0.0,
+          "dmg_taken": 5365.7,
+          "dmg_blocked": 0.0,
+          "heal_received": 1658.0,
+          "barrier_dmg": 881.9,
+          "off_assists": 0,
+          "def_assists": 0,
+          "assists": 0,
+          "ult_earned": 3,
+          "ult_used": 2,
+          "accuracy_pct": 66.0,
+          "crit_accuracy_pct": 31.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "Mewtwo",
+      "is_ai": true,
+      "score_contrib": 87,
+      "push_total": 99,
+      "contrib_ratio": 0.879,
+      "heroes": [
+        {
+          "hero": "卢西奥",
+          "sec": 401,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 21,
+          "death": 14,
+          "final_blow": 3,
+          "hero_dmg": 3079.7,
+          "healing": 3916.2,
+          "dmg_taken": 5790.7,
+          "dmg_blocked": 0.0,
+          "heal_received": 1721.1,
+          "barrier_dmg": 648.5,
+          "off_assists": 5,
+          "def_assists": 12,
+          "assists": 17,
+          "ult_earned": 2,
+          "ult_used": 2,
+          "accuracy_pct": 36.0,
+          "crit_accuracy_pct": 27.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "shu",
+      "is_ai": true,
+      "score_contrib": 89,
+      "push_total": 100,
+      "contrib_ratio": 0.89,
+      "heroes": [
+        {
+          "hero": "雾子",
+          "sec": 401,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 19,
+          "death": 10,
+          "final_blow": 8,
+          "hero_dmg": 5346.0,
+          "healing": 5662.7,
+          "dmg_taken": 6127.7,
+          "dmg_blocked": 0.0,
+          "heal_received": 2883.0,
+          "barrier_dmg": 943.0,
+          "off_assists": 2,
+          "def_assists": 17,
+          "assists": 19,
+          "ult_earned": 3,
+          "ult_used": 4,
+          "accuracy_pct": 54.0,
+          "crit_accuracy_pct": 46.0
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "time": "2026-12-16T20:34:43",
+    "commit": "933429f",
+    "dirty": false,
+    "app_sha": "c485c161"
+  },
+  "flow_summary": {
+    "max_lead_t1": 469,
+    "max_lead_t2": 49,
+    "lead_samples": {
+      "team1": 10,
+      "team2": 3,
+      "tied": 0
+    },
+    "total_contest_sec": 19,
+    "hero_swaps": []
+  }
+}
