@@ -1,0 +1,745 @@
+{
+  "map": "埃斯佩兰萨",
+  "obj": 0,
+  "duration": 155,
+  "score": {
+    "team1": 0,
+    "team2": 1001
+  },
+  "flow": [
+    {
+      "sec": 30,
+      "team1": 0,
+      "team2": 80,
+      "diff": -80,
+      "contest_sec": 8,
+      "snap": [
+        {
+          "name": "skewed",
+          "hero": "雾子",
+          "elim": 0,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "Bliss",
+          "hero": "卢西奥",
+          "elim": 0,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "TR33",
+          "hero": "索杰恩",
+          "elim": 0,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "KNIFE",
+          "hero": "猎空",
+          "elim": 0,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "TVNT",
+          "hero": "查莉娅",
+          "elim": 0,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "Kissshot",
+          "hero": "斩仇",
+          "elim": 5,
+          "assists": 0,
+          "death": 0
+        },
+        {
+          "name": "Cjay",
+          "hero": "雾子",
+          "elim": 2,
+          "assists": 3,
+          "death": 0
+        },
+        {
+          "name": "FunnyAstro",
+          "hero": "卢西奥",
+          "elim": 3,
+          "assists": 2,
+          "death": 0
+        },
+        {
+          "name": "Quartz",
+          "hero": "索杰恩",
+          "elim": 3,
+          "assists": 0,
+          "death": 0
+        },
+        {
+          "name": "MAX",
+          "hero": "查莉娅",
+          "elim": 4,
+          "assists": 4,
+          "death": 0
+        }
+      ]
+    },
+    {
+      "sec": 60,
+      "team1": 0,
+      "team2": 289,
+      "diff": -289,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "skewed",
+          "hero": "雾子",
+          "elim": 0,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "Bliss",
+          "hero": "卢西奥",
+          "elim": 0,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "TR33",
+          "hero": "索杰恩",
+          "elim": 0,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "KNIFE",
+          "hero": "猎空",
+          "elim": 0,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "TVNT",
+          "hero": "查莉娅",
+          "elim": 0,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "Kissshot",
+          "hero": "斩仇",
+          "elim": 13,
+          "assists": 0,
+          "death": 0
+        },
+        {
+          "name": "Cjay",
+          "hero": "雾子",
+          "elim": 7,
+          "assists": 11,
+          "death": 0
+        },
+        {
+          "name": "FunnyAstro",
+          "hero": "卢西奥",
+          "elim": 7,
+          "assists": 4,
+          "death": 0
+        },
+        {
+          "name": "Quartz",
+          "hero": "索杰恩",
+          "elim": 9,
+          "assists": 0,
+          "death": 0
+        },
+        {
+          "name": "MAX",
+          "hero": "查莉娅",
+          "elim": 10,
+          "assists": 8,
+          "death": 0
+        }
+      ]
+    },
+    {
+      "sec": 90,
+      "team1": 0,
+      "team2": 526,
+      "diff": -526,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "skewed",
+          "hero": "雾子",
+          "elim": 0,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "Bliss",
+          "hero": "卢西奥",
+          "elim": 0,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "TR33",
+          "hero": "索杰恩",
+          "elim": 0,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "KNIFE",
+          "hero": "猎空",
+          "elim": 0,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "TVNT",
+          "hero": "查莉娅",
+          "elim": 0,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "Kissshot",
+          "hero": "斩仇",
+          "elim": 19,
+          "assists": 0,
+          "death": 0
+        },
+        {
+          "name": "Cjay",
+          "hero": "雾子",
+          "elim": 10,
+          "assists": 20,
+          "death": 0
+        },
+        {
+          "name": "FunnyAstro",
+          "hero": "卢西奥",
+          "elim": 12,
+          "assists": 7,
+          "death": 0
+        },
+        {
+          "name": "Quartz",
+          "hero": "索杰恩",
+          "elim": 13,
+          "assists": 0,
+          "death": 0
+        },
+        {
+          "name": "MAX",
+          "hero": "查莉娅",
+          "elim": 15,
+          "assists": 12,
+          "death": 0
+        }
+      ]
+    },
+    {
+      "sec": 120,
+      "team1": 0,
+      "team2": 759,
+      "diff": -759,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "skewed",
+          "hero": "雾子",
+          "elim": 0,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "Bliss",
+          "hero": "卢西奥",
+          "elim": 0,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "TR33",
+          "hero": "索杰恩",
+          "elim": 0,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "KNIFE",
+          "hero": "猎空",
+          "elim": 0,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "TVNT",
+          "hero": "查莉娅",
+          "elim": 0,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "Kissshot",
+          "hero": "斩仇",
+          "elim": 23,
+          "assists": 0,
+          "death": 0
+        },
+        {
+          "name": "Cjay",
+          "hero": "雾子",
+          "elim": 11,
+          "assists": 23,
+          "death": 0
+        },
+        {
+          "name": "FunnyAstro",
+          "hero": "卢西奥",
+          "elim": 15,
+          "assists": 8,
+          "death": 0
+        },
+        {
+          "name": "Quartz",
+          "hero": "索杰恩",
+          "elim": 16,
+          "assists": 0,
+          "death": 0
+        },
+        {
+          "name": "MAX",
+          "hero": "查莉娅",
+          "elim": 18,
+          "assists": 16,
+          "death": 0
+        }
+      ]
+    },
+    {
+      "sec": 150,
+      "team1": 0,
+      "team2": 993,
+      "diff": -993,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "skewed",
+          "hero": "雾子",
+          "elim": 0,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "Bliss",
+          "hero": "卢西奥",
+          "elim": 0,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "TR33",
+          "hero": "索杰恩",
+          "elim": 0,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "KNIFE",
+          "hero": "猎空",
+          "elim": 0,
+          "assists": 0,
+          "death": 7
+        },
+        {
+          "name": "TVNT",
+          "hero": "查莉娅",
+          "elim": 0,
+          "assists": 0,
+          "death": 7
+        },
+        {
+          "name": "Kissshot",
+          "hero": "斩仇",
+          "elim": 26,
+          "assists": 0,
+          "death": 0
+        },
+        {
+          "name": "Cjay",
+          "hero": "雾子",
+          "elim": 14,
+          "assists": 27,
+          "death": 0
+        },
+        {
+          "name": "FunnyAstro",
+          "hero": "卢西奥",
+          "elim": 20,
+          "assists": 14,
+          "death": 0
+        },
+        {
+          "name": "Quartz",
+          "hero": "索杰恩",
+          "elim": 21,
+          "assists": 0,
+          "death": 0
+        },
+        {
+          "name": "MAX",
+          "hero": "查莉娅",
+          "elim": 22,
+          "assists": 17,
+          "death": 0
+        }
+      ]
+    }
+  ],
+  "players": [
+    {
+      "team": 1,
+      "name": "TVNT",
+      "is_ai": true,
+      "score_contrib": 0,
+      "push_total": 14,
+      "contrib_ratio": 0.0,
+      "heroes": [
+        {
+          "hero": "查莉娅",
+          "sec": 151,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 0,
+          "death": 7,
+          "final_blow": 0,
+          "hero_dmg": 1556.2,
+          "healing": 0.0,
+          "dmg_taken": 7295.0,
+          "dmg_blocked": 2825.6,
+          "heal_received": 3006.2,
+          "barrier_dmg": 526.5,
+          "off_assists": 0,
+          "def_assists": 0,
+          "assists": 0,
+          "ult_earned": 1,
+          "ult_used": 1,
+          "accuracy_pct": 73.0,
+          "crit_accuracy_pct": 0.0
+        }
+      ]
+    },
+    {
+      "team": 1,
+      "name": "KNIFE",
+      "is_ai": true,
+      "score_contrib": 0,
+      "push_total": 13,
+      "contrib_ratio": 0.0,
+      "heroes": [
+        {
+          "hero": "猎空",
+          "sec": 151,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 0,
+          "death": 7,
+          "final_blow": 0,
+          "hero_dmg": 1329.7,
+          "healing": 273.9,
+          "dmg_taken": 2618.2,
+          "dmg_blocked": 0.0,
+          "heal_received": 178.1,
+          "barrier_dmg": 339.0,
+          "off_assists": 0,
+          "def_assists": 0,
+          "assists": 0,
+          "ult_earned": 1,
+          "ult_used": 0,
+          "accuracy_pct": 38.0,
+          "crit_accuracy_pct": 23.0
+        }
+      ]
+    },
+    {
+      "team": 1,
+      "name": "TR33",
+      "is_ai": true,
+      "score_contrib": 0,
+      "push_total": 19,
+      "contrib_ratio": 0.0,
+      "heroes": [
+        {
+          "hero": "索杰恩",
+          "sec": 151,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 0,
+          "death": 6,
+          "final_blow": 0,
+          "hero_dmg": 2922.4,
+          "healing": 0.0,
+          "dmg_taken": 3112.8,
+          "dmg_blocked": 0.0,
+          "heal_received": 1172.5,
+          "barrier_dmg": 644.7,
+          "off_assists": 0,
+          "def_assists": 0,
+          "assists": 0,
+          "ult_earned": 1,
+          "ult_used": 1,
+          "accuracy_pct": 48.0,
+          "crit_accuracy_pct": 31.0
+        }
+      ]
+    },
+    {
+      "team": 1,
+      "name": "Bliss",
+      "is_ai": true,
+      "score_contrib": 0,
+      "push_total": 17,
+      "contrib_ratio": 0.0,
+      "heroes": [
+        {
+          "hero": "卢西奥",
+          "sec": 151,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 0,
+          "death": 6,
+          "final_blow": 0,
+          "hero_dmg": 808.6,
+          "healing": 2875.5,
+          "dmg_taken": 2614.4,
+          "dmg_blocked": 0.0,
+          "heal_received": 803.7,
+          "barrier_dmg": 288.5,
+          "off_assists": 0,
+          "def_assists": 0,
+          "assists": 0,
+          "ult_earned": 1,
+          "ult_used": 1,
+          "accuracy_pct": 18.0,
+          "crit_accuracy_pct": 31.0
+        }
+      ]
+    },
+    {
+      "team": 1,
+      "name": "skewed",
+      "is_ai": true,
+      "score_contrib": 0,
+      "push_total": 17,
+      "contrib_ratio": 0.0,
+      "heroes": [
+        {
+          "hero": "雾子",
+          "sec": 151,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 0,
+          "death": 6,
+          "final_blow": 0,
+          "hero_dmg": 840.5,
+          "healing": 3448.7,
+          "dmg_taken": 4205.9,
+          "dmg_blocked": 0.0,
+          "heal_received": 2098.8,
+          "barrier_dmg": 285.8,
+          "off_assists": 0,
+          "def_assists": 0,
+          "assists": 0,
+          "ult_earned": 1,
+          "ult_used": 2,
+          "accuracy_pct": 32.0,
+          "crit_accuracy_pct": 6.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "MAX",
+      "is_ai": true,
+      "score_contrib": 201,
+      "push_total": 117,
+      "contrib_ratio": 1.718,
+      "heroes": [
+        {
+          "hero": "查莉娅",
+          "sec": 151,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 23,
+          "death": 0,
+          "final_blow": 6,
+          "hero_dmg": 3111.8,
+          "healing": 0.0,
+          "dmg_taken": 1044.6,
+          "dmg_blocked": 2091.7,
+          "heal_received": 1251.6,
+          "barrier_dmg": 347.2,
+          "off_assists": 1,
+          "def_assists": 17,
+          "assists": 18,
+          "ult_earned": 1,
+          "ult_used": 1,
+          "accuracy_pct": 26.0,
+          "crit_accuracy_pct": 0.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "Kissshot",
+      "is_ai": false,
+      "score_contrib": 204,
+      "push_total": 119,
+      "contrib_ratio": 1.714,
+      "heroes": [
+        {
+          "hero": "斩仇",
+          "sec": 151,
+          "solo_kills": 0,
+          "multikills": 3,
+          "elim": 27,
+          "death": 0,
+          "final_blow": 10,
+          "hero_dmg": 8648.5,
+          "healing": 0.0,
+          "dmg_taken": 4897.6,
+          "dmg_blocked": 0.0,
+          "heal_received": 4517.8,
+          "barrier_dmg": 1303.3,
+          "off_assists": 0,
+          "def_assists": 0,
+          "assists": 0,
+          "ult_earned": 3,
+          "ult_used": 3,
+          "accuracy_pct": 0.0,
+          "crit_accuracy_pct": 0.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "Quartz",
+      "is_ai": true,
+      "score_contrib": 200,
+      "push_total": 116,
+      "contrib_ratio": 1.724,
+      "heroes": [
+        {
+          "hero": "索杰恩",
+          "sec": 151,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 22,
+          "death": 0,
+          "final_blow": 11,
+          "hero_dmg": 3820.0,
+          "healing": 0.0,
+          "dmg_taken": 649.3,
+          "dmg_blocked": 0.0,
+          "heal_received": 429.6,
+          "barrier_dmg": 350.4,
+          "off_assists": 0,
+          "def_assists": 0,
+          "assists": 0,
+          "ult_earned": 1,
+          "ult_used": 1,
+          "accuracy_pct": 42.0,
+          "crit_accuracy_pct": 37.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "FunnyAstro",
+      "is_ai": true,
+      "score_contrib": 197,
+      "push_total": 115,
+      "contrib_ratio": 1.713,
+      "heroes": [
+        {
+          "hero": "卢西奥",
+          "sec": 151,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 21,
+          "death": 0,
+          "final_blow": 3,
+          "hero_dmg": 2309.7,
+          "healing": 3040.2,
+          "dmg_taken": 673.4,
+          "dmg_blocked": 0.0,
+          "heal_received": 512.4,
+          "barrier_dmg": 404.7,
+          "off_assists": 6,
+          "def_assists": 10,
+          "assists": 16,
+          "ult_earned": 1,
+          "ult_used": 1,
+          "accuracy_pct": 24.0,
+          "crit_accuracy_pct": 31.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "Cjay",
+      "is_ai": true,
+      "score_contrib": 199,
+      "push_total": 116,
+      "contrib_ratio": 1.716,
+      "heroes": [
+        {
+          "hero": "雾子",
+          "sec": 151,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 15,
+          "death": 0,
+          "final_blow": 1,
+          "hero_dmg": 1927.3,
+          "healing": 3395.7,
+          "dmg_taken": 1623.7,
+          "dmg_blocked": 0.0,
+          "heal_received": 1188.2,
+          "barrier_dmg": 420.0,
+          "off_assists": 4,
+          "def_assists": 24,
+          "assists": 28,
+          "ult_earned": 1,
+          "ult_used": 2,
+          "accuracy_pct": 49.0,
+          "crit_accuracy_pct": 30.0
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "time": "2026-12-16T22:18:36",
+    "commit": "15d4e57",
+    "dirty": false,
+    "app_sha": "29b8c50b"
+  },
+  "flow_summary": {
+    "max_lead_t1": 0,
+    "max_lead_t2": 993,
+    "lead_samples": {
+      "team1": 0,
+      "team2": 5,
+      "tied": 0
+    },
+    "total_contest_sec": 8,
+    "hero_swaps": []
+  }
+}

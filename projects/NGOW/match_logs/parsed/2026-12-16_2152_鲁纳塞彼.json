@@ -1,0 +1,1801 @@
+{
+  "map": "鲁纳塞彼",
+  "obj": 0,
+  "duration": 563,
+  "score": {
+    "team1": 306,
+    "team2": 1001
+  },
+  "flow": [
+    {
+      "sec": 30,
+      "team1": 3,
+      "team2": 58,
+      "diff": -55,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "JJoNak",
+          "hero": "禅雅塔",
+          "elim": 1,
+          "assists": 4,
+          "death": 1
+        },
+        {
+          "name": "skewed",
+          "hero": "布丽吉塔",
+          "elim": 2,
+          "assists": 2,
+          "death": 1
+        },
+        {
+          "name": "KNIFE",
+          "hero": "卡西迪",
+          "elim": 2,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "Proper",
+          "hero": "源氏",
+          "elim": 0,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "Fate",
+          "hero": "奥丽莎",
+          "elim": 0,
+          "assists": 0,
+          "death": 0
+        },
+        {
+          "name": "Kissshot",
+          "hero": "哈德逊",
+          "elim": 0,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "LBBD7",
+          "hero": "索杰恩",
+          "elim": 4,
+          "assists": 0,
+          "death": 0
+        },
+        {
+          "name": "Maka",
+          "hero": "雾子",
+          "elim": 2,
+          "assists": 4,
+          "death": 0
+        },
+        {
+          "name": "Bliss",
+          "hero": "布丽吉塔",
+          "elim": 4,
+          "assists": 4,
+          "death": 0
+        },
+        {
+          "name": "TVNT",
+          "hero": "查莉娅",
+          "elim": 0,
+          "assists": 0,
+          "death": 1
+        }
+      ]
+    },
+    {
+      "sec": 60,
+      "team1": 7,
+      "team2": 133,
+      "diff": -126,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "JJoNak",
+          "hero": "禅雅塔",
+          "elim": 2,
+          "assists": 7,
+          "death": 2
+        },
+        {
+          "name": "skewed",
+          "hero": "布丽吉塔",
+          "elim": 5,
+          "assists": 8,
+          "death": 1
+        },
+        {
+          "name": "KNIFE",
+          "hero": "卡西迪",
+          "elim": 5,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "Proper",
+          "hero": "源氏",
+          "elim": 1,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "Fate",
+          "hero": "奥丽莎",
+          "elim": 1,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "Kissshot",
+          "hero": "哈德逊",
+          "elim": 1,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "LBBD7",
+          "hero": "索杰恩",
+          "elim": 6,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "Maka",
+          "hero": "雾子",
+          "elim": 4,
+          "assists": 7,
+          "death": 1
+        },
+        {
+          "name": "Bliss",
+          "hero": "布丽吉塔",
+          "elim": 7,
+          "assists": 10,
+          "death": 1
+        },
+        {
+          "name": "TVNT",
+          "hero": "查莉娅",
+          "elim": 1,
+          "assists": 0,
+          "death": 1
+        }
+      ]
+    },
+    {
+      "sec": 90,
+      "team1": 44,
+      "team2": 133,
+      "diff": -89,
+      "contest_sec": 12,
+      "snap": [
+        {
+          "name": "JJoNak",
+          "hero": "禅雅塔",
+          "elim": 2,
+          "assists": 7,
+          "death": 2
+        },
+        {
+          "name": "skewed",
+          "hero": "布丽吉塔",
+          "elim": 7,
+          "assists": 12,
+          "death": 1
+        },
+        {
+          "name": "KNIFE",
+          "hero": "卡西迪",
+          "elim": 6,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "Proper",
+          "hero": "源氏",
+          "elim": 3,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "Fate",
+          "hero": "奥丽莎",
+          "elim": 3,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "Kissshot",
+          "hero": "哈德逊",
+          "elim": 2,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "LBBD7",
+          "hero": "索杰恩",
+          "elim": 7,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "Maka",
+          "hero": "雾子",
+          "elim": 4,
+          "assists": 7,
+          "death": 1
+        },
+        {
+          "name": "Bliss",
+          "hero": "布丽吉塔",
+          "elim": 7,
+          "assists": 10,
+          "death": 1
+        },
+        {
+          "name": "TVNT",
+          "hero": "查莉娅",
+          "elim": 1,
+          "assists": 0,
+          "death": 2
+        }
+      ]
+    },
+    {
+      "sec": 120,
+      "team1": 110,
+      "team2": 133,
+      "diff": -23,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "JJoNak",
+          "hero": "禅雅塔",
+          "elim": 5,
+          "assists": 12,
+          "death": 2
+        },
+        {
+          "name": "skewed",
+          "hero": "布丽吉塔",
+          "elim": 9,
+          "assists": 17,
+          "death": 1
+        },
+        {
+          "name": "KNIFE",
+          "hero": "卡西迪",
+          "elim": 9,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "Proper",
+          "hero": "源氏",
+          "elim": 4,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "Fate",
+          "hero": "奥丽莎",
+          "elim": 4,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "Kissshot",
+          "hero": "哈德逊",
+          "elim": 3,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "LBBD7",
+          "hero": "索杰恩",
+          "elim": 8,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "Maka",
+          "hero": "雾子",
+          "elim": 4,
+          "assists": 8,
+          "death": 2
+        },
+        {
+          "name": "Bliss",
+          "hero": "布丽吉塔",
+          "elim": 7,
+          "assists": 10,
+          "death": 2
+        },
+        {
+          "name": "TVNT",
+          "hero": "查莉娅",
+          "elim": 2,
+          "assists": 0,
+          "death": 2
+        }
+      ]
+    },
+    {
+      "sec": 150,
+      "team1": 200,
+      "team2": 134,
+      "diff": 66,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "JJoNak",
+          "hero": "禅雅塔",
+          "elim": 6,
+          "assists": 14,
+          "death": 3
+        },
+        {
+          "name": "skewed",
+          "hero": "布丽吉塔",
+          "elim": 10,
+          "assists": 20,
+          "death": 1
+        },
+        {
+          "name": "KNIFE",
+          "hero": "卡西迪",
+          "elim": 11,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "Proper",
+          "hero": "源氏",
+          "elim": 5,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "Fate",
+          "hero": "奥丽莎",
+          "elim": 4,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "Kissshot",
+          "hero": "源氏",
+          "elim": 1,
+          "assists": 0,
+          "death": 0
+        },
+        {
+          "name": "LBBD7",
+          "hero": "索杰恩",
+          "elim": 10,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "Maka",
+          "hero": "雾子",
+          "elim": 5,
+          "assists": 8,
+          "death": 2
+        },
+        {
+          "name": "Bliss",
+          "hero": "布丽吉塔",
+          "elim": 9,
+          "assists": 11,
+          "death": 2
+        },
+        {
+          "name": "TVNT",
+          "hero": "查莉娅",
+          "elim": 3,
+          "assists": 1,
+          "death": 3
+        }
+      ]
+    },
+    {
+      "sec": 180,
+      "team1": 200,
+      "team2": 230,
+      "diff": -30,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "JJoNak",
+          "hero": "禅雅塔",
+          "elim": 6,
+          "assists": 14,
+          "death": 4
+        },
+        {
+          "name": "skewed",
+          "hero": "布丽吉塔",
+          "elim": 10,
+          "assists": 20,
+          "death": 2
+        },
+        {
+          "name": "KNIFE",
+          "hero": "卡西迪",
+          "elim": 11,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "Proper",
+          "hero": "源氏",
+          "elim": 5,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "Fate",
+          "hero": "奥丽莎",
+          "elim": 4,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "Kissshot",
+          "hero": "源氏",
+          "elim": 4,
+          "assists": 0,
+          "death": 0
+        },
+        {
+          "name": "LBBD7",
+          "hero": "索杰恩",
+          "elim": 14,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "Maka",
+          "hero": "雾子",
+          "elim": 7,
+          "assists": 12,
+          "death": 2
+        },
+        {
+          "name": "Bliss",
+          "hero": "布丽吉塔",
+          "elim": 12,
+          "assists": 16,
+          "death": 2
+        },
+        {
+          "name": "TVNT",
+          "hero": "查莉娅",
+          "elim": 6,
+          "assists": 3,
+          "death": 3
+        }
+      ]
+    },
+    {
+      "sec": 210,
+      "team1": 200,
+      "team2": 393,
+      "diff": -193,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "JJoNak",
+          "hero": "禅雅塔",
+          "elim": 7,
+          "assists": 15,
+          "death": 5
+        },
+        {
+          "name": "skewed",
+          "hero": "布丽吉塔",
+          "elim": 11,
+          "assists": 21,
+          "death": 4
+        },
+        {
+          "name": "KNIFE",
+          "hero": "卡西迪",
+          "elim": 11,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "Proper",
+          "hero": "源氏",
+          "elim": 6,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "Fate",
+          "hero": "奥丽莎",
+          "elim": 4,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "Kissshot",
+          "hero": "源氏",
+          "elim": 9,
+          "assists": 0,
+          "death": 0
+        },
+        {
+          "name": "LBBD7",
+          "hero": "索杰恩",
+          "elim": 17,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "Maka",
+          "hero": "雾子",
+          "elim": 9,
+          "assists": 14,
+          "death": 2
+        },
+        {
+          "name": "Bliss",
+          "hero": "布丽吉塔",
+          "elim": 16,
+          "assists": 23,
+          "death": 3
+        },
+        {
+          "name": "TVNT",
+          "hero": "查莉娅",
+          "elim": 11,
+          "assists": 8,
+          "death": 3
+        }
+      ]
+    },
+    {
+      "sec": 240,
+      "team1": 201,
+      "team2": 522,
+      "diff": -321,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "JJoNak",
+          "hero": "禅雅塔",
+          "elim": 9,
+          "assists": 20,
+          "death": 6
+        },
+        {
+          "name": "skewed",
+          "hero": "布丽吉塔",
+          "elim": 13,
+          "assists": 26,
+          "death": 4
+        },
+        {
+          "name": "KNIFE",
+          "hero": "卡西迪",
+          "elim": 14,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "Proper",
+          "hero": "源氏",
+          "elim": 8,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "Fate",
+          "hero": "奥丽莎",
+          "elim": 5,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "Kissshot",
+          "hero": "源氏",
+          "elim": 10,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "LBBD7",
+          "hero": "索杰恩",
+          "elim": 17,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "Maka",
+          "hero": "雾子",
+          "elim": 10,
+          "assists": 16,
+          "death": 3
+        },
+        {
+          "name": "Bliss",
+          "hero": "布丽吉塔",
+          "elim": 16,
+          "assists": 23,
+          "death": 3
+        },
+        {
+          "name": "TVNT",
+          "hero": "查莉娅",
+          "elim": 13,
+          "assists": 8,
+          "death": 4
+        }
+      ]
+    },
+    {
+      "sec": 270,
+      "team1": 241,
+      "team2": 522,
+      "diff": -281,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "JJoNak",
+          "hero": "禅雅塔",
+          "elim": 11,
+          "assists": 24,
+          "death": 6
+        },
+        {
+          "name": "skewed",
+          "hero": "布丽吉塔",
+          "elim": 16,
+          "assists": 30,
+          "death": 5
+        },
+        {
+          "name": "KNIFE",
+          "hero": "卡西迪",
+          "elim": 17,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "Proper",
+          "hero": "源氏",
+          "elim": 11,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "Fate",
+          "hero": "奥丽莎",
+          "elim": 5,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "Kissshot",
+          "hero": "源氏",
+          "elim": 10,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "LBBD7",
+          "hero": "索杰恩",
+          "elim": 17,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "Maka",
+          "hero": "雾子",
+          "elim": 10,
+          "assists": 16,
+          "death": 4
+        },
+        {
+          "name": "Bliss",
+          "hero": "布丽吉塔",
+          "elim": 16,
+          "assists": 23,
+          "death": 4
+        },
+        {
+          "name": "TVNT",
+          "hero": "查莉娅",
+          "elim": 13,
+          "assists": 8,
+          "death": 4
+        }
+      ]
+    },
+    {
+      "sec": 300,
+      "team1": 264,
+      "team2": 525,
+      "diff": -261,
+      "contest_sec": 9,
+      "snap": [
+        {
+          "name": "JJoNak",
+          "hero": "禅雅塔",
+          "elim": 13,
+          "assists": 27,
+          "death": 7
+        },
+        {
+          "name": "skewed",
+          "hero": "布丽吉塔",
+          "elim": 16,
+          "assists": 30,
+          "death": 5
+        },
+        {
+          "name": "KNIFE",
+          "hero": "卡西迪",
+          "elim": 19,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "Proper",
+          "hero": "源氏",
+          "elim": 12,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "Fate",
+          "hero": "奥丽莎",
+          "elim": 6,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "Kissshot",
+          "hero": "源氏",
+          "elim": 11,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "LBBD7",
+          "hero": "索杰恩",
+          "elim": 19,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "Maka",
+          "hero": "雾子",
+          "elim": 12,
+          "assists": 19,
+          "death": 4
+        },
+        {
+          "name": "Bliss",
+          "hero": "布丽吉塔",
+          "elim": 19,
+          "assists": 26,
+          "death": 5
+        },
+        {
+          "name": "TVNT",
+          "hero": "查莉娅",
+          "elim": 17,
+          "assists": 11,
+          "death": 4
+        }
+      ]
+    },
+    {
+      "sec": 330,
+      "team1": 264,
+      "team2": 631,
+      "diff": -367,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "JJoNak",
+          "hero": "禅雅塔",
+          "elim": 13,
+          "assists": 27,
+          "death": 7
+        },
+        {
+          "name": "skewed",
+          "hero": "布丽吉塔",
+          "elim": 16,
+          "assists": 30,
+          "death": 6
+        },
+        {
+          "name": "KNIFE",
+          "hero": "卡西迪",
+          "elim": 19,
+          "assists": 0,
+          "death": 7
+        },
+        {
+          "name": "Proper",
+          "hero": "源氏",
+          "elim": 12,
+          "assists": 0,
+          "death": 7
+        },
+        {
+          "name": "Fate",
+          "hero": "奥丽莎",
+          "elim": 6,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "Kissshot",
+          "hero": "源氏",
+          "elim": 15,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "LBBD7",
+          "hero": "索杰恩",
+          "elim": 23,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "Maka",
+          "hero": "雾子",
+          "elim": 16,
+          "assists": 23,
+          "death": 4
+        },
+        {
+          "name": "Bliss",
+          "hero": "布丽吉塔",
+          "elim": 19,
+          "assists": 26,
+          "death": 5
+        },
+        {
+          "name": "TVNT",
+          "hero": "查莉娅",
+          "elim": 21,
+          "assists": 12,
+          "death": 4
+        }
+      ]
+    },
+    {
+      "sec": 360,
+      "team1": 264,
+      "team2": 747,
+      "diff": -483,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "JJoNak",
+          "hero": "禅雅塔",
+          "elim": 14,
+          "assists": 29,
+          "death": 8
+        },
+        {
+          "name": "skewed",
+          "hero": "布丽吉塔",
+          "elim": 17,
+          "assists": 32,
+          "death": 7
+        },
+        {
+          "name": "KNIFE",
+          "hero": "卡西迪",
+          "elim": 20,
+          "assists": 0,
+          "death": 8
+        },
+        {
+          "name": "Proper",
+          "hero": "源氏",
+          "elim": 13,
+          "assists": 0,
+          "death": 8
+        },
+        {
+          "name": "Fate",
+          "hero": "奥丽莎",
+          "elim": 8,
+          "assists": 1,
+          "death": 6
+        },
+        {
+          "name": "Kissshot",
+          "hero": "源氏",
+          "elim": 17,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "LBBD7",
+          "hero": "索杰恩",
+          "elim": 24,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "Maka",
+          "hero": "雾子",
+          "elim": 19,
+          "assists": 26,
+          "death": 4
+        },
+        {
+          "name": "Bliss",
+          "hero": "布丽吉塔",
+          "elim": 22,
+          "assists": 30,
+          "death": 6
+        },
+        {
+          "name": "TVNT",
+          "hero": "查莉娅",
+          "elim": 25,
+          "assists": 16,
+          "death": 4
+        }
+      ]
+    },
+    {
+      "sec": 390,
+      "team1": 287,
+      "team2": 749,
+      "diff": -462,
+      "contest_sec": 6,
+      "snap": [
+        {
+          "name": "JJoNak",
+          "hero": "禅雅塔",
+          "elim": 17,
+          "assists": 34,
+          "death": 9
+        },
+        {
+          "name": "skewed",
+          "hero": "布丽吉塔",
+          "elim": 20,
+          "assists": 36,
+          "death": 7
+        },
+        {
+          "name": "KNIFE",
+          "hero": "卡西迪",
+          "elim": 20,
+          "assists": 0,
+          "death": 8
+        },
+        {
+          "name": "Proper",
+          "hero": "源氏",
+          "elim": 13,
+          "assists": 0,
+          "death": 8
+        },
+        {
+          "name": "Fate",
+          "hero": "奥丽莎",
+          "elim": 11,
+          "assists": 2,
+          "death": 6
+        },
+        {
+          "name": "Kissshot",
+          "hero": "源氏",
+          "elim": 18,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "LBBD7",
+          "hero": "索杰恩",
+          "elim": 24,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "Maka",
+          "hero": "雾子",
+          "elim": 19,
+          "assists": 26,
+          "death": 5
+        },
+        {
+          "name": "Bliss",
+          "hero": "布丽吉塔",
+          "elim": 23,
+          "assists": 30,
+          "death": 6
+        },
+        {
+          "name": "TVNT",
+          "hero": "查莉娅",
+          "elim": 25,
+          "assists": 16,
+          "death": 5
+        }
+      ]
+    },
+    {
+      "sec": 420,
+      "team1": 287,
+      "team2": 782,
+      "diff": -495,
+      "contest_sec": 18,
+      "snap": [
+        {
+          "name": "JJoNak",
+          "hero": "禅雅塔",
+          "elim": 17,
+          "assists": 34,
+          "death": 10
+        },
+        {
+          "name": "skewed",
+          "hero": "布丽吉塔",
+          "elim": 21,
+          "assists": 37,
+          "death": 8
+        },
+        {
+          "name": "KNIFE",
+          "hero": "卡西迪",
+          "elim": 20,
+          "assists": 0,
+          "death": 9
+        },
+        {
+          "name": "Proper",
+          "hero": "源氏",
+          "elim": 14,
+          "assists": 0,
+          "death": 9
+        },
+        {
+          "name": "Fate",
+          "hero": "奥丽莎",
+          "elim": 11,
+          "assists": 2,
+          "death": 7
+        },
+        {
+          "name": "Kissshot",
+          "hero": "源氏",
+          "elim": 23,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "LBBD7",
+          "hero": "索杰恩",
+          "elim": 27,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "Maka",
+          "hero": "雾子",
+          "elim": 22,
+          "assists": 33,
+          "death": 5
+        },
+        {
+          "name": "Bliss",
+          "hero": "布丽吉塔",
+          "elim": 24,
+          "assists": 30,
+          "death": 7
+        },
+        {
+          "name": "TVNT",
+          "hero": "查莉娅",
+          "elim": 29,
+          "assists": 18,
+          "death": 5
+        }
+      ]
+    },
+    {
+      "sec": 450,
+      "team1": 287,
+      "team2": 874,
+      "diff": -587,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "JJoNak",
+          "hero": "禅雅塔",
+          "elim": 17,
+          "assists": 34,
+          "death": 10
+        },
+        {
+          "name": "skewed",
+          "hero": "布丽吉塔",
+          "elim": 21,
+          "assists": 37,
+          "death": 9
+        },
+        {
+          "name": "KNIFE",
+          "hero": "卡西迪",
+          "elim": 20,
+          "assists": 0,
+          "death": 9
+        },
+        {
+          "name": "Proper",
+          "hero": "源氏",
+          "elim": 14,
+          "assists": 0,
+          "death": 9
+        },
+        {
+          "name": "Fate",
+          "hero": "奥丽莎",
+          "elim": 11,
+          "assists": 2,
+          "death": 8
+        },
+        {
+          "name": "Kissshot",
+          "hero": "源氏",
+          "elim": 24,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "LBBD7",
+          "hero": "索杰恩",
+          "elim": 29,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "Maka",
+          "hero": "雾子",
+          "elim": 24,
+          "assists": 35,
+          "death": 5
+        },
+        {
+          "name": "Bliss",
+          "hero": "布丽吉塔",
+          "elim": 25,
+          "assists": 32,
+          "death": 7
+        },
+        {
+          "name": "TVNT",
+          "hero": "查莉娅",
+          "elim": 31,
+          "assists": 19,
+          "death": 5
+        }
+      ]
+    },
+    {
+      "sec": 480,
+      "team1": 287,
+      "team2": 953,
+      "diff": -666,
+      "contest_sec": 1,
+      "snap": [
+        {
+          "name": "JJoNak",
+          "hero": "禅雅塔",
+          "elim": 18,
+          "assists": 36,
+          "death": 11
+        },
+        {
+          "name": "skewed",
+          "hero": "布丽吉塔",
+          "elim": 21,
+          "assists": 37,
+          "death": 10
+        },
+        {
+          "name": "KNIFE",
+          "hero": "卡西迪",
+          "elim": 20,
+          "assists": 0,
+          "death": 10
+        },
+        {
+          "name": "Proper",
+          "hero": "源氏",
+          "elim": 16,
+          "assists": 0,
+          "death": 10
+        },
+        {
+          "name": "Fate",
+          "hero": "奥丽莎",
+          "elim": 12,
+          "assists": 2,
+          "death": 9
+        },
+        {
+          "name": "Kissshot",
+          "hero": "源氏",
+          "elim": 27,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "LBBD7",
+          "hero": "索杰恩",
+          "elim": 33,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "Maka",
+          "hero": "雾子",
+          "elim": 24,
+          "assists": 36,
+          "death": 6
+        },
+        {
+          "name": "Bliss",
+          "hero": "布丽吉塔",
+          "elim": 29,
+          "assists": 37,
+          "death": 7
+        },
+        {
+          "name": "TVNT",
+          "hero": "查莉娅",
+          "elim": 33,
+          "assists": 21,
+          "death": 6
+        }
+      ]
+    },
+    {
+      "sec": 510,
+      "team1": 288,
+      "team2": 984,
+      "diff": -696,
+      "contest_sec": 9,
+      "snap": [
+        {
+          "name": "JJoNak",
+          "hero": "禅雅塔",
+          "elim": 19,
+          "assists": 38,
+          "death": 12
+        },
+        {
+          "name": "skewed",
+          "hero": "布丽吉塔",
+          "elim": 21,
+          "assists": 38,
+          "death": 10
+        },
+        {
+          "name": "KNIFE",
+          "hero": "卡西迪",
+          "elim": 23,
+          "assists": 0,
+          "death": 10
+        },
+        {
+          "name": "Proper",
+          "hero": "源氏",
+          "elim": 19,
+          "assists": 0,
+          "death": 11
+        },
+        {
+          "name": "Fate",
+          "hero": "奥丽莎",
+          "elim": 14,
+          "assists": 3,
+          "death": 9
+        },
+        {
+          "name": "Kissshot",
+          "hero": "源氏",
+          "elim": 29,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "LBBD7",
+          "hero": "索杰恩",
+          "elim": 34,
+          "assists": 0,
+          "death": 7
+        },
+        {
+          "name": "Maka",
+          "hero": "雾子",
+          "elim": 25,
+          "assists": 36,
+          "death": 7
+        },
+        {
+          "name": "Bliss",
+          "hero": "布丽吉塔",
+          "elim": 29,
+          "assists": 37,
+          "death": 8
+        },
+        {
+          "name": "TVNT",
+          "hero": "查莉娅",
+          "elim": 33,
+          "assists": 21,
+          "death": 7
+        }
+      ]
+    },
+    {
+      "sec": 540,
+      "team1": 306,
+      "team2": 994,
+      "diff": -688,
+      "contest_sec": 4,
+      "snap": [
+        {
+          "name": "JJoNak",
+          "hero": "禅雅塔",
+          "elim": 19,
+          "assists": 38,
+          "death": 12
+        },
+        {
+          "name": "skewed",
+          "hero": "布丽吉塔",
+          "elim": 21,
+          "assists": 38,
+          "death": 10
+        },
+        {
+          "name": "KNIFE",
+          "hero": "卡西迪",
+          "elim": 26,
+          "assists": 0,
+          "death": 10
+        },
+        {
+          "name": "Proper",
+          "hero": "源氏",
+          "elim": 20,
+          "assists": 0,
+          "death": 12
+        },
+        {
+          "name": "Fate",
+          "hero": "奥丽莎",
+          "elim": 14,
+          "assists": 3,
+          "death": 10
+        },
+        {
+          "name": "Kissshot",
+          "hero": "源氏",
+          "elim": 29,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "LBBD7",
+          "hero": "索杰恩",
+          "elim": 36,
+          "assists": 0,
+          "death": 8
+        },
+        {
+          "name": "Maka",
+          "hero": "雾子",
+          "elim": 25,
+          "assists": 36,
+          "death": 7
+        },
+        {
+          "name": "Bliss",
+          "hero": "布丽吉塔",
+          "elim": 31,
+          "assists": 41,
+          "death": 8
+        },
+        {
+          "name": "TVNT",
+          "hero": "查莉娅",
+          "elim": 33,
+          "assists": 21,
+          "death": 7
+        }
+      ]
+    }
+  ],
+  "players": [
+    {
+      "team": 1,
+      "name": "Fate",
+      "is_ai": true,
+      "score_contrib": 48,
+      "push_total": 147,
+      "contrib_ratio": 0.327,
+      "heroes": [
+        {
+          "hero": "奥丽莎",
+          "sec": 550,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 14,
+          "death": 10,
+          "final_blow": 6,
+          "hero_dmg": 10281.1,
+          "healing": 0.0,
+          "dmg_taken": 13064.3,
+          "dmg_blocked": 0.0,
+          "heal_received": 4676.2,
+          "barrier_dmg": 2628.8,
+          "off_assists": 3,
+          "def_assists": 0,
+          "assists": 3,
+          "ult_earned": 3,
+          "ult_used": 2,
+          "accuracy_pct": 53.0,
+          "crit_accuracy_pct": 37.0
+        }
+      ]
+    },
+    {
+      "team": 1,
+      "name": "Proper",
+      "is_ai": true,
+      "score_contrib": 73,
+      "push_total": 153,
+      "contrib_ratio": 0.477,
+      "heroes": [
+        {
+          "hero": "源氏",
+          "sec": 550,
+          "solo_kills": 2,
+          "multikills": 0,
+          "elim": 20,
+          "death": 12,
+          "final_blow": 8,
+          "hero_dmg": 9057.8,
+          "healing": 0.0,
+          "dmg_taken": 7229.7,
+          "dmg_blocked": 0.0,
+          "heal_received": 1797.5,
+          "barrier_dmg": 3851.6,
+          "off_assists": 0,
+          "def_assists": 0,
+          "assists": 0,
+          "ult_earned": 3,
+          "ult_used": 3,
+          "accuracy_pct": 39.0,
+          "crit_accuracy_pct": 30.0
+        }
+      ]
+    },
+    {
+      "team": 1,
+      "name": "KNIFE",
+      "is_ai": true,
+      "score_contrib": 61,
+      "push_total": 158,
+      "contrib_ratio": 0.386,
+      "heroes": [
+        {
+          "hero": "卡西迪",
+          "sec": 550,
+          "solo_kills": 2,
+          "multikills": 0,
+          "elim": 26,
+          "death": 10,
+          "final_blow": 14,
+          "hero_dmg": 8890.1,
+          "healing": 0.0,
+          "dmg_taken": 6276.2,
+          "dmg_blocked": 0.0,
+          "heal_received": 1654.2,
+          "barrier_dmg": 1993.6,
+          "off_assists": 0,
+          "def_assists": 0,
+          "assists": 0,
+          "ult_earned": 3,
+          "ult_used": 2,
+          "accuracy_pct": 40.0,
+          "crit_accuracy_pct": 20.0
+        }
+      ]
+    },
+    {
+      "team": 1,
+      "name": "skewed",
+      "is_ai": true,
+      "score_contrib": 64,
+      "push_total": 163,
+      "contrib_ratio": 0.393,
+      "heroes": [
+        {
+          "hero": "布丽吉塔",
+          "sec": 550,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 21,
+          "death": 10,
+          "final_blow": 3,
+          "hero_dmg": 4908.2,
+          "healing": 7484.9,
+          "dmg_taken": 8619.2,
+          "dmg_blocked": 6729.7,
+          "heal_received": 3693.5,
+          "barrier_dmg": 427.8,
+          "off_assists": 13,
+          "def_assists": 25,
+          "assists": 38,
+          "ult_earned": 3,
+          "ult_used": 3,
+          "accuracy_pct": 0.0,
+          "crit_accuracy_pct": 0.0
+        }
+      ]
+    },
+    {
+      "team": 1,
+      "name": "JJoNak",
+      "is_ai": true,
+      "score_contrib": 61,
+      "push_total": 146,
+      "contrib_ratio": 0.418,
+      "heroes": [
+        {
+          "hero": "禅雅塔",
+          "sec": 550,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 19,
+          "death": 13,
+          "final_blow": 7,
+          "hero_dmg": 7878.9,
+          "healing": 5023.0,
+          "dmg_taken": 6531.0,
+          "dmg_blocked": 0.0,
+          "heal_received": 2369.1,
+          "barrier_dmg": 4011.5,
+          "off_assists": 13,
+          "def_assists": 25,
+          "assists": 38,
+          "ult_earned": 3,
+          "ult_used": 3,
+          "accuracy_pct": 48.0,
+          "crit_accuracy_pct": 38.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "TVNT",
+      "is_ai": true,
+      "score_contrib": 207,
+      "push_total": 228,
+      "contrib_ratio": 0.908,
+      "heroes": [
+        {
+          "hero": "查莉娅",
+          "sec": 550,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 34,
+          "death": 7,
+          "final_blow": 13,
+          "hero_dmg": 9148.5,
+          "healing": 0.0,
+          "dmg_taken": 13691.3,
+          "dmg_blocked": 5672.8,
+          "heal_received": 9242.9,
+          "barrier_dmg": 1443.4,
+          "off_assists": 4,
+          "def_assists": 17,
+          "assists": 21,
+          "ult_earned": 4,
+          "ult_used": 4,
+          "accuracy_pct": 23.0,
+          "crit_accuracy_pct": 0.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "Kissshot",
+      "is_ai": false,
+      "score_contrib": 213,
+      "push_total": 238,
+      "contrib_ratio": 0.895,
+      "heroes": [
+        {
+          "hero": "哈德逊",
+          "sec": 138,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 3,
+          "death": 3,
+          "final_blow": 2,
+          "hero_dmg": 2992.2,
+          "healing": 0.0,
+          "dmg_taken": 2172.7,
+          "dmg_blocked": 0.0,
+          "heal_received": 897.6,
+          "barrier_dmg": 740.5,
+          "off_assists": 0,
+          "def_assists": 0,
+          "assists": 0,
+          "ult_earned": 1,
+          "ult_used": 1,
+          "accuracy_pct": 35.0,
+          "crit_accuracy_pct": 17.0
+        },
+        {
+          "hero": "源氏",
+          "sec": 412,
+          "solo_kills": 1,
+          "multikills": 3,
+          "elim": 29,
+          "death": 5,
+          "final_blow": 11,
+          "hero_dmg": 9754.4,
+          "healing": 0.0,
+          "dmg_taken": 6230.1,
+          "dmg_blocked": 0.0,
+          "heal_received": 3718.3,
+          "barrier_dmg": 2041.6,
+          "off_assists": 0,
+          "def_assists": 0,
+          "assists": 0,
+          "ult_earned": 3,
+          "ult_used": 3,
+          "accuracy_pct": 36.0,
+          "crit_accuracy_pct": 11.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "LBBD7",
+      "is_ai": true,
+      "score_contrib": 207,
+      "push_total": 216,
+      "contrib_ratio": 0.958,
+      "heroes": [
+        {
+          "hero": "索杰恩",
+          "sec": 550,
+          "solo_kills": 1,
+          "multikills": 0,
+          "elim": 36,
+          "death": 8,
+          "final_blow": 17,
+          "hero_dmg": 10860.2,
+          "healing": 0.0,
+          "dmg_taken": 5224.4,
+          "dmg_blocked": 0.0,
+          "heal_received": 1889.6,
+          "barrier_dmg": 1728.5,
+          "off_assists": 0,
+          "def_assists": 0,
+          "assists": 0,
+          "ult_earned": 4,
+          "ult_used": 4,
+          "accuracy_pct": 62.0,
+          "crit_accuracy_pct": 37.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "Bliss",
+      "is_ai": true,
+      "score_contrib": 171,
+      "push_total": 211,
+      "contrib_ratio": 0.81,
+      "heroes": [
+        {
+          "hero": "布丽吉塔",
+          "sec": 550,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 32,
+          "death": 8,
+          "final_blow": 7,
+          "hero_dmg": 4461.2,
+          "healing": 8024.9,
+          "dmg_taken": 8455.4,
+          "dmg_blocked": 7240.5,
+          "heal_received": 5054.9,
+          "barrier_dmg": 140.0,
+          "off_assists": 13,
+          "def_assists": 30,
+          "assists": 43,
+          "ult_earned": 3,
+          "ult_used": 3,
+          "accuracy_pct": 0.0,
+          "crit_accuracy_pct": 0.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "Maka",
+      "is_ai": true,
+      "score_contrib": 202,
+      "push_total": 219,
+      "contrib_ratio": 0.922,
+      "heroes": [
+        {
+          "hero": "雾子",
+          "sec": 550,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 26,
+          "death": 7,
+          "final_blow": 4,
+          "hero_dmg": 4504.0,
+          "healing": 10530.6,
+          "dmg_taken": 5338.7,
+          "dmg_blocked": 0.0,
+          "heal_received": 1991.8,
+          "barrier_dmg": 635.6,
+          "off_assists": 3,
+          "def_assists": 34,
+          "assists": 37,
+          "ult_earned": 4,
+          "ult_used": 6,
+          "accuracy_pct": 55.0,
+          "crit_accuracy_pct": 22.0
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "time": "2026-12-16T21:52:57",
+    "commit": "afbf80f",
+    "dirty": false,
+    "app_sha": "7e290d36"
+  },
+  "flow_summary": {
+    "max_lead_t1": 66,
+    "max_lead_t2": 696,
+    "lead_samples": {
+      "team1": 1,
+      "team2": 17,
+      "tied": 0
+    },
+    "total_contest_sec": 59,
+    "hero_swaps": [
+      {
+        "sec": 150,
+        "name": "Kissshot",
+        "from": "哈德逊",
+        "to": "源氏"
+      }
+    ]
+  }
+}

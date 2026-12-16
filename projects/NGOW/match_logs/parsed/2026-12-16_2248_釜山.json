@@ -1,0 +1,1456 @@
+{
+  "map": "釜山",
+  "obj": 2,
+  "duration": 437,
+  "score": {
+    "team1": 504,
+    "team2": 1005
+  },
+  "flow": [
+    {
+      "sec": 30,
+      "team1": 84,
+      "team2": 0,
+      "diff": 84,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "Simple",
+          "hero": "雾子",
+          "elim": 0,
+          "assists": 2,
+          "death": 0
+        },
+        {
+          "name": "Bliss",
+          "hero": "卢西奥",
+          "elim": 2,
+          "assists": 2,
+          "death": 1
+        },
+        {
+          "name": "Kronik",
+          "hero": "索杰恩",
+          "elim": 3,
+          "assists": 0,
+          "death": 0
+        },
+        {
+          "name": "Youbi",
+          "hero": "猎空",
+          "elim": 2,
+          "assists": 0,
+          "death": 0
+        },
+        {
+          "name": "BERNAR",
+          "hero": "查莉娅",
+          "elim": 4,
+          "assists": 1,
+          "death": 0
+        },
+        {
+          "name": "Kissshot",
+          "hero": "雾子",
+          "elim": 0,
+          "assists": 0,
+          "death": 0
+        },
+        {
+          "name": "Striker",
+          "hero": "猎空",
+          "elim": 0,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "Mewtwo",
+          "hero": "卢西奥",
+          "elim": 0,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "TR33",
+          "hero": "索杰恩",
+          "elim": 0,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "Fearless",
+          "hero": "温斯顿",
+          "elim": 1,
+          "assists": 0,
+          "death": 1
+        }
+      ]
+    },
+    {
+      "sec": 60,
+      "team1": 114,
+      "team2": 1,
+      "diff": 113,
+      "contest_sec": 7,
+      "snap": [
+        {
+          "name": "Simple",
+          "hero": "雾子",
+          "elim": 2,
+          "assists": 2,
+          "death": 1
+        },
+        {
+          "name": "Bliss",
+          "hero": "卢西奥",
+          "elim": 2,
+          "assists": 2,
+          "death": 1
+        },
+        {
+          "name": "Kronik",
+          "hero": "索杰恩",
+          "elim": 3,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "Youbi",
+          "hero": "猎空",
+          "elim": 4,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "BERNAR",
+          "hero": "查莉娅",
+          "elim": 4,
+          "assists": 1,
+          "death": 1
+        },
+        {
+          "name": "Kissshot",
+          "hero": "雾子",
+          "elim": 3,
+          "assists": 2,
+          "death": 0
+        },
+        {
+          "name": "Striker",
+          "hero": "猎空",
+          "elim": 2,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "Mewtwo",
+          "hero": "卢西奥",
+          "elim": 0,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "TR33",
+          "hero": "索杰恩",
+          "elim": 1,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "Fearless",
+          "hero": "温斯顿",
+          "elim": 4,
+          "assists": 0,
+          "death": 1
+        }
+      ]
+    },
+    {
+      "sec": 90,
+      "team1": 114,
+      "team2": 52,
+      "diff": 62,
+      "contest_sec": 12,
+      "snap": [
+        {
+          "name": "Simple",
+          "hero": "雾子",
+          "elim": 4,
+          "assists": 4,
+          "death": 2
+        },
+        {
+          "name": "Bliss",
+          "hero": "卢西奥",
+          "elim": 2,
+          "assists": 2,
+          "death": 2
+        },
+        {
+          "name": "Kronik",
+          "hero": "索杰恩",
+          "elim": 4,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "Youbi",
+          "hero": "猎空",
+          "elim": 6,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "BERNAR",
+          "hero": "查莉娅",
+          "elim": 5,
+          "assists": 1,
+          "death": 2
+        },
+        {
+          "name": "Kissshot",
+          "hero": "雾子",
+          "elim": 3,
+          "assists": 5,
+          "death": 1
+        },
+        {
+          "name": "Striker",
+          "hero": "猎空",
+          "elim": 5,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "Mewtwo",
+          "hero": "卢西奥",
+          "elim": 3,
+          "assists": 2,
+          "death": 4
+        },
+        {
+          "name": "TR33",
+          "hero": "索杰恩",
+          "elim": 4,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "Fearless",
+          "hero": "温斯顿",
+          "elim": 7,
+          "assists": 0,
+          "death": 1
+        }
+      ]
+    },
+    {
+      "sec": 120,
+      "team1": 114,
+      "team2": 183,
+      "diff": -69,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "Simple",
+          "hero": "雾子",
+          "elim": 4,
+          "assists": 4,
+          "death": 3
+        },
+        {
+          "name": "Bliss",
+          "hero": "卢西奥",
+          "elim": 2,
+          "assists": 2,
+          "death": 3
+        },
+        {
+          "name": "Kronik",
+          "hero": "索杰恩",
+          "elim": 4,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "Youbi",
+          "hero": "猎空",
+          "elim": 6,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "BERNAR",
+          "hero": "查莉娅",
+          "elim": 5,
+          "assists": 1,
+          "death": 3
+        },
+        {
+          "name": "Kissshot",
+          "hero": "雾子",
+          "elim": 6,
+          "assists": 9,
+          "death": 1
+        },
+        {
+          "name": "Striker",
+          "hero": "猎空",
+          "elim": 8,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "Mewtwo",
+          "hero": "卢西奥",
+          "elim": 3,
+          "assists": 2,
+          "death": 4
+        },
+        {
+          "name": "TR33",
+          "hero": "索杰恩",
+          "elim": 5,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "Fearless",
+          "hero": "温斯顿",
+          "elim": 10,
+          "assists": 0,
+          "death": 1
+        }
+      ]
+    },
+    {
+      "sec": 150,
+      "team1": 114,
+      "team2": 350,
+      "diff": -236,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "Simple",
+          "hero": "雾子",
+          "elim": 4,
+          "assists": 4,
+          "death": 3
+        },
+        {
+          "name": "Bliss",
+          "hero": "卢西奥",
+          "elim": 2,
+          "assists": 2,
+          "death": 3
+        },
+        {
+          "name": "Kronik",
+          "hero": "索杰恩",
+          "elim": 5,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "Youbi",
+          "hero": "猎空",
+          "elim": 6,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "BERNAR",
+          "hero": "查莉娅",
+          "elim": 5,
+          "assists": 1,
+          "death": 4
+        },
+        {
+          "name": "Kissshot",
+          "hero": "雾子",
+          "elim": 8,
+          "assists": 11,
+          "death": 1
+        },
+        {
+          "name": "Striker",
+          "hero": "猎空",
+          "elim": 11,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "Mewtwo",
+          "hero": "卢西奥",
+          "elim": 6,
+          "assists": 5,
+          "death": 4
+        },
+        {
+          "name": "TR33",
+          "hero": "索杰恩",
+          "elim": 5,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "Fearless",
+          "hero": "温斯顿",
+          "elim": 12,
+          "assists": 0,
+          "death": 1
+        }
+      ]
+    },
+    {
+      "sec": 180,
+      "team1": 118,
+      "team2": 469,
+      "diff": -351,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "Simple",
+          "hero": "雾子",
+          "elim": 7,
+          "assists": 13,
+          "death": 3
+        },
+        {
+          "name": "Bliss",
+          "hero": "卢西奥",
+          "elim": 2,
+          "assists": 2,
+          "death": 4
+        },
+        {
+          "name": "Kronik",
+          "hero": "索杰恩",
+          "elim": 7,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "Youbi",
+          "hero": "猎空",
+          "elim": 9,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "BERNAR",
+          "hero": "查莉娅",
+          "elim": 10,
+          "assists": 5,
+          "death": 4
+        },
+        {
+          "name": "Kissshot",
+          "hero": "雾子",
+          "elim": 9,
+          "assists": 11,
+          "death": 2
+        },
+        {
+          "name": "Striker",
+          "hero": "猎空",
+          "elim": 11,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "Mewtwo",
+          "hero": "卢西奥",
+          "elim": 8,
+          "assists": 8,
+          "death": 5
+        },
+        {
+          "name": "TR33",
+          "hero": "索杰恩",
+          "elim": 5,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "Fearless",
+          "hero": "温斯顿",
+          "elim": 13,
+          "assists": 0,
+          "death": 2
+        }
+      ]
+    },
+    {
+      "sec": 210,
+      "team1": 162,
+      "team2": 474,
+      "diff": -312,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "Simple",
+          "hero": "雾子",
+          "elim": 8,
+          "assists": 13,
+          "death": 4
+        },
+        {
+          "name": "Bliss",
+          "hero": "卢西奥",
+          "elim": 2,
+          "assists": 2,
+          "death": 5
+        },
+        {
+          "name": "Kronik",
+          "hero": "索杰恩",
+          "elim": 7,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "Youbi",
+          "hero": "猎空",
+          "elim": 10,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "BERNAR",
+          "hero": "查莉娅",
+          "elim": 10,
+          "assists": 5,
+          "death": 4
+        },
+        {
+          "name": "Kissshot",
+          "hero": "雾子",
+          "elim": 12,
+          "assists": 12,
+          "death": 2
+        },
+        {
+          "name": "Striker",
+          "hero": "猎空",
+          "elim": 14,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "Mewtwo",
+          "hero": "卢西奥",
+          "elim": 9,
+          "assists": 8,
+          "death": 5
+        },
+        {
+          "name": "TR33",
+          "hero": "索杰恩",
+          "elim": 8,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "Fearless",
+          "hero": "温斯顿",
+          "elim": 14,
+          "assists": 0,
+          "death": 3
+        }
+      ]
+    },
+    {
+      "sec": 240,
+      "team1": 162,
+      "team2": 541,
+      "diff": -379,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "Simple",
+          "hero": "雾子",
+          "elim": 9,
+          "assists": 14,
+          "death": 5
+        },
+        {
+          "name": "Bliss",
+          "hero": "卢西奥",
+          "elim": 2,
+          "assists": 2,
+          "death": 6
+        },
+        {
+          "name": "Kronik",
+          "hero": "索杰恩",
+          "elim": 8,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "Youbi",
+          "hero": "猎空",
+          "elim": 10,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "BERNAR",
+          "hero": "查莉娅",
+          "elim": 10,
+          "assists": 5,
+          "death": 5
+        },
+        {
+          "name": "Kissshot",
+          "hero": "雾子",
+          "elim": 14,
+          "assists": 12,
+          "death": 3
+        },
+        {
+          "name": "Striker",
+          "hero": "猎空",
+          "elim": 19,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "Mewtwo",
+          "hero": "卢西奥",
+          "elim": 13,
+          "assists": 12,
+          "death": 5
+        },
+        {
+          "name": "TR33",
+          "hero": "索杰恩",
+          "elim": 13,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "Fearless",
+          "hero": "温斯顿",
+          "elim": 17,
+          "assists": 0,
+          "death": 3
+        }
+      ]
+    },
+    {
+      "sec": 270,
+      "team1": 162,
+      "team2": 682,
+      "diff": -520,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "Simple",
+          "hero": "雾子",
+          "elim": 9,
+          "assists": 14,
+          "death": 6
+        },
+        {
+          "name": "Bliss",
+          "hero": "卢西奥",
+          "elim": 2,
+          "assists": 2,
+          "death": 7
+        },
+        {
+          "name": "Kronik",
+          "hero": "索杰恩",
+          "elim": 8,
+          "assists": 0,
+          "death": 7
+        },
+        {
+          "name": "Youbi",
+          "hero": "猎空",
+          "elim": 11,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "BERNAR",
+          "hero": "查莉娅",
+          "elim": 10,
+          "assists": 5,
+          "death": 6
+        },
+        {
+          "name": "Kissshot",
+          "hero": "雾子",
+          "elim": 16,
+          "assists": 12,
+          "death": 3
+        },
+        {
+          "name": "Striker",
+          "hero": "猎空",
+          "elim": 20,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "Mewtwo",
+          "hero": "卢西奥",
+          "elim": 16,
+          "assists": 15,
+          "death": 5
+        },
+        {
+          "name": "TR33",
+          "hero": "索杰恩",
+          "elim": 17,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "Fearless",
+          "hero": "温斯顿",
+          "elim": 20,
+          "assists": 0,
+          "death": 3
+        }
+      ]
+    },
+    {
+      "sec": 300,
+      "team1": 190,
+      "team2": 746,
+      "diff": -556,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "Simple",
+          "hero": "雾子",
+          "elim": 9,
+          "assists": 17,
+          "death": 6
+        },
+        {
+          "name": "Bliss",
+          "hero": "卢西奥",
+          "elim": 4,
+          "assists": 5,
+          "death": 7
+        },
+        {
+          "name": "Kronik",
+          "hero": "索杰恩",
+          "elim": 10,
+          "assists": 0,
+          "death": 7
+        },
+        {
+          "name": "Youbi",
+          "hero": "猎空",
+          "elim": 13,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "BERNAR",
+          "hero": "查莉娅",
+          "elim": 12,
+          "assists": 7,
+          "death": 6
+        },
+        {
+          "name": "Kissshot",
+          "hero": "雾子",
+          "elim": 16,
+          "assists": 12,
+          "death": 4
+        },
+        {
+          "name": "Striker",
+          "hero": "猎空",
+          "elim": 20,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "Mewtwo",
+          "hero": "卢西奥",
+          "elim": 16,
+          "assists": 15,
+          "death": 6
+        },
+        {
+          "name": "TR33",
+          "hero": "索杰恩",
+          "elim": 17,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "Fearless",
+          "hero": "温斯顿",
+          "elim": 20,
+          "assists": 0,
+          "death": 4
+        }
+      ]
+    },
+    {
+      "sec": 330,
+      "team1": 314,
+      "team2": 746,
+      "diff": -432,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "Simple",
+          "hero": "雾子",
+          "elim": 12,
+          "assists": 17,
+          "death": 6
+        },
+        {
+          "name": "Bliss",
+          "hero": "卢西奥",
+          "elim": 6,
+          "assists": 7,
+          "death": 7
+        },
+        {
+          "name": "Kronik",
+          "hero": "索杰恩",
+          "elim": 14,
+          "assists": 0,
+          "death": 7
+        },
+        {
+          "name": "Youbi",
+          "hero": "猎空",
+          "elim": 17,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "BERNAR",
+          "hero": "查莉娅",
+          "elim": 16,
+          "assists": 10,
+          "death": 6
+        },
+        {
+          "name": "Kissshot",
+          "hero": "雾子",
+          "elim": 16,
+          "assists": 12,
+          "death": 5
+        },
+        {
+          "name": "Striker",
+          "hero": "猎空",
+          "elim": 20,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "Mewtwo",
+          "hero": "卢西奥",
+          "elim": 16,
+          "assists": 15,
+          "death": 7
+        },
+        {
+          "name": "TR33",
+          "hero": "索杰恩",
+          "elim": 17,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "Fearless",
+          "hero": "温斯顿",
+          "elim": 20,
+          "assists": 0,
+          "death": 5
+        }
+      ]
+    },
+    {
+      "sec": 360,
+      "team1": 480,
+      "team2": 746,
+      "diff": -266,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "Simple",
+          "hero": "雾子",
+          "elim": 15,
+          "assists": 21,
+          "death": 7
+        },
+        {
+          "name": "Bliss",
+          "hero": "卢西奥",
+          "elim": 9,
+          "assists": 11,
+          "death": 7
+        },
+        {
+          "name": "Kronik",
+          "hero": "索杰恩",
+          "elim": 17,
+          "assists": 0,
+          "death": 7
+        },
+        {
+          "name": "Youbi",
+          "hero": "猎空",
+          "elim": 18,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "BERNAR",
+          "hero": "查莉娅",
+          "elim": 18,
+          "assists": 11,
+          "death": 6
+        },
+        {
+          "name": "Kissshot",
+          "hero": "雾子",
+          "elim": 16,
+          "assists": 13,
+          "death": 5
+        },
+        {
+          "name": "Striker",
+          "hero": "猎空",
+          "elim": 20,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "Mewtwo",
+          "hero": "卢西奥",
+          "elim": 17,
+          "assists": 16,
+          "death": 7
+        },
+        {
+          "name": "TR33",
+          "hero": "索杰恩",
+          "elim": 18,
+          "assists": 0,
+          "death": 7
+        },
+        {
+          "name": "Fearless",
+          "hero": "温斯顿",
+          "elim": 21,
+          "assists": 0,
+          "death": 6
+        }
+      ]
+    },
+    {
+      "sec": 390,
+      "team1": 504,
+      "team2": 781,
+      "diff": -277,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "Simple",
+          "hero": "雾子",
+          "elim": 15,
+          "assists": 21,
+          "death": 8
+        },
+        {
+          "name": "Bliss",
+          "hero": "卢西奥",
+          "elim": 9,
+          "assists": 11,
+          "death": 8
+        },
+        {
+          "name": "Kronik",
+          "hero": "索杰恩",
+          "elim": 17,
+          "assists": 0,
+          "death": 8
+        },
+        {
+          "name": "Youbi",
+          "hero": "猎空",
+          "elim": 18,
+          "assists": 0,
+          "death": 7
+        },
+        {
+          "name": "BERNAR",
+          "hero": "查莉娅",
+          "elim": 18,
+          "assists": 11,
+          "death": 7
+        },
+        {
+          "name": "Kissshot",
+          "hero": "雾子",
+          "elim": 20,
+          "assists": 15,
+          "death": 5
+        },
+        {
+          "name": "Striker",
+          "hero": "猎空",
+          "elim": 25,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "Mewtwo",
+          "hero": "卢西奥",
+          "elim": 19,
+          "assists": 20,
+          "death": 7
+        },
+        {
+          "name": "TR33",
+          "hero": "索杰恩",
+          "elim": 19,
+          "assists": 0,
+          "death": 7
+        },
+        {
+          "name": "Fearless",
+          "hero": "温斯顿",
+          "elim": 25,
+          "assists": 0,
+          "death": 6
+        }
+      ]
+    },
+    {
+      "sec": 420,
+      "team1": 504,
+      "team2": 954,
+      "diff": -450,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "Simple",
+          "hero": "雾子",
+          "elim": 15,
+          "assists": 21,
+          "death": 8
+        },
+        {
+          "name": "Bliss",
+          "hero": "卢西奥",
+          "elim": 9,
+          "assists": 11,
+          "death": 9
+        },
+        {
+          "name": "Kronik",
+          "hero": "索杰恩",
+          "elim": 17,
+          "assists": 0,
+          "death": 9
+        },
+        {
+          "name": "Youbi",
+          "hero": "猎空",
+          "elim": 18,
+          "assists": 0,
+          "death": 8
+        },
+        {
+          "name": "BERNAR",
+          "hero": "查莉娅",
+          "elim": 18,
+          "assists": 11,
+          "death": 8
+        },
+        {
+          "name": "Kissshot",
+          "hero": "雾子",
+          "elim": 22,
+          "assists": 16,
+          "death": 5
+        },
+        {
+          "name": "Striker",
+          "hero": "猎空",
+          "elim": 27,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "Mewtwo",
+          "hero": "卢西奥",
+          "elim": 22,
+          "assists": 23,
+          "death": 7
+        },
+        {
+          "name": "TR33",
+          "hero": "索杰恩",
+          "elim": 23,
+          "assists": 0,
+          "death": 7
+        },
+        {
+          "name": "Fearless",
+          "hero": "温斯顿",
+          "elim": 27,
+          "assists": 0,
+          "death": 6
+        }
+      ]
+    }
+  ],
+  "players": [
+    {
+      "team": 1,
+      "name": "BERNAR",
+      "is_ai": true,
+      "score_contrib": 105,
+      "push_total": 129,
+      "contrib_ratio": 0.814,
+      "heroes": [
+        {
+          "hero": "查莉娅",
+          "sec": 427,
+          "solo_kills": 2,
+          "multikills": 0,
+          "elim": 18,
+          "death": 9,
+          "final_blow": 8,
+          "hero_dmg": 7854.4,
+          "healing": 0.0,
+          "dmg_taken": 11331.9,
+          "dmg_blocked": 6411.2,
+          "heal_received": 6164.0,
+          "barrier_dmg": 760.6,
+          "off_assists": 3,
+          "def_assists": 8,
+          "assists": 11,
+          "ult_earned": 3,
+          "ult_used": 3,
+          "accuracy_pct": 49.0,
+          "crit_accuracy_pct": 0.0
+        }
+      ]
+    },
+    {
+      "team": 1,
+      "name": "Youbi",
+      "is_ai": true,
+      "score_contrib": 112,
+      "push_total": 134,
+      "contrib_ratio": 0.836,
+      "heroes": [
+        {
+          "hero": "猎空",
+          "sec": 427,
+          "solo_kills": 1,
+          "multikills": 0,
+          "elim": 18,
+          "death": 8,
+          "final_blow": 7,
+          "hero_dmg": 7600.9,
+          "healing": 914.3,
+          "dmg_taken": 5057.1,
+          "dmg_blocked": 0.0,
+          "heal_received": 1646.0,
+          "barrier_dmg": 1234.7,
+          "off_assists": 0,
+          "def_assists": 0,
+          "assists": 0,
+          "ult_earned": 3,
+          "ult_used": 2,
+          "accuracy_pct": 54.0,
+          "crit_accuracy_pct": 20.0
+        }
+      ]
+    },
+    {
+      "team": 1,
+      "name": "Kronik",
+      "is_ai": true,
+      "score_contrib": 101,
+      "push_total": 113,
+      "contrib_ratio": 0.894,
+      "heroes": [
+        {
+          "hero": "索杰恩",
+          "sec": 427,
+          "solo_kills": 1,
+          "multikills": 0,
+          "elim": 17,
+          "death": 10,
+          "final_blow": 7,
+          "hero_dmg": 7430.1,
+          "healing": 0.0,
+          "dmg_taken": 5000.0,
+          "dmg_blocked": 0.0,
+          "heal_received": 2058.2,
+          "barrier_dmg": 2616.3,
+          "off_assists": 0,
+          "def_assists": 0,
+          "assists": 0,
+          "ult_earned": 3,
+          "ult_used": 2,
+          "accuracy_pct": 47.0,
+          "crit_accuracy_pct": 26.0
+        }
+      ]
+    },
+    {
+      "team": 1,
+      "name": "Bliss",
+      "is_ai": true,
+      "score_contrib": 94,
+      "push_total": 120,
+      "contrib_ratio": 0.783,
+      "heroes": [
+        {
+          "hero": "卢西奥",
+          "sec": 427,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 9,
+          "death": 10,
+          "final_blow": 1,
+          "hero_dmg": 4372.2,
+          "healing": 6069.8,
+          "dmg_taken": 5643.0,
+          "dmg_blocked": 0.0,
+          "heal_received": 2731.2,
+          "barrier_dmg": 776.0,
+          "off_assists": 4,
+          "def_assists": 7,
+          "assists": 11,
+          "ult_earned": 2,
+          "ult_used": 2,
+          "accuracy_pct": 32.0,
+          "crit_accuracy_pct": 16.0
+        }
+      ]
+    },
+    {
+      "team": 1,
+      "name": "Simple",
+      "is_ai": true,
+      "score_contrib": 92,
+      "push_total": 115,
+      "contrib_ratio": 0.8,
+      "heroes": [
+        {
+          "hero": "雾子",
+          "sec": 427,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 15,
+          "death": 9,
+          "final_blow": 5,
+          "hero_dmg": 6312.3,
+          "healing": 6196.4,
+          "dmg_taken": 6263.7,
+          "dmg_blocked": 0.0,
+          "heal_received": 2954.2,
+          "barrier_dmg": 880.0,
+          "off_assists": 5,
+          "def_assists": 16,
+          "assists": 21,
+          "ult_earned": 3,
+          "ult_used": 6,
+          "accuracy_pct": 50.0,
+          "crit_accuracy_pct": 36.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "Fearless",
+      "is_ai": true,
+      "score_contrib": 228,
+      "push_total": 188,
+      "contrib_ratio": 1.213,
+      "heroes": [
+        {
+          "hero": "温斯顿",
+          "sec": 427,
+          "solo_kills": 1,
+          "multikills": 0,
+          "elim": 29,
+          "death": 6,
+          "final_blow": 9,
+          "hero_dmg": 7665.0,
+          "healing": 0.0,
+          "dmg_taken": 15099.1,
+          "dmg_blocked": 6235.1,
+          "heal_received": 6881.7,
+          "barrier_dmg": 766.3,
+          "off_assists": 0,
+          "def_assists": 0,
+          "assists": 0,
+          "ult_earned": 3,
+          "ult_used": 3,
+          "accuracy_pct": 19.0,
+          "crit_accuracy_pct": 0.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "Kissshot",
+      "is_ai": false,
+      "score_contrib": 199,
+      "push_total": 169,
+      "contrib_ratio": 1.178,
+      "heroes": [
+        {
+          "hero": "雾子",
+          "sec": 426,
+          "solo_kills": 1,
+          "multikills": 3,
+          "elim": 24,
+          "death": 5,
+          "final_blow": 9,
+          "hero_dmg": 6879.4,
+          "healing": 6474.4,
+          "dmg_taken": 6330.3,
+          "dmg_blocked": 0.0,
+          "heal_received": 3867.2,
+          "barrier_dmg": 1330.3,
+          "off_assists": 6,
+          "def_assists": 17,
+          "assists": 23,
+          "ult_earned": 4,
+          "ult_used": 8,
+          "accuracy_pct": 35.0,
+          "crit_accuracy_pct": 28.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "TR33",
+      "is_ai": true,
+      "score_contrib": 174,
+      "push_total": 160,
+      "contrib_ratio": 1.087,
+      "heroes": [
+        {
+          "hero": "索杰恩",
+          "sec": 427,
+          "solo_kills": 1,
+          "multikills": 0,
+          "elim": 24,
+          "death": 7,
+          "final_blow": 13,
+          "hero_dmg": 7016.1,
+          "healing": 0.0,
+          "dmg_taken": 3998.1,
+          "dmg_blocked": 0.0,
+          "heal_received": 1967.7,
+          "barrier_dmg": 1558.9,
+          "off_assists": 0,
+          "def_assists": 0,
+          "assists": 0,
+          "ult_earned": 3,
+          "ult_used": 3,
+          "accuracy_pct": 44.0,
+          "crit_accuracy_pct": 33.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "Mewtwo",
+      "is_ai": true,
+      "score_contrib": 200,
+      "push_total": 164,
+      "contrib_ratio": 1.22,
+      "heroes": [
+        {
+          "hero": "卢西奥",
+          "sec": 427,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 24,
+          "death": 7,
+          "final_blow": 1,
+          "hero_dmg": 4307.9,
+          "healing": 7178.2,
+          "dmg_taken": 4084.7,
+          "dmg_blocked": 0.0,
+          "heal_received": 2100.1,
+          "barrier_dmg": 1087.9,
+          "off_assists": 11,
+          "def_assists": 18,
+          "assists": 29,
+          "ult_earned": 3,
+          "ult_used": 3,
+          "accuracy_pct": 22.0,
+          "crit_accuracy_pct": 30.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "Striker",
+      "is_ai": true,
+      "score_contrib": 205,
+      "push_total": 178,
+      "contrib_ratio": 1.152,
+      "heroes": [
+        {
+          "hero": "猎空",
+          "sec": 427,
+          "solo_kills": 1,
+          "multikills": 0,
+          "elim": 31,
+          "death": 6,
+          "final_blow": 11,
+          "hero_dmg": 6766.2,
+          "healing": 556.3,
+          "dmg_taken": 3860.9,
+          "dmg_blocked": 0.0,
+          "heal_received": 1423.5,
+          "barrier_dmg": 1619.9,
+          "off_assists": 0,
+          "def_assists": 0,
+          "assists": 0,
+          "ult_earned": 3,
+          "ult_used": 3,
+          "accuracy_pct": 35.0,
+          "crit_accuracy_pct": 36.0
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "time": "2026-12-16T22:48:34",
+    "commit": "a9dfc46",
+    "dirty": false,
+    "app_sha": "29b8c50b"
+  },
+  "flow_summary": {
+    "max_lead_t1": 113,
+    "max_lead_t2": 556,
+    "lead_samples": {
+      "team1": 3,
+      "team2": 11,
+      "tied": 0
+    },
+    "total_contest_sec": 19,
+    "hero_swaps": []
+  }
+}

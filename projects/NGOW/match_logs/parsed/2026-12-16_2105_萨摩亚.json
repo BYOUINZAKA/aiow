@@ -1,0 +1,1219 @@
+{
+  "map": "萨摩亚",
+  "obj": 0,
+  "duration": 342,
+  "score": {
+    "team1": 236,
+    "team2": 1003
+  },
+  "flow": [
+    {
+      "sec": 30,
+      "team1": 37,
+      "team2": 0,
+      "diff": 37,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "UltraViolet",
+          "hero": "禅雅塔",
+          "elim": 3,
+          "assists": 5,
+          "death": 0
+        },
+        {
+          "name": "CH0R0NG",
+          "hero": "布丽吉塔",
+          "elim": 5,
+          "assists": 6,
+          "death": 1
+        },
+        {
+          "name": "Quartz",
+          "hero": "卡西迪",
+          "elim": 2,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "Seicoe",
+          "hero": "源氏",
+          "elim": 6,
+          "assists": 0,
+          "death": 0
+        },
+        {
+          "name": "Guxue",
+          "hero": "奥丽莎",
+          "elim": 3,
+          "assists": 1,
+          "death": 1
+        },
+        {
+          "name": "Kissshot",
+          "hero": "艾什",
+          "elim": 3,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "Fielder",
+          "hero": "雾子",
+          "elim": 0,
+          "assists": 2,
+          "death": 3
+        },
+        {
+          "name": "LeeSooMin",
+          "hero": "天使",
+          "elim": 0,
+          "assists": 4,
+          "death": 2
+        },
+        {
+          "name": "WhoRU",
+          "hero": "源氏",
+          "elim": 1,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "JunBin",
+          "hero": "奥丽莎",
+          "elim": 3,
+          "assists": 2,
+          "death": 1
+        }
+      ]
+    },
+    {
+      "sec": 60,
+      "team1": 136,
+      "team2": 0,
+      "diff": 136,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "UltraViolet",
+          "hero": "禅雅塔",
+          "elim": 6,
+          "assists": 12,
+          "death": 1
+        },
+        {
+          "name": "CH0R0NG",
+          "hero": "布丽吉塔",
+          "elim": 5,
+          "assists": 6,
+          "death": 2
+        },
+        {
+          "name": "Quartz",
+          "hero": "卡西迪",
+          "elim": 4,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "Seicoe",
+          "hero": "源氏",
+          "elim": 8,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "Guxue",
+          "hero": "奥丽莎",
+          "elim": 5,
+          "assists": 1,
+          "death": 2
+        },
+        {
+          "name": "Kissshot",
+          "hero": "艾什",
+          "elim": 5,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "Fielder",
+          "hero": "雾子",
+          "elim": 1,
+          "assists": 3,
+          "death": 4
+        },
+        {
+          "name": "LeeSooMin",
+          "hero": "天使",
+          "elim": 0,
+          "assists": 8,
+          "death": 2
+        },
+        {
+          "name": "WhoRU",
+          "hero": "源氏",
+          "elim": 2,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "JunBin",
+          "hero": "奥丽莎",
+          "elim": 5,
+          "assists": 2,
+          "death": 2
+        }
+      ]
+    },
+    {
+      "sec": 90,
+      "team1": 137,
+      "team2": 67,
+      "diff": 70,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "UltraViolet",
+          "hero": "禅雅塔",
+          "elim": 6,
+          "assists": 12,
+          "death": 2
+        },
+        {
+          "name": "CH0R0NG",
+          "hero": "布丽吉塔",
+          "elim": 5,
+          "assists": 6,
+          "death": 3
+        },
+        {
+          "name": "Quartz",
+          "hero": "卡西迪",
+          "elim": 4,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "Seicoe",
+          "hero": "源氏",
+          "elim": 8,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "Guxue",
+          "hero": "奥丽莎",
+          "elim": 5,
+          "assists": 1,
+          "death": 2
+        },
+        {
+          "name": "Kissshot",
+          "hero": "艾什",
+          "elim": 7,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "Fielder",
+          "hero": "雾子",
+          "elim": 4,
+          "assists": 3,
+          "death": 4
+        },
+        {
+          "name": "LeeSooMin",
+          "hero": "天使",
+          "elim": 0,
+          "assists": 14,
+          "death": 2
+        },
+        {
+          "name": "WhoRU",
+          "hero": "源氏",
+          "elim": 3,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "JunBin",
+          "hero": "奥丽莎",
+          "elim": 7,
+          "assists": 2,
+          "death": 2
+        }
+      ]
+    },
+    {
+      "sec": 120,
+      "team1": 137,
+      "team2": 254,
+      "diff": -117,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "UltraViolet",
+          "hero": "禅雅塔",
+          "elim": 6,
+          "assists": 12,
+          "death": 3
+        },
+        {
+          "name": "CH0R0NG",
+          "hero": "布丽吉塔",
+          "elim": 5,
+          "assists": 6,
+          "death": 4
+        },
+        {
+          "name": "Quartz",
+          "hero": "卡西迪",
+          "elim": 4,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "Seicoe",
+          "hero": "源氏",
+          "elim": 8,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "Guxue",
+          "hero": "奥丽莎",
+          "elim": 5,
+          "assists": 1,
+          "death": 4
+        },
+        {
+          "name": "Kissshot",
+          "hero": "艾什",
+          "elim": 13,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "Fielder",
+          "hero": "雾子",
+          "elim": 7,
+          "assists": 8,
+          "death": 4
+        },
+        {
+          "name": "LeeSooMin",
+          "hero": "天使",
+          "elim": 0,
+          "assists": 23,
+          "death": 2
+        },
+        {
+          "name": "WhoRU",
+          "hero": "源氏",
+          "elim": 9,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "JunBin",
+          "hero": "奥丽莎",
+          "elim": 12,
+          "assists": 3,
+          "death": 2
+        }
+      ]
+    },
+    {
+      "sec": 150,
+      "team1": 147,
+      "team2": 414,
+      "diff": -267,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "UltraViolet",
+          "hero": "禅雅塔",
+          "elim": 9,
+          "assists": 21,
+          "death": 3
+        },
+        {
+          "name": "CH0R0NG",
+          "hero": "布丽吉塔",
+          "elim": 8,
+          "assists": 10,
+          "death": 4
+        },
+        {
+          "name": "Quartz",
+          "hero": "卡西迪",
+          "elim": 10,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "Seicoe",
+          "hero": "源氏",
+          "elim": 12,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "Guxue",
+          "hero": "奥丽莎",
+          "elim": 10,
+          "assists": 2,
+          "death": 4
+        },
+        {
+          "name": "Kissshot",
+          "hero": "艾什",
+          "elim": 14,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "Fielder",
+          "hero": "雾子",
+          "elim": 7,
+          "assists": 8,
+          "death": 5
+        },
+        {
+          "name": "LeeSooMin",
+          "hero": "天使",
+          "elim": 0,
+          "assists": 25,
+          "death": 4
+        },
+        {
+          "name": "WhoRU",
+          "hero": "源氏",
+          "elim": 9,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "JunBin",
+          "hero": "奥丽莎",
+          "elim": 13,
+          "assists": 4,
+          "death": 3
+        }
+      ]
+    },
+    {
+      "sec": 180,
+      "team1": 198,
+      "team2": 422,
+      "diff": -224,
+      "contest_sec": 1,
+      "snap": [
+        {
+          "name": "UltraViolet",
+          "hero": "禅雅塔",
+          "elim": 9,
+          "assists": 21,
+          "death": 4
+        },
+        {
+          "name": "CH0R0NG",
+          "hero": "布丽吉塔",
+          "elim": 8,
+          "assists": 10,
+          "death": 5
+        },
+        {
+          "name": "Quartz",
+          "hero": "卡西迪",
+          "elim": 10,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "Seicoe",
+          "hero": "源氏",
+          "elim": 12,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "Guxue",
+          "hero": "奥丽莎",
+          "elim": 10,
+          "assists": 2,
+          "death": 4
+        },
+        {
+          "name": "Kissshot",
+          "hero": "艾什",
+          "elim": 16,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "Fielder",
+          "hero": "雾子",
+          "elim": 8,
+          "assists": 11,
+          "death": 5
+        },
+        {
+          "name": "LeeSooMin",
+          "hero": "天使",
+          "elim": 0,
+          "assists": 29,
+          "death": 4
+        },
+        {
+          "name": "WhoRU",
+          "hero": "源氏",
+          "elim": 11,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "JunBin",
+          "hero": "奥丽莎",
+          "elim": 14,
+          "assists": 5,
+          "death": 3
+        }
+      ]
+    },
+    {
+      "sec": 210,
+      "team1": 198,
+      "team2": 531,
+      "diff": -333,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "UltraViolet",
+          "hero": "禅雅塔",
+          "elim": 9,
+          "assists": 21,
+          "death": 4
+        },
+        {
+          "name": "CH0R0NG",
+          "hero": "布丽吉塔",
+          "elim": 8,
+          "assists": 10,
+          "death": 6
+        },
+        {
+          "name": "Quartz",
+          "hero": "卡西迪",
+          "elim": 10,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "Seicoe",
+          "hero": "源氏",
+          "elim": 12,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "Guxue",
+          "hero": "奥丽莎",
+          "elim": 10,
+          "assists": 2,
+          "death": 5
+        },
+        {
+          "name": "Kissshot",
+          "hero": "艾什",
+          "elim": 20,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "Fielder",
+          "hero": "雾子",
+          "elim": 11,
+          "assists": 14,
+          "death": 5
+        },
+        {
+          "name": "LeeSooMin",
+          "hero": "天使",
+          "elim": 0,
+          "assists": 37,
+          "death": 4
+        },
+        {
+          "name": "WhoRU",
+          "hero": "源氏",
+          "elim": 12,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "JunBin",
+          "hero": "奥丽莎",
+          "elim": 18,
+          "assists": 7,
+          "death": 3
+        }
+      ]
+    },
+    {
+      "sec": 240,
+      "team1": 198,
+      "team2": 708,
+      "diff": -510,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "UltraViolet",
+          "hero": "禅雅塔",
+          "elim": 10,
+          "assists": 23,
+          "death": 5
+        },
+        {
+          "name": "CH0R0NG",
+          "hero": "布丽吉塔",
+          "elim": 8,
+          "assists": 10,
+          "death": 7
+        },
+        {
+          "name": "Quartz",
+          "hero": "卡西迪",
+          "elim": 12,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "Seicoe",
+          "hero": "源氏",
+          "elim": 12,
+          "assists": 0,
+          "death": 7
+        },
+        {
+          "name": "Guxue",
+          "hero": "奥丽莎",
+          "elim": 11,
+          "assists": 3,
+          "death": 7
+        },
+        {
+          "name": "Kissshot",
+          "hero": "艾什",
+          "elim": 26,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "Fielder",
+          "hero": "雾子",
+          "elim": 16,
+          "assists": 18,
+          "death": 5
+        },
+        {
+          "name": "LeeSooMin",
+          "hero": "天使",
+          "elim": 1,
+          "assists": 48,
+          "death": 4
+        },
+        {
+          "name": "WhoRU",
+          "hero": "源氏",
+          "elim": 15,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "JunBin",
+          "hero": "奥丽莎",
+          "elim": 23,
+          "assists": 10,
+          "death": 4
+        }
+      ]
+    },
+    {
+      "sec": 270,
+      "team1": 216,
+      "team2": 766,
+      "diff": -550,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "UltraViolet",
+          "hero": "禅雅塔",
+          "elim": 12,
+          "assists": 27,
+          "death": 5
+        },
+        {
+          "name": "CH0R0NG",
+          "hero": "布丽吉塔",
+          "elim": 11,
+          "assists": 13,
+          "death": 7
+        },
+        {
+          "name": "Quartz",
+          "hero": "卡西迪",
+          "elim": 15,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "Seicoe",
+          "hero": "源氏",
+          "elim": 13,
+          "assists": 0,
+          "death": 8
+        },
+        {
+          "name": "Guxue",
+          "hero": "奥丽莎",
+          "elim": 13,
+          "assists": 4,
+          "death": 7
+        },
+        {
+          "name": "Kissshot",
+          "hero": "艾什",
+          "elim": 27,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "Fielder",
+          "hero": "雾子",
+          "elim": 16,
+          "assists": 18,
+          "death": 6
+        },
+        {
+          "name": "LeeSooMin",
+          "hero": "天使",
+          "elim": 1,
+          "assists": 48,
+          "death": 5
+        },
+        {
+          "name": "WhoRU",
+          "hero": "源氏",
+          "elim": 15,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "JunBin",
+          "hero": "奥丽莎",
+          "elim": 23,
+          "assists": 10,
+          "death": 5
+        }
+      ]
+    },
+    {
+      "sec": 300,
+      "team1": 236,
+      "team2": 810,
+      "diff": -574,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "UltraViolet",
+          "hero": "禅雅塔",
+          "elim": 14,
+          "assists": 29,
+          "death": 6
+        },
+        {
+          "name": "CH0R0NG",
+          "hero": "布丽吉塔",
+          "elim": 11,
+          "assists": 14,
+          "death": 8
+        },
+        {
+          "name": "Quartz",
+          "hero": "卡西迪",
+          "elim": 17,
+          "assists": 0,
+          "death": 7
+        },
+        {
+          "name": "Seicoe",
+          "hero": "源氏",
+          "elim": 13,
+          "assists": 0,
+          "death": 9
+        },
+        {
+          "name": "Guxue",
+          "hero": "奥丽莎",
+          "elim": 15,
+          "assists": 4,
+          "death": 8
+        },
+        {
+          "name": "Kissshot",
+          "hero": "艾什",
+          "elim": 31,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "Fielder",
+          "hero": "雾子",
+          "elim": 17,
+          "assists": 20,
+          "death": 6
+        },
+        {
+          "name": "LeeSooMin",
+          "hero": "天使",
+          "elim": 1,
+          "assists": 55,
+          "death": 6
+        },
+        {
+          "name": "WhoRU",
+          "hero": "源氏",
+          "elim": 15,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "JunBin",
+          "hero": "奥丽莎",
+          "elim": 26,
+          "assists": 11,
+          "death": 5
+        }
+      ]
+    },
+    {
+      "sec": 330,
+      "team1": 236,
+      "team2": 979,
+      "diff": -743,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "UltraViolet",
+          "hero": "禅雅塔",
+          "elim": 14,
+          "assists": 29,
+          "death": 6
+        },
+        {
+          "name": "CH0R0NG",
+          "hero": "布丽吉塔",
+          "elim": 11,
+          "assists": 14,
+          "death": 9
+        },
+        {
+          "name": "Quartz",
+          "hero": "卡西迪",
+          "elim": 17,
+          "assists": 0,
+          "death": 8
+        },
+        {
+          "name": "Seicoe",
+          "hero": "源氏",
+          "elim": 13,
+          "assists": 0,
+          "death": 9
+        },
+        {
+          "name": "Guxue",
+          "hero": "奥丽莎",
+          "elim": 15,
+          "assists": 4,
+          "death": 9
+        },
+        {
+          "name": "Kissshot",
+          "hero": "艾什",
+          "elim": 34,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "Fielder",
+          "hero": "雾子",
+          "elim": 20,
+          "assists": 25,
+          "death": 6
+        },
+        {
+          "name": "LeeSooMin",
+          "hero": "天使",
+          "elim": 1,
+          "assists": 61,
+          "death": 6
+        },
+        {
+          "name": "WhoRU",
+          "hero": "源氏",
+          "elim": 18,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "JunBin",
+          "hero": "奥丽莎",
+          "elim": 29,
+          "assists": 14,
+          "death": 5
+        }
+      ]
+    }
+  ],
+  "players": [
+    {
+      "team": 1,
+      "name": "Guxue",
+      "is_ai": true,
+      "score_contrib": 51,
+      "push_total": 71,
+      "contrib_ratio": 0.718,
+      "heroes": [
+        {
+          "hero": "奥丽莎",
+          "sec": 334,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 15,
+          "death": 9,
+          "final_blow": 6,
+          "hero_dmg": 5603.1,
+          "healing": 0.0,
+          "dmg_taken": 9094.0,
+          "dmg_blocked": 0.0,
+          "heal_received": 2110.7,
+          "barrier_dmg": 0.0,
+          "off_assists": 4,
+          "def_assists": 0,
+          "assists": 4,
+          "ult_earned": 2,
+          "ult_used": 1,
+          "accuracy_pct": 63.0,
+          "crit_accuracy_pct": 36.0
+        }
+      ]
+    },
+    {
+      "team": 1,
+      "name": "Seicoe",
+      "is_ai": true,
+      "score_contrib": 38,
+      "push_total": 69,
+      "contrib_ratio": 0.551,
+      "heroes": [
+        {
+          "hero": "源氏",
+          "sec": 334,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 13,
+          "death": 9,
+          "final_blow": 8,
+          "hero_dmg": 5648.7,
+          "healing": 0.0,
+          "dmg_taken": 6640.5,
+          "dmg_blocked": 0.0,
+          "heal_received": 2270.2,
+          "barrier_dmg": 0.0,
+          "off_assists": 0,
+          "def_assists": 0,
+          "assists": 0,
+          "ult_earned": 2,
+          "ult_used": 2,
+          "accuracy_pct": 31.0,
+          "crit_accuracy_pct": 16.0
+        }
+      ]
+    },
+    {
+      "team": 1,
+      "name": "Quartz",
+      "is_ai": true,
+      "score_contrib": 53,
+      "push_total": 74,
+      "contrib_ratio": 0.716,
+      "heroes": [
+        {
+          "hero": "卡西迪",
+          "sec": 334,
+          "solo_kills": 2,
+          "multikills": 0,
+          "elim": 18,
+          "death": 8,
+          "final_blow": 9,
+          "hero_dmg": 6018.7,
+          "healing": 0.0,
+          "dmg_taken": 3789.0,
+          "dmg_blocked": 0.0,
+          "heal_received": 521.4,
+          "barrier_dmg": 0.0,
+          "off_assists": 0,
+          "def_assists": 0,
+          "assists": 0,
+          "ult_earned": 3,
+          "ult_used": 2,
+          "accuracy_pct": 51.0,
+          "crit_accuracy_pct": 21.0
+        }
+      ]
+    },
+    {
+      "team": 1,
+      "name": "CH0R0NG",
+      "is_ai": true,
+      "score_contrib": 49,
+      "push_total": 64,
+      "contrib_ratio": 0.766,
+      "heroes": [
+        {
+          "hero": "布丽吉塔",
+          "sec": 334,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 11,
+          "death": 10,
+          "final_blow": 2,
+          "hero_dmg": 1289.1,
+          "healing": 3315.2,
+          "dmg_taken": 5232.5,
+          "dmg_blocked": 5112.0,
+          "heal_received": 1529.1,
+          "barrier_dmg": 0.0,
+          "off_assists": 3,
+          "def_assists": 11,
+          "assists": 14,
+          "ult_earned": 1,
+          "ult_used": 1,
+          "accuracy_pct": 0.0,
+          "crit_accuracy_pct": 0.0
+        }
+      ]
+    },
+    {
+      "team": 1,
+      "name": "UltraViolet",
+      "is_ai": true,
+      "score_contrib": 46,
+      "push_total": 70,
+      "contrib_ratio": 0.657,
+      "heroes": [
+        {
+          "hero": "禅雅塔",
+          "sec": 334,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 14,
+          "death": 6,
+          "final_blow": 2,
+          "hero_dmg": 4429.5,
+          "healing": 3623.3,
+          "dmg_taken": 2930.9,
+          "dmg_blocked": 0.0,
+          "heal_received": 971.1,
+          "barrier_dmg": 0.0,
+          "off_assists": 11,
+          "def_assists": 18,
+          "assists": 29,
+          "ult_earned": 2,
+          "ult_used": 2,
+          "accuracy_pct": 50.0,
+          "crit_accuracy_pct": 38.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "JunBin",
+      "is_ai": true,
+      "score_contrib": 216,
+      "push_total": 156,
+      "contrib_ratio": 1.385,
+      "heroes": [
+        {
+          "hero": "奥丽莎",
+          "sec": 334,
+          "solo_kills": 3,
+          "multikills": 0,
+          "elim": 29,
+          "death": 5,
+          "final_blow": 6,
+          "hero_dmg": 6739.2,
+          "healing": 0.0,
+          "dmg_taken": 7425.9,
+          "dmg_blocked": 0.0,
+          "heal_received": 3224.4,
+          "barrier_dmg": 1078.0,
+          "off_assists": 14,
+          "def_assists": 0,
+          "assists": 14,
+          "ult_earned": 2,
+          "ult_used": 2,
+          "accuracy_pct": 68.0,
+          "crit_accuracy_pct": 39.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "WhoRU",
+      "is_ai": true,
+      "score_contrib": 192,
+      "push_total": 140,
+      "contrib_ratio": 1.371,
+      "heroes": [
+        {
+          "hero": "源氏",
+          "sec": 334,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 19,
+          "death": 6,
+          "final_blow": 5,
+          "hero_dmg": 4688.1,
+          "healing": 0.0,
+          "dmg_taken": 4311.6,
+          "dmg_blocked": 0.0,
+          "heal_received": 1624.1,
+          "barrier_dmg": 926.9,
+          "off_assists": 0,
+          "def_assists": 0,
+          "assists": 0,
+          "ult_earned": 2,
+          "ult_used": 2,
+          "accuracy_pct": 35.0,
+          "crit_accuracy_pct": 24.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "Kissshot",
+      "is_ai": false,
+      "score_contrib": 200,
+      "push_total": 155,
+      "contrib_ratio": 1.29,
+      "heroes": [
+        {
+          "hero": "艾什",
+          "sec": 334,
+          "solo_kills": 1,
+          "multikills": 3,
+          "elim": 35,
+          "death": 4,
+          "final_blow": 23,
+          "hero_dmg": 12562.0,
+          "healing": 0.0,
+          "dmg_taken": 4247.2,
+          "dmg_blocked": 0.0,
+          "heal_received": 2950.5,
+          "barrier_dmg": 2468.2,
+          "off_assists": 0,
+          "def_assists": 0,
+          "assists": 0,
+          "ult_earned": 3,
+          "ult_used": 3,
+          "accuracy_pct": 50.0,
+          "crit_accuracy_pct": 25.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "LeeSooMin",
+      "is_ai": true,
+      "score_contrib": 192,
+      "push_total": 138,
+      "contrib_ratio": 1.391,
+      "heroes": [
+        {
+          "hero": "天使",
+          "sec": 334,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 1,
+          "death": 6,
+          "final_blow": 0,
+          "hero_dmg": 80.0,
+          "healing": 3404.1,
+          "dmg_taken": 2955.2,
+          "dmg_blocked": 0.0,
+          "heal_received": 951.9,
+          "barrier_dmg": 0.0,
+          "off_assists": 33,
+          "def_assists": 30,
+          "assists": 63,
+          "ult_earned": 2,
+          "ult_used": 2,
+          "accuracy_pct": 0.0,
+          "crit_accuracy_pct": 0.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "Fielder",
+      "is_ai": true,
+      "score_contrib": 202,
+      "push_total": 143,
+      "contrib_ratio": 1.413,
+      "heroes": [
+        {
+          "hero": "雾子",
+          "sec": 334,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 20,
+          "death": 6,
+          "final_blow": 8,
+          "hero_dmg": 3659.6,
+          "healing": 5780.9,
+          "dmg_taken": 4173.4,
+          "dmg_blocked": 0.0,
+          "heal_received": 1992.8,
+          "barrier_dmg": 638.8,
+          "off_assists": 3,
+          "def_assists": 23,
+          "assists": 26,
+          "ult_earned": 2,
+          "ult_used": 4,
+          "accuracy_pct": 57.0,
+          "crit_accuracy_pct": 27.0
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "time": "2026-12-16T21:05:11",
+    "commit": "afbf80f",
+    "dirty": false,
+    "app_sha": "7e290d36"
+  },
+  "flow_summary": {
+    "max_lead_t1": 136,
+    "max_lead_t2": 743,
+    "lead_samples": {
+      "team1": 3,
+      "team2": 8,
+      "tied": 0
+    },
+    "total_contest_sec": 1,
+    "hero_swaps": []
+  }
+}

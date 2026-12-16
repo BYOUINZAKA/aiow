@@ -1,0 +1,1456 @@
+{
+  "map": "斗兽场",
+  "obj": 0,
+  "duration": 455,
+  "score": {
+    "team1": 379,
+    "team2": 1004
+  },
+  "flow": [
+    {
+      "sec": 30,
+      "team1": 0,
+      "team2": 134,
+      "diff": -134,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "UltraViolet",
+          "hero": "雾子",
+          "elim": 0,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "LeeSooMin",
+          "hero": "卢西奥",
+          "elim": 0,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "Quartz",
+          "hero": "索杰恩",
+          "elim": 0,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "Proper",
+          "hero": "猎空",
+          "elim": 0,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "Void",
+          "hero": "查莉娅",
+          "elim": 0,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "Kissshot",
+          "hero": "猎空",
+          "elim": 5,
+          "assists": 0,
+          "death": 0
+        },
+        {
+          "name": "Simple",
+          "hero": "雾子",
+          "elim": 2,
+          "assists": 4,
+          "death": 0
+        },
+        {
+          "name": "Viol2t",
+          "hero": "卢西奥",
+          "elim": 2,
+          "assists": 2,
+          "death": 0
+        },
+        {
+          "name": "Shy",
+          "hero": "索杰恩",
+          "elim": 4,
+          "assists": 0,
+          "death": 0
+        },
+        {
+          "name": "Kellan",
+          "hero": "温斯顿",
+          "elim": 4,
+          "assists": 0,
+          "death": 0
+        }
+      ]
+    },
+    {
+      "sec": 60,
+      "team1": 0,
+      "team2": 305,
+      "diff": -305,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "UltraViolet",
+          "hero": "雾子",
+          "elim": 1,
+          "assists": 3,
+          "death": 2
+        },
+        {
+          "name": "LeeSooMin",
+          "hero": "卢西奥",
+          "elim": 1,
+          "assists": 1,
+          "death": 3
+        },
+        {
+          "name": "Quartz",
+          "hero": "索杰恩",
+          "elim": 3,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "Proper",
+          "hero": "猎空",
+          "elim": 0,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "Void",
+          "hero": "查莉娅",
+          "elim": 2,
+          "assists": 1,
+          "death": 2
+        },
+        {
+          "name": "Kissshot",
+          "hero": "猎空",
+          "elim": 6,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "Simple",
+          "hero": "雾子",
+          "elim": 4,
+          "assists": 9,
+          "death": 1
+        },
+        {
+          "name": "Viol2t",
+          "hero": "卢西奥",
+          "elim": 7,
+          "assists": 6,
+          "death": 1
+        },
+        {
+          "name": "Shy",
+          "hero": "索杰恩",
+          "elim": 9,
+          "assists": 0,
+          "death": 0
+        },
+        {
+          "name": "Kellan",
+          "hero": "温斯顿",
+          "elim": 10,
+          "assists": 0,
+          "death": 0
+        }
+      ]
+    },
+    {
+      "sec": 90,
+      "team1": 0,
+      "team2": 327,
+      "diff": -327,
+      "contest_sec": 9,
+      "snap": [
+        {
+          "name": "UltraViolet",
+          "hero": "雾子",
+          "elim": 3,
+          "assists": 3,
+          "death": 2
+        },
+        {
+          "name": "LeeSooMin",
+          "hero": "卢西奥",
+          "elim": 1,
+          "assists": 1,
+          "death": 3
+        },
+        {
+          "name": "Quartz",
+          "hero": "索杰恩",
+          "elim": 5,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "Proper",
+          "hero": "猎空",
+          "elim": 1,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "Void",
+          "hero": "查莉娅",
+          "elim": 4,
+          "assists": 2,
+          "death": 2
+        },
+        {
+          "name": "Kissshot",
+          "hero": "猎空",
+          "elim": 6,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "Simple",
+          "hero": "雾子",
+          "elim": 4,
+          "assists": 9,
+          "death": 1
+        },
+        {
+          "name": "Viol2t",
+          "hero": "卢西奥",
+          "elim": 7,
+          "assists": 6,
+          "death": 1
+        },
+        {
+          "name": "Shy",
+          "hero": "索杰恩",
+          "elim": 9,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "Kellan",
+          "hero": "温斯顿",
+          "elim": 10,
+          "assists": 0,
+          "death": 1
+        }
+      ]
+    },
+    {
+      "sec": 120,
+      "team1": 0,
+      "team2": 396,
+      "diff": -396,
+      "contest_sec": 10,
+      "snap": [
+        {
+          "name": "UltraViolet",
+          "hero": "雾子",
+          "elim": 3,
+          "assists": 3,
+          "death": 3
+        },
+        {
+          "name": "LeeSooMin",
+          "hero": "卢西奥",
+          "elim": 1,
+          "assists": 1,
+          "death": 4
+        },
+        {
+          "name": "Quartz",
+          "hero": "索杰恩",
+          "elim": 5,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "Proper",
+          "hero": "猎空",
+          "elim": 1,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "Void",
+          "hero": "查莉娅",
+          "elim": 4,
+          "assists": 2,
+          "death": 3
+        },
+        {
+          "name": "Kissshot",
+          "hero": "猎空",
+          "elim": 9,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "Simple",
+          "hero": "雾子",
+          "elim": 8,
+          "assists": 15,
+          "death": 1
+        },
+        {
+          "name": "Viol2t",
+          "hero": "卢西奥",
+          "elim": 8,
+          "assists": 9,
+          "death": 1
+        },
+        {
+          "name": "Shy",
+          "hero": "索杰恩",
+          "elim": 13,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "Kellan",
+          "hero": "温斯顿",
+          "elim": 13,
+          "assists": 0,
+          "death": 1
+        }
+      ]
+    },
+    {
+      "sec": 150,
+      "team1": 2,
+      "team2": 449,
+      "diff": -447,
+      "contest_sec": 6,
+      "snap": [
+        {
+          "name": "UltraViolet",
+          "hero": "雾子",
+          "elim": 6,
+          "assists": 4,
+          "death": 3
+        },
+        {
+          "name": "LeeSooMin",
+          "hero": "卢西奥",
+          "elim": 3,
+          "assists": 3,
+          "death": 4
+        },
+        {
+          "name": "Quartz",
+          "hero": "索杰恩",
+          "elim": 8,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "Proper",
+          "hero": "猎空",
+          "elim": 5,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "Void",
+          "hero": "查莉娅",
+          "elim": 6,
+          "assists": 5,
+          "death": 4
+        },
+        {
+          "name": "Kissshot",
+          "hero": "猎空",
+          "elim": 9,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "Simple",
+          "hero": "雾子",
+          "elim": 9,
+          "assists": 16,
+          "death": 1
+        },
+        {
+          "name": "Viol2t",
+          "hero": "卢西奥",
+          "elim": 8,
+          "assists": 9,
+          "death": 2
+        },
+        {
+          "name": "Shy",
+          "hero": "索杰恩",
+          "elim": 13,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "Kellan",
+          "hero": "温斯顿",
+          "elim": 13,
+          "assists": 0,
+          "death": 2
+        }
+      ]
+    },
+    {
+      "sec": 180,
+      "team1": 58,
+      "team2": 449,
+      "diff": -391,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "UltraViolet",
+          "hero": "雾子",
+          "elim": 8,
+          "assists": 6,
+          "death": 3
+        },
+        {
+          "name": "LeeSooMin",
+          "hero": "卢西奥",
+          "elim": 5,
+          "assists": 3,
+          "death": 4
+        },
+        {
+          "name": "Quartz",
+          "hero": "索杰恩",
+          "elim": 10,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "Proper",
+          "hero": "猎空",
+          "elim": 5,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "Void",
+          "hero": "查莉娅",
+          "elim": 6,
+          "assists": 5,
+          "death": 4
+        },
+        {
+          "name": "Kissshot",
+          "hero": "猎空",
+          "elim": 9,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "Simple",
+          "hero": "雾子",
+          "elim": 9,
+          "assists": 16,
+          "death": 2
+        },
+        {
+          "name": "Viol2t",
+          "hero": "卢西奥",
+          "elim": 8,
+          "assists": 9,
+          "death": 3
+        },
+        {
+          "name": "Shy",
+          "hero": "索杰恩",
+          "elim": 13,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "Kellan",
+          "hero": "温斯顿",
+          "elim": 13,
+          "assists": 0,
+          "death": 2
+        }
+      ]
+    },
+    {
+      "sec": 210,
+      "team1": 219,
+      "team2": 449,
+      "diff": -230,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "UltraViolet",
+          "hero": "雾子",
+          "elim": 11,
+          "assists": 9,
+          "death": 3
+        },
+        {
+          "name": "LeeSooMin",
+          "hero": "卢西奥",
+          "elim": 7,
+          "assists": 6,
+          "death": 5
+        },
+        {
+          "name": "Quartz",
+          "hero": "索杰恩",
+          "elim": 15,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "Proper",
+          "hero": "猎空",
+          "elim": 11,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "Void",
+          "hero": "查莉娅",
+          "elim": 9,
+          "assists": 9,
+          "death": 4
+        },
+        {
+          "name": "Kissshot",
+          "hero": "猎空",
+          "elim": 9,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "Simple",
+          "hero": "雾子",
+          "elim": 10,
+          "assists": 16,
+          "death": 4
+        },
+        {
+          "name": "Viol2t",
+          "hero": "卢西奥",
+          "elim": 8,
+          "assists": 10,
+          "death": 4
+        },
+        {
+          "name": "Shy",
+          "hero": "索杰恩",
+          "elim": 14,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "Kellan",
+          "hero": "温斯顿",
+          "elim": 14,
+          "assists": 0,
+          "death": 3
+        }
+      ]
+    },
+    {
+      "sec": 240,
+      "team1": 290,
+      "team2": 467,
+      "diff": -177,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "UltraViolet",
+          "hero": "雾子",
+          "elim": 12,
+          "assists": 10,
+          "death": 4
+        },
+        {
+          "name": "LeeSooMin",
+          "hero": "卢西奥",
+          "elim": 7,
+          "assists": 6,
+          "death": 5
+        },
+        {
+          "name": "Quartz",
+          "hero": "索杰恩",
+          "elim": 16,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "Proper",
+          "hero": "猎空",
+          "elim": 12,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "Void",
+          "hero": "查莉娅",
+          "elim": 10,
+          "assists": 10,
+          "death": 5
+        },
+        {
+          "name": "Kissshot",
+          "hero": "猎空",
+          "elim": 12,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "Simple",
+          "hero": "雾子",
+          "elim": 13,
+          "assists": 20,
+          "death": 4
+        },
+        {
+          "name": "Viol2t",
+          "hero": "卢西奥",
+          "elim": 12,
+          "assists": 14,
+          "death": 4
+        },
+        {
+          "name": "Shy",
+          "hero": "索杰恩",
+          "elim": 17,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "Kellan",
+          "hero": "温斯顿",
+          "elim": 15,
+          "assists": 0,
+          "death": 4
+        }
+      ]
+    },
+    {
+      "sec": 270,
+      "team1": 290,
+      "team2": 538,
+      "diff": -248,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "UltraViolet",
+          "hero": "雾子",
+          "elim": 13,
+          "assists": 10,
+          "death": 5
+        },
+        {
+          "name": "LeeSooMin",
+          "hero": "卢西奥",
+          "elim": 7,
+          "assists": 6,
+          "death": 6
+        },
+        {
+          "name": "Quartz",
+          "hero": "索杰恩",
+          "elim": 16,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "Proper",
+          "hero": "猎空",
+          "elim": 13,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "Void",
+          "hero": "查莉娅",
+          "elim": 11,
+          "assists": 11,
+          "death": 5
+        },
+        {
+          "name": "Kissshot",
+          "hero": "猎空",
+          "elim": 14,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "Simple",
+          "hero": "雾子",
+          "elim": 16,
+          "assists": 22,
+          "death": 5
+        },
+        {
+          "name": "Viol2t",
+          "hero": "卢西奥",
+          "elim": 13,
+          "assists": 16,
+          "death": 4
+        },
+        {
+          "name": "Shy",
+          "hero": "索杰恩",
+          "elim": 19,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "Kellan",
+          "hero": "温斯顿",
+          "elim": 15,
+          "assists": 0,
+          "death": 4
+        }
+      ]
+    },
+    {
+      "sec": 300,
+      "team1": 290,
+      "team2": 647,
+      "diff": -357,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "UltraViolet",
+          "hero": "雾子",
+          "elim": 14,
+          "assists": 11,
+          "death": 5
+        },
+        {
+          "name": "LeeSooMin",
+          "hero": "卢西奥",
+          "elim": 7,
+          "assists": 6,
+          "death": 7
+        },
+        {
+          "name": "Quartz",
+          "hero": "索杰恩",
+          "elim": 17,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "Proper",
+          "hero": "猎空",
+          "elim": 13,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "Void",
+          "hero": "查莉娅",
+          "elim": 12,
+          "assists": 11,
+          "death": 6
+        },
+        {
+          "name": "Kissshot",
+          "hero": "猎空",
+          "elim": 16,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "Simple",
+          "hero": "雾子",
+          "elim": 17,
+          "assists": 22,
+          "death": 5
+        },
+        {
+          "name": "Viol2t",
+          "hero": "卢西奥",
+          "elim": 15,
+          "assists": 19,
+          "death": 5
+        },
+        {
+          "name": "Shy",
+          "hero": "索杰恩",
+          "elim": 21,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "Kellan",
+          "hero": "温斯顿",
+          "elim": 17,
+          "assists": 0,
+          "death": 4
+        }
+      ]
+    },
+    {
+      "sec": 330,
+      "team1": 290,
+      "team2": 720,
+      "diff": -430,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "UltraViolet",
+          "hero": "雾子",
+          "elim": 15,
+          "assists": 11,
+          "death": 5
+        },
+        {
+          "name": "LeeSooMin",
+          "hero": "卢西奥",
+          "elim": 7,
+          "assists": 6,
+          "death": 8
+        },
+        {
+          "name": "Quartz",
+          "hero": "索杰恩",
+          "elim": 17,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "Proper",
+          "hero": "猎空",
+          "elim": 13,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "Void",
+          "hero": "查莉娅",
+          "elim": 13,
+          "assists": 12,
+          "death": 6
+        },
+        {
+          "name": "Kissshot",
+          "hero": "猎空",
+          "elim": 18,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "Simple",
+          "hero": "雾子",
+          "elim": 18,
+          "assists": 23,
+          "death": 6
+        },
+        {
+          "name": "Viol2t",
+          "hero": "卢西奥",
+          "elim": 15,
+          "assists": 19,
+          "death": 5
+        },
+        {
+          "name": "Shy",
+          "hero": "索杰恩",
+          "elim": 21,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "Kellan",
+          "hero": "温斯顿",
+          "elim": 18,
+          "assists": 0,
+          "death": 4
+        }
+      ]
+    },
+    {
+      "sec": 360,
+      "team1": 344,
+      "team2": 738,
+      "diff": -394,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "UltraViolet",
+          "hero": "雾子",
+          "elim": 15,
+          "assists": 14,
+          "death": 6
+        },
+        {
+          "name": "LeeSooMin",
+          "hero": "卢西奥",
+          "elim": 9,
+          "assists": 8,
+          "death": 8
+        },
+        {
+          "name": "Quartz",
+          "hero": "索杰恩",
+          "elim": 20,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "Proper",
+          "hero": "猎空",
+          "elim": 17,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "Void",
+          "hero": "查莉娅",
+          "elim": 16,
+          "assists": 14,
+          "death": 6
+        },
+        {
+          "name": "Kissshot",
+          "hero": "猎空",
+          "elim": 19,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "Simple",
+          "hero": "雾子",
+          "elim": 18,
+          "assists": 23,
+          "death": 6
+        },
+        {
+          "name": "Viol2t",
+          "hero": "卢西奥",
+          "elim": 15,
+          "assists": 19,
+          "death": 6
+        },
+        {
+          "name": "Shy",
+          "hero": "索杰恩",
+          "elim": 21,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "Kellan",
+          "hero": "温斯顿",
+          "elim": 19,
+          "assists": 0,
+          "death": 5
+        }
+      ]
+    },
+    {
+      "sec": 390,
+      "team1": 379,
+      "team2": 746,
+      "diff": -367,
+      "contest_sec": 4,
+      "snap": [
+        {
+          "name": "UltraViolet",
+          "hero": "雾子",
+          "elim": 15,
+          "assists": 14,
+          "death": 7
+        },
+        {
+          "name": "LeeSooMin",
+          "hero": "卢西奥",
+          "elim": 9,
+          "assists": 9,
+          "death": 9
+        },
+        {
+          "name": "Quartz",
+          "hero": "索杰恩",
+          "elim": 20,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "Proper",
+          "hero": "猎空",
+          "elim": 18,
+          "assists": 0,
+          "death": 7
+        },
+        {
+          "name": "Void",
+          "hero": "查莉娅",
+          "elim": 16,
+          "assists": 14,
+          "death": 6
+        },
+        {
+          "name": "Kissshot",
+          "hero": "猎空",
+          "elim": 20,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "Simple",
+          "hero": "雾子",
+          "elim": 19,
+          "assists": 23,
+          "death": 6
+        },
+        {
+          "name": "Viol2t",
+          "hero": "卢西奥",
+          "elim": 16,
+          "assists": 20,
+          "death": 6
+        },
+        {
+          "name": "Shy",
+          "hero": "索杰恩",
+          "elim": 21,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "Kellan",
+          "hero": "温斯顿",
+          "elim": 21,
+          "assists": 0,
+          "death": 5
+        }
+      ]
+    },
+    {
+      "sec": 420,
+      "team1": 379,
+      "team2": 854,
+      "diff": -475,
+      "contest_sec": 2,
+      "snap": [
+        {
+          "name": "UltraViolet",
+          "hero": "雾子",
+          "elim": 15,
+          "assists": 14,
+          "death": 8
+        },
+        {
+          "name": "LeeSooMin",
+          "hero": "卢西奥",
+          "elim": 9,
+          "assists": 9,
+          "death": 10
+        },
+        {
+          "name": "Quartz",
+          "hero": "索杰恩",
+          "elim": 20,
+          "assists": 0,
+          "death": 7
+        },
+        {
+          "name": "Proper",
+          "hero": "猎空",
+          "elim": 18,
+          "assists": 0,
+          "death": 8
+        },
+        {
+          "name": "Void",
+          "hero": "查莉娅",
+          "elim": 16,
+          "assists": 14,
+          "death": 7
+        },
+        {
+          "name": "Kissshot",
+          "hero": "猎空",
+          "elim": 23,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "Simple",
+          "hero": "雾子",
+          "elim": 20,
+          "assists": 24,
+          "death": 6
+        },
+        {
+          "name": "Viol2t",
+          "hero": "卢西奥",
+          "elim": 20,
+          "assists": 22,
+          "death": 6
+        },
+        {
+          "name": "Shy",
+          "hero": "索杰恩",
+          "elim": 24,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "Kellan",
+          "hero": "温斯顿",
+          "elim": 24,
+          "assists": 0,
+          "death": 5
+        }
+      ]
+    }
+  ],
+  "players": [
+    {
+      "team": 1,
+      "name": "Void",
+      "is_ai": true,
+      "score_contrib": 76,
+      "push_total": 138,
+      "contrib_ratio": 0.551,
+      "heroes": [
+        {
+          "hero": "查莉娅",
+          "sec": 444,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 16,
+          "death": 8,
+          "final_blow": 4,
+          "hero_dmg": 5589.5,
+          "healing": 0.0,
+          "dmg_taken": 11549.1,
+          "dmg_blocked": 5547.6,
+          "heal_received": 6599.3,
+          "barrier_dmg": 525.5,
+          "off_assists": 2,
+          "def_assists": 12,
+          "assists": 14,
+          "ult_earned": 3,
+          "ult_used": 3,
+          "accuracy_pct": 35.0,
+          "crit_accuracy_pct": 0.0
+        }
+      ]
+    },
+    {
+      "team": 1,
+      "name": "Proper",
+      "is_ai": true,
+      "score_contrib": 87,
+      "push_total": 136,
+      "contrib_ratio": 0.64,
+      "heroes": [
+        {
+          "hero": "猎空",
+          "sec": 444,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 18,
+          "death": 9,
+          "final_blow": 10,
+          "hero_dmg": 7712.2,
+          "healing": 1024.3,
+          "dmg_taken": 5143.4,
+          "dmg_blocked": 0.0,
+          "heal_received": 1200.9,
+          "barrier_dmg": 910.3,
+          "off_assists": 0,
+          "def_assists": 0,
+          "assists": 0,
+          "ult_earned": 4,
+          "ult_used": 3,
+          "accuracy_pct": 46.0,
+          "crit_accuracy_pct": 29.0
+        }
+      ]
+    },
+    {
+      "team": 1,
+      "name": "Quartz",
+      "is_ai": true,
+      "score_contrib": 86,
+      "push_total": 138,
+      "contrib_ratio": 0.623,
+      "heroes": [
+        {
+          "hero": "索杰恩",
+          "sec": 444,
+          "solo_kills": 1,
+          "multikills": 0,
+          "elim": 20,
+          "death": 8,
+          "final_blow": 7,
+          "hero_dmg": 6548.1,
+          "healing": 0.0,
+          "dmg_taken": 4728.9,
+          "dmg_blocked": 0.0,
+          "heal_received": 2328.8,
+          "barrier_dmg": 463.5,
+          "off_assists": 0,
+          "def_assists": 0,
+          "assists": 0,
+          "ult_earned": 3,
+          "ult_used": 3,
+          "accuracy_pct": 49.0,
+          "crit_accuracy_pct": 24.0
+        }
+      ]
+    },
+    {
+      "team": 1,
+      "name": "LeeSooMin",
+      "is_ai": true,
+      "score_contrib": 62,
+      "push_total": 112,
+      "contrib_ratio": 0.554,
+      "heroes": [
+        {
+          "hero": "卢西奥",
+          "sec": 444,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 9,
+          "death": 11,
+          "final_blow": 2,
+          "hero_dmg": 2480.4,
+          "healing": 5115.4,
+          "dmg_taken": 5421.0,
+          "dmg_blocked": 0.0,
+          "heal_received": 2434.9,
+          "barrier_dmg": 287.0,
+          "off_assists": 1,
+          "def_assists": 8,
+          "assists": 9,
+          "ult_earned": 2,
+          "ult_used": 2,
+          "accuracy_pct": 30.0,
+          "crit_accuracy_pct": 17.0
+        }
+      ]
+    },
+    {
+      "team": 1,
+      "name": "UltraViolet",
+      "is_ai": true,
+      "score_contrib": 68,
+      "push_total": 116,
+      "contrib_ratio": 0.586,
+      "heroes": [
+        {
+          "hero": "雾子",
+          "sec": 444,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 15,
+          "death": 9,
+          "final_blow": 5,
+          "hero_dmg": 4335.3,
+          "healing": 5867.6,
+          "dmg_taken": 5305.4,
+          "dmg_blocked": 0.0,
+          "heal_received": 2376.2,
+          "barrier_dmg": 360.0,
+          "off_assists": 0,
+          "def_assists": 14,
+          "assists": 14,
+          "ult_earned": 3,
+          "ult_used": 4,
+          "accuracy_pct": 43.0,
+          "crit_accuracy_pct": 32.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "Kellan",
+      "is_ai": true,
+      "score_contrib": 224,
+      "push_total": 206,
+      "contrib_ratio": 1.087,
+      "heroes": [
+        {
+          "hero": "温斯顿",
+          "sec": 444,
+          "solo_kills": 1,
+          "multikills": 0,
+          "elim": 27,
+          "death": 5,
+          "final_blow": 7,
+          "hero_dmg": 5762.1,
+          "healing": 0.0,
+          "dmg_taken": 8090.1,
+          "dmg_blocked": 2546.3,
+          "heal_received": 3229.1,
+          "barrier_dmg": 969.8,
+          "off_assists": 0,
+          "def_assists": 0,
+          "assists": 0,
+          "ult_earned": 3,
+          "ult_used": 2,
+          "accuracy_pct": 35.0,
+          "crit_accuracy_pct": 0.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "Kissshot",
+      "is_ai": false,
+      "score_contrib": 204,
+      "push_total": 211,
+      "contrib_ratio": 0.967,
+      "heroes": [
+        {
+          "hero": "猎空",
+          "sec": 444,
+          "solo_kills": 3,
+          "multikills": 5,
+          "elim": 27,
+          "death": 5,
+          "final_blow": 16,
+          "hero_dmg": 8949.5,
+          "healing": 791.4,
+          "dmg_taken": 5473.9,
+          "dmg_blocked": 0.0,
+          "heal_received": 2595.3,
+          "barrier_dmg": 1372.6,
+          "off_assists": 0,
+          "def_assists": 0,
+          "assists": 0,
+          "ult_earned": 6,
+          "ult_used": 6,
+          "accuracy_pct": 24.0,
+          "crit_accuracy_pct": 12.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "Shy",
+      "is_ai": true,
+      "score_contrib": 203,
+      "push_total": 182,
+      "contrib_ratio": 1.115,
+      "heroes": [
+        {
+          "hero": "索杰恩",
+          "sec": 444,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 26,
+          "death": 6,
+          "final_blow": 7,
+          "hero_dmg": 8638.0,
+          "healing": 0.0,
+          "dmg_taken": 4514.8,
+          "dmg_blocked": 0.0,
+          "heal_received": 2294.3,
+          "barrier_dmg": 1732.8,
+          "off_assists": 0,
+          "def_assists": 0,
+          "assists": 0,
+          "ult_earned": 3,
+          "ult_used": 3,
+          "accuracy_pct": 43.0,
+          "crit_accuracy_pct": 36.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "Viol2t",
+      "is_ai": true,
+      "score_contrib": 191,
+      "push_total": 176,
+      "contrib_ratio": 1.085,
+      "heroes": [
+        {
+          "hero": "卢西奥",
+          "sec": 444,
+          "solo_kills": 1,
+          "multikills": 0,
+          "elim": 22,
+          "death": 6,
+          "final_blow": 9,
+          "hero_dmg": 3676.2,
+          "healing": 5402.8,
+          "dmg_taken": 4531.0,
+          "dmg_blocked": 0.0,
+          "heal_received": 2743.3,
+          "barrier_dmg": 787.0,
+          "off_assists": 5,
+          "def_assists": 18,
+          "assists": 23,
+          "ult_earned": 2,
+          "ult_used": 2,
+          "accuracy_pct": 26.0,
+          "crit_accuracy_pct": 39.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "Simple",
+      "is_ai": true,
+      "score_contrib": 182,
+      "push_total": 180,
+      "contrib_ratio": 1.011,
+      "heroes": [
+        {
+          "hero": "雾子",
+          "sec": 444,
+          "solo_kills": 1,
+          "multikills": 0,
+          "elim": 23,
+          "death": 6,
+          "final_blow": 6,
+          "hero_dmg": 5084.6,
+          "healing": 5735.6,
+          "dmg_taken": 4090.4,
+          "dmg_blocked": 0.0,
+          "heal_received": 2048.9,
+          "barrier_dmg": 705.6,
+          "off_assists": 5,
+          "def_assists": 23,
+          "assists": 28,
+          "ult_earned": 3,
+          "ult_used": 6,
+          "accuracy_pct": 54.0,
+          "crit_accuracy_pct": 25.0
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "time": "2026-12-16T22:30:51",
+    "commit": "a9dfc46",
+    "dirty": false,
+    "app_sha": "29b8c50b"
+  },
+  "flow_summary": {
+    "max_lead_t1": 0,
+    "max_lead_t2": 475,
+    "lead_samples": {
+      "team1": 0,
+      "team2": 14,
+      "tied": 0
+    },
+    "total_contest_sec": 31,
+    "hero_swaps": []
+  }
+}
