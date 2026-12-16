@@ -1,0 +1,1693 @@
+{
+  "map": "漓江塔",
+  "obj": 1,
+  "duration": 551,
+  "score": {
+    "team1": 1001,
+    "team2": 771
+  },
+  "flow": [
+    {
+      "sec": 30,
+      "team1": 56,
+      "team2": 0,
+      "diff": 56,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "Fielder",
+          "hero": "雾子",
+          "elim": 3,
+          "assists": 4,
+          "death": 1
+        },
+        {
+          "name": "FunnyAstro",
+          "hero": "卢西奥",
+          "elim": 3,
+          "assists": 1,
+          "death": 1
+        },
+        {
+          "name": "Quartz",
+          "hero": "索杰恩",
+          "elim": 4,
+          "assists": 0,
+          "death": 0
+        },
+        {
+          "name": "LIP",
+          "hero": "死神",
+          "elim": 4,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "Void",
+          "hero": "渣客女王",
+          "elim": 5,
+          "assists": 0,
+          "death": 0
+        },
+        {
+          "name": "Striker",
+          "hero": "死神",
+          "elim": 2,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "vigilante",
+          "hero": "雾子",
+          "elim": 2,
+          "assists": 2,
+          "death": 1
+        },
+        {
+          "name": "skewed",
+          "hero": "布丽吉塔",
+          "elim": 2,
+          "assists": 3,
+          "death": 2
+        },
+        {
+          "name": "Shy",
+          "hero": "索杰恩",
+          "elim": 2,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "SOMEONE",
+          "hero": "查莉娅",
+          "elim": 0,
+          "assists": 0,
+          "death": 1
+        }
+      ]
+    },
+    {
+      "sec": 60,
+      "team1": 185,
+      "team2": 0,
+      "diff": 185,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "Fielder",
+          "hero": "雾子",
+          "elim": 7,
+          "assists": 9,
+          "death": 1
+        },
+        {
+          "name": "FunnyAstro",
+          "hero": "卢西奥",
+          "elim": 6,
+          "assists": 4,
+          "death": 2
+        },
+        {
+          "name": "Quartz",
+          "hero": "索杰恩",
+          "elim": 9,
+          "assists": 0,
+          "death": 0
+        },
+        {
+          "name": "LIP",
+          "hero": "死神",
+          "elim": 4,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "Void",
+          "hero": "渣客女王",
+          "elim": 10,
+          "assists": 0,
+          "death": 0
+        },
+        {
+          "name": "Striker",
+          "hero": "死神",
+          "elim": 2,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "vigilante",
+          "hero": "雾子",
+          "elim": 3,
+          "assists": 2,
+          "death": 1
+        },
+        {
+          "name": "skewed",
+          "hero": "布丽吉塔",
+          "elim": 3,
+          "assists": 4,
+          "death": 3
+        },
+        {
+          "name": "Shy",
+          "hero": "索杰恩",
+          "elim": 2,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "SOMEONE",
+          "hero": "查莉娅",
+          "elim": 1,
+          "assists": 0,
+          "death": 2
+        }
+      ]
+    },
+    {
+      "sec": 90,
+      "team1": 335,
+      "team2": 0,
+      "diff": 335,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "Fielder",
+          "hero": "雾子",
+          "elim": 9,
+          "assists": 13,
+          "death": 2
+        },
+        {
+          "name": "FunnyAstro",
+          "hero": "卢西奥",
+          "elim": 6,
+          "assists": 4,
+          "death": 2
+        },
+        {
+          "name": "Quartz",
+          "hero": "索杰恩",
+          "elim": 12,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "LIP",
+          "hero": "死神",
+          "elim": 7,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "Void",
+          "hero": "渣客女王",
+          "elim": 13,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "Striker",
+          "hero": "死神",
+          "elim": 4,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "vigilante",
+          "hero": "雾子",
+          "elim": 4,
+          "assists": 4,
+          "death": 2
+        },
+        {
+          "name": "skewed",
+          "hero": "布丽吉塔",
+          "elim": 4,
+          "assists": 5,
+          "death": 4
+        },
+        {
+          "name": "Shy",
+          "hero": "索杰恩",
+          "elim": 4,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "SOMEONE",
+          "hero": "查莉娅",
+          "elim": 2,
+          "assists": 2,
+          "death": 3
+        }
+      ]
+    },
+    {
+      "sec": 120,
+      "team1": 337,
+      "team2": 41,
+      "diff": 296,
+      "contest_sec": 1,
+      "snap": [
+        {
+          "name": "Fielder",
+          "hero": "雾子",
+          "elim": 9,
+          "assists": 13,
+          "death": 3
+        },
+        {
+          "name": "FunnyAstro",
+          "hero": "卢西奥",
+          "elim": 6,
+          "assists": 4,
+          "death": 3
+        },
+        {
+          "name": "Quartz",
+          "hero": "索杰恩",
+          "elim": 12,
+          "assists": 0,
+          "death": 2
+        },
+        {
+          "name": "LIP",
+          "hero": "死神",
+          "elim": 7,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "Void",
+          "hero": "渣客女王",
+          "elim": 13,
+          "assists": 0,
+          "death": 1
+        },
+        {
+          "name": "Striker",
+          "hero": "死神",
+          "elim": 9,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "vigilante",
+          "hero": "雾子",
+          "elim": 8,
+          "assists": 7,
+          "death": 2
+        },
+        {
+          "name": "skewed",
+          "hero": "布丽吉塔",
+          "elim": 6,
+          "assists": 11,
+          "death": 4
+        },
+        {
+          "name": "Shy",
+          "hero": "索杰恩",
+          "elim": 8,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "SOMEONE",
+          "hero": "查莉娅",
+          "elim": 5,
+          "assists": 5,
+          "death": 3
+        }
+      ]
+    },
+    {
+      "sec": 150,
+      "team1": 337,
+      "team2": 195,
+      "diff": 142,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "Fielder",
+          "hero": "雾子",
+          "elim": 9,
+          "assists": 15,
+          "death": 4
+        },
+        {
+          "name": "FunnyAstro",
+          "hero": "卢西奥",
+          "elim": 7,
+          "assists": 6,
+          "death": 5
+        },
+        {
+          "name": "Quartz",
+          "hero": "索杰恩",
+          "elim": 14,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "LIP",
+          "hero": "死神",
+          "elim": 9,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "Void",
+          "hero": "渣客女王",
+          "elim": 14,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "Striker",
+          "hero": "死神",
+          "elim": 14,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "vigilante",
+          "hero": "雾子",
+          "elim": 11,
+          "assists": 13,
+          "death": 2
+        },
+        {
+          "name": "skewed",
+          "hero": "布丽吉塔",
+          "elim": 10,
+          "assists": 16,
+          "death": 5
+        },
+        {
+          "name": "Shy",
+          "hero": "索杰恩",
+          "elim": 13,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "SOMEONE",
+          "hero": "查莉娅",
+          "elim": 11,
+          "assists": 12,
+          "death": 3
+        }
+      ]
+    },
+    {
+      "sec": 180,
+      "team1": 337,
+      "team2": 362,
+      "diff": -25,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "Fielder",
+          "hero": "雾子",
+          "elim": 9,
+          "assists": 15,
+          "death": 5
+        },
+        {
+          "name": "FunnyAstro",
+          "hero": "卢西奥",
+          "elim": 7,
+          "assists": 6,
+          "death": 7
+        },
+        {
+          "name": "Quartz",
+          "hero": "索杰恩",
+          "elim": 14,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "LIP",
+          "hero": "死神",
+          "elim": 9,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "Void",
+          "hero": "渣客女王",
+          "elim": 14,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "Striker",
+          "hero": "死神",
+          "elim": 16,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "vigilante",
+          "hero": "雾子",
+          "elim": 15,
+          "assists": 21,
+          "death": 2
+        },
+        {
+          "name": "skewed",
+          "hero": "布丽吉塔",
+          "elim": 10,
+          "assists": 16,
+          "death": 5
+        },
+        {
+          "name": "Shy",
+          "hero": "索杰恩",
+          "elim": 18,
+          "assists": 0,
+          "death": 3
+        },
+        {
+          "name": "SOMEONE",
+          "hero": "查莉娅",
+          "elim": 16,
+          "assists": 13,
+          "death": 3
+        }
+      ]
+    },
+    {
+      "sec": 210,
+      "team1": 339,
+      "team2": 488,
+      "diff": -149,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "Fielder",
+          "hero": "雾子",
+          "elim": 12,
+          "assists": 23,
+          "death": 5
+        },
+        {
+          "name": "FunnyAstro",
+          "hero": "卢西奥",
+          "elim": 11,
+          "assists": 8,
+          "death": 7
+        },
+        {
+          "name": "Quartz",
+          "hero": "索杰恩",
+          "elim": 18,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "LIP",
+          "hero": "死神",
+          "elim": 11,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "Void",
+          "hero": "渣客女王",
+          "elim": 18,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "Striker",
+          "hero": "死神",
+          "elim": 17,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "vigilante",
+          "hero": "雾子",
+          "elim": 16,
+          "assists": 25,
+          "death": 3
+        },
+        {
+          "name": "skewed",
+          "hero": "布丽吉塔",
+          "elim": 11,
+          "assists": 18,
+          "death": 6
+        },
+        {
+          "name": "Shy",
+          "hero": "索杰恩",
+          "elim": 20,
+          "assists": 0,
+          "death": 4
+        },
+        {
+          "name": "SOMEONE",
+          "hero": "查莉娅",
+          "elim": 18,
+          "assists": 15,
+          "death": 4
+        }
+      ]
+    },
+    {
+      "sec": 240,
+      "team1": 414,
+      "team2": 488,
+      "diff": -74,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "Fielder",
+          "hero": "雾子",
+          "elim": 15,
+          "assists": 27,
+          "death": 5
+        },
+        {
+          "name": "FunnyAstro",
+          "hero": "卢西奥",
+          "elim": 13,
+          "assists": 8,
+          "death": 7
+        },
+        {
+          "name": "Quartz",
+          "hero": "索杰恩",
+          "elim": 23,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "LIP",
+          "hero": "死神",
+          "elim": 16,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "Void",
+          "hero": "渣客女王",
+          "elim": 22,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "Striker",
+          "hero": "死神",
+          "elim": 17,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "vigilante",
+          "hero": "雾子",
+          "elim": 16,
+          "assists": 25,
+          "death": 4
+        },
+        {
+          "name": "skewed",
+          "hero": "布丽吉塔",
+          "elim": 11,
+          "assists": 18,
+          "death": 7
+        },
+        {
+          "name": "Shy",
+          "hero": "索杰恩",
+          "elim": 20,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "SOMEONE",
+          "hero": "查莉娅",
+          "elim": 18,
+          "assists": 15,
+          "death": 5
+        }
+      ]
+    },
+    {
+      "sec": 270,
+      "team1": 581,
+      "team2": 488,
+      "diff": 93,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "Fielder",
+          "hero": "雾子",
+          "elim": 16,
+          "assists": 31,
+          "death": 6
+        },
+        {
+          "name": "FunnyAstro",
+          "hero": "卢西奥",
+          "elim": 14,
+          "assists": 11,
+          "death": 7
+        },
+        {
+          "name": "Quartz",
+          "hero": "索杰恩",
+          "elim": 26,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "LIP",
+          "hero": "死神",
+          "elim": 17,
+          "assists": 0,
+          "death": 7
+        },
+        {
+          "name": "Void",
+          "hero": "渣客女王",
+          "elim": 26,
+          "assists": 0,
+          "death": 5
+        },
+        {
+          "name": "Striker",
+          "hero": "死神",
+          "elim": 17,
+          "assists": 0,
+          "death": 7
+        },
+        {
+          "name": "vigilante",
+          "hero": "雾子",
+          "elim": 17,
+          "assists": 26,
+          "death": 5
+        },
+        {
+          "name": "skewed",
+          "hero": "布丽吉塔",
+          "elim": 12,
+          "assists": 20,
+          "death": 7
+        },
+        {
+          "name": "Shy",
+          "hero": "索杰恩",
+          "elim": 20,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "SOMEONE",
+          "hero": "查莉娅",
+          "elim": 19,
+          "assists": 15,
+          "death": 6
+        }
+      ]
+    },
+    {
+      "sec": 300,
+      "team1": 623,
+      "team2": 495,
+      "diff": 128,
+      "contest_sec": 3,
+      "snap": [
+        {
+          "name": "Fielder",
+          "hero": "雾子",
+          "elim": 16,
+          "assists": 32,
+          "death": 6
+        },
+        {
+          "name": "FunnyAstro",
+          "hero": "卢西奥",
+          "elim": 16,
+          "assists": 13,
+          "death": 8
+        },
+        {
+          "name": "Quartz",
+          "hero": "索杰恩",
+          "elim": 28,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "LIP",
+          "hero": "死神",
+          "elim": 17,
+          "assists": 0,
+          "death": 8
+        },
+        {
+          "name": "Void",
+          "hero": "渣客女王",
+          "elim": 28,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "Striker",
+          "hero": "死神",
+          "elim": 17,
+          "assists": 0,
+          "death": 8
+        },
+        {
+          "name": "vigilante",
+          "hero": "雾子",
+          "elim": 20,
+          "assists": 29,
+          "death": 5
+        },
+        {
+          "name": "skewed",
+          "hero": "布丽吉塔",
+          "elim": 14,
+          "assists": 21,
+          "death": 8
+        },
+        {
+          "name": "Shy",
+          "hero": "索杰恩",
+          "elim": 23,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "SOMEONE",
+          "hero": "查莉娅",
+          "elim": 21,
+          "assists": 16,
+          "death": 6
+        }
+      ]
+    },
+    {
+      "sec": 330,
+      "team1": 623,
+      "team2": 594,
+      "diff": 29,
+      "contest_sec": 9,
+      "snap": [
+        {
+          "name": "Fielder",
+          "hero": "雾子",
+          "elim": 17,
+          "assists": 34,
+          "death": 7
+        },
+        {
+          "name": "FunnyAstro",
+          "hero": "卢西奥",
+          "elim": 16,
+          "assists": 13,
+          "death": 9
+        },
+        {
+          "name": "Quartz",
+          "hero": "索杰恩",
+          "elim": 29,
+          "assists": 0,
+          "death": 8
+        },
+        {
+          "name": "LIP",
+          "hero": "死神",
+          "elim": 17,
+          "assists": 0,
+          "death": 9
+        },
+        {
+          "name": "Void",
+          "hero": "渣客女王",
+          "elim": 29,
+          "assists": 0,
+          "death": 7
+        },
+        {
+          "name": "Striker",
+          "hero": "死神",
+          "elim": 18,
+          "assists": 0,
+          "death": 8
+        },
+        {
+          "name": "vigilante",
+          "hero": "雾子",
+          "elim": 22,
+          "assists": 31,
+          "death": 5
+        },
+        {
+          "name": "skewed",
+          "hero": "布丽吉塔",
+          "elim": 18,
+          "assists": 24,
+          "death": 9
+        },
+        {
+          "name": "Shy",
+          "hero": "索杰恩",
+          "elim": 26,
+          "assists": 0,
+          "death": 6
+        },
+        {
+          "name": "SOMEONE",
+          "hero": "查莉娅",
+          "elim": 24,
+          "assists": 16,
+          "death": 6
+        }
+      ]
+    },
+    {
+      "sec": 360,
+      "team1": 623,
+      "team2": 721,
+      "diff": -98,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "Fielder",
+          "hero": "雾子",
+          "elim": 18,
+          "assists": 36,
+          "death": 8
+        },
+        {
+          "name": "FunnyAstro",
+          "hero": "卢西奥",
+          "elim": 16,
+          "assists": 13,
+          "death": 11
+        },
+        {
+          "name": "Quartz",
+          "hero": "索杰恩",
+          "elim": 29,
+          "assists": 0,
+          "death": 9
+        },
+        {
+          "name": "LIP",
+          "hero": "死神",
+          "elim": 18,
+          "assists": 0,
+          "death": 10
+        },
+        {
+          "name": "Void",
+          "hero": "渣客女王",
+          "elim": 30,
+          "assists": 0,
+          "death": 7
+        },
+        {
+          "name": "Striker",
+          "hero": "死神",
+          "elim": 24,
+          "assists": 0,
+          "death": 9
+        },
+        {
+          "name": "vigilante",
+          "hero": "雾子",
+          "elim": 22,
+          "assists": 38,
+          "death": 5
+        },
+        {
+          "name": "skewed",
+          "hero": "布丽吉塔",
+          "elim": 19,
+          "assists": 25,
+          "death": 9
+        },
+        {
+          "name": "Shy",
+          "hero": "索杰恩",
+          "elim": 27,
+          "assists": 0,
+          "death": 7
+        },
+        {
+          "name": "SOMEONE",
+          "hero": "查莉娅",
+          "elim": 29,
+          "assists": 20,
+          "death": 6
+        }
+      ]
+    },
+    {
+      "sec": 390,
+      "team1": 627,
+      "team2": 740,
+      "diff": -113,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "Fielder",
+          "hero": "雾子",
+          "elim": 21,
+          "assists": 39,
+          "death": 8
+        },
+        {
+          "name": "FunnyAstro",
+          "hero": "卢西奥",
+          "elim": 16,
+          "assists": 13,
+          "death": 12
+        },
+        {
+          "name": "Quartz",
+          "hero": "索杰恩",
+          "elim": 29,
+          "assists": 0,
+          "death": 9
+        },
+        {
+          "name": "LIP",
+          "hero": "死神",
+          "elim": 21,
+          "assists": 0,
+          "death": 10
+        },
+        {
+          "name": "Void",
+          "hero": "渣客女王",
+          "elim": 33,
+          "assists": 0,
+          "death": 7
+        },
+        {
+          "name": "Striker",
+          "hero": "死神",
+          "elim": 25,
+          "assists": 0,
+          "death": 9
+        },
+        {
+          "name": "vigilante",
+          "hero": "雾子",
+          "elim": 22,
+          "assists": 38,
+          "death": 6
+        },
+        {
+          "name": "skewed",
+          "hero": "布丽吉塔",
+          "elim": 19,
+          "assists": 25,
+          "death": 10
+        },
+        {
+          "name": "Shy",
+          "hero": "索杰恩",
+          "elim": 28,
+          "assists": 0,
+          "death": 8
+        },
+        {
+          "name": "SOMEONE",
+          "hero": "查莉娅",
+          "elim": 29,
+          "assists": 20,
+          "death": 7
+        }
+      ]
+    },
+    {
+      "sec": 420,
+      "team1": 691,
+      "team2": 740,
+      "diff": -49,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "Fielder",
+          "hero": "雾子",
+          "elim": 23,
+          "assists": 43,
+          "death": 8
+        },
+        {
+          "name": "FunnyAstro",
+          "hero": "卢西奥",
+          "elim": 19,
+          "assists": 13,
+          "death": 12
+        },
+        {
+          "name": "Quartz",
+          "hero": "索杰恩",
+          "elim": 29,
+          "assists": 0,
+          "death": 9
+        },
+        {
+          "name": "LIP",
+          "hero": "死神",
+          "elim": 26,
+          "assists": 0,
+          "death": 10
+        },
+        {
+          "name": "Void",
+          "hero": "渣客女王",
+          "elim": 39,
+          "assists": 0,
+          "death": 7
+        },
+        {
+          "name": "Striker",
+          "hero": "死神",
+          "elim": 25,
+          "assists": 0,
+          "death": 10
+        },
+        {
+          "name": "vigilante",
+          "hero": "雾子",
+          "elim": 22,
+          "assists": 38,
+          "death": 7
+        },
+        {
+          "name": "skewed",
+          "hero": "布丽吉塔",
+          "elim": 19,
+          "assists": 25,
+          "death": 11
+        },
+        {
+          "name": "Shy",
+          "hero": "索杰恩",
+          "elim": 28,
+          "assists": 0,
+          "death": 9
+        },
+        {
+          "name": "SOMEONE",
+          "hero": "查莉娅",
+          "elim": 29,
+          "assists": 20,
+          "death": 8
+        }
+      ]
+    },
+    {
+      "sec": 450,
+      "team1": 855,
+      "team2": 740,
+      "diff": 115,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "Fielder",
+          "hero": "雾子",
+          "elim": 28,
+          "assists": 50,
+          "death": 8
+        },
+        {
+          "name": "FunnyAstro",
+          "hero": "卢西奥",
+          "elim": 22,
+          "assists": 17,
+          "death": 12
+        },
+        {
+          "name": "Quartz",
+          "hero": "索杰恩",
+          "elim": 29,
+          "assists": 0,
+          "death": 9
+        },
+        {
+          "name": "LIP",
+          "hero": "死神",
+          "elim": 30,
+          "assists": 0,
+          "death": 10
+        },
+        {
+          "name": "Void",
+          "hero": "渣客女王",
+          "elim": 44,
+          "assists": 0,
+          "death": 7
+        },
+        {
+          "name": "Striker",
+          "hero": "死神",
+          "elim": 25,
+          "assists": 0,
+          "death": 12
+        },
+        {
+          "name": "vigilante",
+          "hero": "雾子",
+          "elim": 22,
+          "assists": 38,
+          "death": 7
+        },
+        {
+          "name": "skewed",
+          "hero": "布丽吉塔",
+          "elim": 19,
+          "assists": 25,
+          "death": 12
+        },
+        {
+          "name": "Shy",
+          "hero": "索杰恩",
+          "elim": 28,
+          "assists": 0,
+          "death": 10
+        },
+        {
+          "name": "SOMEONE",
+          "hero": "查莉娅",
+          "elim": 29,
+          "assists": 20,
+          "death": 9
+        }
+      ]
+    },
+    {
+      "sec": 480,
+      "team1": 915,
+      "team2": 762,
+      "diff": 153,
+      "contest_sec": 0,
+      "snap": [
+        {
+          "name": "Fielder",
+          "hero": "雾子",
+          "elim": 29,
+          "assists": 51,
+          "death": 9
+        },
+        {
+          "name": "FunnyAstro",
+          "hero": "卢西奥",
+          "elim": 23,
+          "assists": 19,
+          "death": 13
+        },
+        {
+          "name": "Quartz",
+          "hero": "索杰恩",
+          "elim": 29,
+          "assists": 0,
+          "death": 9
+        },
+        {
+          "name": "LIP",
+          "hero": "死神",
+          "elim": 31,
+          "assists": 0,
+          "death": 11
+        },
+        {
+          "name": "Void",
+          "hero": "渣客女王",
+          "elim": 45,
+          "assists": 0,
+          "death": 8
+        },
+        {
+          "name": "Striker",
+          "hero": "死神",
+          "elim": 27,
+          "assists": 0,
+          "death": 12
+        },
+        {
+          "name": "vigilante",
+          "hero": "雾子",
+          "elim": 23,
+          "assists": 38,
+          "death": 8
+        },
+        {
+          "name": "skewed",
+          "hero": "布丽吉塔",
+          "elim": 23,
+          "assists": 29,
+          "death": 12
+        },
+        {
+          "name": "Shy",
+          "hero": "索杰恩",
+          "elim": 31,
+          "assists": 0,
+          "death": 10
+        },
+        {
+          "name": "SOMEONE",
+          "hero": "查莉娅",
+          "elim": 29,
+          "assists": 21,
+          "death": 9
+        }
+      ]
+    },
+    {
+      "sec": 510,
+      "team1": 915,
+      "team2": 771,
+      "diff": 144,
+      "contest_sec": 23,
+      "snap": [
+        {
+          "name": "Fielder",
+          "hero": "雾子",
+          "elim": 29,
+          "assists": 52,
+          "death": 9
+        },
+        {
+          "name": "FunnyAstro",
+          "hero": "卢西奥",
+          "elim": 24,
+          "assists": 19,
+          "death": 13
+        },
+        {
+          "name": "Quartz",
+          "hero": "索杰恩",
+          "elim": 29,
+          "assists": 0,
+          "death": 9
+        },
+        {
+          "name": "LIP",
+          "hero": "死神",
+          "elim": 33,
+          "assists": 0,
+          "death": 11
+        },
+        {
+          "name": "Void",
+          "hero": "渣客女王",
+          "elim": 45,
+          "assists": 0,
+          "death": 9
+        },
+        {
+          "name": "Striker",
+          "hero": "死神",
+          "elim": 27,
+          "assists": 0,
+          "death": 13
+        },
+        {
+          "name": "vigilante",
+          "hero": "雾子",
+          "elim": 24,
+          "assists": 39,
+          "death": 8
+        },
+        {
+          "name": "skewed",
+          "hero": "布丽吉塔",
+          "elim": 24,
+          "assists": 30,
+          "death": 13
+        },
+        {
+          "name": "Shy",
+          "hero": "索杰恩",
+          "elim": 32,
+          "assists": 0,
+          "death": 10
+        },
+        {
+          "name": "SOMEONE",
+          "hero": "查莉娅",
+          "elim": 30,
+          "assists": 22,
+          "death": 9
+        }
+      ]
+    }
+  ],
+  "players": [
+    {
+      "team": 1,
+      "name": "Void",
+      "is_ai": true,
+      "score_contrib": 237,
+      "push_total": 213,
+      "contrib_ratio": 1.113,
+      "heroes": [
+        {
+          "hero": "渣客女王",
+          "sec": 538,
+          "solo_kills": 1,
+          "multikills": 0,
+          "elim": 50,
+          "death": 10,
+          "final_blow": 21,
+          "hero_dmg": 14120.3,
+          "healing": 1405.7,
+          "dmg_taken": 20420.7,
+          "dmg_blocked": 0.0,
+          "heal_received": 9575.8,
+          "barrier_dmg": 2594.5,
+          "off_assists": 0,
+          "def_assists": 0,
+          "assists": 0,
+          "ult_earned": 4,
+          "ult_used": 3,
+          "accuracy_pct": 41.0,
+          "crit_accuracy_pct": 35.0
+        }
+      ]
+    },
+    {
+      "team": 1,
+      "name": "LIP",
+      "is_ai": true,
+      "score_contrib": 210,
+      "push_total": 198,
+      "contrib_ratio": 1.061,
+      "heroes": [
+        {
+          "hero": "死神",
+          "sec": 538,
+          "solo_kills": 1,
+          "multikills": 0,
+          "elim": 35,
+          "death": 11,
+          "final_blow": 14,
+          "hero_dmg": 11479.7,
+          "healing": 1608.5,
+          "dmg_taken": 10166.0,
+          "dmg_blocked": 0.0,
+          "heal_received": 5606.6,
+          "barrier_dmg": 6829.5,
+          "off_assists": 0,
+          "def_assists": 0,
+          "assists": 0,
+          "ult_earned": 8,
+          "ult_used": 8,
+          "accuracy_pct": 28.0,
+          "crit_accuracy_pct": 35.0
+        }
+      ]
+    },
+    {
+      "team": 1,
+      "name": "Quartz",
+      "is_ai": true,
+      "score_contrib": 165,
+      "push_total": 144,
+      "contrib_ratio": 1.146,
+      "heroes": [
+        {
+          "hero": "索杰恩",
+          "sec": 538,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 29,
+          "death": 9,
+          "final_blow": 15,
+          "hero_dmg": 8639.2,
+          "healing": 0.0,
+          "dmg_taken": 5562.3,
+          "dmg_blocked": 0.0,
+          "heal_received": 2150.5,
+          "barrier_dmg": 2672.9,
+          "off_assists": 0,
+          "def_assists": 0,
+          "assists": 0,
+          "ult_earned": 3,
+          "ult_used": 3,
+          "accuracy_pct": 45.0,
+          "crit_accuracy_pct": 41.0
+        }
+      ]
+    },
+    {
+      "team": 1,
+      "name": "FunnyAstro",
+      "is_ai": true,
+      "score_contrib": 196,
+      "push_total": 179,
+      "contrib_ratio": 1.095,
+      "heroes": [
+        {
+          "hero": "卢西奥",
+          "sec": 538,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 26,
+          "death": 13,
+          "final_blow": 0,
+          "hero_dmg": 5310.7,
+          "healing": 5438.5,
+          "dmg_taken": 6737.4,
+          "dmg_blocked": 0.0,
+          "heal_received": 2402.4,
+          "barrier_dmg": 1696.0,
+          "off_assists": 8,
+          "def_assists": 14,
+          "assists": 22,
+          "ult_earned": 3,
+          "ult_used": 3,
+          "accuracy_pct": 28.0,
+          "crit_accuracy_pct": 20.0
+        }
+      ]
+    },
+    {
+      "team": 1,
+      "name": "Fielder",
+      "is_ai": true,
+      "score_contrib": 193,
+      "push_total": 194,
+      "contrib_ratio": 0.995,
+      "heroes": [
+        {
+          "hero": "雾子",
+          "sec": 538,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 32,
+          "death": 9,
+          "final_blow": 5,
+          "hero_dmg": 8160.0,
+          "healing": 12141.4,
+          "dmg_taken": 7677.3,
+          "dmg_blocked": 0.0,
+          "heal_received": 3932.7,
+          "barrier_dmg": 2726.0,
+          "off_assists": 10,
+          "def_assists": 47,
+          "assists": 57,
+          "ult_earned": 5,
+          "ult_used": 10,
+          "accuracy_pct": 55.0,
+          "crit_accuracy_pct": 50.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "SOMEONE",
+      "is_ai": true,
+      "score_contrib": 179,
+      "push_total": 190,
+      "contrib_ratio": 0.942,
+      "heroes": [
+        {
+          "hero": "查莉娅",
+          "sec": 538,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 31,
+          "death": 10,
+          "final_blow": 10,
+          "hero_dmg": 11060.2,
+          "healing": 0.0,
+          "dmg_taken": 16025.8,
+          "dmg_blocked": 8089.8,
+          "heal_received": 9621.7,
+          "barrier_dmg": 0.0,
+          "off_assists": 1,
+          "def_assists": 22,
+          "assists": 23,
+          "ult_earned": 4,
+          "ult_used": 3,
+          "accuracy_pct": 25.0,
+          "crit_accuracy_pct": 0.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "Striker",
+      "is_ai": true,
+      "score_contrib": 126,
+      "push_total": 147,
+      "contrib_ratio": 0.857,
+      "heroes": [
+        {
+          "hero": "死神",
+          "sec": 538,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 27,
+          "death": 14,
+          "final_blow": 13,
+          "hero_dmg": 11386.6,
+          "healing": 1673.5,
+          "dmg_taken": 9277.8,
+          "dmg_blocked": 0.0,
+          "heal_received": 3806.7,
+          "barrier_dmg": 0.0,
+          "off_assists": 0,
+          "def_assists": 0,
+          "assists": 0,
+          "ult_earned": 5,
+          "ult_used": 5,
+          "accuracy_pct": 28.0,
+          "crit_accuracy_pct": 26.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "Shy",
+      "is_ai": true,
+      "score_contrib": 169,
+      "push_total": 172,
+      "contrib_ratio": 0.983,
+      "heroes": [
+        {
+          "hero": "索杰恩",
+          "sec": 538,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 33,
+          "death": 11,
+          "final_blow": 16,
+          "hero_dmg": 15092.7,
+          "healing": 0.0,
+          "dmg_taken": 7108.0,
+          "dmg_blocked": 0.0,
+          "heal_received": 2928.6,
+          "barrier_dmg": 0.0,
+          "off_assists": 0,
+          "def_assists": 0,
+          "assists": 0,
+          "ult_earned": 4,
+          "ult_used": 4,
+          "accuracy_pct": 55.0,
+          "crit_accuracy_pct": 31.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "skewed",
+      "is_ai": true,
+      "score_contrib": 116,
+      "push_total": 132,
+      "contrib_ratio": 0.879,
+      "heroes": [
+        {
+          "hero": "布丽吉塔",
+          "sec": 538,
+          "solo_kills": 2,
+          "multikills": 0,
+          "elim": 24,
+          "death": 14,
+          "final_blow": 2,
+          "hero_dmg": 4465.7,
+          "healing": 6405.6,
+          "dmg_taken": 9021.6,
+          "dmg_blocked": 8429.1,
+          "heal_received": 3966.7,
+          "barrier_dmg": 0.0,
+          "off_assists": 6,
+          "def_assists": 24,
+          "assists": 30,
+          "ult_earned": 3,
+          "ult_used": 3,
+          "accuracy_pct": 0.0,
+          "crit_accuracy_pct": 0.0
+        }
+      ]
+    },
+    {
+      "team": 2,
+      "name": "vigilante",
+      "is_ai": true,
+      "score_contrib": 182,
+      "push_total": 184,
+      "contrib_ratio": 0.989,
+      "heroes": [
+        {
+          "hero": "雾子",
+          "sec": 538,
+          "solo_kills": 0,
+          "multikills": 0,
+          "elim": 25,
+          "death": 9,
+          "final_blow": 8,
+          "hero_dmg": 8558.5,
+          "healing": 8852.0,
+          "dmg_taken": 6464.1,
+          "dmg_blocked": 0.0,
+          "heal_received": 2183.2,
+          "barrier_dmg": 0.0,
+          "off_assists": 9,
+          "def_assists": 31,
+          "assists": 40,
+          "ult_earned": 4,
+          "ult_used": 8,
+          "accuracy_pct": 51.0,
+          "crit_accuracy_pct": 31.0
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "time": "2026-12-17T01:15:47",
+    "commit": "bf41240",
+    "dirty": false,
+    "app_sha": "29b8c50b"
+  },
+  "flow_summary": {
+    "max_lead_t1": 335,
+    "max_lead_t2": 149,
+    "lead_samples": {
+      "team1": 11,
+      "team2": 6,
+      "tied": 0
+    },
+    "total_contest_sec": 36,
+    "hero_swaps": []
+  }
+}
