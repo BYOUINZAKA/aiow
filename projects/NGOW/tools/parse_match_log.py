@@ -67,7 +67,7 @@ def _parse_actor(seg: str) -> tuple[str | None, str | None]:
     if not s or s == "-":
         return None, None
     if ":" in s:
-        name, hero = s.split(":", 1)
+        name, hero = s.rsplit(":", 1)
         return name.strip() or None, hero.strip() or None
     return s, None
 
