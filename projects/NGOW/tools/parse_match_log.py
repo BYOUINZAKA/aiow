@@ -220,12 +220,15 @@ def parse_log(text: str) -> dict[str, Any]:
         if tag == "K" and len(parts) >= 2:
             killer, killer_hero = _parse_actor(parts[0])
             victim, victim_hero = _parse_actor(parts[1])
+            raw_ab = parts[2].strip() if len(parts) >= 3 else ""
+            ability = None if (not raw_ab or raw_ab == "0") else raw_ab
             ev = {
                 "type": "kill",
                 "killer": killer,
                 "killer_hero": killer_hero,
                 "victim": victim,
                 "victim_hero": victim_hero,
+                "ability": ability,
             }
             if ts_str is not None:
                 ev["ts"] = ts_str
