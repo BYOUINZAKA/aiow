@@ -328,7 +328,7 @@ def archive_match(
     parsed = parse_log(content)
 
     raw_path.write_text(content, encoding="utf-8")
-    parsed_path.write_text(json.dumps(parsed, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    parsed_path.write_text(json.dumps(parsed, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     seen_digests.add(digest)
     return raw_path, parsed_path, parsed
 
@@ -344,7 +344,7 @@ def backfill_parsed(overwrite: bool = False) -> tuple[int, int]:
             skipped += 1
             continue
         parsed = parse_log(raw_path.read_text(encoding="utf-8", errors="ignore"))
-        parsed_path.write_text(json.dumps(parsed, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        parsed_path.write_text(json.dumps(parsed, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
         created += 1
     return (created, skipped)
 

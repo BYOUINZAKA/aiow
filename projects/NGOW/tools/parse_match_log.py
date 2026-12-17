@@ -11,7 +11,6 @@ from __future__ import annotations
 
 import argparse
 import json
-import math
 import re
 import sys
 from pathlib import Path
@@ -71,26 +70,6 @@ def _parse_actor(seg: str) -> tuple[str | None, str | None]:
         name, hero = s.rsplit(":", 1)
         return name.strip() or None, hero.strip() or None
     return s, None
-
-
-def _project_pos(
-    pos: tuple[float, float, float],
-    base1: tuple[float, float, float],
-    base2: tuple[float, float, float],
-) -> tuple[float, float] | None:
-    dx, dz = base2[0] - base1[0], base2[2] - base1[2]
-    axis_len_sq = dx * dx + dz * dz
-    if axis_len_sq <= 1e-6:
-        return None
-    axis_len = math.sqrt(axis_len_sq)
-    px, pz = pos[0] - base1[0], pos[2] - base1[2]
-    frontline = round((px * dx + pz * dz) / axis_len_sq, 3)
-    lateral = round((px * dz - pz * dx) / axis_len, 1)
-    return frontline, lateral
-
-
-def _dist_3d(a: tuple[float, float, float], b: tuple[float, float, float]) -> float:
-    return round(math.sqrt((a[0] - b[0]) ** 2 + (a[1] - b[1]) ** 2 + (a[2] - b[2]) ** 2), 1)
 
 
 def _detect_swaps(
@@ -273,8 +252,6 @@ def parse_log(text: str) -> dict[str, Any]:
                     "victim_pos": [round(c, 2) for c in vpos] if vpos else None,
                     "ability": ability,
                 }
-                if kpos and vpos:
-                    ev["dist"] = _dist_3d(kpos, vpos)
             else:
                 killer, killer_hero = _parse_actor(parts[0])
                 victim, victim_hero = _parse_actor(parts[1])
@@ -447,10 +424,6 @@ def parse_log(text: str) -> dict[str, Any]:
         elif match_ts_sec is not None and match["duration"] > 0:
             t0 = match_ts_sec - match["duration"]
 
-        bases = match.get("bases")
-        b1 = tuple(bases["team1"]) if bases else None
-        b2 = tuple(bases["team2"]) if bases else None
-
         events: list[dict[str, Any]] = []
         for ev in raw_events:
             ev_ts_sec = ev.pop("_ts_sec", None)
@@ -459,12 +432,6 @@ def parse_log(text: str) -> dict[str, Any]:
                 if diff < -43200:
                     diff += 86400
                 ev["sec"] = max(0, diff)
-            if b1 and b2:
-                pos_key = "pos" if ev["type"] == "ult" else "victim_pos"
-                if ev.get(pos_key):
-                    proj = _project_pos(tuple(ev[pos_key]), b1, b2)
-                    if proj:
-                        ev["frontline"], ev["lateral"] = proj
             events.append(ev)
 
         kills = sum(1 for e in events if e["type"] == "kill")
@@ -564,7 +531,7 @@ def main() -> int:
         )
         if out_path:
             out_path.parent.mkdir(parents=True, exist_ok=True)
-            out_path.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
+            out_path.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
             print(f"\n已写入: {out_path}")
     return 0
 
