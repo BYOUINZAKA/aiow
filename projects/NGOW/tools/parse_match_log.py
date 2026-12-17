@@ -332,6 +332,7 @@ def parse_log(text: str) -> dict[str, Any]:
                 cur_h["off_assists"] = off_a
                 cur_h["def_assists"] = def_a
                 cur_h["assists"] = off_a + def_a
+                cur_h["self_healing"] = round(v3[2], 1)
             continue
 
         if tag == "S2" and cur_h is not None and len(parts) >= 3:
@@ -502,10 +503,11 @@ def format_summary(match: dict[str, Any]) -> str:
                     else f"助={h.get('assists', 0)}"
                 )
                 bar_str = f" 破盾={h['barrier_dmg']:.0f}" if "barrier_dmg" in h else ""
+                sh_str = f" 自疗={h['self_healing']:.0f}" if h.get("self_healing", 0) > 0 else ""
                 lines.append(
                     f"      - {h['hero']} ({h['sec']}s): "
                     f"K/D={h.get('elim',0)}/{h.get('death',0)} (FB={h.get('final_blow',0)}, 单={h.get('solo_kills',0)}, 多={h.get('multikills',0)}, {ast_str}) | "
-                    f"伤={h.get('hero_dmg',0):.0f}{bar_str} 疗={h.get('healing',0):.0f} 承={h.get('dmg_taken',0):.0f} "
+                    f"伤={h.get('hero_dmg',0):.0f}{bar_str} 疗={h.get('healing',0):.0f}{sh_str} 承={h.get('dmg_taken',0):.0f} "
                     f"挡={h.get('dmg_blocked',0):.0f} 受疗={h.get('heal_received',0):.0f} | "
                     f"大={h.get('ult_used',0)}/{h.get('ult_earned',0)} 命={h.get('accuracy_pct',0):.1f}% 暴={h.get('crit_accuracy_pct',0):.1f}%"
                 )
