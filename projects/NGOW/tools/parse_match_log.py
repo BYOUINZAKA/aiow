@@ -252,6 +252,10 @@ def parse_log(text: str) -> dict[str, Any]:
                     "victim_pos": [round(c, 2) for c in vpos] if vpos else None,
                     "ability": ability,
                 }
+                damage_seg = parts[5].strip() if len(parts) >= 6 else ""
+                if damage_seg:
+                    ev["damage"] = round(_num(damage_seg.rstrip("*")), 1)
+                    ev["crit"] = damage_seg.endswith("*")
             else:
                 killer, killer_hero = _parse_actor(parts[0])
                 victim, victim_hero = _parse_actor(parts[1])
