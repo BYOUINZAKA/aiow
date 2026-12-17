@@ -2,7 +2,8 @@
 """NGOW 对局查看器日志解析器。
 
 同时兼容：
-- 新版紧凑格式（[NGOW] F / N / M / P / H / S / S2）
+- 新版事件流格式（[NGOW] F / U / K / M / P / H / S / S2）
+- 过渡期快照格式（[NGOW] F / N / M / P / H / S / S2）
 - 旧版键值格式（[NGOW] MATCH / FLOW / PLAYER / HERO / STAT / STAT2）
 """
 
@@ -15,6 +16,7 @@ import sys
 from pathlib import Path
 from typing import Any
 
+TS_RE = re.compile(r"^\[(\d{1,2}):(\d{2}):(\d{2})\]")
 LINE_RE = re.compile(r"\[NGOW\]\s*(\w+)\s*\|\s*(.+)$")
 VEC_RE = re.compile(r"^\(\s*(-?\d+(?:\.\d+)?)\s*,\s*(-?\d+(?:\.\d+)?)\s*,\s*(-?\d+(?:\.\d+)?)\s*\)$")
 SNAP_RE = re.compile(
@@ -52,15 +54,59 @@ def _kv(body: str) -> dict[str, str]:
     return out
 
 
-def _detect_swaps(flow: list[dict[str, Any]]) -> list[dict[str, Any]]:
+def _parse_ts(line: str) -> tuple[str | None, int | None]:
+    tm = TS_RE.match(line)
+    if not tm:
+        return None, None
+    h, m, s = int(tm.group(1)), int(tm.group(2)), int(tm.group(3))
+    return f"{h:02d}:{m:02d}:{s:02d}", h * 3600 + m * 60 + s
+
+
+def _parse_actor(seg: str) -> tuple[str | None, str | None]:
+    s = seg.strip()
+    if not s or s == "-":
+        return None, None
+    if ":" in s:
+        name, hero = s.split(":", 1)
+        return name.strip() or None, hero.strip() or None
+    return s, None
+
+
+def _detect_swaps(
+    flow: list[dict[str, Any]],
+    events: list[dict[str, Any]] | None = None,
+) -> list[dict[str, Any]]:
     last_hero: dict[str, str] = {}
     swaps: list[dict[str, Any]] = []
-    for pt in flow:
-        for s in pt.get("snap") or []:
-            name, hero = s["name"], s["hero"]
+    has_snap = any(pt.get("snap") for pt in flow)
+    if has_snap:
+        for pt in flow:
+            for s in pt.get("snap") or []:
+                name, hero = s["name"], s["hero"]
+                prev = last_hero.get(name)
+                if prev is not None and prev != hero:
+                    swaps.append({"sec": pt["sec"], "name": name, "from": prev, "to": hero})
+                last_hero[name] = hero
+        return swaps
+
+    for ev in events or []:
+        pairs: list[tuple[str | None, str | None]] = []
+        if ev["type"] == "ult":
+            pairs.append((ev.get("player"), ev.get("hero")))
+        elif ev["type"] == "kill":
+            pairs.append((ev.get("killer"), ev.get("killer_hero")))
+            pairs.append((ev.get("victim"), ev.get("victim_hero")))
+        for name, hero in pairs:
+            if not name or not hero:
+                continue
             prev = last_hero.get(name)
             if prev is not None and prev != hero:
-                swaps.append({"sec": pt["sec"], "name": name, "from": prev, "to": hero})
+                entry: dict[str, Any] = {"name": name, "from": prev, "to": hero}
+                if "sec" in ev:
+                    entry["sec"] = ev["sec"]
+                elif "ts" in ev:
+                    entry["ts"] = ev["ts"]
+                swaps.append(entry)
             last_hero[name] = hero
     return swaps
 
@@ -74,6 +120,9 @@ def parse_log(text: str) -> dict[str, Any]:
         "flow": [],
         "players": [],
     }
+    raw_events: list[dict[str, Any]] = []
+    first_f_ts_sec: int | None = None
+    match_ts_sec: int | None = None
     cur_p: dict[str, Any] | None = None
     cur_h: dict[str, Any] | None = None
 
@@ -99,13 +148,14 @@ def parse_log(text: str) -> dict[str, Any]:
                 match["meta"] = meta_obj
             continue
 
+        ts_str, ts_sec = _parse_ts(stripped)
         m = LINE_RE.search(stripped)
         if not m:
             continue
         tag, body = m.group(1).upper(), m.group(2)
         parts = [seg.strip() for seg in body.split("|")]
 
-        # --- 30s 走势与全员快照 ---
+        # --- 30s 走势与旧版快照 ---
         if tag == "FLOW":
             for seg in parts:
                 v = _vec(seg)
@@ -125,14 +175,18 @@ def parse_log(text: str) -> dict[str, Any]:
         if tag == "F" and len(parts) >= 3:
             s1, s2, contest = _int(parts[0]), _int(parts[1]), _int(parts[2])
             sec = (len(match["flow"]) + 1) * 30
-            match["flow"].append({
+            if first_f_ts_sec is None and ts_sec is not None:
+                first_f_ts_sec = ts_sec
+            pt: dict[str, Any] = {
                 "sec": sec,
                 "team1": s1,
                 "team2": s2,
                 "diff": s1 - s2,
                 "contest_sec": contest,
-                "snap": [],
-            })
+            }
+            if ts_str is not None:
+                pt["ts"] = ts_str
+            match["flow"].append(pt)
             continue
 
         if tag == "N" and match["flow"]:
@@ -150,10 +204,41 @@ def parse_log(text: str) -> dict[str, Any]:
                 })
             continue
 
+        # --- 实时事件流（U 开大 / K 击杀）---
+        if tag == "U" and len(parts) >= 2:
+            ev: dict[str, Any] = {
+                "type": "ult",
+                "player": parts[0],
+                "hero": parts[1],
+            }
+            if ts_str is not None:
+                ev["ts"] = ts_str
+                ev["_ts_sec"] = ts_sec
+            raw_events.append(ev)
+            continue
+
+        if tag == "K" and len(parts) >= 2:
+            killer, killer_hero = _parse_actor(parts[0])
+            victim, victim_hero = _parse_actor(parts[1])
+            ev = {
+                "type": "kill",
+                "killer": killer,
+                "killer_hero": killer_hero,
+                "victim": victim,
+                "victim_hero": victim_hero,
+            }
+            if ts_str is not None:
+                ev["ts"] = ts_str
+                ev["_ts_sec"] = ts_sec
+            raw_events.append(ev)
+            continue
+
         # --- 新版紧凑终局格式（M / P / H / S / S2）---
         if tag == "M" and len(parts) >= 3:
             v1, v2 = _vec(parts[1]), _vec(parts[2])
             match["map"] = parts[0]
+            if match_ts_sec is None and ts_sec is not None:
+                match_ts_sec = ts_sec
             if v1:
                 match["obj"] = int(round(v1[0]))
                 match["duration"] = int(round(v1[1]))
@@ -278,9 +363,49 @@ def parse_log(text: str) -> dict[str, Any]:
             cur_h["accuracy_pct"] = round(acc * 100 if 0 < acc <= 1.0 else acc, 1)
             cur_h["crit_accuracy_pct"] = round(crit * 100 if 0 < crit <= 1.0 else crit, 1)
 
+    has_snap = any(pt.get("snap") for pt in match["flow"])
+    has_t0_anchor = (
+        not has_snap
+        and bool(match["flow"])
+        and match["flow"][0]["team1"] == 0
+        and match["flow"][0]["team2"] == 0
+        and match["flow"][0]["contest_sec"] == 0
+    )
+    if has_t0_anchor:
+        for i, pt in enumerate(match["flow"]):
+            pt["sec"] = i * 30
+
+    if raw_events:
+        t0: int | None = None
+        if first_f_ts_sec is not None:
+            t0 = first_f_ts_sec if has_t0_anchor else first_f_ts_sec - 30
+        elif match_ts_sec is not None and match["duration"] > 0:
+            t0 = match_ts_sec - match["duration"]
+
+        events: list[dict[str, Any]] = []
+        for ev in raw_events:
+            ev_ts_sec = ev.pop("_ts_sec", None)
+            if t0 is not None and ev_ts_sec is not None:
+                diff = ev_ts_sec - t0
+                if diff < -43200:
+                    diff += 86400
+                ev["sec"] = max(0, diff)
+            events.append(ev)
+
+        kills = sum(1 for e in events if e["type"] == "kill")
+        env_self = sum(1 for e in events if e["type"] == "kill" and e["killer"] is None)
+        ults = sum(1 for e in events if e["type"] == "ult")
+        match["events"] = events
+        match["events_summary"] = {
+            "total": len(events),
+            "kills": kills,
+            "env_or_self_deaths": env_self,
+            "ults": ults,
+        }
+
     if match["flow"]:
         diffs = [pt["diff"] for pt in match["flow"]]
-        swaps = _detect_swaps(match["flow"])
+        swaps = _detect_swaps(match["flow"], match.get("events"))
         match["flow_summary"] = {
             "max_lead_t1": max(0, max(diffs)),
             "max_lead_t2": max(0, -min(diffs)),
@@ -309,8 +434,17 @@ def format_summary(match: dict[str, Any]) -> str:
             f"采样争夺累计={fs['total_contest_sec']}s"
         )
         if fs.get("hero_swaps"):
-            swap_txt = "、".join(f"{sw['sec']}s {sw['name']}({sw['from']}→{sw['to']})" for sw in fs["hero_swaps"])
+            swap_txt = "、".join(
+                f"{sw['sec']}s {sw['name']}({sw['from']}→{sw['to']})"
+                if "sec" in sw
+                else f"{sw.get('ts', '?')} {sw['name']}({sw['from']}→{sw['to']})"
+                for sw in fs["hero_swaps"]
+            )
             lines.append(f"换英雄节点: {swap_txt}")
+    if match.get("events_summary"):
+        es = match["events_summary"]
+        env_note = f" (含地形/自杀 {es['env_or_self_deaths']})" if es["env_or_self_deaths"] else ""
+        lines.append(f"事件流: 共 {es['total']} 条 | 击杀 {es['kills']}{env_note} | 开大 {es['ults']}")
     lines.append("")
     for team in (1, 2):
         lines.append(f"=== 队伍 {team} ===")
