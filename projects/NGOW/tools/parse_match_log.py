@@ -2,7 +2,7 @@
 """NGOW 对局查看器日志解析器。
 
 同时兼容：
-- 新版事件流格式（[NGOW] F / U / K / M / P / H / S / S2）
+- 新版事件流格式（[NGOW] B / F / U / K / M / P / H / S / S2）
 - 过渡期快照格式（[NGOW] F / N / M / P / H / S / S2）
 - 旧版键值格式（[NGOW] MATCH / FLOW / PLAYER / HERO / STAT / STAT2）
 """
@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import math
 import re
 import sys
 from pathlib import Path
@@ -72,6 +73,26 @@ def _parse_actor(seg: str) -> tuple[str | None, str | None]:
     return s, None
 
 
+def _project_pos(
+    pos: tuple[float, float, float],
+    base1: tuple[float, float, float],
+    base2: tuple[float, float, float],
+) -> tuple[float, float] | None:
+    dx, dz = base2[0] - base1[0], base2[2] - base1[2]
+    axis_len_sq = dx * dx + dz * dz
+    if axis_len_sq <= 1e-6:
+        return None
+    axis_len = math.sqrt(axis_len_sq)
+    px, pz = pos[0] - base1[0], pos[2] - base1[2]
+    frontline = round((px * dx + pz * dz) / axis_len_sq, 3)
+    lateral = round((px * dz - pz * dx) / axis_len, 1)
+    return frontline, lateral
+
+
+def _dist_3d(a: tuple[float, float, float], b: tuple[float, float, float]) -> float:
+    return round(math.sqrt((a[0] - b[0]) ** 2 + (a[1] - b[1]) ** 2 + (a[2] - b[2]) ** 2), 1)
+
+
 def _detect_swaps(
     flow: list[dict[str, Any]],
     events: list[dict[str, Any]] | None = None,
@@ -121,6 +142,7 @@ def parse_log(text: str) -> dict[str, Any]:
         "players": [],
     }
     raw_events: list[dict[str, Any]] = []
+    b_ts_sec: int | None = None
     first_f_ts_sec: int | None = None
     match_ts_sec: int | None = None
     cur_p: dict[str, Any] | None = None
@@ -154,6 +176,18 @@ def parse_log(text: str) -> dict[str, Any]:
             continue
         tag, body = m.group(1).upper(), m.group(2)
         parts = [seg.strip() for seg in body.split("|")]
+
+        # --- 开局重生点锚点（B）---
+        if tag == "B" and len(parts) >= 2:
+            v1, v2 = _vec(parts[0]), _vec(parts[1])
+            if v1 and v2:
+                match["bases"] = {
+                    "team1": [round(c, 2) for c in v1],
+                    "team2": [round(c, 2) for c in v2],
+                }
+            if b_ts_sec is None and ts_sec is not None:
+                b_ts_sec = ts_sec
+            continue
 
         # --- 30s 走势与旧版快照 ---
         if tag == "FLOW":
@@ -211,6 +245,10 @@ def parse_log(text: str) -> dict[str, Any]:
                 "player": parts[0],
                 "hero": parts[1],
             }
+            if len(parts) >= 3:
+                upos = _vec(parts[2])
+                if upos:
+                    ev["pos"] = [round(c, 2) for c in upos]
             if ts_str is not None:
                 ev["ts"] = ts_str
                 ev["_ts_sec"] = ts_sec
@@ -218,18 +256,38 @@ def parse_log(text: str) -> dict[str, Any]:
             continue
 
         if tag == "K" and len(parts) >= 2:
-            killer, killer_hero = _parse_actor(parts[0])
-            victim, victim_hero = _parse_actor(parts[1])
-            raw_ab = parts[2].strip() if len(parts) >= 3 else ""
-            ability = None if (not raw_ab or raw_ab == "0") else raw_ab
-            ev = {
-                "type": "kill",
-                "killer": killer,
-                "killer_hero": killer_hero,
-                "victim": victim,
-                "victim_hero": victim_hero,
-                "ability": ability,
-            }
+            if len(parts) >= 5:
+                killer, killer_hero = _parse_actor(parts[0])
+                kpos = _vec(parts[1])
+                victim, victim_hero = _parse_actor(parts[2])
+                vpos = _vec(parts[3])
+                raw_ab = parts[4].strip()
+                ability = None if (not raw_ab or raw_ab == "0") else raw_ab
+                ev = {
+                    "type": "kill",
+                    "killer": killer,
+                    "killer_hero": killer_hero,
+                    "killer_pos": [round(c, 2) for c in kpos] if kpos else None,
+                    "victim": victim,
+                    "victim_hero": victim_hero,
+                    "victim_pos": [round(c, 2) for c in vpos] if vpos else None,
+                    "ability": ability,
+                }
+                if kpos and vpos:
+                    ev["dist"] = _dist_3d(kpos, vpos)
+            else:
+                killer, killer_hero = _parse_actor(parts[0])
+                victim, victim_hero = _parse_actor(parts[1])
+                raw_ab = parts[2].strip() if len(parts) >= 3 else ""
+                ability = None if (not raw_ab or raw_ab == "0") else raw_ab
+                ev = {
+                    "type": "kill",
+                    "killer": killer,
+                    "killer_hero": killer_hero,
+                    "victim": victim,
+                    "victim_hero": victim_hero,
+                    "ability": ability,
+                }
             if ts_str is not None:
                 ev["ts"] = ts_str
                 ev["_ts_sec"] = ts_sec
@@ -367,8 +425,10 @@ def parse_log(text: str) -> dict[str, Any]:
             cur_h["crit_accuracy_pct"] = round(crit * 100 if 0 < crit <= 1.0 else crit, 1)
 
     has_snap = any(pt.get("snap") for pt in match["flow"])
+    has_b_anchor = "bases" in match or b_ts_sec is not None
     has_t0_anchor = (
-        not has_snap
+        not has_b_anchor
+        and not has_snap
         and bool(match["flow"])
         and match["flow"][0]["team1"] == 0
         and match["flow"][0]["team2"] == 0
@@ -380,10 +440,16 @@ def parse_log(text: str) -> dict[str, Any]:
 
     if raw_events:
         t0: int | None = None
-        if first_f_ts_sec is not None:
+        if b_ts_sec is not None:
+            t0 = b_ts_sec
+        elif first_f_ts_sec is not None:
             t0 = first_f_ts_sec if has_t0_anchor else first_f_ts_sec - 30
         elif match_ts_sec is not None and match["duration"] > 0:
             t0 = match_ts_sec - match["duration"]
+
+        bases = match.get("bases")
+        b1 = tuple(bases["team1"]) if bases else None
+        b2 = tuple(bases["team2"]) if bases else None
 
         events: list[dict[str, Any]] = []
         for ev in raw_events:
@@ -393,6 +459,12 @@ def parse_log(text: str) -> dict[str, Any]:
                 if diff < -43200:
                     diff += 86400
                 ev["sec"] = max(0, diff)
+            if b1 and b2:
+                pos_key = "pos" if ev["type"] == "ult" else "victim_pos"
+                if ev.get(pos_key):
+                    proj = _project_pos(tuple(ev[pos_key]), b1, b2)
+                    if proj:
+                        ev["frontline"], ev["lateral"] = proj
             events.append(ev)
 
         kills = sum(1 for e in events if e["type"] == "kill")
