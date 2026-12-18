@@ -2,7 +2,7 @@
 """NGOW 对局查看器日志解析器。
 
 同时兼容：
-- 新版事件流格式（[NGOW] B / F / U / K / M / P / H / S / S2）
+- 新版事件流格式（[NGOW] B / F / C / U / K / M / P / H / S / S2）
 - 过渡期快照格式（[NGOW] F / N / M / P / H / S / S2）
 - 旧版键值格式（[NGOW] MATCH / FLOW / PLAYER / HERO / STAT / STAT2）
 """
@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import math
 import re
 import sys
 from pathlib import Path
@@ -91,7 +92,7 @@ def _detect_swaps(
 
     for ev in events or []:
         pairs: list[tuple[str | None, str | None]] = []
-        if ev["type"] == "ult":
+        if ev["type"] in ("ult", "ult_charged"):
             pairs.append((ev.get("player"), ev.get("hero")))
         elif ev["type"] == "kill":
             pairs.append((ev.get("killer"), ev.get("killer_hero")))
@@ -186,7 +187,7 @@ def parse_log(text: str) -> dict[str, Any]:
             continue
 
         if tag == "F" and len(parts) >= 3:
-            s1, s2, contest = _int(parts[0]), _int(parts[1]), _int(parts[2])
+            s1, s2, contest = math.floor(_num(parts[0])), math.floor(_num(parts[1])), _int(parts[2])
             sec = (len(match["flow"]) + 1) * 30
             if first_f_ts_sec is None and ts_sec is not None:
                 first_f_ts_sec = ts_sec
@@ -217,17 +218,17 @@ def parse_log(text: str) -> dict[str, Any]:
                 })
             continue
 
-        # --- 实时事件流（U 开大 / K 击杀）---
-        if tag == "U" and len(parts) >= 2:
+        # --- 实时事件流（C 大招充能满 / U 开大 / K 击杀）---
+        if tag in ("C", "U") and len(parts) >= 2:
             ev: dict[str, Any] = {
-                "type": "ult",
+                "type": "ult_charged" if tag == "C" else "ult",
                 "player": parts[0],
                 "hero": parts[1],
             }
             if len(parts) >= 3:
-                upos = _vec(parts[2])
-                if upos:
-                    ev["pos"] = [round(c, 2) for c in upos]
+                pos = _vec(parts[2])
+                if pos:
+                    ev["pos"] = [round(c, 2) for c in pos]
             if ts_str is not None:
                 ev["ts"] = ts_str
                 ev["_ts_sec"] = ts_sec
@@ -254,8 +255,12 @@ def parse_log(text: str) -> dict[str, Any]:
                 }
                 damage_seg = parts[5].strip() if len(parts) >= 6 else ""
                 if damage_seg:
-                    ev["damage"] = round(_num(damage_seg.rstrip("*")), 1)
-                    ev["crit"] = damage_seg.endswith("*")
+                    is_env = damage_seg.endswith("#")
+                    is_crit = damage_seg.endswith("*")
+                    ev["damage"] = round(_num(damage_seg.rstrip("*#")), 1)
+                    ev["crit"] = is_crit
+                    if is_env:
+                        ev["env"] = True
             else:
                 killer, killer_hero = _parse_actor(parts[0])
                 victim, victim_hero = _parse_actor(parts[1])
@@ -285,7 +290,7 @@ def parse_log(text: str) -> dict[str, Any]:
                 match["obj"] = int(round(v1[0]))
                 match["duration"] = int(round(v1[1]))
             if v2:
-                match["score"] = {"team1": int(round(v2[0])), "team2": int(round(v2[1]))}
+                match["score"] = {"team1": math.floor(v2[0]), "team2": math.floor(v2[1])}
             continue
 
         if tag == "P" and len(parts) >= 3:
@@ -441,14 +446,21 @@ def parse_log(text: str) -> dict[str, Any]:
 
         kills = sum(1 for e in events if e["type"] == "kill")
         env_self = sum(1 for e in events if e["type"] == "kill" and e["killer"] is None)
+        env_deaths = sum(1 for e in events if e["type"] == "kill" and e.get("env"))
         ults = sum(1 for e in events if e["type"] == "ult")
+        ult_charged = sum(1 for e in events if e["type"] == "ult_charged")
         match["events"] = events
-        match["events_summary"] = {
+        summary_ev: dict[str, Any] = {
             "total": len(events),
             "kills": kills,
             "env_or_self_deaths": env_self,
             "ults": ults,
         }
+        if env_deaths:
+            summary_ev["env_deaths"] = env_deaths
+        if ult_charged:
+            summary_ev["ult_charged"] = ult_charged
+        match["events_summary"] = summary_ev
 
     if match["flow"]:
         diffs = [pt["diff"] for pt in match["flow"]]
@@ -490,8 +502,18 @@ def format_summary(match: dict[str, Any]) -> str:
             lines.append(f"换英雄节点: {swap_txt}")
     if match.get("events_summary"):
         es = match["events_summary"]
-        env_note = f" (含地形/自杀 {es['env_or_self_deaths']})" if es["env_or_self_deaths"] else ""
-        lines.append(f"事件流: 共 {es['total']} 条 | 击杀 {es['kills']}{env_note} | 开大 {es['ults']}")
+        note_parts = []
+        if es.get("env_deaths"):
+            note_parts.append(f"地形 {es['env_deaths']}")
+        if es["env_or_self_deaths"]:
+            note_parts.append(
+                f"无击杀者 {es['env_or_self_deaths']}"
+                if es.get("env_deaths")
+                else f"地形/自杀 {es['env_or_self_deaths']}"
+            )
+        env_note = f" (含{'，'.join(note_parts)})" if note_parts else ""
+        chg_note = f" | 充能满 {es['ult_charged']}" if es.get("ult_charged") else ""
+        lines.append(f"事件流: 共 {es['total']} 条 | 击杀 {es['kills']}{env_note} | 开大 {es['ults']}{chg_note}")
     lines.append("")
     for team in (1, 2):
         lines.append(f"=== 队伍 {team} ===")
