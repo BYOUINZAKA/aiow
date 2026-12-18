@@ -255,8 +255,12 @@ def parse_log(text: str) -> dict[str, Any]:
                 }
                 damage_seg = parts[5].strip() if len(parts) >= 6 else ""
                 if damage_seg:
-                    ev["damage"] = round(_num(damage_seg.rstrip("*")), 1)
-                    ev["crit"] = damage_seg.endswith("*")
+                    is_env = damage_seg.endswith("#")
+                    is_crit = damage_seg.endswith("*")
+                    ev["damage"] = round(_num(damage_seg.rstrip("*#")), 1)
+                    ev["crit"] = is_crit
+                    if is_env:
+                        ev["env"] = True
             else:
                 killer, killer_hero = _parse_actor(parts[0])
                 victim, victim_hero = _parse_actor(parts[1])
@@ -442,6 +446,7 @@ def parse_log(text: str) -> dict[str, Any]:
 
         kills = sum(1 for e in events if e["type"] == "kill")
         env_self = sum(1 for e in events if e["type"] == "kill" and e["killer"] is None)
+        env_deaths = sum(1 for e in events if e["type"] == "kill" and e.get("env"))
         ults = sum(1 for e in events if e["type"] == "ult")
         ult_charged = sum(1 for e in events if e["type"] == "ult_charged")
         match["events"] = events
@@ -451,6 +456,8 @@ def parse_log(text: str) -> dict[str, Any]:
             "env_or_self_deaths": env_self,
             "ults": ults,
         }
+        if env_deaths:
+            summary_ev["env_deaths"] = env_deaths
         if ult_charged:
             summary_ev["ult_charged"] = ult_charged
         match["events_summary"] = summary_ev
@@ -495,7 +502,16 @@ def format_summary(match: dict[str, Any]) -> str:
             lines.append(f"换英雄节点: {swap_txt}")
     if match.get("events_summary"):
         es = match["events_summary"]
-        env_note = f" (含地形/自杀 {es['env_or_self_deaths']})" if es["env_or_self_deaths"] else ""
+        note_parts = []
+        if es.get("env_deaths"):
+            note_parts.append(f"地形 {es['env_deaths']}")
+        if es["env_or_self_deaths"]:
+            note_parts.append(
+                f"无击杀者 {es['env_or_self_deaths']}"
+                if es.get("env_deaths")
+                else f"地形/自杀 {es['env_or_self_deaths']}"
+            )
+        env_note = f" (含{'，'.join(note_parts)})" if note_parts else ""
         chg_note = f" | 充能满 {es['ult_charged']}" if es.get("ult_charged") else ""
         lines.append(f"事件流: 共 {es['total']} 条 | 击杀 {es['kills']}{env_note} | 开大 {es['ults']}{chg_note}")
     lines.append("")
