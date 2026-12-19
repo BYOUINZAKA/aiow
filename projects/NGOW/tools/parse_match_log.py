@@ -261,6 +261,8 @@ def parse_log(text: str) -> dict[str, Any]:
                     ev["crit"] = is_crit
                     if is_env:
                         ev["env"] = True
+                    elif not is_crit:
+                        ev["_raw_dmg"] = damage_seg
             else:
                 killer, killer_hero = _parse_actor(parts[0])
                 victim, victim_hero = _parse_actor(parts[1])
@@ -434,8 +436,21 @@ def parse_log(text: str) -> dict[str, Any]:
         elif match_ts_sec is not None and match["duration"] > 0:
             t0 = match_ts_sec - match["duration"]
 
+        # 兼容历史工坊日志 Bug：app.ow 旧版把非暴击/非环境尾标写成 空(Null)，
+        # 自定义字符串将其格式化为字面 "0" 拼在事件伤害末尾（如 50->500、8.34->8.340）。
+        plain_dmgs = [e["_raw_dmg"] for e in raw_events if "_raw_dmg" in e]
+        plain_decs = [s for s in plain_dmgs if "." in s]
+        has_null_zero_bug = (
+            bool(plain_decs)
+            and all(re.fullmatch(r"\d+\.\d{2}0", s) for s in plain_decs)
+            and all(len(s) >= 2 and s.endswith("0") for s in plain_dmgs)
+        )
+
         events: list[dict[str, Any]] = []
         for ev in raw_events:
+            raw_dmg = ev.pop("_raw_dmg", None)
+            if has_null_zero_bug and raw_dmg is not None:
+                ev["damage"] = round(_num(raw_dmg[:-1]), 1)
             ev_ts_sec = ev.pop("_ts_sec", None)
             if t0 is not None and ev_ts_sec is not None:
                 diff = ev_ts_sec - t0

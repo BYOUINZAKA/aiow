@@ -90,8 +90,28 @@ def is_valid_match_log(ngow_lines: list[str]) -> bool:
     return has_match and has_player
 
 
+K_PLAIN_DMG_RE = re.compile(r"^(\[NGOW\]\s*K\|(?:[^|]*\|){5})([^|*#\r\n]+)$")
+
+
+def _normalize_ngow_lines_for_digest(ngow_lines: list[str]) -> list[str]:
+    plain = [m.group(2).strip() for ln in ngow_lines if (m := K_PLAIN_DMG_RE.match(ln))]
+    decs = [s for s in plain if "." in s]
+    is_bugged = (
+        bool(decs)
+        and all(re.fullmatch(r"\d+\.\d{2}0", s) for s in decs)
+        and all(len(s) >= 2 and s.endswith("0") for s in plain)
+    )
+    if not is_bugged:
+        return ngow_lines
+    return [
+        f"{m.group(1)}{m.group(2).strip()[:-1]}" if (m := K_PLAIN_DMG_RE.match(ln)) else ln
+        for ln in ngow_lines
+    ]
+
+
 def log_digest(ngow_lines: list[str]) -> str:
-    return hashlib.sha1("\n".join(ngow_lines).encode("utf-8")).hexdigest()
+    norm = _normalize_ngow_lines_for_digest(ngow_lines)
+    return hashlib.sha1("\n".join(norm).encode("utf-8")).hexdigest()
 
 
 def load_existing_digests() -> set[str]:
