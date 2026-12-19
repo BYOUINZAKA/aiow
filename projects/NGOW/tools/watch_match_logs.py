@@ -3,7 +3,8 @@
 
 开启游戏内「启用地图工坊查看器」+「启用地图工坊查看器日志文件」后，
 每局结束客户端会自动落盘至 Documents/Overwatch/Workshop/Log_*.txt：
-- 本脚本自动定位该目录（兼容 Windows OneDrive 文档重定向），启动时补扫未归档日志并持续监听新文件；
+- 本脚本自动定位该目录（兼容 Windows OneDrive 文档重定向），默认启动时跳过目录内已有旧文件，仅监听并归档运行期间新产生的对局日志；
+- 如需手动补扫历史未归档日志，可显式传入 --scan；
 - 检测到新日志并确认写入稳定后，按 [NGOW] 行内容 SHA-1 去重，归档至 raw/*.txt（首行附 # META）与 parsed/*.json；
 - 若 app.ow 存在未提交改动，自动在 snapshots/ 保存 .patch 快照（按哈希去重）。
 """
@@ -251,6 +252,20 @@ def _wait_file_stable(path: Path, wait_sec: float = 0.5) -> bool:
         return False
 
 
+def snapshot_existing_files(watch_dir: Path) -> dict[Path, tuple[int, int]]:
+    """记录启动时目录内已存在的日志文件签名，监听模式下不再回补这些历史文件。"""
+    existing: dict[Path, tuple[int, int]] = {}
+    if not watch_dir.is_dir():
+        return existing
+    for path in watch_dir.glob("*.txt"):
+        try:
+            st = path.stat()
+        except OSError:
+            continue
+        existing[path] = (st.st_size, st.st_mtime_ns)
+    return existing
+
+
 def scan_directory(
     watch_dir: Path,
     seen_digests: set[str],
@@ -339,16 +354,19 @@ def main() -> int:
         print(f"扫描完成 ({watch_dir}): 新归档 {n} 份，累计已有 {len(seen_digests)} 份。")
         return 0
 
+    # 启动时仅记录当前已存在的旧文件签名，不回补历史日志（删掉的异常战报也不会被重新拉回）
+    seen_files = snapshot_existing_files(watch_dir)
+
     build_info = get_workspace_build_info()
     print("=== NGOW 对局日志文件自动采集器运行中（raw/ + parsed/）===")
     print(f"监听目录: {watch_dir}")
-    print(f"已有历史归档: {len(seen_digests)} 局 | 当前代码: commit={build_info['commit']} | dirty={build_info['dirty']}")
+    print(
+        f"已有归档: {len(seen_digests)} 局 | 已忽略启动前旧文件: {len(seen_files)} 个 | "
+        f"当前代码: commit={build_info['commit']} | dirty={build_info['dirty']}"
+    )
     if not watch_dir.is_dir():
         print("[提示] 监听目录尚未创建，开启游戏内「启用地图工坊查看器日志文件」并打完一局后会自动生成。")
-    print("正常对局结束自动落盘并归档，按 Ctrl+C 退出。\n")
-
-    # 启动时先补扫历史未归档日志文件
-    scan_directory(watch_dir, seen_digests, seen_files, quiet=True, wait_stable=False)
+    print("仅采集运行期间新落盘的对局日志（如需补扫历史文件请用 --scan），按 Ctrl+C 退出。\n")
 
     try:
         while True:
