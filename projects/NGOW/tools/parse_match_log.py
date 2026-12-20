@@ -200,6 +200,8 @@ def parse_log(text: str) -> dict[str, Any]:
             }
             if ts_str is not None:
                 pt["ts"] = ts_str
+            if len(parts) >= 4:
+                pt["frontline"] = round(_num(parts[3]), 3)
             match["flow"].append(pt)
             continue
 
