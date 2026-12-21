@@ -111,8 +111,20 @@
 		40: t_enum_map_line_text
 		41: t_enum_uhd_text
 		42: t_enum_drain
-		43: sys_tug
 		44: sys_rec
+		46: t_neg_hp_pool
+		47: tug_anchor1
+		48: tug_anchor2
+		49: tug_pool1
+		50: tug_pool2
+		51: tug_score1
+		52: tug_score2
+		53: tug_irq
+		54: tug_diff
+		55: tug_state
+		56: tug_mult
+		57: tug_is_push
+		59: tug_contest
 		90: a_sys_ai_name
 		96: a_sys_init_count
 		97: a_sys_move_skills
@@ -187,7 +199,7 @@
 		58: winston_block
 		59: venture_skill_record
 		60: a_sys_pool_args
-		61: V
+		61: sys_cse_tmp
 		62: anran_args
 		63: zarya_energy
 		64: jetpack_cat_args
@@ -258,6 +270,7 @@
 	5: do_add_pool
 	6: do_softlock_target
 	10: cb_ramattra_overheal
+	11: do_genji_fan
 	20: ai_press
 	21: ai_judge
 }
@@ -274,6 +287,7 @@
 		禁用查看器录制;
 		// 资源池类型枚举分区：1~10 引擎句柄类 / 11~20 统一数值状态(a_sys_user_status[type]) / 21+ 特殊类
 		全局.t_enum_hp_pool = 1;
+		全局.t_neg_hp_pool = -1;
 		全局.t_enum_real_hp_pool = 2;
 		全局.t_enum_damage_adjust = 3;
 		全局.t_enum_heal_adjust = 4;
@@ -304,7 +318,7 @@
 		全局.sys_damage = 所有输出英雄;
 		全局.sys_support = 所有支援英雄;
 
-		全局.a_sys_all_buttons = 数组(按钮(主要攻击模式), 按钮(互动), 按钮(技能1), 按钮(技能2), 按钮(终极技能), 按钮(装填), 按钮(跳跃), 按钮(蹲下), 按钮(辅助攻击模式), 按钮(近身攻击));
+		全局.a_sys_all_buttons = 数组(按钮(主要攻击模式), 按钮(辅助攻击模式), 按钮(技能1), 按钮(技能2), 按钮(跳跃), 按钮(蹲下), 按钮(互动), 按钮(终极技能), 按钮(装填), 按钮(近身攻击));
 		全局.i_sys_score_offset = 15;
 		全局.cd_lucio_cd_dec = 0.100;
 
@@ -484,29 +498,31 @@
 			修改玩家变量(事件玩家.a_sys_flags[2], pool_hero, 根据索引从数组中移除, 事件玩家.a_sys_flags[3]);
 			修改玩家变量(事件玩家.a_sys_flags[2], pool_tag, 根据索引从数组中移除, 事件玩家.a_sys_flags[3]);
 		End;
-		If((事件玩家.a_sys_flags[0] == 全局.t_enum_hp_pool || 事件玩家.a_sys_flags[0] == 全局.t_enum_real_hp_pool) && 事件玩家.a_sys_flags[1] > 0);
-			移除玩家的生命池(事件玩家.a_sys_flags[1]);
-		Else If(事件玩家.a_sys_flags[0] == 全局.t_enum_damage_adjust && 事件玩家.a_sys_flags[1] > 0);
-			停止伤害调整(事件玩家.a_sys_flags[1]);
-		Else If(事件玩家.a_sys_flags[0] == 全局.t_enum_heal_adjust && 事件玩家.a_sys_flags[1] > 0);
-			停止治疗调整(事件玩家.a_sys_flags[1]);
-		Else If(事件玩家.a_sys_flags[0] == 全局.t_enum_effect && 事件玩家.a_sys_flags[1] > 0);
-			消除效果(事件玩家.a_sys_flags[1]);
-		Else If(事件玩家.a_sys_flags[0] == 全局.t_enum_map_text && 事件玩家.a_sys_flags[1] > 0);
-			消除地图文本(事件玩家.a_sys_flags[1]);
-		Else If(事件玩家.a_sys_flags[0] == 全局.t_enum_map_line_text && 事件玩家.a_sys_flags[1] > 0);
-			消除进度条地图文本(事件玩家.a_sys_flags[1]);
-		Else If(事件玩家.a_sys_flags[0] == 全局.t_enum_uhd_text && 事件玩家.a_sys_flags[1] > 0);
-			消除HUD文本(事件玩家.a_sys_flags[1]);
-		Else If(事件玩家.a_sys_flags[0] == 全局.t_enum_assists && 事件玩家.a_sys_flags[1] > 0);
-			停止助攻(事件玩家.a_sys_flags[1]);
-		Else If(绝对值(事件玩家.a_sys_flags[0]) == 全局.t_enum_heal_continued && 事件玩家.a_sys_flags[1] > 0);
-			停止持续治疗(事件玩家.a_sys_flags[1]);
+		// 无等待叶子子程序，暂存 val 至 sys_cse_tmp 减少重复下标开销
+		事件玩家.sys_cse_tmp = 事件玩家.a_sys_flags[1];
+		If((事件玩家.a_sys_flags[0] == 全局.t_enum_hp_pool || 事件玩家.a_sys_flags[0] == 全局.t_enum_real_hp_pool) && 事件玩家.sys_cse_tmp > 0);
+			移除玩家的生命池(事件玩家.sys_cse_tmp);
+		Else If(事件玩家.a_sys_flags[0] == 全局.t_enum_damage_adjust && 事件玩家.sys_cse_tmp > 0);
+			停止伤害调整(事件玩家.sys_cse_tmp);
+		Else If(事件玩家.a_sys_flags[0] == 全局.t_enum_heal_adjust && 事件玩家.sys_cse_tmp > 0);
+			停止治疗调整(事件玩家.sys_cse_tmp);
+		Else If(事件玩家.a_sys_flags[0] == 全局.t_enum_effect && 事件玩家.sys_cse_tmp > 0);
+			消除效果(事件玩家.sys_cse_tmp);
+		Else If(事件玩家.a_sys_flags[0] == 全局.t_enum_map_text && 事件玩家.sys_cse_tmp > 0);
+			消除地图文本(事件玩家.sys_cse_tmp);
+		Else If(事件玩家.a_sys_flags[0] == 全局.t_enum_map_line_text && 事件玩家.sys_cse_tmp > 0);
+			消除进度条地图文本(事件玩家.sys_cse_tmp);
+		Else If(事件玩家.a_sys_flags[0] == 全局.t_enum_uhd_text && 事件玩家.sys_cse_tmp > 0);
+			消除HUD文本(事件玩家.sys_cse_tmp);
+		Else If(事件玩家.a_sys_flags[0] == 全局.t_enum_assists && 事件玩家.sys_cse_tmp > 0);
+			停止助攻(事件玩家.sys_cse_tmp);
+		Else If(绝对值(事件玩家.a_sys_flags[0]) == 全局.t_enum_heal_continued && 事件玩家.sys_cse_tmp > 0);
+			停止持续治疗(事件玩家.sys_cse_tmp);
 		Else If(事件玩家.a_sys_flags[0] >= 11 && 事件玩家.a_sys_flags[0] <= 20);
 			// 区间 11~20 为全部可叠加数值/计数状态，统一回退目标的 a_sys_user_status[type]
-			事件玩家.a_sys_flags[1][0].a_sys_user_status[事件玩家.a_sys_flags[0]] -= 事件玩家.a_sys_flags[1][1];
+			事件玩家.sys_cse_tmp[0].a_sys_user_status[事件玩家.a_sys_flags[0]] -= 事件玩家.sys_cse_tmp[1];
 		Else If(事件玩家.a_sys_flags[0] == 全局.t_enum_disable_button);
-			事件玩家.a_sys_flags[1][0].sys_button_list[数组值的索引(全局.a_sys_all_buttons, 事件玩家.a_sys_flags[1][1])] -= 1;
+			事件玩家.sys_cse_tmp[0].sys_button_list[数组值的索引(全局.a_sys_all_buttons, 事件玩家.sys_cse_tmp[1])] -= 1;
 		End;
 	}
 }
@@ -746,7 +762,7 @@
 		If(所用英雄(事件玩家) == 英雄(安燃));
 			事件玩家.anran_args[0] = 100;
 		End;
-		If(全局.sys_rec > 0 && 全局.sys_tug[14] <= 2 && 事件玩家.sys_is_ai[1] != 真);
+		If(全局.sys_rec > 0 && 全局.tug_state <= 2 && 事件玩家.sys_is_ai[1] != 真);
 			事件玩家.rec_tug[3] = 自定义字符串("[NGOW] U|{0}|{1}|{2}", 事件玩家, 所用英雄(事件玩家), 所选位置(事件玩家));
 		End;
 	}
@@ -991,31 +1007,19 @@
 		事件玩家.a_sys_user_status[全局.t_enum_move_cd] > 0;
 		// 哈德逊原生设置技能冷却存在引擎 Bug（改 S 冷却会把副武器打进冷却、改 E 冷却会直接清零）
 		所用英雄(事件玩家) != 英雄(哈德逊);
-		技能冷却时间(事件玩家, 按钮(技能1)) + 技能冷却时间(事件玩家, 按钮(技能2)) + 技能冷却时间(事件玩家, 按钮(主要攻击模式)) + 技能冷却时间(事件玩家, 按钮(辅助攻击模式)) + 技能冷却时间(事件玩家, 按钮(跳跃)) + 技能冷却时间(事件玩家, 按钮(蹲下)) > 0;
+		对任意为“真”(数组分割(全局.a_sys_all_buttons, 0, 6), 技能冷却时间(事件玩家, 当前数组元素) > 0) == 真;
 	}
 
 	动作
 	{
-		// 冷却缩减采样周期 = 0.2s
+		// 冷却缩减采样周期 = 0.2s；前 6 位为冷却缩减按钮（见常量 a_sys_all_buttons）
 		While(真);
 			等待(0.2 * (1 - 较小(事件玩家.a_sys_user_status[全局.t_enum_move_cd], 1)), 当为“假”时中止);
-			If(技能冷却时间(事件玩家, 按钮(技能1)) > 0);
-				设置技能冷却(事件玩家, 按钮(技能1), 较大(0, 技能冷却时间(事件玩家, 按钮(技能1)) - 0.2 * 较小(事件玩家.a_sys_user_status[全局.t_enum_move_cd], 1)));
-			End;
-			If(技能冷却时间(事件玩家, 按钮(技能2)) > 0);
-				设置技能冷却(事件玩家, 按钮(技能2), 较大(0, 技能冷却时间(事件玩家, 按钮(技能2)) - 0.2 * 较小(事件玩家.a_sys_user_status[全局.t_enum_move_cd], 1)));
-			End;
-			If(技能冷却时间(事件玩家, 按钮(主要攻击模式)) > 0);
-				设置技能冷却(事件玩家, 按钮(主要攻击模式), 较大(0, 技能冷却时间(事件玩家, 按钮(主要攻击模式)) - 0.2 * 较小(事件玩家.a_sys_user_status[全局.t_enum_move_cd], 1)));
-			End;
-			If(技能冷却时间(事件玩家, 按钮(辅助攻击模式)) > 0);
-				设置技能冷却(事件玩家, 按钮(辅助攻击模式), 较大(0, 技能冷却时间(事件玩家, 按钮(辅助攻击模式)) - 0.2 * 较小(事件玩家.a_sys_user_status[全局.t_enum_move_cd], 1)));
-			End;
-			If(技能冷却时间(事件玩家, 按钮(跳跃)) > 0);
-				设置技能冷却(事件玩家, 按钮(跳跃), 较大(0, 技能冷却时间(事件玩家, 按钮(跳跃)) - 0.2 * 较小(事件玩家.a_sys_user_status[全局.t_enum_move_cd], 1)));
-			End;
-			If(技能冷却时间(事件玩家, 按钮(蹲下)) > 0);
-				设置技能冷却(事件玩家, 按钮(蹲下), 较大(0, 技能冷却时间(事件玩家, 按钮(蹲下)) - 0.2 * 较小(事件玩家.a_sys_user_status[全局.t_enum_move_cd], 1)));
+			事件玩家.sys_cse_tmp = 0.2 * 较小(事件玩家.a_sys_user_status[全局.t_enum_move_cd], 1);
+			For 玩家变量(事件玩家, i_sys_timer_loop, 0, 6, 1);
+				If(技能冷却时间(事件玩家, 全局.a_sys_all_buttons[事件玩家.i_sys_timer_loop]) > 0);
+					设置技能冷却(事件玩家, 全局.a_sys_all_buttons[事件玩家.i_sys_timer_loop], 较大(0, 技能冷却时间(事件玩家, 全局.a_sys_all_buttons[事件玩家.i_sys_timer_loop]) - 事件玩家.sys_cse_tmp));
+				End;
 			End;
 		End;
 		如条件为“真”则循环;
@@ -1614,12 +1618,12 @@
 	{
 		在重生室中(事件玩家) != 真;
 		存活(事件玩家) == 真;
-		(全局.sys_tug[14] == 3 || 全局.sys_tug[16]) == 真;
+		(全局.tug_state == 3 || 全局.tug_is_push) == 真;
 	}
 
 	动作
 	{
-		If(全局.sys_tug[14] == 3);
+		If(全局.tug_state == 3);
 			传送(事件玩家, 重生点(所在队伍(事件玩家)));
 			// 设置状态(事件玩家, 空, 定身, 1.0);
 		Else;
@@ -1641,15 +1645,15 @@
 
 	条件
 	{
-		全局.sys_tug[9] != 事件玩家.sys_tug_s[6];
+		全局.tug_irq != 事件玩家.sys_tug_s[6];
 	}
 
 	动作
 	{
-		事件玩家.sys_tug_s[6] = 全局.sys_tug[9];
+		事件玩家.sys_tug_s[6] = 全局.tug_irq;
 
 		// 终局输出(状态4)：按队伍与栏位错峰写本玩家日志（约0.55s全员完成）后退出
-		If(全局.sys_tug[14] == 4);
+		If(全局.tug_state == 4);
 			If(事件玩家.sys_is_ai[1] != 真);
 				等待(0.05 + 栏位(事件玩家) * 0.05 + (所在队伍(事件玩家) == 队伍1 ? 0 : 0.3), 无视条件);
 				启用查看器录制;
@@ -1668,11 +1672,15 @@
 			中止;
 		End;
 
-		If(全局.sys_tug[14] <= 1 && 存活(事件玩家) && !在重生室中(事件玩家));
+		If(全局.tug_state <= 1 && 存活(事件玩家) && !在重生室中(事件玩家));
 			// 推进度 = 离己方重生点水平距离比（0=己方重生点，0.5=中线，1=敌方重生点），压平Y轴
 			事件玩家.sys_tug_s[0] = 所选位置(事件玩家) * 矢量(1, 0, 1);
-			事件玩家.sys_tug_s[7] = 相距距离(事件玩家.sys_tug_s[0], 全局.sys_tug[所在队伍(事件玩家) == 队伍1 ? 0 : 2]) / (相距距离(事件玩家.sys_tug_s[0], 全局.sys_tug[0]) + 相距距离(事件玩家.sys_tug_s[0], 全局.sys_tug[2]));
-			全局.sys_tug[所在队伍(事件玩家) == 队伍1 ? 5 : 6] += 事件玩家.sys_tug_s[7];
+			事件玩家.sys_tug_s[7] = 相距距离(事件玩家.sys_tug_s[0], 所在队伍(事件玩家) == 队伍1 ? 全局.tug_anchor1 : 全局.tug_anchor2) / (相距距离(事件玩家.sys_tug_s[0], 全局.tug_anchor1) + 相距距离(事件玩家.sys_tug_s[0], 全局.tug_anchor2));
+			If(所在队伍(事件玩家) == 队伍1);
+				全局.tug_pool1 += 事件玩家.sys_tug_s[7];
+			Else;
+				全局.tug_pool2 += 事件玩家.sys_tug_s[7];
+			End;
 		Else;
 			事件玩家.sys_tug_s[7] = 0;
 		End;
@@ -1699,9 +1707,9 @@
 
 		等待(0.25, 无视条件);
 
-		// 按本拍战线份额归属净得分贡献（sys_tug[15] 由主循环写入：正=队1得分倍率，负=队2得分倍率，0=无得分）
-		If(全局.sys_rec && 事件玩家.sys_tug_s[7] > 0 && 全局.sys_tug[15] * (所在队伍(事件玩家) == 队伍1 ? 1 : -1) > 0);
-			事件玩家.rec_tug[0] += 事件玩家.sys_tug_s[7] * 绝对值(全局.sys_tug[15]);
+		// 按本拍战线份额归属净得分贡献（tug_mult 由主循环写入：正=队1得分倍率，负=队2得分倍率，0=无得分）
+		If(全局.sys_rec && 事件玩家.sys_tug_s[7] > 0 && 全局.tug_mult * (所在队伍(事件玩家) == 队伍1 ? 1 : -1) > 0);
+			事件玩家.rec_tug[0] += 事件玩家.sys_tug_s[7] * 绝对值(全局.tug_mult);
 		End;
 
 		如条件为“真”则循环;
@@ -1720,7 +1728,7 @@
 	条件
 	{
 		全局.sys_rec > 0;
-		全局.sys_tug[14] <= 2;
+		全局.tug_state <= 2;
 		事件玩家.sys_is_ai[1] != 真;
 		终极技能充能百分比(事件玩家) >= 100;
 	}
@@ -1743,7 +1751,7 @@
 	条件
 	{
 		全局.sys_rec > 0;
-		全局.sys_tug[14] <= 2;
+		全局.tug_state <= 2;
 		事件玩家.sys_is_ai[1] != 真;
 	}
 
@@ -1773,32 +1781,32 @@
 
 	动作
 	{
-		全局.sys_tug[14] = 3; // 预备
+		全局.tug_state = 3; // 预备
 		等待(5.0, 无视条件);
 
-		// 战线拉锯：对称地图自定义计分。sys_tug: [0][2]锚点 [5][6]秒池 [7][8]总分 [9]中断号 [13]池差 [14]状态(0正常 1争夺 2准备 3预备 4终局输出) [15]本拍单位得分倍率 [16]机动推进标记 [18]30s争夺秒
+		// 战线拉锯：对称地图自定义计分。tug_state: 0正常 1争夺 2准备 3预备 4终局输出
 		// 兼容同图不同光照/模式变体（当前地图与地图常量==可能不等），按名称字符串兜底
-		全局.sys_tug[16] = 对任意为“真”(数组(地图(新皇后街), 地图(斗兽场), 地图(埃斯佩兰萨), 地图(鲁纳塞彼)), 当前数组元素 == 当前地图 || 字符串包含(自定义字符串("{0}", 当前数组元素), 自定义字符串("{0}", 当前地图)));
+		全局.tug_is_push = 对任意为“真”(数组(地图(新皇后街), 地图(斗兽场), 地图(埃斯佩兰萨), 地图(鲁纳塞彼)), 当前数组元素 == 当前地图 || 字符串包含(自定义字符串("{0}", 当前数组元素), 自定义字符串("{0}", 当前地图)));
 		全局.sys_rec = 地图工坊设置开关(自定义字符串("对局记录"), 自定义字符串("开启对局记录"), 假, 0);
 		关闭游戏预设完成条件;
 
-		全局.sys_tug[0] = 重生点(队伍1) * 矢量(1, 0, 1);
-		全局.sys_tug[2] = 重生点(队伍2) * 矢量(1, 0, 1);
+		全局.tug_anchor1 = 重生点(队伍1) * 矢量(1, 0, 1);
+		全局.tug_anchor2 = 重生点(队伍2) * 矢量(1, 0, 1);
 
 		// 合并为单条按本地玩家视角渲染的目标点描述（左己右敌；观战视角同队伍1左队1右队2）
 		设置目标点描述(所有玩家(所有队伍), 自定义字符串("{0}\n{1}",
-			自定义字符串("{0}/1000 vs {1}/1000", 取整(全局.sys_tug[所在队伍(本地玩家) == 队伍2 ? 8 : 7], 下), 取整(全局.sys_tug[所在队伍(本地玩家) == 队伍2 ? 7 : 8], 下)),
-			全局.sys_tug[14] == 1 ? 自定义字符串("争夺中") : (全局.sys_tug[14] == 0 && 全局.sys_tug[13] != 0 ? 自定义字符串("{0} +{1}/s", 全局.sys_tug[13] * (所在队伍(本地玩家) == 队伍2 ? -1 : 1) > 0 ? 自定义字符串("推进中") : 自定义字符串("反推中"), 取整(绝对值(全局.sys_tug[13]) * 20, 至最近) / 10) : (全局.sys_tug[14] == 2 || 全局.sys_tug[14] == 3 ? 自定义字符串("准备中…") : 自定义字符串("")))
+			自定义字符串("{0}/1000 vs {1}/1000", 取整(所在队伍(本地玩家) == 队伍2 ? 全局.tug_score2 : 全局.tug_score1, 下), 取整(所在队伍(本地玩家) == 队伍2 ? 全局.tug_score1 : 全局.tug_score2, 下)),
+			全局.tug_state == 1 ? 自定义字符串("争夺中") : (全局.tug_state == 0 && 全局.tug_diff != 0 ? 自定义字符串("{0} +{1}/s", 全局.tug_diff * (所在队伍(本地玩家) == 队伍2 ? -1 : 1) > 0 ? 自定义字符串("推进中") : 自定义字符串("反推中"), 取整(绝对值(全局.tug_diff) * 20, 至最近) / 10) : (全局.tug_state == 2 || 全局.tug_state == 3 ? 自定义字符串("准备中…") : 自定义字符串("")))
 		), 可见和字符串);
 
 		等待(25.0, 无视条件);
-		全局.sys_tug[14] = 2;
+		全局.tug_state = 2;
 		设置比赛时间(600);
 		大字体信息(所有玩家(所有队伍), 自定义字符串("开始准备！"));
 		设置终极技能充能(所有玩家(所有队伍), 0);
 		If(全局.sys_rec);
 			全局.sys_rec = 总计消耗时间;
-			全局.sys_tug[18] = 0;
+			全局.tug_contest = 0;
 			所有玩家(所有队伍).rec_heroes = 空数组;
 			所有玩家(所有队伍).rec_hero_sec = 空数组;
 			所有玩家(所有队伍).rec_tug = 数组(0, 0, 空, 空, 空);
@@ -1808,64 +1816,68 @@
 		End;
 
 		// 统一 1s 主循环：前 30 拍为准备期（仅记录事件与英雄时长，不计分），第 30 拍起进入正式拉锯计分
-		While(比赛时间 > 2.0 && 较大(全局.sys_tug[7], 全局.sys_tug[8]) < 1000);
-			全局.sys_tug[5] = 0;
-			全局.sys_tug[6] = 0;
-			全局.sys_tug[9] += 1;
+		While(比赛时间 > 2.0 && 较大(全局.tug_score1, 全局.tug_score2) < 1000);
+			全局.tug_pool1 = 0;
+			全局.tug_pool2 = 0;
+			全局.tug_irq += 1;
 			等待(0.1, 无视条件);
 
-			If(全局.sys_tug[14] <= 1);
-				全局.sys_tug[13] = 全局.sys_tug[5] - 全局.sys_tug[6];
+			If(全局.tug_state <= 1);
+				全局.tug_diff = 全局.tug_pool1 - 全局.tug_pool2;
 				// 争夺滞回：双池>=1.2 且 |池差|<=0.9(进入)/1.4(保持)
-				全局.sys_tug[14] = 全局.sys_tug[5] >= 1.2 && 全局.sys_tug[6] >= 1.2 && 绝对值(全局.sys_tug[13]) <= (全局.sys_tug[14] == 1 ? 1.4 : 0.9) ? 1 : 0;
+				全局.tug_state = 全局.tug_pool1 >= 1.2 && 全局.tug_pool2 >= 1.2 && 绝对值(全局.tug_diff) <= (全局.tug_state == 1 ? 1.4 : 0.9) ? 1 : 0;
 
 				// 加时保持：劣势方推进或争夺中平分推进方向时续到10s
-				If(比赛时间 < 10.0 && (全局.sys_tug[7] - 全局.sys_tug[8]) * 全局.sys_tug[13] <= (全局.sys_tug[14] == 1 ? 0 : -0.001));
+				If(比赛时间 < 10.0 && (全局.tug_score1 - 全局.tug_score2) * 全局.tug_diff <= (全局.tug_state == 1 ? 0 : -0.001));
 					大字体信息(所有玩家(所有队伍), 自定义字符串("加时！"));
 					设置比赛时间(10.0);
 				End;
 
 				// 非争夺进账，并记录本拍单位得分倍率供玩家归属贡献
-				If(全局.sys_tug[14] == 0 && 全局.sys_tug[13] != 0);
-					全局.sys_tug[7 + (全局.sys_tug[13] < 0 ? 1 : 0)] += 绝对值(全局.sys_tug[13]) * 2.0;
-					全局.sys_tug[15] = 全局.sys_tug[13] * 2.0 / 全局.sys_tug[全局.sys_tug[13] > 0 ? 5 : 6];
+				If(全局.tug_state == 0 && 全局.tug_diff != 0);
+					If(全局.tug_diff < 0);
+						全局.tug_score2 += 绝对值(全局.tug_diff) * 2.0;
+					Else;
+						全局.tug_score1 += 绝对值(全局.tug_diff) * 2.0;
+					End;
+					全局.tug_mult = 全局.tug_diff * 2.0 / (全局.tug_diff > 0 ? 全局.tug_pool1 : 全局.tug_pool2);
 				Else;
-					全局.sys_tug[15] = 0;
+					全局.tug_mult = 0;
 				End;
-				全局.sys_tug[18] += 全局.sys_tug[14] == 1 ? 1 : 0;
+				全局.tug_contest += 全局.tug_state == 1 ? 1 : 0;
 			End;
 
-			If(全局.sys_tug[9] % 30 == 0);
-				If(全局.sys_tug[14] == 2);
+			If(全局.tug_irq % 30 == 0);
+				If(全局.tug_state == 2);
 					大字体信息(所有玩家(所有队伍), 自定义字符串("比赛开始！"));
-					全局.sys_tug[14] = 0;
+					全局.tug_state = 0;
 				End;
 				If(全局.sys_rec);
 					启用查看器录制;
-					记入查看器(自定义字符串("[NGOW] F|{0}|{1}|{2}", 全局.sys_tug[7], 全局.sys_tug[8], 全局.sys_tug[18]));
+					记入查看器(自定义字符串("[NGOW] F|{0}|{1}|{2}", 全局.tug_score1, 全局.tug_score2, 全局.tug_contest));
 					禁用查看器录制;
-					全局.sys_tug[18] = 0;
+					全局.tug_contest = 0;
 				End;
 			End;
 
-			设置最大复生时间(所有玩家(所有队伍), 比赛时间 <= 10.0 ? 14 : (全局.sys_tug[16] ? 10 : 12));
+			设置最大复生时间(所有玩家(所有队伍), 比赛时间 <= 10.0 ? 14 : (全局.tug_is_push ? 10 : 12));
 			等待(0.9, 无视条件);
 		End;
 
 		// 终局日志输出(状态4)：广播中断号触发全员错峰写 P/H/S/S2（最晚0.55s），等 1.0s 后再写 M 作为收尾完结标记，随后结算胜利
 		If(全局.sys_rec);
-			全局.sys_tug[14] = 4;
-			全局.sys_tug[9] += 1;
+			全局.tug_state = 4;
+			全局.tug_irq += 1;
 			等待(1.0, 无视条件);
 			启用查看器录制;
-			记入查看器(自定义字符串("[NGOW] M|{0}|{1}|{2}", 当前地图, 矢量(对象索引, 总计消耗时间 - 全局.sys_rec, 0), 矢量(全局.sys_tug[7], 全局.sys_tug[8], 0)));
+			记入查看器(自定义字符串("[NGOW] M|{0}|{1}|{2}", 当前地图, 矢量(对象索引, 总计消耗时间 - 全局.sys_rec, 0), 矢量(全局.tug_score1, 全局.tug_score2, 0)));
 			禁用查看器录制;
 		End;
 
-		If(全局.sys_tug[7] == 全局.sys_tug[8]);
+		If(全局.tug_score1 == 全局.tug_score2);
 			宣布比赛为平局;
 		Else;
-			宣告队伍胜利(全局.sys_tug[7] > 全局.sys_tug[8] ? 队伍1 : 队伍2);
+			宣告队伍胜利(全局.tug_score1 > 全局.tug_score2 ? 队伍1 : 队伍2);
 		End;
 	}
 }
@@ -1983,26 +1995,27 @@
 			绝对值(事件玩家.a_sys_pool_args[0])
 		);
 
-		If(事件玩家.a_sys_pool_args[6] <= 2);
+		事件玩家.sys_cse_tmp = 事件玩家.a_sys_pool_args[6];
+		If(事件玩家.sys_cse_tmp <= 2);
 			事件玩家.a_sys_pool_args[3] = 最后创建的生命池;
-		Else If(事件玩家.a_sys_pool_args[6] == 3);
+		Else If(事件玩家.sys_cse_tmp == 3);
 			事件玩家.a_sys_pool_args[3] = 上一个伤害调整ID;
-		Else If(事件玩家.a_sys_pool_args[6] == 4);
+		Else If(事件玩家.sys_cse_tmp == 4);
 			事件玩家.a_sys_pool_args[3] = 上一个治疗调整ID;
-		Else If(事件玩家.a_sys_pool_args[6] == 5);
+		Else If(事件玩家.sys_cse_tmp == 5);
 			事件玩家.a_sys_pool_args[3] = 最后创建的实体;
-		Else If(事件玩家.a_sys_pool_args[6] <= 8);
+		Else If(事件玩家.sys_cse_tmp <= 8);
 			事件玩家.a_sys_pool_args[3] = 上一个文本ID;
-		Else If(事件玩家.a_sys_pool_args[6] == 9);
+		Else If(事件玩家.sys_cse_tmp == 9);
 			事件玩家.a_sys_pool_args[3] = 上一个助攻ID;
-		Else If(事件玩家.a_sys_pool_args[6] == 10);
+		Else If(事件玩家.sys_cse_tmp == 10);
 			事件玩家.a_sys_pool_args[3] = 上一个持续治疗效果ID;
-		Else If(事件玩家.a_sys_pool_args[6] <= 20);
+		Else If(事件玩家.sys_cse_tmp <= 20);
 			If(数量(事件玩家.a_sys_pool_args[3]) < 2);
 				事件玩家.a_sys_pool_args[3] = 数组(事件玩家.a_sys_pool_args[4], 事件玩家.a_sys_pool_args[3]);
 			End;
-			事件玩家.a_sys_pool_args[3][0].a_sys_user_status[事件玩家.a_sys_pool_args[6]] += 事件玩家.a_sys_pool_args[3][1];
-		Else If(事件玩家.a_sys_pool_args[6] == 21);
+			事件玩家.a_sys_pool_args[3][0].a_sys_user_status[事件玩家.sys_cse_tmp] += 事件玩家.a_sys_pool_args[3][1];
+		Else If(事件玩家.sys_cse_tmp == 21);
 			事件玩家.a_sys_pool_args[3] = 数组(事件玩家.a_sys_pool_args[4], 事件玩家.a_sys_pool_args[3]);
 			事件玩家.a_sys_pool_args[4].sys_button_list[数组值的索引(全局.a_sys_all_buttons, 事件玩家.a_sys_pool_args[3][1])] += 1;
 		Else;
@@ -2027,11 +2040,13 @@
 			End;
 		End;
 
-		事件玩家.a_sys_pool_args[4].pool_type[事件玩家.a_sys_pool_args[7]] = 事件玩家.a_sys_pool_args[6];
-		事件玩家.a_sys_pool_args[4].pool_val[事件玩家.a_sys_pool_args[7]] = 事件玩家.a_sys_pool_args[3];
-		事件玩家.a_sys_pool_args[4].pool_end[事件玩家.a_sys_pool_args[7]] = 事件玩家.a_sys_pool_args[1];
-		事件玩家.a_sys_pool_args[4].pool_hero[事件玩家.a_sys_pool_args[7]] = 事件玩家.a_sys_pool_args[5] ? 空 : 所用英雄(事件玩家.a_sys_pool_args[4]);
-		事件玩家.a_sys_pool_args[4].pool_tag[事件玩家.a_sys_pool_args[7]] = 事件玩家.a_sys_pool_args[2];
+		// remove_default_status 可能覆写 sys_cse_tmp，此处重新暂存 owner
+		事件玩家.sys_cse_tmp = 事件玩家.a_sys_pool_args[4];
+		事件玩家.sys_cse_tmp.pool_type[事件玩家.a_sys_pool_args[7]] = 事件玩家.a_sys_pool_args[6];
+		事件玩家.sys_cse_tmp.pool_val[事件玩家.a_sys_pool_args[7]] = 事件玩家.a_sys_pool_args[3];
+		事件玩家.sys_cse_tmp.pool_end[事件玩家.a_sys_pool_args[7]] = 事件玩家.a_sys_pool_args[1];
+		事件玩家.sys_cse_tmp.pool_hero[事件玩家.a_sys_pool_args[7]] = 事件玩家.a_sys_pool_args[5] ? 空 : 所用英雄(事件玩家.sys_cse_tmp);
+		事件玩家.sys_cse_tmp.pool_tag[事件玩家.a_sys_pool_args[7]] = 事件玩家.a_sys_pool_args[2];
 		事件玩家.a_sys_pool_args = 空;
 	}
 }
@@ -2315,7 +2330,7 @@
 
 	动作
 	{
-		被攻击方.a_sys_user_status[全局.t_enum_status_golden] -= 1;
+		被攻击方.a_sys_user_status[全局.t_enum_status_golden] = 较大(0, 被攻击方.a_sys_user_status[全局.t_enum_status_golden] - 1);
 		等待(0.02, 无视条件);
 	}
 }
@@ -2350,30 +2365,11 @@
 			等待直到(事件玩家.a_sys_user_status[全局.t_enum_status_golden] <= 0, 9999);
 		End;
 
+		事件玩家.a_sys_user_status[全局.t_enum_status_golden] = 0;
 		停止伤害调整(事件玩家.sys_temp[3]);
 		消除效果(事件玩家.sys_temp[4]);
 		事件玩家.sys_temp[3] = 空;
 		事件玩家.sys_temp[4] = 空;
-	}
-}
-
-规则("系统-状态-金甲")
-{
-	事件
-	{
-		持续 - 每名玩家;
-		双方;
-		全部;
-	}
-
-	条件
-	{
-		事件玩家.a_sys_user_status[全局.t_enum_status_golden] < 0;
-	}
-
-	动作
-	{
-		事件玩家.a_sys_user_status[全局.t_enum_status_golden] = 0;
 	}
 }
 
@@ -3061,7 +3057,7 @@
 	{
 		等待(0.5, 无视条件);
 		为玩家添加生命池(事件玩家, 生命值, 25, 假, 假);
-		事件玩家.a_sys_pool_args = 数组(0 - 全局.t_enum_hp_pool, 0, 自定义字符串("SYS_ROLE_DAMAGE_SUPPORT"));
+		事件玩家.a_sys_pool_args = 数组(全局.t_neg_hp_pool, 0, 自定义字符串("SYS_ROLE_DAMAGE_SUPPORT"));
 		调用子程序(do_add_pool);
 	}
 }
@@ -3971,6 +3967,26 @@
 	}
 }
 
+规则("源氏-被动:镖与甲-子程序")
+{
+	事件
+	{
+		子程序;
+		do_genji_fan;
+	}
+
+	动作
+	{
+		For 玩家变量(事件玩家, i_sys_timer_loop, -1, 2, 1);
+			创建弹道(源氏“镖”, 事件玩家, 空, 与此角度的相对方向(水平朝向角度(事件玩家) + 事件玩家.i_sys_timer_loop * 4.5, 垂直朝向角度(事件玩家)), 至地图, 伤害, 对方队伍(所在队伍(事件玩家)), 27, 2, 0, 有益爆炸, 爆炸声音, 0, 75, 1.0, 0, 0, 0);
+		End;
+
+		为玩家添加生命池(事件玩家, 护甲, 15, 假, 假);
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_hp_pool, 4.00);
+		调用子程序(do_add_pool);
+	}
+}
+
 规则("源氏-被动:镖与甲-释放效果")
 {
 	事件
@@ -3987,13 +4003,7 @@
 
 	动作
 	{
-		创建弹道(源氏“镖”, 事件玩家, 空, 面朝方向(事件玩家), 至地图, 伤害, 对方队伍(所在队伍(事件玩家)), 27, 2, 0, 有益爆炸, 爆炸声音, 0, 75, 1.0, 0, 0, 0);
-		创建弹道(源氏“镖”, 事件玩家, 空, 与此角度的相对方向(与此方向的水平角度(面朝方向(事件玩家)) + 4.5, 与此方向的垂直角度(面朝方向(事件玩家))), 至地图, 伤害, 对方队伍(所在队伍(事件玩家)), 27, 2, 0, 有益爆炸, 爆炸声音, 0, 75, 1.0, 0, 0, 0);
-		创建弹道(源氏“镖”, 事件玩家, 空, 与此角度的相对方向(与此方向的水平角度(面朝方向(事件玩家)) - 4.5, 与此方向的垂直角度(面朝方向(事件玩家))), 至地图, 伤害, 对方队伍(所在队伍(事件玩家)), 27, 2, 0, 有益爆炸, 爆炸声音, 0, 75, 1.0, 0, 0, 0);
-
-		为玩家添加生命池(事件玩家, 护甲, 15, 假, 假);
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_hp_pool, 4.00);
-		调用子程序(do_add_pool);
+		调用子程序(do_genji_fan);
 	}
 }
 
@@ -4013,13 +4023,7 @@
 
 	动作
 	{
-		创建弹道(源氏“镖”, 攻击方, 空, 面朝方向(攻击方), 至地图, 伤害, 对方队伍(所在队伍(攻击方)), 27, 2, 0, 有益爆炸, 爆炸声音, 0, 75, 1.0, 0, 0, 0);
-		创建弹道(源氏“镖”, 攻击方, 空, 与此角度的相对方向(与此方向的水平角度(面朝方向(攻击方)) + 4.5, 与此方向的垂直角度(面朝方向(攻击方))), 至地图, 伤害, 对方队伍(所在队伍(攻击方)), 27, 2, 0, 有益爆炸, 爆炸声音, 0, 75, 1.0, 0, 0, 0);
-		创建弹道(源氏“镖”, 攻击方, 空, 与此角度的相对方向(与此方向的水平角度(面朝方向(攻击方)) - 4.5, 与此方向的垂直角度(面朝方向(攻击方))), 至地图, 伤害, 对方队伍(所在队伍(攻击方)), 27, 2, 0, 有益爆炸, 爆炸声音, 0, 75, 1.0, 0, 0, 0);
-
-		为玩家添加生命池(攻击方, 护甲, 15, 假, 假);
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_hp_pool, 4.00);
-		调用子程序(do_add_pool);
+		调用子程序(do_genji_fan);
 	}
 }
 
@@ -4243,7 +4247,7 @@
 		While(事件玩家.sys_softirq[17] > 0);
 			事件玩家.brigitte_q_index = 事件玩家.brigitte_q_index % 3 + 1;
 			为玩家添加生命池(事件玩家, 护甲, 15, 假, 假);
-			事件玩家.a_sys_pool_args = 数组(0 - 全局.t_enum_hp_pool, 0, 自定义字符串("Brigitte Overheal {0}", 事件玩家.brigitte_q_index));
+			事件玩家.a_sys_pool_args = 数组(全局.t_neg_hp_pool, 0, 自定义字符串("Brigitte Overheal {0}", 事件玩家.brigitte_q_index));
 			调用子程序(do_add_pool);
 			事件玩家.sys_softirq[17] = 较小(事件玩家.sys_softirq[17], 3) - 1;
 			等待(0.0, 无视条件);
@@ -4942,7 +4946,7 @@
 
 		等待直到(!正在使用技能 2(事件玩家), 1.0);
 		为玩家添加生命池(事件玩家, 护盾, 50, 真, 真);
-		事件玩家.a_sys_pool_args = 数组(0 - 全局.t_enum_hp_pool, 6.5, 自定义字符串("Sombra Translocator"));
+		事件玩家.a_sys_pool_args = 数组(全局.t_neg_hp_pool, 6.5, 自定义字符串("Sombra Translocator"));
 		调用子程序(do_add_pool);
 
 		设置弹药(事件玩家, 0, 最大弹药(事件玩家, 0));
@@ -5041,9 +5045,9 @@
 	动作
 	{
 		While(真);
-			创建弹道(拉玛刹吞噬漩涡能量球, 事件玩家, 空, 本地矢量(面朝方向(事件玩家), 事件玩家, 旋转) + 矢量(0, 0.0075, 0), 至玩家, 伤害, 对方队伍(所在队伍(事件玩家)), 5.25, 2, 0, 有益爆炸, 爆炸声音, 0, 75, 2.0, 0, 0, 0);
-			创建弹道(拉玛刹吞噬漩涡能量球, 事件玩家, 空, 本地矢量(面朝方向(事件玩家), 事件玩家, 旋转) + 矢量(0.0087, -0.0075, 0), 至玩家, 伤害, 对方队伍(所在队伍(事件玩家)), 5.25, 2, 0, 有益爆炸, 爆炸声音, 0, 75, 2.0, 0, 0, 0);
-			创建弹道(拉玛刹吞噬漩涡能量球, 事件玩家, 空, 本地矢量(面朝方向(事件玩家), 事件玩家, 旋转) + 矢量(-0.0087, -0.0075, 0), 至玩家, 伤害, 对方队伍(所在队伍(事件玩家)), 5.25, 2, 0, 有益爆炸, 爆炸声音, 0, 75, 2.0, 0, 0, 0);
+			For 玩家变量(事件玩家, i_sys_timer_loop, 0, 3, 1);
+				创建弹道(拉玛刹吞噬漩涡能量球, 事件玩家, 空, 本地矢量(面朝方向(事件玩家), 事件玩家, 旋转) + 数组(矢量(0, 0.0075, 0), 矢量(0.0087, -0.0075, 0), 矢量(-0.0087, -0.0075, 0))[事件玩家.i_sys_timer_loop], 至玩家, 伤害, 对方队伍(所在队伍(事件玩家)), 5.25, 2, 0, 有益爆炸, 爆炸声音, 0, 75, 2.0, 0, 0, 0);
+			End;
 
 			等待(0.35, 当为“假”时中止);
 		End;
@@ -5547,7 +5551,7 @@
 	动作
 	{
 		为玩家添加生命池(事件玩家, 生命值, 较大(事件伤害 * 0.5, 10), 假, 假);
-		事件玩家.a_sys_pool_args = 数组(0 - 全局.t_enum_hp_pool, 5, 自定义字符串("DvaArmor{0}", 事件玩家.dva_armor_recover[2]));
+		事件玩家.a_sys_pool_args = 数组(全局.t_neg_hp_pool, 5, 自定义字符串("DvaArmor{0}", 事件玩家.dva_armor_recover[2]));
 		调用子程序(do_add_pool);
 		事件玩家.dva_armor_recover[2] = (事件玩家.dva_armor_recover[2] + 1) % 10;
 		// D.Va护甲恢复倒计时
@@ -5924,7 +5928,7 @@
 		事件玩家.sys_softirq[15] = 空;
 		等待(0.1, 无视条件);
 		为玩家添加生命池(事件玩家, 生命值, 25, 假, 假);
-		事件玩家.a_sys_pool_args = 数组(0 - 全局.t_enum_hp_pool, 6, 自定义字符串("Sigma Experimental Barrier"));
+		事件玩家.a_sys_pool_args = 数组(全局.t_neg_hp_pool, 6, 自定义字符串("Sigma Experimental Barrier"));
 		调用子程序(do_add_pool);
 		如条件为“真”则循环;
 	}
@@ -7123,12 +7127,9 @@
 	动作
 	{
 		等待(0.150, 无视条件);
-		创建弹道(“法老之鹰”火箭, 事件玩家, 空, 矢量(X方向分量(面朝方向(事件玩家)) + 随机实数(-0.010, 0.010), Y方向分量(面朝方向(事件玩家)) + 随机实数(-0.010, 0.010), Z方向分量(面朝方向(事件玩家))
-			+ 随机实数(-0.010, 0.010)), 至地图, 伤害, 对方队伍(所在队伍(事件玩家)), 20, 0.250, 5, 有害爆炸, 爆炸声音, 0, 25, 60, 0.300, 0, 7);
-		创建弹道(“法老之鹰”火箭, 事件玩家, 空, 矢量(X方向分量(面朝方向(事件玩家)) + 随机实数(-0.010, 0.010), Y方向分量(面朝方向(事件玩家)) + 随机实数(-0.010, 0.010), Z方向分量(面朝方向(事件玩家))
-			+ 随机实数(-0.010, 0.010)), 至地图, 伤害, 对方队伍(所在队伍(事件玩家)), 20, 0.250, 5, 有害爆炸, 爆炸声音, 0, 25, 60, 0.300, 0, 7);
-		创建弹道(“法老之鹰”火箭, 事件玩家, 空, 矢量(X方向分量(面朝方向(事件玩家)) + 随机实数(-0.010, 0.010), Y方向分量(面朝方向(事件玩家)) + 随机实数(-0.010, 0.010), Z方向分量(面朝方向(事件玩家))
-			+ 随机实数(-0.010, 0.010)), 至地图, 伤害, 对方队伍(所在队伍(事件玩家)), 40, 0.250, 5, 有害爆炸, 爆炸声音, 0, 25, 60, 0.300, 0, 7);
+		For 玩家变量(事件玩家, i_sys_timer_loop, 0, 3, 1);
+			创建弹道(“法老之鹰”火箭, 事件玩家, 空, 矢量(X方向分量(面朝方向(事件玩家)) + 随机实数(-0.010, 0.010), Y方向分量(面朝方向(事件玩家)) + 随机实数(-0.010, 0.010), Z方向分量(面朝方向(事件玩家)) + 随机实数(-0.010, 0.010)), 至地图, 伤害, 对方队伍(所在队伍(事件玩家)), 事件玩家.i_sys_timer_loop == 2 ? 40 : 20, 0.250, 5, 有害爆炸, 爆炸声音, 0, 25, 60, 0.300, 0, 7);
+		End;
 	}
 }
 
@@ -7897,7 +7898,7 @@
 		If(存活(事件玩家));
 			开始持续治疗(事件玩家, 事件玩家.sys_softirq[26][0], 0.5, 50 + 事件玩家.sys_softirq[26][1] * 50);
 			为玩家添加生命池(事件玩家, 生命值, 25 + 事件玩家.sys_softirq[26][1] * 25, 假, 假);
-			事件玩家.a_sys_pool_args = 数组(0 - 全局.t_enum_hp_pool, 6, 自定义字符串("WinstonEPower"));
+			事件玩家.a_sys_pool_args = 数组(全局.t_neg_hp_pool, 6, 自定义字符串("WinstonEPower"));
 			调用子程序(do_add_pool);
 			// If(事件玩家.sys_softirq[26][1] >= 0.75 && 数量(已过滤的数组(事件玩家.sys_default_status_pool, 当前数组元素[5] == 自定义字符串("WinstonE CD"))) <= 0);
 			// 	事件玩家.d_sys_cd += 0.20;
@@ -8689,7 +8690,7 @@
 	动作
 	{
 		为玩家添加生命池(事件玩家, 生命值, 事件玩家.sys_softirq[1], 假, 假);
-		事件玩家.a_sys_pool_args = 数组(0 - 全局.t_enum_hp_pool, 3, 自定义字符串("Symmetra Main {0}", 事件玩家.symmetra_Q_effect));
+		事件玩家.a_sys_pool_args = 数组(全局.t_neg_hp_pool, 3, 自定义字符串("Symmetra Main {0}", 事件玩家.symmetra_Q_effect));
 		调用子程序(do_add_pool);
 		事件玩家.symmetra_Q_effect = (事件玩家.symmetra_Q_effect + 1) % 5;
 		事件玩家.sys_softirq[1] = 0;
@@ -9427,7 +9428,7 @@
 		事件玩家.illari_poison[0] = 事件玩家.sys_softirq[21];
 
 		为玩家添加生命池(事件玩家, 生命值, 正在使用终极技能(事件玩家.sys_softirq[21]) ? 50 : 25, 假, 假);
-		事件玩家.a_sys_pool_args = 数组(0 - 全局.t_enum_hp_pool, 6, 自定义字符串("Illari Captive Sun"));
+		事件玩家.a_sys_pool_args = 数组(全局.t_neg_hp_pool, 6, 自定义字符串("Illari Captive Sun"));
 		调用子程序(do_add_pool);
 
 		事件玩家.sys_softirq[21] = 空;
@@ -9613,7 +9614,7 @@
 
 		If(标准化生命值(事件玩家) >= 1.0 && (正在使用终极技能(事件玩家) || 正在使用技能 1(事件玩家)));
 			为玩家添加生命池(事件玩家, 生命值, 事件玩家.ramattra_absorb[1], 假, 假);
-			事件玩家.a_sys_pool_args = 数组(0 - 全局.t_enum_hp_pool, 6, 自定义字符串("RamattraOH {0}", 事件玩家.ramattra_absorb[3]));
+			事件玩家.a_sys_pool_args = 数组(全局.t_neg_hp_pool, 6, 自定义字符串("RamattraOH {0}", 事件玩家.ramattra_absorb[3]));
 			调用子程序(do_add_pool);
 			事件玩家.ramattra_absorb[3] = (事件玩家.ramattra_absorb[3] + 1) % 14;
 		End;
@@ -10836,7 +10837,7 @@
 		事件玩家.torbjorn_save = 数组(玩家英雄数据(事件玩家, 英雄(托比昂), 对英雄造成伤害量), 玩家英雄数据(事件玩家, 英雄(托比昂), 承受伤害量), 已排序的数组(所有存活玩家(所在队伍(事件玩家)), 标准化生命值(当前数组元素) < 1.0 ? 生命值(当前数组元素) : 类型的生命值(当前数组元素, 护甲) * 100)[0]);
 		If(实体存在(事件玩家.torbjorn_save[2]) && 存活(事件玩家.torbjorn_save[2]));
 			为玩家添加生命池(事件玩家.torbjorn_save[2], 护甲, 50, 假, 假);
-			事件玩家.a_sys_pool_args = 数组(0 - 全局.t_enum_hp_pool, 0, 自定义字符串("Torbjorn Package"), 空, 事件玩家.torbjorn_save[2]);
+			事件玩家.a_sys_pool_args = 数组(全局.t_neg_hp_pool, 0, 自定义字符串("Torbjorn Package"), 空, 事件玩家.torbjorn_save[2]);
 			调用子程序(do_add_pool);
 		End;
 	}
@@ -11836,14 +11837,15 @@
 
 	动作
 	{
+		事件玩家.sys_cse_tmp = (事件暴击 || 事件技能 == 按钮(终极技能)) ? 2.0 : 1.0;
 		If(事件技能 != 按钮(主要攻击模式) || (弹药(攻击方, 0) % 3 == 2));
-			伤害(被攻击方, 攻击方, 生命值(被攻击方) * 0.05 * (被攻击方.p_sys_role == 0 ? 0.5 : 1.0) * ((事件暴击 || 事件技能 == 按钮(终极技能)) ? 2.0 : 1.0)); // 重装减半(0.5)
+			伤害(被攻击方, 攻击方, 生命值(被攻击方) * 0.05 * (被攻击方.p_sys_role == 0 ? 0.5 : 1.0) * 事件玩家.sys_cse_tmp); // 重装减半(0.5)
 		End;
 		If(事件技能 != 按钮(主要攻击模式) || (弹药(攻击方, 0) % 3 == 1));
-			治疗(攻击方, 攻击方, 生命值(被攻击方) * 0.05 * (被攻击方.p_sys_role == 0 ? 0.5 : 1.0) * ((事件暴击 || 事件技能 == 按钮(终极技能)) ? 2.0 : 1.0));
+			治疗(攻击方, 攻击方, 生命值(被攻击方) * 0.05 * (被攻击方.p_sys_role == 0 ? 0.5 : 1.0) * 事件玩家.sys_cse_tmp);
 		End;
 		If(事件技能 != 按钮(主要攻击模式) || (弹药(攻击方, 0) % 3 == 0));
-			为玩家添加生命池(攻击方, 生命值, 15 * ((事件暴击 || 事件技能 == 按钮(终极技能)) ? 2.0 : 1.0), 假, 假);
+			为玩家添加生命池(攻击方, 生命值, 15 * 事件玩家.sys_cse_tmp, 假, 假);
 			事件玩家.a_sys_pool_args = 数组(全局.t_enum_hp_pool, 2.0);
 			调用子程序(do_add_pool);
 		End;
@@ -12006,7 +12008,7 @@
 		// 全文件唯一发盾/刷盾入口：蓄满 100 或脱战（a_sys_timers[1] <= 0）且盾未满 75 时，重置蓄能并刷新为完整 75 点焰盾（do_add_pool 自动回收旧池）
 		事件玩家.anran_args[0] = 0;
 		为玩家添加生命池(事件玩家, 生命值, 75, 假, 假);
-		事件玩家.a_sys_pool_args = 数组(0 - 全局.t_enum_hp_pool, 0, 自定义字符串("Anran Shield"));
+		事件玩家.a_sys_pool_args = 数组(全局.t_neg_hp_pool, 0, 自定义字符串("Anran Shield"));
 		调用子程序(do_add_pool);
 		事件玩家.anran_args[1] = 75;
 	}
@@ -12884,7 +12886,7 @@
 	{
 		// 【调参】使用守护天使(Shift)期间获得100临时生命值，飞行结束立刻移除
 		为玩家添加生命池(事件玩家, 生命值, 100, 假, 假);
-		事件玩家.a_sys_pool_args = 数组(0 - 全局.t_enum_hp_pool, 0, 自定义字符串("Mercy_S_HP"));
+		事件玩家.a_sys_pool_args = 数组(全局.t_neg_hp_pool, 0, 自定义字符串("Mercy_S_HP"));
 		调用子程序(do_add_pool);
 		等待直到(!正在使用技能 1(事件玩家), 5.0);
 		事件玩家.a_sys_pool_args = 自定义字符串("Mercy_S_HP");
@@ -12910,7 +12912,7 @@
 	{
 		// 【调参】释放瞬间获100临时生命(3s)并对7m内最近阵亡队友挂3s复生祈祷，0.4s后打断原版E脱手
 		为玩家添加生命池(事件玩家, 生命值, 100, 假, 假);
-		事件玩家.a_sys_pool_args = 数组(0 - 全局.t_enum_hp_pool, 3.0, 自定义字符串("Mercy_Res_HP"));
+		事件玩家.a_sys_pool_args = 数组(全局.t_neg_hp_pool, 3.0, 自定义字符串("Mercy_Res_HP"));
 		调用子程序(do_add_pool);
 		首个(
 			已排序的数组(
