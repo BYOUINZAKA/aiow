@@ -9605,15 +9605,15 @@
 			事件玩家.ramattra_absorb[2] = 空;
 		End;
 
-		事件玩家.ramattra_absorb[1] = 5 + 较大(0, 较小(25, 事件玩家.ramattra_absorb[0] * 0.2));
-		事件玩家.ramattra_absorb[0] = 较大(0, 事件玩家.ramattra_absorb[0]-事件玩家.ramattra_absorb[1]);
+		事件玩家.ramattra_absorb[1] = 7.5 + 较大(0, 较小(37.5, 事件玩家.ramattra_absorb[0] * 0.3));
+		事件玩家.ramattra_absorb[0] = 较大(0, 事件玩家.ramattra_absorb[0] - 事件玩家.ramattra_absorb[1]);
 
-		开始持续治疗(事件玩家, 事件玩家, 0.5, 事件玩家.ramattra_absorb[1] / 0.2);
+		开始持续治疗(事件玩家, 事件玩家, 0.5, 事件玩家.ramattra_absorb[1] / 0.3);
 		事件玩家.ramattra_absorb[2] = 上一个持续治疗效果ID;
 
 		If(标准化生命值(事件玩家) >= 1.0 && (正在使用终极技能(事件玩家) || 正在使用技能 1(事件玩家)));
 			为玩家添加生命池(事件玩家, 生命值, 事件玩家.ramattra_absorb[1], 假, 假);
-			事件玩家.a_sys_pool_args = 数组(全局.t_enum_hp_pool, 6, 自定义字符串("|RamattraOH|"), 空, 空, 14);
+			事件玩家.a_sys_pool_args = 数组(全局.t_enum_hp_pool, 6, 自定义字符串("|RamattraOH|"), 空, 空, 10);
 			调用子程序(do_add_pool);
 		End;
 	}
@@ -9637,15 +9637,7 @@
 	{
 		While(真);
 			调用子程序(cb_ramattra_overheal);
-			等待(0.2, 当为“假”时中止);
-			调用子程序(cb_ramattra_overheal);
-			等待(0.2, 当为“假”时中止);
-			调用子程序(cb_ramattra_overheal);
-			等待(0.2, 当为“假”时中止);
-			调用子程序(cb_ramattra_overheal);
-			等待(0.2, 当为“假”时中止);
-			调用子程序(cb_ramattra_overheal);
-			等待(0.2, 当为“假”时中止);
+			等待(0.3, 当为“假”时中止);
 		End;
 	}
 }
