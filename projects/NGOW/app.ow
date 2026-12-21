@@ -487,7 +487,7 @@
 	{
 		// 调用前由调用方写入 事件玩家.a_sys_flags = 数组(type, val, owner, idx)；idx>=0 时同步从 owner 的 5 条 SoA 数组移除该槽位并维护 Debuff 增量计数(a_sys_user_status[0])
 		If(事件玩家.a_sys_flags[3] >= 0);
-			If(字符串包含(事件玩家.a_sys_flags[2].pool_tag[事件玩家.a_sys_flags[3]], 自定义字符串("Debuff")));
+			If(字符串包含(事件玩家.a_sys_flags[2].pool_tag[事件玩家.a_sys_flags[3]], 自定义字符串("|Debuff|")));
 				事件玩家.a_sys_flags[2].a_sys_user_status[0] -= 1;
 			End;
 			修改玩家变量(事件玩家.a_sys_flags[2], pool_type, 根据索引从数组中移除, 事件玩家.a_sys_flags[3]);
@@ -902,10 +902,10 @@
 	{
 		事件玩家.a_sys_timers[1] = 7;
 
-		If(数组包含(攻击方.pool_tag, 自定义字符串("Tug Spawn Speed")) || 数组包含(被攻击方.pool_tag, 自定义字符串("Tug Spawn Speed")));
-			事件玩家.a_sys_pool_args = 自定义字符串("Tug Spawn Speed");
+		If(数组包含(攻击方.pool_tag, 自定义字符串("|Tug Spawn Speed|")) || 数组包含(被攻击方.pool_tag, 自定义字符串("|Tug Spawn Speed|")));
+			事件玩家.a_sys_pool_args = 自定义字符串("|Tug Spawn Speed|");
 			调用子程序(do_refresh_status_pool);
-			事件玩家.a_sys_pool_args = 数组(自定义字符串("Tug Spawn Speed"), 0, 攻击方);
+			事件玩家.a_sys_pool_args = 数组(自定义字符串("|Tug Spawn Speed|"), 0, 攻击方);
 			调用子程序(do_refresh_status_pool);
 		End;
 
@@ -1626,7 +1626,7 @@
 			// 设置状态(事件玩家, 空, 定身, 1.0);
 		Else;
 			// 【调参】机动推进复活出门加速 +50% / 持续 6.0s（no_hero=真：切英雄不回收）
-			事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 6.0, 自定义字符串("Tug Spawn Speed"), 50, 空, 1, 真);
+			事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 6.0, 自定义字符串("|Tug Spawn Speed|"), 50, 空, 1, 真);
 			调用子程序(do_add_pool);
 		End;
 	}
@@ -1961,7 +1961,7 @@
 		事件玩家.vendetta_vars[0] = 0;
 		事件玩家.vendetta_vars[3] = 0;
 
-		事件玩家.a_sys_pool_args = 自定义字符串("Debuff");
+		事件玩家.a_sys_pool_args = 自定义字符串("|Debuff|");
 		调用子程序(do_refresh_status_pool);
 	}
 }
@@ -2034,7 +2034,7 @@
 				调用子程序(remove_default_status);
 			End;
 		End;
-		If(字符串包含(事件玩家.a_sys_pool_args[2], 自定义字符串("Debuff")));
+		If(字符串包含(事件玩家.a_sys_pool_args[2], 自定义字符串("|Debuff|")));
 			事件玩家.a_sys_pool_args[4].a_sys_user_status[0] += 1;
 		End;
 
@@ -2155,17 +2155,17 @@
 		//   ② 在下方 If 链中追加一个 Else If 分支，指定标记标签与持续时间。
 		//   标签约定 "SYS CC:<技能名> Debuff"，必须包含 "Debuff" 文本(供负面计数与净化识别)。
 		If(所用英雄(攻击方) == 英雄(卡西迪));
-			事件玩家.sys_temp[1] = 自定义字符串("SYS CC:CassidyE Debuff");
+			事件玩家.sys_temp[1] = 自定义字符串("|SYS CC:CassidyE|Debuff|");
 			事件玩家.sys_temp[2] = 2.0;
 		Else If(所用英雄(攻击方) == 英雄(安娜));
-			事件玩家.sys_temp[1] = 自定义字符串("SYS CC:AnaE Debuff");
+			事件玩家.sys_temp[1] = 自定义字符串("|SYS CC:AnaE|Debuff|");
 			事件玩家.sys_temp[2] = 4.0;
 		Else If(所用英雄(攻击方) == 英雄(渣客女王));
-			事件玩家.sys_temp[1] = 自定义字符串("SYS CC:JQQ Debuff");
+			事件玩家.sys_temp[1] = 自定义字符串("|SYS CC:JQQ|Debuff|");
 			事件玩家.sys_temp[2] = 5.0;
 		Else If(所用英雄(攻击方) == 英雄(哈德逊));
 			// 【调参】哈德逊 Q 暗室孤立标记持续 7.7s（对齐官方 Lights Out 致盲时长），并初始化暗蚀爆炸叠层
-			事件玩家.sys_temp[1] = 自定义字符串("SYS CC:HudsonQ Debuff");
+			事件玩家.sys_temp[1] = 自定义字符串("|SYS CC:HudsonQ|Debuff|");
 			事件玩家.sys_temp[2] = 7.7;
 			被攻击方.hudson_vars[0] = 0.01;
 		End;
@@ -3251,10 +3251,10 @@
 
 		If(0.50 > 0 && 标准化生命值(事件玩家) >= 1.0 && 总计消耗时间 - 事件玩家.mei_Q_overheal[0] < 1.0 && 最大生命值(事件玩家) - 事件玩家.mei_Q_overheal[1] < 100);
 			// 先同步移除旧生命池再重算 最大生命值(事件玩家)
-			事件玩家.a_sys_pool_args = 自定义字符串("Mei Orbital Ray Heal");
+			事件玩家.a_sys_pool_args = 自定义字符串("|Mei Orbital Ray Heal|");
 			调用子程序(do_refresh_status_pool);
 			为玩家添加生命池(事件玩家, 生命值, 较小(100 - (最大生命值(事件玩家) - 事件玩家.mei_Q_overheal[1]), 100) * 0.50, 假, 假);
-			事件玩家.a_sys_pool_args = 数组(全局.t_enum_hp_pool, 10, 自定义字符串("Mei Orbital Ray Heal"));
+			事件玩家.a_sys_pool_args = 数组(全局.t_enum_hp_pool, 10, 自定义字符串("|Mei Orbital Ray Heal|"));
 			调用子程序(do_add_pool);
 		End;
 
@@ -3346,7 +3346,7 @@
 		事件玩家.mei_s_timer[2] = 0;
 
 		创建效果(所有玩家(所有队伍), 环, 所在队伍(事件玩家), 事件玩家, 4 + 事件玩家.mei_s_timer[2] * 0.2, 位置和半径);
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_effect, 4.0, 自定义字符串("Mei Cryo Storm"));
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_effect, 4.0, 自定义字符串("|Mei Cryo Storm|"));
 		调用子程序(do_add_pool);
 
 		While(正在使用技能 1(事件玩家) == 真);
@@ -3355,7 +3355,7 @@
 			等待(0.2, 无视条件);
 		End;
 
-		事件玩家.a_sys_pool_args = 自定义字符串("Mei Cryo Storm");
+		事件玩家.a_sys_pool_args = 自定义字符串("|Mei Cryo Storm|");
 		调用子程序(do_refresh_status_pool);
 
 		等待直到(技能冷却时间(事件玩家, 按钮(技能1)) > 0, 0.5);
@@ -4205,22 +4205,22 @@
 
 		// 【调参】集结号令：自身承伤 70%(30%减伤)、8.5m队友承伤 85%(15%减伤)、队友加速 +15%
 		开始伤害调整(事件玩家, 所有玩家(所有队伍), 70, 受伤害者和伤害者);
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_damage_adjust, 11, 自定义字符串("Brigitte Rally"));
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_damage_adjust, 11, 自定义字符串("|Brigitte Rally|"));
 		调用子程序(do_add_pool);
 
 		开始伤害调整(已过滤的数组(范围内玩家(眼睛位置(事件玩家), 8.500, 所在队伍(事件玩家), 表面及敌方屏障), 当前数组元素 != 事件玩家), 所有玩家(所有队伍), 85, 受伤害者和伤害者);
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_damage_adjust, 11, 自定义字符串("Brigitte Rally"));
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_damage_adjust, 11, 自定义字符串("|Brigitte Rally|"));
 		调用子程序(do_add_pool);
 
 		While(正在使用终极技能(事件玩家));
 			事件玩家.buligita_players = 已过滤的数组(范围内玩家(眼睛位置(事件玩家), 8.500, 所在队伍(事件玩家), 表面及敌方屏障), 存活(当前数组元素));
 			事件玩家.buligita_players.sys_softirq[17] += 1;
 
-			事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 1.00, 自定义字符串("Brigitte Rally Speed"), 数组(从数组中移除(事件玩家.buligita_players, 事件玩家), 15));
+			事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 1.00, 自定义字符串("|Brigitte Rally Speed|"), 数组(从数组中移除(事件玩家.buligita_players, 事件玩家), 15));
 			调用子程序(do_add_pool);
 			等待直到(!正在使用终极技能(事件玩家), 1.00);
 		End;
-		事件玩家.a_sys_pool_args = 自定义字符串("Brigitte Rally");
+		事件玩家.a_sys_pool_args = 自定义字符串("|Brigitte Rally|");
 		调用子程序(do_refresh_status_pool);
 		事件玩家.buligita_players = 空;
 	}
@@ -4413,7 +4413,7 @@
 	动作
 	{
 		开始持续治疗(事件玩家, 事件玩家, 4.0, 100);
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_heal_continued, 4.0, 自定义字符串("OrisaHeal"));
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_heal_continued, 4.0, 自定义字符串("|OrisaHeal|"));
 		调用子程序(do_add_pool);
 
 		范围内玩家(眼睛位置(事件玩家), 10.5, 所在队伍(事件玩家), 表面及敌方屏障).sys_softirq[4] += 1;
@@ -4424,7 +4424,7 @@
 			等待(0.8, 无视条件);
 		End;
 
-		事件玩家.a_sys_pool_args = 自定义字符串("OrisaHeal");
+		事件玩家.a_sys_pool_args = 自定义字符串("|OrisaHeal|");
 		调用子程序(do_refresh_status_pool);
 	}
 }
@@ -4638,9 +4638,9 @@
 	{
 		事件玩家.sys_softirq[28] = 空;
 
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_move_cd, 1.0, 自定义字符串("Lucio_Crossfade_CD"), 全局.cd_lucio_cd_dec, 空, 1);
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_move_cd, 1.0, 自定义字符串("|Lucio_Crossfade_CD|"), 全局.cd_lucio_cd_dec, 空, 1);
 		调用子程序(do_add_pool);
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 1.0, 自定义字符串("Lucio_Crossfade_Speed"), 25, 空, 1);
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 1.0, 自定义字符串("|Lucio_Crossfade_Speed|"), 25, 空, 1);
 		调用子程序(do_add_pool);
 	}
 }
@@ -4687,15 +4687,15 @@
 
 	动作
 	{
-		If(!数组包含(事件玩家.pool_tag, 自定义字符串("Lucio Enhance")));
+		If(!数组包含(事件玩家.pool_tag, 自定义字符串("|Lucio Enhance|")));
 			事件玩家.sys_temp[5] = 较大(0.01, 事件玩家.sys_softirq[11][0] + 3.00 - 总计消耗时间);
-			事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 事件玩家.sys_temp[5], 自定义字符串("Lucio Enhance"), 35);
+			事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 事件玩家.sys_temp[5], 自定义字符串("|Lucio Enhance|"), 35);
 			调用子程序(do_add_pool);
 			开始伤害调整(所有玩家(对方队伍(所在队伍(事件玩家))), 事件玩家, 115, 受伤害者和伤害者);
-			事件玩家.a_sys_pool_args = 数组(全局.t_enum_damage_adjust, 事件玩家.sys_temp[5], 自定义字符串("Lucio Enhance"));
+			事件玩家.a_sys_pool_args = 数组(全局.t_enum_damage_adjust, 事件玩家.sys_temp[5], 自定义字符串("|Lucio Enhance|"));
 			调用子程序(do_add_pool);
 			开始助攻(事件玩家.sys_softirq[11][1], 事件玩家, 无);
-			事件玩家.a_sys_pool_args = 数组(全局.t_enum_assists, 事件玩家.sys_temp[5], 自定义字符串("Lucio Enhance"));
+			事件玩家.a_sys_pool_args = 数组(全局.t_enum_assists, 事件玩家.sys_temp[5], 自定义字符串("|Lucio Enhance|"));
 			调用子程序(do_add_pool);
 		End;
 		事件玩家.sys_softirq[11] = 空;
@@ -4886,7 +4886,7 @@
 
 			// 易伤：入侵期间受到伤害+15%，时长与入侵一致
 			开始伤害调整(被攻击方, 所有玩家(所在队伍(攻击方)), 115, 无);
-			事件玩家.a_sys_pool_args = 数组(全局.t_enum_damage_adjust, 被攻击方.sombra_vars[4], 自定义字符串("Sombra Hack Vuln Debuff"));
+			事件玩家.a_sys_pool_args = 数组(全局.t_enum_damage_adjust, 被攻击方.sombra_vars[4], 自定义字符串("|Sombra Hack Vuln|Debuff|"));
 			调用子程序(do_add_pool);
 
 			If(事件技能 != 按钮(终极技能));
@@ -4946,7 +4946,7 @@
 
 		等待直到(!正在使用技能 2(事件玩家), 1.0);
 		为玩家添加生命池(事件玩家, 护盾, 50, 真, 真);
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_hp_pool, 6.5, 自定义字符串("Sombra Translocator"), 空, 空, 1);
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_hp_pool, 6.5, 自定义字符串("|Sombra Translocator|"), 空, 空, 1);
 		调用子程序(do_add_pool);
 
 		设置弹药(事件玩家, 0, 最大弹药(事件玩家, 0));
@@ -4954,9 +4954,9 @@
 		事件玩家.sombra_vars[3] = 总计消耗时间 + 6.0;
 		While(存活(事件玩家) && 总计消耗时间 < 事件玩家.sombra_vars[3]);
 			事件玩家.sombra_vars[2] = 已过滤的数组(范围内玩家(眼睛位置(事件玩家), 6.0, 所在队伍(事件玩家), 表面), 当前数组元素 != 事件玩家 && 存活(当前数组元素));
-			事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 0.5, 自定义字符串("Sombra Translocator Speed"), 数组(事件玩家.sombra_vars[2], 35));
+			事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 0.5, 自定义字符串("|Sombra Translocator Speed|"), 数组(事件玩家.sombra_vars[2], 35));
 			调用子程序(do_add_pool);
-			等待直到(!数组包含(事件玩家.pool_tag, 自定义字符串("Sombra Translocator Speed")), 1.0);
+			等待直到(!数组包含(事件玩家.pool_tag, 自定义字符串("|Sombra Translocator Speed|")), 1.0);
 		End;
 	}
 }
@@ -5153,7 +5153,7 @@
 		事件玩家.reaper_q_begin[2] = 数组(最近的可行走位置(所选位置(事件玩家)), 总计消耗时间);
 
 		创建效果(选择英雄的玩家(英雄(死神), 对方队伍(所在队伍(事件玩家))), 云, 颜色(黑色), 事件玩家, 0.55, 可见);
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_effect, 8.0, 自定义字符串("DeadBall"));
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_effect, 8.0, 自定义字符串("|DeadBall|"));
 		调用子程序(do_add_pool);
 
 		等待(8.0, 无视条件);
@@ -5184,7 +5184,7 @@
 		事件玩家.reaper_q_begin[2] = 空;
 		事件玩家.reaper_q_begin[3] = 空;
 
-		事件玩家.a_sys_pool_args = 自定义字符串("DeadBall");
+		事件玩家.a_sys_pool_args = 自定义字符串("|DeadBall|");
 		调用子程序(do_refresh_status_pool);
 	}
 }
@@ -5203,7 +5203,7 @@
 		存活(事件玩家) == 真;
 		按钮被按下(事件玩家, 按钮(技能2)) == 真;
 		技能冷却时间(事件玩家, 按钮(技能2)) <= 0;
-		数组包含(事件玩家.pool_tag, 自定义字符串("Reaper Shadow Step Damage")) == 假;
+		数组包含(事件玩家.pool_tag, 自定义字符串("|Reaper Shadow Step Damage|")) == 假;
 		(具有状态(事件玩家, 被入侵) || 具有状态(事件玩家, 定身) || 具有状态(事件玩家, 击晕) || 具有状态(事件玩家, 击倒) || 具有状态(事件玩家, 冰冻) || 具有状态(事件玩家, 沉睡) || 正在使用终极技能(事件玩家)) != 真;
 	}
 
@@ -5244,16 +5244,16 @@
 					// 【调参】免控目标免疫减速；重装(p_sys_role==0)减速弱化为前0.7s -40% + 后1.05s -20%(总1.75s)，非重装维持前1.0s -60% + 后1.5s -30%(总2.5s)
 					If(事件玩家.reaper_q_begin[8].a_sys_user_status[全局.t_enum_status_immunity] <= 0);
 						事件玩家.reaper_q_begin[11] = 事件玩家.reaper_q_begin[8].p_sys_role == 0 ? 数组(-20, 0.7) : 数组(-30, 1.0);
-						事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 事件玩家.reaper_q_begin[11][1], 自定义字符串("Reaper Shadow Step Slow Debuff"), 事件玩家.reaper_q_begin[11][0], 事件玩家.reaper_q_begin[8]);
+						事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 事件玩家.reaper_q_begin[11][1], 自定义字符串("|Reaper Shadow Step Slow|Debuff|"), 事件玩家.reaper_q_begin[11][0], 事件玩家.reaper_q_begin[8]);
 						调用子程序(do_add_pool);
-						事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 事件玩家.reaper_q_begin[11][1] * 2.5, 自定义字符串("Reaper Shadow Step Slow Debuff"), 事件玩家.reaper_q_begin[11][0], 事件玩家.reaper_q_begin[8]);
+						事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 事件玩家.reaper_q_begin[11][1] * 2.5, 自定义字符串("|Reaper Shadow Step Slow|Debuff|"), 事件玩家.reaper_q_begin[11][0], 事件玩家.reaper_q_begin[8]);
 						调用子程序(do_add_pool);
 					End;
 					开始伤害调整(事件玩家.reaper_q_begin[8], 事件玩家, 100 + 40 * (1 - 较小(相距距离(眼睛位置(事件玩家), 眼睛位置(事件玩家.reaper_q_begin[8])) / 6, 1)), 受伤害者，伤害者及伤害百分比); // 0米增伤40%，6米及以上不增伤
-					事件玩家.a_sys_pool_args = 数组(全局.t_enum_damage_adjust, 2.5, 自定义字符串("Reaper Shadow Step Damage"));
+					事件玩家.a_sys_pool_args = 数组(全局.t_enum_damage_adjust, 2.5, 自定义字符串("|Reaper Shadow Step Damage|"));
 					调用子程序(do_add_pool);
 					创建效果(所有玩家(所有队伍), 云, 所在队伍(事件玩家), 事件玩家.reaper_q_begin[8], 2.0, 可见，位置和半径);
-					事件玩家.a_sys_pool_args = 数组(全局.t_enum_effect, 2.5, 自定义字符串("Reaper Shadow Step Slow Debuff"), 空, 事件玩家.reaper_q_begin[8]);
+					事件玩家.a_sys_pool_args = 数组(全局.t_enum_effect, 2.5, 自定义字符串("|Reaper Shadow Step Slow|Debuff|"), 空, 事件玩家.reaper_q_begin[8]);
 					调用子程序(do_add_pool);
 				Else;
 					事件玩家.reaper_q_begin[8] = 空;
@@ -5520,10 +5520,10 @@
 		If(
 			事件技能 == 按钮(技能1) &&
 			被攻击方.a_sys_user_status[全局.t_enum_status_immunity] <= 0 &&
-			!数组包含(被攻击方.pool_tag, 自定义字符串("DVA Debuff"))
+			!数组包含(被攻击方.pool_tag, 自定义字符串("|DVA|Debuff|"))
 		);
 			开始治疗调整(被攻击方, 所有玩家(所有队伍), 被攻击方.p_sys_role == 0 ? 87.5 : 75, 全部禁用);
-			事件玩家.a_sys_pool_args = 数组(全局.t_enum_heal_adjust, 3, 自定义字符串("DVA Debuff"), 空, 被攻击方);
+			事件玩家.a_sys_pool_args = 数组(全局.t_enum_heal_adjust, 3, 自定义字符串("|DVA|Debuff|"), 空, 被攻击方);
 			调用子程序(do_add_pool);
 		Else If(事件技能 == 按钮(近身攻击) && (正在使用技能 1(攻击方) || 攻击方.a_sys_timers[22] > 0));
 			伤害(被攻击方, 攻击方, 生命值(攻击方) * 0.1);
@@ -5852,13 +5852,13 @@
 	条件
 	{
 		事件玩家.sigma_r_pos != 空;
-		数组包含(事件玩家.pool_tag, 自定义字符串("Sigma Light")) == 假;
+		数组包含(事件玩家.pool_tag, 自定义字符串("|Sigma Light|")) == 假;
 	}
 
 	动作
 	{
 		创建效果(事件玩家.sigma_r_pos != 空 ? 所有玩家(所有队伍) : 空, “破坏球”感应护盾目标效果, 所在队伍(事件玩家), 事件玩家.sigma_r_pos[4], 100, 可见，位置和半径);
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_effect, 10, 自定义字符串("Sigma Light"));
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_effect, 10, 自定义字符串("|Sigma Light|"));
 		调用子程序(do_add_pool);
 	}
 }
@@ -5927,7 +5927,7 @@
 		事件玩家.sys_softirq[15] = 空;
 		等待(0.1, 无视条件);
 		为玩家添加生命池(事件玩家, 生命值, 25, 假, 假);
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_hp_pool, 6, 自定义字符串("Sigma Experimental Barrier"), 空, 空, 1);
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_hp_pool, 6, 自定义字符串("|Sigma Experimental Barrier|"), 空, 空, 1);
 		调用子程序(do_add_pool);
 		如条件为“真”则循环;
 	}
@@ -5944,12 +5944,12 @@
 
 	条件
 	{
-		事件玩家.sigma_has_barrier != (数组包含(事件玩家.pool_tag, 自定义字符串("Sigma Experimental Barrier")) ? 1 : 0);
+		事件玩家.sigma_has_barrier != (数组包含(事件玩家.pool_tag, 自定义字符串("|Sigma Experimental Barrier|")) ? 1 : 0);
 	}
 
 	动作
 	{
-		事件玩家.sigma_has_barrier = 数组包含(事件玩家.pool_tag, 自定义字符串("Sigma Experimental Barrier")) ? 1 : 0;
+		事件玩家.sigma_has_barrier = 数组包含(事件玩家.pool_tag, 自定义字符串("|Sigma Experimental Barrier|")) ? 1 : 0;
 	}
 }
 
@@ -5986,7 +5986,7 @@
 	条件
 	{
 		正在使用终极技能(事件玩家) == 真;
-		数组包含(事件玩家.pool_tag, 自定义字符串("Sigma Q center")) == 假;
+		数组包含(事件玩家.pool_tag, 自定义字符串("|Sigma Q center|")) == 假;
 		按钮被按下(事件玩家, 按钮(主要攻击模式)) == 真;
 	}
 
@@ -6011,13 +6011,13 @@
 		正在使用终极技能(事件玩家) == 真;
 		事件技能 == 按钮(终极技能);
 		事件玩家.sigma_battery_pos != 空;
-		数组包含(事件玩家.pool_tag, 自定义字符串("Sigma Q center")) == 假;
+		数组包含(事件玩家.pool_tag, 自定义字符串("|Sigma Q center|")) == 假;
 	}
 
 	动作
 	{
 		创建弹道效果(所有玩家(所有队伍), 查莉娅重力喷涌, 所有玩家(所在队伍(事件玩家)), 事件玩家.sigma_battery_pos, 下, 0.075, 无);
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_effect, 8.5, 自定义字符串("Sigma Q center"));
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_effect, 8.5, 自定义字符串("|Sigma Q center|"));
 		调用子程序(do_add_pool);
 		等待(8.5, 无视条件);
 	}
@@ -6035,7 +6035,7 @@
 	条件
 	{
 		事件玩家.sigma_battery_pos != 空;
-		数组包含(事件玩家.pool_tag, 自定义字符串("Sigma Q center")) == 真;
+		数组包含(事件玩家.pool_tag, 自定义字符串("|Sigma Q center|")) == 真;
 	}
 
 	动作
@@ -6264,7 +6264,7 @@
 	{
 		// 【调参】禁疗瓶易伤 125%(+25%) / 持续 3s
 		开始伤害调整(被攻击方, 所有玩家(所在队伍(攻击方)), 125, 受伤害者，伤害者及伤害百分比);
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_damage_adjust, 3, 自定义字符串("Ana Biotic Grenade Debuff"), 空, 被攻击方);
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_damage_adjust, 3, 自定义字符串("|Ana Biotic Grenade|Debuff|"), 空, 被攻击方);
 		调用子程序(do_add_pool);
 	}
 }
@@ -6668,7 +6668,7 @@
 
 	动作
 	{
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 1.5, 自定义字符串("Doomfist Debuff"), -30, 被攻击方);
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 1.5, 自定义字符串("|Doomfist|Debuff|"), -30, 被攻击方);
 		调用子程序(do_add_pool);
 		施加推力(被攻击方, 上, 5, 至地图, 取消相反运动);
 	}
@@ -6796,17 +6796,17 @@
 
 	动作
 	{
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 8, 自定义字符串( "Doomfist Rocket Punch"), 事件玩家.p_sys_role == 1 ? 50 : 100);
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 8, 自定义字符串( "|Doomfist Rocket Punch|"), 事件玩家.p_sys_role == 1 ? 50 : 100);
 		调用子程序(do_add_pool);
 
 		If(事件玩家.p_sys_role == 1);
 			事件玩家.doomfist_timer[0] = 总计消耗时间;
 			为玩家添加生命池(事件玩家, 护盾, 较大(0, 125 - 50 * (总计消耗时间 - 事件玩家.doomfist_timer[0])), 真, 真);
-			事件玩家.a_sys_pool_args = 数组(全局.t_enum_hp_pool, 2, 自定义字符串("Doomfist Rocket Punch"));
+			事件玩家.a_sys_pool_args = 数组(全局.t_enum_hp_pool, 2, 自定义字符串("|Doomfist Rocket Punch|"));
 			调用子程序(do_add_pool);
 		Else;
 			为玩家添加生命池(事件玩家, 生命值, 250, 假, 假);
-			事件玩家.a_sys_pool_args = 数组(全局.t_enum_hp_pool, 5, 自定义字符串("Doomfist Rocket Punch"));
+			事件玩家.a_sys_pool_args = 数组(全局.t_enum_hp_pool, 5, 自定义字符串("|Doomfist Rocket Punch|"));
 			调用子程序(do_add_pool);
 		End;
 
@@ -6816,7 +6816,7 @@
 		// End;
 
 		等待直到(正在使用辅助武器(事件玩家) != 真, 5);
-		事件玩家.a_sys_pool_args = 自定义字符串("Doomfist Rocket Punch");
+		事件玩家.a_sys_pool_args = 自定义字符串("|Doomfist Rocket Punch|");
 		调用子程序(do_refresh_status_pool);
 	}
 }
@@ -6840,11 +6840,11 @@
 		If(事件玩家.p_sys_role == 1);
 			事件玩家.doomfist_timer[0] = 总计消耗时间;
 			为玩家添加生命池(事件玩家, 护盾, 较大(0, 125 + (事件玩家.a_sys_timers[17] > 0 ? 33.75 : 0.0) - 50 * (总计消耗时间 - 事件玩家.doomfist_timer[0])), 真, 真);
-			事件玩家.a_sys_pool_args = 数组(全局.t_enum_hp_pool, 2.0, 自定义字符串( "Doomfist Power Block"));
+			事件玩家.a_sys_pool_args = 数组(全局.t_enum_hp_pool, 2.0, 自定义字符串( "|Doomfist Power Block|"));
 			调用子程序(do_add_pool);
 		Else;
 			为玩家添加生命池(事件玩家, 生命值, 250 + (事件玩家.a_sys_timers[17] > 0 ? 33.75 : 0.0), 假, 假);
-			事件玩家.a_sys_pool_args = 数组(全局.t_enum_hp_pool, 5.0, 自定义字符串("Doomfist Power Block"));
+			事件玩家.a_sys_pool_args = 数组(全局.t_enum_hp_pool, 5.0, 自定义字符串("|Doomfist Power Block|"));
 			调用子程序(do_add_pool);
 		End;
 
@@ -6858,7 +6858,7 @@
 			取消主要动作(事件玩家);
 		End;
 
-		事件玩家.a_sys_pool_args = 自定义字符串("Doomfist Power Block");
+		事件玩家.a_sys_pool_args = 自定义字符串("|Doomfist Power Block|");
 		调用子程序(do_refresh_status_pool);
 	}
 }
@@ -6882,16 +6882,16 @@
 		If(事件玩家.p_sys_role == 1);
 			事件玩家.doomfist_timer[0] = 总计消耗时间;
 			为玩家添加生命池(事件玩家, 护盾, 较大(0, 125 - 50 * (总计消耗时间 - 事件玩家.doomfist_timer[0])), 真, 真);
-			事件玩家.a_sys_pool_args = 数组(全局.t_enum_hp_pool, 2, 自定义字符串( "Doomfist Seismic Slam"));
+			事件玩家.a_sys_pool_args = 数组(全局.t_enum_hp_pool, 2, 自定义字符串( "|Doomfist Seismic Slam|"));
 			调用子程序(do_add_pool);
 		Else;
 			为玩家添加生命池(事件玩家, 生命值, 250, 假, 假);
-			事件玩家.a_sys_pool_args = 数组(全局.t_enum_hp_pool, 5, 自定义字符串("Doomfist Seismic Slam"));
+			事件玩家.a_sys_pool_args = 数组(全局.t_enum_hp_pool, 5, 自定义字符串("|Doomfist Seismic Slam|"));
 			调用子程序(do_add_pool);
 		End;
 
 		等待直到 (正在使用技能 1(事件玩家) != 真, 5);
-		事件玩家.a_sys_pool_args = 自定义字符串("Doomfist Seismic Slam");
+		事件玩家.a_sys_pool_args = 自定义字符串("|Doomfist Seismic Slam|");
 		调用子程序(do_refresh_status_pool);
 	}
 }
@@ -6925,39 +6925,39 @@
 
 		If(事件玩家.p_sys_role == 1);
 			为玩家添加生命池(事件玩家, 护盾, 500, 真, 真);
-			事件玩家.a_sys_pool_args = 数组(全局.t_enum_hp_pool, 4, 自定义字符串("DoomfistQ"));
+			事件玩家.a_sys_pool_args = 数组(全局.t_enum_hp_pool, 4, 自定义字符串("|DoomfistQ|"));
 			调用子程序(do_add_pool);
 		Else;
 			为玩家添加生命池(事件玩家, 生命值, 500, 假, 假);
-			事件玩家.a_sys_pool_args = 数组(全局.t_enum_hp_pool, 4, 自定义字符串("DoomfistQ"));
+			事件玩家.a_sys_pool_args = 数组(全局.t_enum_hp_pool, 4, 自定义字符串("|DoomfistQ|"));
 			调用子程序(do_add_pool);
 		End;
 
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_status_immunity, 事件玩家.p_sys_role == 1 ? 1.0 : 4.0, 自定义字符串("DoomfistQ"), 1);
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_status_immunity, 事件玩家.p_sys_role == 1 ? 1.0 : 4.0, 自定义字符串("|DoomfistQ|"), 1);
 		调用子程序(do_add_pool);
 
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_move_cd, 4, 自定义字符串("DoomfistQ"), 0.5);
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_move_cd, 4, 自定义字符串("|DoomfistQ|"), 0.5);
 		调用子程序(do_add_pool);
 
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 3.00, 自定义字符串("DoomfistQ"), 20);
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 3.00, 自定义字符串("|DoomfistQ|"), 20);
 		调用子程序(do_add_pool);
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 3.50, 自定义字符串("DoomfistQ"), 10);
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 3.50, 自定义字符串("|DoomfistQ|"), 10);
 		调用子程序(do_add_pool);
 
 		创建效果(所有玩家(所有队伍), 有益光环, 所在队伍(事件玩家), 事件玩家, 3.0, 可见，位置和半径);
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_effect, 4, 自定义字符串("DoomfistQ"));
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_effect, 4, 自定义字符串("|DoomfistQ|"));
 		调用子程序(do_add_pool);
 
 		创建效果(所有玩家(所有队伍), 环, 所在队伍(事件玩家), 最近的可行走位置(事件玩家), 10.0, 可见，位置和半径);
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_effect, 4, 自定义字符串("DoomfistQ"));
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_effect, 4, 自定义字符串("|DoomfistQ|"));
 		调用子程序(do_add_pool);
 
 		创建效果(类型的生命值(事件玩家, 护盾) > 0 ? 所有玩家(所有队伍) : 空, “破坏球”感应护盾目标效果, 所在队伍(事件玩家), 事件玩家, 0, 可见，位置和半径);
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_effect, 4, 自定义字符串("DoomfistQ"));
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_effect, 4, 自定义字符串("|DoomfistQ|"));
 		调用子程序(do_add_pool);
 
 		等待(4.0, 无视条件);
-		事件玩家.a_sys_pool_args = 自定义字符串("DoomfistQ");
+		事件玩家.a_sys_pool_args = 自定义字符串("|DoomfistQ|");
 		调用子程序(do_refresh_status_pool);
 
 		If(事件玩家.p_sys_role == 1);
@@ -7000,20 +7000,20 @@
 	{
 		If(数组包含(所有重装英雄, 正在复制的英雄(事件玩家)));
 			为玩家添加生命池(事件玩家, 护甲, 已过滤的数组(全局.sys_hero_hp, 当前数组元素[0] == 正在复制的英雄(事件玩家))[0][1] - 最大生命值(事件玩家), 假, 假);
-			事件玩家.a_sys_pool_args = 数组(全局.t_enum_hp_pool, 18, 自定义字符串("Echo Q"));
+			事件玩家.a_sys_pool_args = 数组(全局.t_enum_hp_pool, 18, 自定义字符串("|Echo Q|"));
 			调用子程序(do_add_pool);
 
-			事件玩家.a_sys_pool_args = 数组(全局.t_enum_status_thorns, 18, 自定义字符串("Echo Q"), 0.30);
+			事件玩家.a_sys_pool_args = 数组(全局.t_enum_status_thorns, 18, 自定义字符串("|Echo Q|"), 0.30);
 			调用子程序(do_add_pool);
 
 		Else If(数组包含(所有输出英雄, 正在复制的英雄(事件玩家)));
-			事件玩家.a_sys_pool_args = 数组(全局.t_enum_drain, 18, 自定义字符串("Echo Q"), 0.50);
+			事件玩家.a_sys_pool_args = 数组(全局.t_enum_drain, 18, 自定义字符串("|Echo Q|"), 0.50);
 			调用子程序(do_add_pool);
 
-			事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 18, 自定义字符串("Echo Q"), 25);
+			事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 18, 自定义字符串("|Echo Q|"), 25);
 			调用子程序(do_add_pool);
 
-			事件玩家.a_sys_pool_args = 数组(全局.t_enum_move_cd, 18, 自定义字符串("Echo Q"), 0.30);
+			事件玩家.a_sys_pool_args = 数组(全局.t_enum_move_cd, 18, 自定义字符串("|Echo Q|"), 0.30);
 			调用子程序(do_add_pool);
 
 		Else If(数组包含(所有支援英雄, 正在复制的英雄(事件玩家)));
@@ -7024,7 +7024,7 @@
 		End;
 
 		等待直到((!正在人格复制(事件玩家) && 正在复制的英雄(事件玩家) == 空) || !存活(事件玩家), 18);
-		事件玩家.a_sys_pool_args = 自定义字符串("Echo Q");
+		事件玩家.a_sys_pool_args = 自定义字符串("|Echo Q|");
 		调用子程序(do_refresh_status_pool);
 	}
 }
@@ -7053,7 +7053,7 @@
 			被攻击方.echo_target = 数组(0, 0);
 		End;
 		If(事件技能 == 按钮(技能2) && !正在人格复制(攻击方));
-			事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 1.0, 自定义字符串("EchoSpeed Debuff"), -25, 被攻击方, 1);
+			事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 1.0, 自定义字符串("|EchoSpeed|Debuff|"), -25, 被攻击方, 1);
 			调用子程序(do_add_pool);
 		End;
 	}
@@ -7076,10 +7076,10 @@
 
 	动作
 	{
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_drain, 2.0, 自定义字符串("Echo Recover"), 1.0);
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_drain, 2.0, 自定义字符串("|Echo Recover|"), 1.0);
 		调用子程序(do_add_pool);
 		等待直到(!正在使用技能 2(事件玩家), 2.0);
-		事件玩家.a_sys_pool_args = 自定义字符串("Echo Recover");
+		事件玩家.a_sys_pool_args = 自定义字符串("|Echo Recover|");
 		调用子程序(do_refresh_status_pool);
 	}
 }
@@ -7227,22 +7227,22 @@
 	条件
 	{
 		正在使用技能 1(事件玩家) == 真;
-		数组包含(事件玩家.pool_tag, 自定义字符串("Zenyata Shift")) == 假;
+		数组包含(事件玩家.pool_tag, 自定义字符串("|Zenyata Shift|")) == 假;
 	}
 
 	动作
 	{
 		开始持续治疗(事件玩家, 事件玩家, 9999, 35 / 2.0);
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_heal_continued, 0, 自定义字符串("Zenyata Shift"));
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_heal_continued, 0, 自定义字符串("|Zenyata Shift|"));
 		调用子程序(do_add_pool);
 
 		创建效果(所有玩家(所有队伍), 治疗目标激活效果, 颜色(白色), 事件玩家, 1.0, 可见，位置和半径);
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_effect, 0, 自定义字符串("Zenyata Shift"));
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_effect, 0, 自定义字符串("|Zenyata Shift|"));
 		调用子程序(do_add_pool);
 
 		等待直到(!正在使用技能 1(事件玩家), 9999);
 
-		事件玩家.a_sys_pool_args = 自定义字符串("Zenyata Shift");
+		事件玩家.a_sys_pool_args = 自定义字符串("|Zenyata Shift|");
 		调用子程序(do_refresh_status_pool);
 	}
 }
@@ -7442,7 +7442,7 @@
 			攻击方.sojourn_bullet_count[0] += 1;
 			攻击方.sojourn_Q_demage_count[0] = 较小(攻击方.sojourn_Q_demage_count[0] + (事件暴击 ? 9 : 4), 100);
 		Else If(事件技能 == 按钮(技能2) && 被攻击方.a_sys_user_status[全局.t_enum_status_immunity] <= 0);
-			事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 0.5, 自定义字符串("SojournSpeed Debuff"), -25, 被攻击方, 1);
+			事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 0.5, 自定义字符串("|SojournSpeed|Debuff|"), -25, 被攻击方, 1);
 			调用子程序(do_add_pool);
 		End;
 	}
@@ -7776,15 +7776,15 @@
 
 	动作
 	{
-		If(!数组包含(被攻击方.pool_tag, 自定义字符串("Winston Shift Debuff")));
+		If(!数组包含(被攻击方.pool_tag, 自定义字符串("|Winston Shift|Debuff|")));
 			创建效果(所有玩家(所有队伍), 温斯顿特斯拉炮目标效果, 所在队伍(攻击方), 被攻击方, 0, 可见，位置和半径);
-			事件玩家.a_sys_pool_args = 数组(全局.t_enum_effect, 5, 自定义字符串("Winston Shift Debuff"), 空, 被攻击方);
+			事件玩家.a_sys_pool_args = 数组(全局.t_enum_effect, 5, 自定义字符串("|Winston Shift|Debuff|"), 空, 被攻击方);
 			调用子程序(do_add_pool);
 			开始伤害调整(被攻击方, 所有玩家(所在队伍(攻击方)), 125, 受伤害者和伤害者);
-			事件玩家.a_sys_pool_args = 数组(全局.t_enum_damage_adjust, 5, 自定义字符串("Winston Shift Debuff"), 空, 被攻击方);
+			事件玩家.a_sys_pool_args = 数组(全局.t_enum_damage_adjust, 5, 自定义字符串("|Winston Shift|Debuff|"), 空, 被攻击方);
 			调用子程序(do_add_pool);
 		Else;
-			事件玩家.a_sys_pool_args = 数组(自定义字符串("Winston Shift Debuff"), 5, 被攻击方);
+			事件玩家.a_sys_pool_args = 数组(自定义字符串("|Winston Shift|Debuff|"), 5, 被攻击方);
 			调用子程序(do_refresh_status_pool);
 		End;
 
@@ -7808,14 +7808,14 @@
 
 	条件
 	{
-		对任意为“真”(被攻击方.pool_tag, 当前数组元素 == 自定义字符串("Winston Shift Debuff") && 被攻击方.pool_end[当前数组索引] - 总计消耗时间 > 0.5) == 真;
+		对任意为“真”(被攻击方.pool_tag, 当前数组元素 == 自定义字符串("|Winston Shift|Debuff|") && 被攻击方.pool_end[当前数组索引] - 总计消耗时间 > 0.5) == 真;
 		(所用英雄(攻击方) != 英雄(温斯顿) || (事件技能 != 按钮(技能1) && 事件技能 != 按钮(辅助攻击模式) && 事件技能 != 按钮(终极技能))) == 真;
 		攻击方 != 被攻击方;
 	}
 
 	动作
 	{
-		事件玩家.a_sys_pool_args = 数组(自定义字符串("Winston Shift Debuff"), 0.5);
+		事件玩家.a_sys_pool_args = 数组(自定义字符串("|Winston Shift|Debuff|"), 0.5);
 		调用子程序(do_refresh_status_pool);
 		为玩家添加生命池(攻击方, 生命值, 25, 假, 假);
 		事件玩家.a_sys_pool_args = 数组(全局.t_enum_hp_pool, 5, 空, 空, 攻击方);
@@ -7897,7 +7897,7 @@
 		If(存活(事件玩家));
 			开始持续治疗(事件玩家, 事件玩家.sys_softirq[26][0], 0.5, 50 + 事件玩家.sys_softirq[26][1] * 50);
 			为玩家添加生命池(事件玩家, 生命值, 25 + 事件玩家.sys_softirq[26][1] * 25, 假, 假);
-			事件玩家.a_sys_pool_args = 数组(全局.t_enum_hp_pool, 6, 自定义字符串("WinstonEPower"), 空, 空, 1);
+			事件玩家.a_sys_pool_args = 数组(全局.t_enum_hp_pool, 6, 自定义字符串("|WinstonEPower|"), 空, 空, 1);
 			调用子程序(do_add_pool);
 			// If(事件玩家.sys_softirq[26][1] >= 0.75 && 数量(已过滤的数组(事件玩家.sys_default_status_pool, 当前数组元素[5] == 自定义字符串("WinstonE CD"))) <= 0);
 			// 	事件玩家.d_sys_cd += 0.20;
@@ -7930,7 +7930,7 @@
 			开始持续伤害(事件玩家, 事件玩家.sys_softirq[27][0], 0.5, 25 + 事件玩家.sys_softirq[27][1] * 25);
 
 			If(事件玩家.a_sys_user_status[全局.t_enum_status_immunity] <= 0);
-				事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 1.0, 自定义字符串("WinstonE Debuff"), -30, 空, 1);
+				事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 1.0, 自定义字符串("|WinstonE|Debuff|"), -30, 空, 1);
 				调用子程序(do_add_pool);
 			End;
 		End;
@@ -8093,9 +8093,9 @@
 
 	动作
 	{
-		If(!数组包含(被攻击方.pool_tag, 自定义字符串("Zarya Graviton Surge Debuff")));
+		If(!数组包含(被攻击方.pool_tag, 自定义字符串("|Zarya Graviton Surge|Debuff|")));
 			开始伤害调整(被攻击方, 所有玩家(所在队伍(攻击方)), 被攻击方.a_sys_timers[8] > 0 ? 125 : 100, 受伤害者，伤害者及伤害百分比);
-			事件玩家.a_sys_pool_args = 数组(全局.t_enum_damage_adjust, 3.0, 自定义字符串("Zarya Graviton Surge Debuff"));
+			事件玩家.a_sys_pool_args = 数组(全局.t_enum_damage_adjust, 3.0, 自定义字符串("|Zarya Graviton Surge|Debuff|"));
 			调用子程序(do_add_pool);
 		End;
 		// 查莉娅易伤倒计时
@@ -8173,19 +8173,19 @@
 			事件玩家.sys_softirq[22] = 数组(事件玩家.zarya_weaken, 总计消耗时间);
 
 			开始伤害调整(所有玩家(对方队伍(所在队伍(事件玩家))), 事件玩家, 105 + 事件玩家.zarya_weaken.zarya_energy[0] / 4.0, 受伤害者，伤害者及伤害百分比);
-			事件玩家.a_sys_pool_args = 数组(全局.t_enum_damage_adjust, 3.0, 自定义字符串("Zarya attack inc"));
+			事件玩家.a_sys_pool_args = 数组(全局.t_enum_damage_adjust, 3.0, 自定义字符串("|Zarya attack inc|"));
 			调用子程序(do_add_pool);
 
 			创建效果(所有玩家(所有队伍), “天使”伤害强化效果, 所在队伍(事件玩家), 事件玩家, 1.0, 位置和半径);
-			事件玩家.a_sys_pool_args = 数组(全局.t_enum_effect, 3.0, 自定义字符串("Zarya attack inc"));
+			事件玩家.a_sys_pool_args = 数组(全局.t_enum_effect, 3.0, 自定义字符串("|Zarya attack inc|"));
 			调用子程序(do_add_pool);
 
 			// 【调参】套盾队友加速 25% -> 20%（跟进官方 Spotter 20% -> 15% 同幅度 -5%）
-			事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 3.0, 自定义字符串("Zarya attack inc"), 20);
+			事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 3.0, 自定义字符串("|Zarya attack inc|"), 20);
 			调用子程序(do_add_pool);
 
 			开始助攻(事件玩家.zarya_weaken, 事件玩家, 无);
-			事件玩家.a_sys_pool_args = 数组(全局.t_enum_assists, 3.0, 自定义字符串("Zarya attack inc"));
+			事件玩家.a_sys_pool_args = 数组(全局.t_enum_assists, 3.0, 自定义字符串("|Zarya attack inc|"));
 			调用子程序(do_add_pool);
 
 			事件玩家.sys_softirq[25] = 0;
@@ -8207,7 +8207,7 @@
 
 			等待(0.25, 无视条件);
 
-			事件玩家.a_sys_pool_args = 自定义字符串("Zarya attack inc");
+			事件玩家.a_sys_pool_args = 自定义字符串("|Zarya attack inc|");
 			调用子程序(do_refresh_status_pool);
 		End;
 		事件玩家.sys_softirq[22] = 空;
@@ -8388,11 +8388,11 @@
 		事件玩家.symmetra_demage[4] = 最近的可行走位置(事件玩家.symmetra_demage[3]);
 
 		事件玩家.symmetra_demage[5] = 范围内玩家(事件玩家.symmetra_demage[4], 8.0, 所在队伍(事件玩家), 关闭);
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 6.0, 自定义字符串("SymmetraE"), 数组(事件玩家.symmetra_demage[5], 50));
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 6.0, 自定义字符串("|SymmetraE|"), 数组(事件玩家.symmetra_demage[5], 50));
 		调用子程序(do_add_pool);
 
 		开始持续治疗(事件玩家.symmetra_demage[5], 事件玩家, 6, 30);
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_heal_continued, 6.0, 自定义字符串("SymmetraE"));
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_heal_continued, 6.0, 自定义字符串("|SymmetraE|"));
 		调用子程序(do_add_pool);
 
 		// 秩序之光E倒计时
@@ -8412,14 +8412,14 @@
 	条件
 	{
 		正在使用技能 2(事件玩家) != 真;
-		(事件玩家.a_sys_timers[19] > 0 || 数组包含(事件玩家.pool_tag, 自定义字符串("SymmetraE"))) == 真;
+		(事件玩家.a_sys_timers[19] > 0 || 数组包含(事件玩家.pool_tag, 自定义字符串("|SymmetraE|"))) == 真;
 	}
 
 	动作
 	{
 		// 秩序之光E倒计时
 		事件玩家.a_sys_timers[19] = 0;
-		事件玩家.a_sys_pool_args = 自定义字符串("SymmetraE");
+		事件玩家.a_sys_pool_args = 自定义字符串("|SymmetraE|");
 		调用子程序(do_refresh_status_pool);
 	}
 }
@@ -8864,20 +8864,20 @@
 
 	动作
 	{
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 3.0, 自定义字符串("Junker Queen Carnage Thorns"), 50);
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 3.0, 自定义字符串("|Junker Queen Carnage Thorns|"), 50);
 		调用子程序(do_add_pool);
 
 		// 【调参】屠戮期间 25% 荆棘反伤
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_status_thorns, 3.0, 自定义字符串("Junker Queen Carnage Thorns"), 0.25);
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_status_thorns, 3.0, 自定义字符串("|Junker Queen Carnage Thorns|"), 0.25);
 		调用子程序(do_add_pool);
 
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_drain, 3.0, 自定义字符串("Junker Queen Carnage Thorns"), 0.35);
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_drain, 3.0, 自定义字符串("|Junker Queen Carnage Thorns|"), 0.35);
 		调用子程序(do_add_pool);
 
 		等待直到(!正在使用技能 2(事件玩家), 3.0);
 		等待(0.26, 无视条件);
 
-		事件玩家.a_sys_pool_args = 自定义字符串("Junker Queen Carnage Thorns");
+		事件玩家.a_sys_pool_args = 自定义字符串("|Junker Queen Carnage Thorns|");
 		调用子程序(do_refresh_status_pool);
 	}
 }
@@ -8899,11 +8899,11 @@
 	动作
 	{
 		设置状态(事件玩家, 事件玩家, 相移, 6.0);
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_drain, 6.0, 自定义字符串("Junker Queen Rampage"), 0.5);
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_drain, 6.0, 自定义字符串("|Junker Queen Rampage|"), 0.5);
 		调用子程序(do_add_pool);
 		等待直到(!正在使用终极技能(事件玩家), 6.0);
 		清除状态(事件玩家, 相移);
-		事件玩家.a_sys_pool_args = 自定义字符串("Junker Queen Rampage");
+		事件玩家.a_sys_pool_args = 自定义字符串("|Junker Queen Rampage|");
 		调用子程序(do_refresh_status_pool);
 	}
 }
@@ -8920,7 +8920,7 @@
 	条件
 	{
 		正在使用辅助武器(事件玩家) == 真;
-		数组包含(事件玩家.pool_tag, 自定义字符串("Widowmaker HP")) == 假;
+		数组包含(事件玩家.pool_tag, 自定义字符串("|Widowmaker HP|")) == 假;
 		事件玩家.a_sys_timers[3] <= 0;
 	}
 
@@ -8931,7 +8931,7 @@
 		治疗(事件玩家, 事件玩家, 事件玩家.widowmaker_hp_pool);
 		If(事件玩家.widowmaker_hp_pool < 300);
 			为玩家添加生命池(事件玩家, 生命值, 300 - 事件玩家.widowmaker_hp_pool, 假, 假);
-			事件玩家.a_sys_pool_args = 数组(全局.t_enum_hp_pool, 0, 自定义字符串("Widowmaker HP"));
+			事件玩家.a_sys_pool_args = 数组(全局.t_enum_hp_pool, 0, 自定义字符串("|Widowmaker HP|"));
 			调用子程序(do_add_pool);
 		End;
 	}
@@ -8948,7 +8948,7 @@
 
 	条件
 	{
-		数组包含(事件玩家.pool_tag, 自定义字符串("Widowmaker HP")) == 真;
+		数组包含(事件玩家.pool_tag, 自定义字符串("|Widowmaker HP|")) == 真;
 	}
 
 	动作
@@ -8972,13 +8972,13 @@
 
 	条件
 	{
-		数组包含(事件玩家.pool_tag, 自定义字符串("Widowmaker HP")) == 真;
+		数组包含(事件玩家.pool_tag, 自定义字符串("|Widowmaker HP|")) == 真;
 		(所用英雄(事件玩家) != 英雄(黑百合) || 正在使用辅助武器(事件玩家) != 真 || 事件玩家.a_sys_timers[3] > 0) == 真;
 	}
 
 	动作
 	{
-		事件玩家.a_sys_pool_args = 自定义字符串("Widowmaker HP");
+		事件玩家.a_sys_pool_args = 自定义字符串("|Widowmaker HP|");
 		调用子程序(do_refresh_status_pool);
 	}
 }
@@ -9427,7 +9427,7 @@
 		事件玩家.illari_poison[0] = 事件玩家.sys_softirq[21];
 
 		为玩家添加生命池(事件玩家, 生命值, 正在使用终极技能(事件玩家.sys_softirq[21]) ? 50 : 25, 假, 假);
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_hp_pool, 6, 自定义字符串("Illari Captive Sun"), 空, 空, 1);
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_hp_pool, 6, 自定义字符串("|Illari Captive Sun|"), 空, 空, 1);
 		调用子程序(do_add_pool);
 
 		事件玩家.sys_softirq[21] = 空;
@@ -9551,21 +9551,21 @@
 	条件
 	{
 		(正在使用技能 1(事件玩家) || 正在使用终极技能(事件玩家)) == 真;
-		数组包含(事件玩家.pool_tag, 自定义字符串("Ramattra Inc")) == 假;
+		数组包含(事件玩家.pool_tag, 自定义字符串("|Ramattra Inc|")) == 假;
 	}
 
 	动作
 	{
 		开始伤害调整((正在使用辅助武器(事件玩家) && 类型的生命值(事件玩家, 护甲) > 0) ? 事件玩家 : 空, 逐帧更新(已过滤的数组(所有存活玩家(对方队伍(所在队伍(事件玩家))), 绝对值(水平方向夹角(事件玩家, 所选位置(当前数组元素) + 上 * 0.5)) <= 53.15)), 75, 受伤害者，伤害者及伤害百分比);
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_damage_adjust, 0, 自定义字符串("Ramattra Inc"));
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_damage_adjust, 0, 自定义字符串("|Ramattra Inc|"));
 		调用子程序(do_add_pool);
 
 		开始伤害调整(逐帧更新(已过滤的数组(所有玩家(对方队伍(所在队伍(事件玩家))), 类型的生命值(当前数组元素, 护盾) > 0)), 事件玩家, 130, 受伤害者和伤害者);
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_damage_adjust, 0, 自定义字符串("Ramattra Inc"));
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_damage_adjust, 0, 自定义字符串("|Ramattra Inc|"));
 		调用子程序(do_add_pool);
 
 		等待直到(!(正在使用技能 1(事件玩家) || 正在使用终极技能(事件玩家)), 99999);
-		事件玩家.a_sys_pool_args = 自定义字符串("Ramattra Inc");
+		事件玩家.a_sys_pool_args = 自定义字符串("|Ramattra Inc|");
 		调用子程序(do_refresh_status_pool);
 	}
 }
@@ -9727,7 +9727,7 @@
 	动作
 	{
 		创建效果(所有玩家(所有队伍), 治疗目标激活效果, 所在队伍(事件玩家), 事件玩家, 0, 可见，位置和半径);
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_effect, 0, 自定义字符串("RainContinuedHeal"));
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_effect, 0, 自定义字符串("|RainContinuedHeal|"));
 		调用子程序(do_add_pool);
 
 		While (存活(事件玩家) && (最大生命值(事件玩家) - 事件玩家.sys_static_max_hp) >= 1);
@@ -9735,7 +9735,7 @@
 			等待(0.5, 无视条件);
 		End;
 
-		事件玩家.a_sys_pool_args = 自定义字符串("RainContinuedHeal");
+		事件玩家.a_sys_pool_args = 自定义字符串("|RainContinuedHeal|");
 		调用子程序(do_refresh_status_pool);
 	}
 }
@@ -9912,7 +9912,7 @@
 		事件玩家.a_sys_pool_args = 数组(全局.t_enum_status_immunity, 0.50, 空, 1);
 		调用子程序(do_add_pool);
 
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 4.0, 自定义字符串("Kiriko Suzu Immunity"), 25, 空, 1);
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 4.0, 自定义字符串("|Kiriko Suzu Immunity|"), 25, 空, 1);
 		调用子程序(do_add_pool);
 
 		创建弹道(“天使”天使冲击枪, 已过滤的数组(所有玩家(所在队伍(事件玩家)), 所用英雄(当前数组元素) == 英雄(雾子))[0], 所选位置(事件玩家), 上, 至地图, 治疗, 所在队伍(事件玩家), 最大生命值(事件玩家) * 0.10 * (事件玩家.p_sys_role == 0 ? 0.5 : 1.0), 1, 0, 有益爆炸, 爆炸声音, 0, 1000, 0.2, 0, 0, 0); // 重装减半(0.5)
@@ -10346,23 +10346,23 @@
 		事件玩家.mauga_range[2].a_sys_timers[9] = 3.0;
 
 		开始伤害调整(已过滤的数组(范围内玩家(眼睛位置(事件玩家), 10.5, 所在队伍(事件玩家), 表面及敌方屏障), 存活(当前数组元素) && 事件玩家 != 当前数组元素), 所有玩家(所有队伍), 60, 受伤害者和伤害者);
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_damage_adjust, 3, 自定义字符串("Mauga Cardiac Overdrive Heal"));
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_damage_adjust, 3, 自定义字符串("|Mauga Cardiac Overdrive Heal|"));
 		调用子程序(do_add_pool);
 
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_status_immunity, 3, 自定义字符串("Mauga Cardiac Overdrive Heal"), 1);
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_status_immunity, 3, 自定义字符串("|Mauga Cardiac Overdrive Heal|"), 1);
 		调用子程序(do_add_pool);
 
 		While(存活(事件玩家) && 正在使用技能 2(事件玩家));
 			事件玩家.mauga_s_players = 已过滤的数组(范围内玩家(眼睛位置(事件玩家), 10.5, 所在队伍(事件玩家), 表面及敌方屏障), 存活(当前数组元素));
 			已过滤的数组(事件玩家.mauga_s_players, !实体存在(当前数组元素.mauga_e_record[0])).mauga_e_record = 数组(事件玩家, 0.0);
 
-			事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 0.5, 自定义字符串("Mauga Cardiac Overdrive"), 数组(事件玩家.mauga_s_players, 25));
+			事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 0.5, 自定义字符串("|Mauga Cardiac Overdrive|"), 数组(事件玩家.mauga_s_players, 25));
 			调用子程序(do_add_pool);
 
-			等待直到(!数组包含(事件玩家.pool_tag, 自定义字符串("Mauga Cardiac Overdrive")), 0.5);
+			等待直到(!数组包含(事件玩家.pool_tag, 自定义字符串("|Mauga Cardiac Overdrive|")), 0.5);
 		End;
 
-		事件玩家.a_sys_pool_args = 自定义字符串("Mauga Cardiac Overdrive Heal");
+		事件玩家.a_sys_pool_args = 自定义字符串("|Mauga Cardiac Overdrive Heal|");
 		调用子程序(do_refresh_status_pool);
 	}
 }
@@ -10606,29 +10606,29 @@
 		// 若改"每层折算伤害30"或层数上限：需同步修改本行两个封顶值(=每层*层数)与下方减伤公式中的30。
 		被攻击方.moira_vars[0] = 较小((被攻击方.p_sys_role == 0 ? 180 : 270), 被攻击方.moira_vars[0] + 事件伤害 * (事件技能 == 按钮(辅助攻击模式) ? 0.6 : 1.2));
 
-		If(!数组包含(被攻击方.pool_tag, 自定义字符串("Moira Corrosion Debuff")));
+		If(!数组包含(被攻击方.pool_tag, 自定义字符串("|Moira Corrosion|Debuff|")));
 			// 【调参-减伤】虚弱效果：最终伤害% = 100 - 5.0 × (腐蚀池/30)，即每层-5%；满层：坦克-30%(最低70%)、非坦克-45%(最低55%)；带重新赋值，减伤随腐蚀池自动重算，无需重建。
 			开始伤害调整(所有玩家(所在队伍(攻击方)), 被攻击方, 100 - 5.0 * 被攻击方.moira_vars[0] / 30, 受伤害者，伤害者及伤害百分比);
 			// 【调参-持续时间】腐蚀持续5.0秒、每次命中刷新(本If块内两处5.0需同时修改)
-			事件玩家.a_sys_pool_args = 数组(全局.t_enum_damage_adjust, 5.0, 自定义字符串("Moira Corrosion Debuff"));
+			事件玩家.a_sys_pool_args = 数组(全局.t_enum_damage_adjust, 5.0, 自定义字符串("|Moira Corrosion|Debuff|"));
 			调用子程序(do_add_pool);
 
 			创建效果(所有玩家(所有队伍), “黑百合”剧毒诡雷目标效果, 所在队伍(攻击方), 被攻击方, 1, 可见，位置和半径);
-			事件玩家.a_sys_pool_args = 数组(全局.t_enum_effect, 5.0, 自定义字符串("Moira Corrosion Debuff"));
+			事件玩家.a_sys_pool_args = 数组(全局.t_enum_effect, 5.0, 自定义字符串("|Moira Corrosion|Debuff|"));
 			调用子程序(do_add_pool);
 		Else;
 			// 已有腐蚀：按标签刷新两条池条目的持续时间（避免重复创建减伤调整导致叠乘）
-			事件玩家.a_sys_pool_args = 数组(自定义字符串("Moira Corrosion Debuff"), 5.0);
+			事件玩家.a_sys_pool_args = 数组(自定义字符串("|Moira Corrosion|Debuff|"), 5.0);
 			调用子程序(do_refresh_status_pool);
 		End;
 
 		// 【调参-E减速】E(伤害球)每跳伤害：未满6层则附加1层(每层-5%，下方-=5与数组内-5需同步修改)、满层-30%；每跳命中都会刷新全部层的持续时间。
 		// 层数=池内"Moira Slow Debuff"条数(不占moira_vars)，层数上限=下方 < 6；每层持续3.0秒，到期由资源池自动回退速度。标签含Debuff，可被免控净化。
 		If(事件技能 == 按钮(技能2) || 事件技能 == 按钮(终极技能));
-			事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 3.0, 自定义字符串("Moira Slow Debuff"), -5, 空, 6);
+			事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 3.0, 自定义字符串("|Moira Slow|Debuff|"), -5, 空, 6);
 			调用子程序(do_add_pool);
 			// 每跳命中都刷新全部减速层（对刚添加的层等于无操作，无害）
-			事件玩家.a_sys_pool_args = 数组(自定义字符串("Moira Slow Debuff"), 3.0);
+			事件玩家.a_sys_pool_args = 数组(自定义字符串("|Moira Slow|Debuff|"), 3.0);
 			调用子程序(do_refresh_status_pool);
 		End;
 
@@ -10648,7 +10648,7 @@
 	条件
 	{
 		事件玩家.moira_vars[0] > 0;
-		数组包含(事件玩家.pool_tag, 自定义字符串("Moira Corrosion Debuff")) == 假;
+		数组包含(事件玩家.pool_tag, 自定义字符串("|Moira Corrosion|Debuff|")) == 假;
 	}
 
 	动作
@@ -10707,10 +10707,10 @@
 	{
 		// 【调参-E加速】E(治疗球)每跳治疗：未满6层则附加1层(每层+5%，下方+=5与数组内5需同步修改)、满层+30%；每跳治疗都会刷新全部层的持续时间。
 		// 层数=池内"Moira Haste"条数(不占moira_vars)，层数上限=下方 < 6；每层持续3.0秒，到期由资源池自动回退速度。加速是增益(标签不含Debuff)，不会被免控净化。
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 3.0, 自定义字符串("Moira Haste"), 5, 空, 6);
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 3.0, 自定义字符串("|Moira Haste|"), 5, 空, 6);
 		调用子程序(do_add_pool);
 		// 每跳治疗都刷新全部加速层（对刚添加的层等于无操作，无害）
-		事件玩家.a_sys_pool_args = 数组(自定义字符串("Moira Haste"), 3.0);
+		事件玩家.a_sys_pool_args = 数组(自定义字符串("|Moira Haste|"), 3.0);
 		调用子程序(do_refresh_status_pool);
 		等待(0.025, 无视条件);
 	}
@@ -10829,7 +10829,7 @@
 		事件玩家.torbjorn_save = 数组(玩家英雄数据(事件玩家, 英雄(托比昂), 对英雄造成伤害量), 玩家英雄数据(事件玩家, 英雄(托比昂), 承受伤害量), 已排序的数组(所有存活玩家(所在队伍(事件玩家)), 标准化生命值(当前数组元素) < 1.0 ? 生命值(当前数组元素) : 类型的生命值(当前数组元素, 护甲) * 100)[0]);
 		If(实体存在(事件玩家.torbjorn_save[2]) && 存活(事件玩家.torbjorn_save[2]));
 			为玩家添加生命池(事件玩家.torbjorn_save[2], 护甲, 50, 假, 假);
-			事件玩家.a_sys_pool_args = 数组(全局.t_enum_hp_pool, 0, 自定义字符串("Torbjorn Package"), 空, 事件玩家.torbjorn_save[2], 1);
+			事件玩家.a_sys_pool_args = 数组(全局.t_enum_hp_pool, 0, 自定义字符串("|Torbjorn Package|"), 空, 事件玩家.torbjorn_save[2], 1);
 			调用子程序(do_add_pool);
 		End;
 	}
@@ -11032,11 +11032,11 @@
 	{
 		// 芙蕾雅攻击倒计时
 		攻击方.a_sys_timers[11] = 0.0;
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 3, 自定义字符串("FrejaSpeed Debuff"), -25, 被攻击方);
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 3, 自定义字符串("|FrejaSpeed|Debuff|"), -25, 被攻击方);
 		调用子程序(do_add_pool);
 
 		开始伤害调整(所有玩家(所在队伍(攻击方)), 被攻击方, 85, 无);
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_damage_adjust, 3, 自定义字符串("FrejaSpeed Debuff"), 空, 被攻击方);
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_damage_adjust, 3, 自定义字符串("|FrejaSpeed|Debuff|"), 空, 被攻击方);
 		调用子程序(do_add_pool);
 
 		播放效果(所有玩家(所有队伍), 有益爆炸, 颜色(天蓝色), 被攻击方, 1.25);
@@ -11107,18 +11107,18 @@
 
 	动作
 	{
-		If(数组包含(被攻击方.pool_tag, 自定义字符串("FrejaReduce Debuff")));
+		If(数组包含(被攻击方.pool_tag, 自定义字符串("|FrejaReduce|Debuff|")));
 			被攻击方.freja_attack[1] = 被攻击方.freja_attack[1] + 1;
-			事件玩家.a_sys_pool_args = 数组(自定义字符串("FrejaReduce Debuff"), 3.5, 被攻击方);
+			事件玩家.a_sys_pool_args = 数组(自定义字符串("|FrejaReduce|Debuff|"), 3.5, 被攻击方);
 			调用子程序(do_refresh_status_pool);
 		Else;
 			被攻击方.freja_attack[1] = 1;
 			开始治疗调整(被攻击方, 所有玩家(所有队伍), 较大(25, 100-被攻击方.freja_attack[1]*5), 受治疗者，治疗者及治疗百分比);
-			事件玩家.a_sys_pool_args = 数组(全局.t_enum_heal_adjust, 3.5, 自定义字符串("FrejaReduce Debuff"), 空, 被攻击方);
+			事件玩家.a_sys_pool_args = 数组(全局.t_enum_heal_adjust, 3.5, 自定义字符串("|FrejaReduce|Debuff|"), 空, 被攻击方);
 			调用子程序(do_add_pool);
 
 			创建效果(被攻击方.freja_attack[1] >= 10 ? 所有玩家(所有队伍) : 空, 安娜生物手雷禁疗效果, 所在队伍(被攻击方), 被攻击方, 1.0, 可见，位置，半径和颜色);
-			事件玩家.a_sys_pool_args = 数组(全局.t_enum_effect, 3.5, 自定义字符串("FrejaReduceEffect Debuff"), 空, 被攻击方);
+			事件玩家.a_sys_pool_args = 数组(全局.t_enum_effect, 3.5, 自定义字符串("|FrejaReduceEffect|Debuff|"), 空, 被攻击方);
 			调用子程序(do_add_pool);
 		End;
 	}
@@ -11135,7 +11135,7 @@
 
 	条件
 	{
-		数组包含(事件玩家.pool_tag, 自定义字符串("FrejaReduce Debuff")) == 假;
+		数组包含(事件玩家.pool_tag, 自定义字符串("|FrejaReduce|Debuff|")) == 假;
 		事件玩家.freja_attack[1] > 0;
 	}
 
@@ -11314,16 +11314,16 @@
 	条件
 	{
 		事件玩家.juno_count[0] > 0;
-		数组包含(事件玩家.pool_tag, 自定义字符串("Juno Inc")) == 假;
+		数组包含(事件玩家.pool_tag, 自定义字符串("|Juno Inc|")) == 假;
 	}
 
 	动作
 	{
 		开始伤害调整(所有玩家(所有队伍), 事件玩家, 100 + 事件玩家.juno_count[0], 受伤害者，伤害者及伤害百分比);
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_damage_adjust, 0, 自定义字符串("Juno Inc"));
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_damage_adjust, 0, 自定义字符串("|Juno Inc|"));
 		调用子程序(do_add_pool);
 		创建效果(事件玩家.juno_count[0] >= 5 ? 所有玩家(所有队伍) : 空, “天使”伤害强化效果, 所在队伍(事件玩家), 事件玩家, 0, 可见，位置和半径);
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_effect, 0, 自定义字符串("Juno Inc"));
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_effect, 0, 自定义字符串("|Juno Inc|"));
 		调用子程序(do_add_pool);
 	}
 }
@@ -11340,13 +11340,13 @@
 	条件
 	{
 		(事件玩家.juno_count[0] <= 0 || 事件玩家.a_sys_timers[15] <= 0) == 真;
-		数组包含(事件玩家.pool_tag, 自定义字符串("Juno Inc")) == 真;
+		数组包含(事件玩家.pool_tag, 自定义字符串("|Juno Inc|")) == 真;
 	}
 
 	动作
 	{
 		事件玩家.juno_count[0] = 0;
-		事件玩家.a_sys_pool_args = 自定义字符串("Juno Inc");
+		事件玩家.a_sys_pool_args = 自定义字符串("|Juno Inc|");
 		调用子程序(do_refresh_status_pool);
 	}
 }
@@ -11460,7 +11460,7 @@
 		End;
 
 		为玩家添加生命池(受治疗者, 护盾, 25, 真, 真);
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_real_hp_pool, 0, 自定义字符串("LifeweaverHP"), 空, 空, 1);
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_real_hp_pool, 0, 自定义字符串("|LifeweaverHP|"), 空, 空, 1);
 		调用子程序(do_add_pool);
 		等待(0.3, 无视条件);
 	}
@@ -11509,13 +11509,13 @@
 	{
 		存活(事件玩家) == 真;
 		实体存在(选择英雄的玩家(英雄(生命之梭), 所在队伍(事件玩家))) == 真;
-		数组包含(事件玩家.pool_tag, 自定义字符串("LifeweaverHP")) == 假;
+		数组包含(事件玩家.pool_tag, 自定义字符串("|LifeweaverHP|")) == 假;
 	}
 
 	动作
 	{
 		为玩家添加生命池(事件玩家, 护盾, 25, 真, 真);
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_real_hp_pool, 0, 自定义字符串("LifeweaverHP"));
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_real_hp_pool, 0, 自定义字符串("|LifeweaverHP|"));
 		调用子程序(do_add_pool);
 	}
 }
@@ -11532,12 +11532,12 @@
 	条件
 	{
 		实体存在(选择英雄的玩家(英雄(生命之梭), 所在队伍(事件玩家))) != 真;
-		数组包含(事件玩家.pool_tag, 自定义字符串("LifeweaverHP")) == 真;
+		数组包含(事件玩家.pool_tag, 自定义字符串("|LifeweaverHP|")) == 真;
 	}
 
 	动作
 	{
-		事件玩家.a_sys_pool_args = 自定义字符串("LifeweaverHP");
+		事件玩家.a_sys_pool_args = 自定义字符串("|LifeweaverHP|");
 		调用子程序(do_refresh_status_pool);
 	}
 }
@@ -11555,19 +11555,19 @@
 	{
 		实体存在(选择英雄的玩家(英雄(无漾), 所在队伍(事件玩家))) == 真;
 		(正在使用技能 1(事件玩家) || 正在使用技能 2(事件玩家) || 正在使用终极技能(事件玩家)) == 真;
-		数组包含(事件玩家.pool_tag, 自定义字符串("WuyangInc")) == 假;
+		数组包含(事件玩家.pool_tag, 自定义字符串("|WuyangInc|")) == 假;
 	}
 
 	动作
 	{
 		开始治疗调整(事件玩家, 已过滤的数组(所有玩家(所在队伍(事件玩家)), 所用英雄(当前数组元素) == 英雄(无漾)), 130, 全部禁用);
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_heal_adjust, 2.0, 自定义字符串("WuyangInc"));
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_heal_adjust, 2.0, 自定义字符串("|WuyangInc|"));
 		调用子程序(do_add_pool);
 		开始伤害调整(所有玩家(对方队伍(所在队伍(事件玩家))), 事件玩家, 115, 无);
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_damage_adjust, 1.5, 自定义字符串("WuyangInc"));
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_damage_adjust, 1.5, 自定义字符串("|WuyangInc|"));
 		调用子程序(do_add_pool);
 		创建效果(所有玩家(所有队伍), “天使”伤害强化效果, 所在队伍(事件玩家), 事件玩家, 1.0, 可见，位置，半径和颜色);
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_effect, 1.5, 自定义字符串("WuyangInc"));
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_effect, 1.5, 自定义字符串("|WuyangInc|"));
 		调用子程序(do_add_pool);
 		等待(2.0, 无视条件);
 	}
@@ -11855,10 +11855,10 @@
 		If(事件技能 == 按钮(技能2));
 			开始持续治疗(范围内玩家(眼睛位置(攻击方), 12, 所在队伍(攻击方), 表面及敌方屏障), 攻击方, 0.5, 200);
 			开始伤害调整(被攻击方, 所有玩家(所有队伍), 130, 无);
-			事件玩家.a_sys_pool_args = 数组(全局.t_enum_damage_adjust, 2.0, 自定义字符串("Mizuki Debuff"), 空, 被攻击方);
+			事件玩家.a_sys_pool_args = 数组(全局.t_enum_damage_adjust, 2.0, 自定义字符串("|Mizuki|Debuff|"), 空, 被攻击方);
 			调用子程序(do_add_pool);
 			开始治疗调整(被攻击方, 所有玩家(所有队伍), 50, 全部禁用);
-			事件玩家.a_sys_pool_args = 数组(全局.t_enum_heal_adjust, 2.0, 自定义字符串("Mizuki Debuff"), 空, 被攻击方);
+			事件玩家.a_sys_pool_args = 数组(全局.t_enum_heal_adjust, 2.0, 自定义字符串("|Mizuki|Debuff|"), 空, 被攻击方);
 			调用子程序(do_add_pool);
 			攻击方.mizuki_args[0] = 60;
 		Else If(事件技能 == 按钮(主要攻击模式));
@@ -11992,7 +11992,7 @@
 		// 全文件唯一发盾/刷盾入口：蓄满 100 或脱战（a_sys_timers[1] <= 0）且盾未满 75 时，重置蓄能并刷新为完整 75 点焰盾（do_add_pool limit=1 自动回收旧池）
 		事件玩家.anran_args[0] = 0;
 		为玩家添加生命池(事件玩家, 生命值, 75, 假, 假);
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_hp_pool, 0, 自定义字符串("Anran Shield"), 空, 空, 1);
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_hp_pool, 0, 自定义字符串("|Anran Shield|"), 空, 空, 1);
 		调用子程序(do_add_pool);
 		事件玩家.anran_args[1] = 75;
 	}
@@ -12020,7 +12020,7 @@
 			If(被攻击方.anran_args[1] <= 0);
 				被攻击方.anran_args[1] = 0;
 				播放效果(被攻击方, 状态爆炸声音, 颜色(白色), 被攻击方, 200);
-				事件玩家.a_sys_pool_args = 自定义字符串("Anran Shield");
+				事件玩家.a_sys_pool_args = 自定义字符串("|Anran Shield|");
 				调用子程序(do_refresh_status_pool);
 			End;
 		End;
@@ -12052,13 +12052,13 @@
 
 	动作
 	{
-		事件玩家.anran_args[3] = 数组包含(事件玩家.pool_tag, 自定义字符串("Anran Reversal Debuff")) ? 事件玩家.anran_args[3] : 0;
+		事件玩家.anran_args[3] = 数组包含(事件玩家.pool_tag, 自定义字符串("|Anran Reversal|Debuff|")) ? 事件玩家.anran_args[3] : 0;
 		事件玩家.anran_args[2] = 事件玩家.sys_softirq[30];
 		事件玩家.sys_softirq[30] = 空;
 		伤害(事件玩家, 事件玩家.anran_args[2], 25);
 		事件玩家.anran_args[2].anran_args[0] = 较小(100, 事件玩家.anran_args[2].anran_args[0] + 10);
 		创建地图文本(所有玩家(所有队伍), 图标字符串(火焰), 事件玩家, 1.5, 根据表面截取, 可见和位置, 所在队伍(事件玩家.anran_args[2]), 默认可见度);
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_map_text, 4.0, 自定义字符串("Anran Reversal Debuff"), 空, 空, 1);
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_map_text, 4.0, 自定义字符串("|Anran Reversal|Debuff|"), 空, 空, 1);
 		调用子程序(do_add_pool);
 	}
 }
@@ -12074,7 +12074,7 @@
 
 	条件
 	{
-		数组包含(受治疗者.pool_tag, 自定义字符串("Anran Reversal Debuff")) == 真;
+		数组包含(受治疗者.pool_tag, 自定义字符串("|Anran Reversal|Debuff|")) == 真;
 		实体存在(受治疗者.anran_args[2]) == 真;
 	}
 
@@ -12169,14 +12169,14 @@
 
 	动作
 	{
-		事件玩家.a_sys_pool_args = 自定义字符串("ShionMark");
+		事件玩家.a_sys_pool_args = 自定义字符串("|ShionMark|");
 		调用子程序(do_refresh_status_pool);
 
 		为玩家添加生命池(事件玩家, 护甲, 75, 假, 假);
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_hp_pool, 0, 自定义字符串("ShionMark"));
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_hp_pool, 0, 自定义字符串("|ShionMark|"));
 		调用子程序(do_add_pool);
 
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 0, 自定义字符串("ShionMark"), 25);
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 0, 自定义字符串("|ShionMark|"), 25);
 		调用子程序(do_add_pool);
 
 		事件玩家.shion_args = 数组(空, 3, 1, 0, 0);
@@ -12207,7 +12207,7 @@
 
 		等待(0.5, 无视条件);
 		If(事件玩家.shion_args[2] <= 0 || 事件玩家.a_sys_timers[24] <= 0);
-			事件玩家.a_sys_pool_args = 自定义字符串("ShionMark");
+			事件玩家.a_sys_pool_args = 自定义字符串("|ShionMark|");
 			调用子程序(do_refresh_status_pool);
 		End;
 	}
@@ -12600,7 +12600,7 @@
 
 		事件玩家.doctrine_vars[0] += 事件玩家.doctrine_vars[1];
 		为玩家添加生命池(事件玩家, 生命值, 单次赋值(事件玩家.doctrine_vars[1]), 真, 真);
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_real_hp_pool, 60, 自定义字符串("DoctrineQHP"));
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_real_hp_pool, 60, 自定义字符串("|DoctrineQHP|"));
 		调用子程序(do_add_pool);
 
 		开始持续治疗(事件玩家, 事件玩家.doctrine_vars[4], 2.0, 事件玩家.doctrine_vars[1]);
@@ -12624,13 +12624,13 @@
 	条件
 	{
 		事件玩家.doctrine_vars[0] > 0;
-		(死亡(事件玩家) || 事件玩家.a_sys_timers[31] <= 0 || !数组包含(事件玩家.pool_tag, 自定义字符串("DoctrineQHP"))) == 真;
+		(死亡(事件玩家) || 事件玩家.a_sys_timers[31] <= 0 || !数组包含(事件玩家.pool_tag, 自定义字符串("|DoctrineQHP|"))) == 真;
 		对任意为“真”(所有玩家(所在队伍(事件玩家)), 所用英雄(当前数组元素) == 英雄(血律) && 正在使用终极技能(当前数组元素)) == 假;
 	}
 
 	动作
 	{
-		事件玩家.a_sys_pool_args = 自定义字符串("DoctrineQHP");
+		事件玩家.a_sys_pool_args = 自定义字符串("|DoctrineQHP|");
 		调用子程序(do_refresh_status_pool);
 
 		事件玩家.doctrine_vars[0] = 0;
@@ -12652,7 +12652,7 @@
 		(
 			死亡(被攻击方)
 			|| 数量(已过滤的数组(范围内玩家(眼睛位置(被攻击方), 8.0, 所在队伍(被攻击方), 表面), 存活(当前数组元素))) <= 1
-			|| 数组包含(被攻击方.pool_tag, 自定义字符串("SYS CC:HudsonQ Debuff"))
+			|| 数组包含(被攻击方.pool_tag, 自定义字符串("|SYS CC:HudsonQ|Debuff|"))
 		) == 真;
 	}
 
@@ -12695,15 +12695,15 @@
 				存活(事件玩家)
 				&& (
 					数量(已过滤的数组(范围内玩家(眼睛位置(事件玩家), 8.0, 所在队伍(事件玩家), 表面), 存活(当前数组元素))) <= 1
-					|| 数组包含(事件玩家.pool_tag, 自定义字符串("SYS CC:HudsonQ Debuff"))
+					|| 数组包含(事件玩家.pool_tag, 自定义字符串("|SYS CC:HudsonQ|Debuff|"))
 				)
 			) ? 选择英雄的玩家(英雄(哈德逊), 对方队伍(所在队伍(事件玩家))) : 空,
 			图标字符串(感叹号), 事件玩家, 1.5, 根据表面截取, 可见和位置, 颜色(红色), 默认可见度
 		);
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_map_text, 0, 自定义字符串("Hudson Mark"), 空, 空, 0, 真);
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_map_text, 0, 自定义字符串("|Hudson Mark|"), 空, 空, 0, 真);
 		调用子程序(do_add_pool);
 		等待直到(实体存在(选择英雄的玩家(英雄(哈德逊), 对方队伍(所在队伍(事件玩家)))) != 真, 99999);
-		事件玩家.a_sys_pool_args = 自定义字符串("Hudson Mark");
+		事件玩家.a_sys_pool_args = 自定义字符串("|Hudson Mark|");
 		调用子程序(do_refresh_status_pool);
 	}
 }
@@ -12778,7 +12778,7 @@
 		被攻击方.hudson_vars[0] > 0;
 		攻击方 != 被攻击方;
 		(所用英雄(攻击方) != 英雄(哈德逊) || 事件技能 != 按钮(终极技能)) == 真;
-		数组包含(被攻击方.pool_tag, 自定义字符串("SYS CC:HudsonQ Debuff")) == 真;
+		数组包含(被攻击方.pool_tag, 自定义字符串("|SYS CC:HudsonQ|Debuff|")) == 真;
 	}
 
 	动作
@@ -12870,10 +12870,10 @@
 	{
 		// 【调参】使用守护天使(Shift)期间获得100临时生命值，飞行结束立刻移除
 		为玩家添加生命池(事件玩家, 生命值, 100, 假, 假);
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_hp_pool, 0, 自定义字符串("Mercy_S_HP"), 空, 空, 1);
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_hp_pool, 0, 自定义字符串("|Mercy_S_HP|"), 空, 空, 1);
 		调用子程序(do_add_pool);
 		等待直到(!正在使用技能 1(事件玩家), 5.0);
-		事件玩家.a_sys_pool_args = 自定义字符串("Mercy_S_HP");
+		事件玩家.a_sys_pool_args = 自定义字符串("|Mercy_S_HP|");
 		调用子程序(do_refresh_status_pool);
 	}
 }
@@ -12896,7 +12896,7 @@
 	{
 		// 【调参】释放瞬间获100临时生命(3s)并对7m内最近阵亡队友挂3s复生祈祷，0.4s后打断原版E脱手
 		为玩家添加生命池(事件玩家, 生命值, 100, 假, 假);
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_hp_pool, 3.0, 自定义字符串("Mercy_Res_HP"), 空, 空, 1);
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_hp_pool, 3.0, 自定义字符串("|Mercy_Res_HP|"), 空, 空, 1);
 		调用子程序(do_add_pool);
 		首个(
 			已排序的数组(
@@ -12929,7 +12929,7 @@
 		事件玩家.mercy_vars[2] = 总计消耗时间;
 		播放效果(所有玩家(所有队伍), 环状爆炸, 颜色(黄色), 所选位置(事件玩家), 20);
 		创建效果(所有玩家(所有队伍), 光柱, 颜色(黄色), 所选位置(事件玩家) + 下 * 15, 10, 可见，位置和半径);
-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_effect, 15.0, 自定义字符串("Mercy_Q_Ring"), 空, 空, 1);
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_effect, 15.0, 自定义字符串("|Mercy_Q_Ring|"), 空, 空, 1);
 		调用子程序(do_add_pool);
 		While(正在使用终极技能(事件玩家) && 存活(事件玩家));
 			事件玩家.mercy_vars[3] = 总计消耗时间 == 事件玩家.mercy_vars[2];
@@ -12941,7 +12941,7 @@
 			).mercy_vars[0] = 总计消耗时间 + (事件玩家.mercy_vars[3] ? 4.0 : 3.0);
 			等待(事件玩家.mercy_vars[3] ? 1.0 : 0.5, 无视条件);
 		End;
-		事件玩家.a_sys_pool_args = 自定义字符串("Mercy_Q_Ring");
+		事件玩家.a_sys_pool_args = 自定义字符串("|Mercy_Q_Ring|");
 		调用子程序(do_refresh_status_pool);
 	}
 }
@@ -12964,10 +12964,10 @@
 	{
 		If(存活(事件玩家));
 			创建效果(所有玩家(所有队伍), “回声”复制效果, 颜色(白色), 事件玩家, 1.0, 可见，位置和半径);
-			事件玩家.a_sys_pool_args = 数组(全局.t_enum_effect, 0, 自定义字符串("Mercy_Recover_FX"), 空, 空, 1);
+			事件玩家.a_sys_pool_args = 数组(全局.t_enum_effect, 0, 自定义字符串("|Mercy_Recover_FX|"), 空, 空, 1);
 			调用子程序(do_add_pool);
 			等待直到(死亡(事件玩家) || 总计消耗时间 >= 事件玩家.mercy_vars[0], 999);
-			事件玩家.a_sys_pool_args = 自定义字符串("Mercy_Recover_FX");
+			事件玩家.a_sys_pool_args = 自定义字符串("|Mercy_Recover_FX|");
 			调用子程序(do_refresh_status_pool);
 		End;
 		If(死亡(事件玩家) && 总计消耗时间 <= 事件玩家.mercy_vars[0]);
