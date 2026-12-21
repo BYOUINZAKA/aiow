@@ -25,7 +25,7 @@
 
 ## 3. 核心架构不变量（改代码前必守）
 
-- **资源统一池（SoA 5 条平行数组）**：底层由 `pool_type`、`pool_val`、`pool_end`（截止时间戳，`-1` 永久，`0` 立即回收）、`pool_hero`、`pool_tag` 组成。所有临时效果、HUD、地图文本、伤害/治疗调整、生命池、移速/冷却/弹速/百分比血量/对物伤害/数值状态、按钮禁用，都必须通过 `事件玩家.a_sys_pool_args = ...; 调用子程序(do_add_pool);` 入池（`0 - 全局.t_enum_*` 触发同 `tag` 同步 Upsert），标签查重直接用 `数组包含(p.pool_tag, Tag)`，刷时长或同步清理统一走 `do_refresh_status_pool`（`[tag, dur, owner]`）。
+- **资源统一池（SoA 5 条平行数组）**：底层由 `pool_type`、`pool_val`、`pool_end`（截止时间戳，`-1` 永久，`0` 立即回收）、`pool_hero`、`pool_tag` 组成。所有临时效果、HUD、地图文本、伤害/治疗调整、生命池、移速/冷却/弹速/百分比血量/对物伤害/数值状态、按钮禁用，都必须通过 `事件玩家.a_sys_pool_args = [type, dur, tag, val, owner, limit, no_hero]; 调用子程序(do_add_pool);` 入池（`limit >= 1` 时满层按 FIFO 淘汰同 `tag` 最旧条目并尾插，省略/<=0 不限层；已废除负枚举）；精确查重用 `数组包含(p.pool_tag, Tag)`，刷时长或同步清理统一走 `do_refresh_status_pool`（`[tag, dur, owner]`，默认 `字符串包含` 匹配，业务标签建议用 `|...|` 包裹防误匹配）。
 - **枚举分区与统一数值表**：`t_enum_*` 分为 `1~10`（引擎句柄类，入池自动抓取寄存器）、`11~20`（全部可叠加数值/计数状态，统一存于 `a_sys_user_status[t_enum_*]`，由 `do_add_pool` 自动 `+=`、`remove_default_status` 自动 `-=`）、`21~23`（特殊类：禁键/计时/负面计数）。监听规则的上次值缓存统一存于 `a_sys_pre_status[t_enum_*]`（`[0]` 存 `sys_object_damage` 抵消句柄）。
 - **双层生命系统**：
   - `全局.ca_sys_global_hp` 驱动 `系统-静态生命`，决定玩家**实际血量**（含开放职责下重装补血与项目微调）。

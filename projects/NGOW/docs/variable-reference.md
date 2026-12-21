@@ -212,10 +212,10 @@
 |---|---|---|---|
 | 0 | `remove_default_status` | `调用子程序(remove_default_status)` | 资源回收执行。按 `a_sys_flags = 数组(type, val, owner, idx)` 执行清理，`idx >= 0` 时同步从 `owner` 的 5 条 SoA 数组移除该槽位 |
 | 1 | `do_energy_hp_loop` | （无） | **已弃用**。子程序列表中保留声明，但 `app.ow` 中无对应规则实现 |
-| 2 | `do_clean_debuff` | `调用子程序(do_clean_debuff)` | 净化原生控制状态与 `pool_tag` 含 `"Debuff"` 的状态池条目（置 `pool_end = 0`） |
-| 3 | `do_refresh_status_pool` | `调用子程序(do_refresh_status_pool)` | 状态池刷新/删除：传参 `a_sys_pool_args = [tag, dur, owner]`，`dur > 0` 刷新 `pool_end`，`<=0`/省略同步清理移除全部同 `tag` 条目 |
+| 2 | `do_clean_debuff` | `调用子程序(do_clean_debuff)` | 净化原生控制状态并通过 `do_refresh_status_pool` 同步清理 `pool_tag` 含 `"Debuff"` 的状态池条目 |
+| 3 | `do_refresh_status_pool` | `调用子程序(do_refresh_status_pool)` | 状态池刷新/删除：传参 `a_sys_pool_args = [tag, dur, owner]`，默认 `字符串包含` 匹配；`dur > 0` 刷新 `pool_end`，`<=0`/省略同步倒序清理移除全部匹配条目 |
 | 4 | `do_projectile_land` | `调用子程序(do_projectile_land)` | 抛物线投掷物落点模拟（传参/返回 `projectile_args`） |
-| 5 | `do_add_pool` | `调用子程序(do_add_pool)` | 统一入池：传参 `a_sys_pool_args = [type, dur, tag, val, owner, no_hero]`，句柄自动抓寄存器、数值/禁键自动施加、`0 - t_enum_*` 触发同 `tag` 同步 Upsert |
+| 5 | `do_add_pool` | `调用子程序(do_add_pool)` | 统一入池：传参 `a_sys_pool_args = [type, dur, tag, val, owner, limit, no_hero]`，句柄自动抓寄存器、数值/禁键自动施加、`limit >= 1` 触发同 `tag` FIFO 限层淘汰并尾插 |
 | 6 | `do_softlock_target` | `调用子程序(do_softlock_target)` | 通用软锁定目标识别：固定 9 次射线检测，15° 门控内取最近目标；默认空集合回退到距离×夹角正弦，`softlock_args[8] == 真` 时对选出的目标追加 15° 夹角与视线校验，不符合返回 `空` |
 | 10 | `cb_ramattra_overheal` | `调用子程序(cb_ramattra_overheal)` | 拉玛刹超量治疗回调（在资源回收中被条件注释触发） |
 | 20 | `ai_press` | `调用子程序(ai_press)` | 终极 AI 按键执行 |

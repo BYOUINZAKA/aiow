@@ -75,11 +75,14 @@ Workshop 引擎采用 **N+1 协作式调度**：
 
 #### 统一入池 `do_add_pool`（子程序 5）
 
-传参变量 `事件玩家.a_sys_pool_args`（支持单标量 `type` 或数组 `[type, dur, tag, val, owner, no_hero]`）：
-- `type`：`全局.t_enum_*`；传入 `0 - 全局.t_enum_*` 触发 **Upsert**（若 `owner.pool_tag` 已存在同 `tag` 条目，先同步清理旧资源再原地覆写）。
+传参变量 `事件玩家.a_sys_pool_args`（支持单标量 `type` 或数组 `[type, dur, tag, val, owner, limit, no_hero]`）：
+- `type`：`全局.t_enum_*`（统一正枚举，已废除负枚举写法）。
 - `dur`：`>0` 换算为截止时间 `总计消耗时间 + dur`；`<=0 / 空 / 省略` 默认永久 `-1`。
+- `tag`：标签字符串（`空 / 0 / 省略` = 无标签；建议业务标签以 `|...|` 包裹，便于配合 `do_refresh_status_pool` 的子串匹配实现精确或分组批量操作）。
 - `val`：`1~10` 句柄类自动抓取对应引擎寄存器（`最后创建的生命池`、`上一个伤害调整ID` 等）；`11~20` 数值类传标量 `delta`（自动包装为 `数组(owner, delta)`）或 `数组(target, delta)` 并自动执行 `+=`；`21` 禁键类传 `按钮(...)` 并自动递增 `sys_button_list`。
-- `owner` 缺省默认 `事件玩家`；`no_hero` 缺省绑定 `所用英雄(owner)`，传 `真` 时不绑英雄。
+- `owner`：缺省默认 `事件玩家`。
+- `limit`：同 `tag` 层数上限；`<=0 / 空 / 省略` 表示不限层；`>=1` 时若 `owner.pool_tag` 中精确匹配 `tag` 的条数 `>= limit`，先按 FIFO 同步移除最旧条目再尾插新条目（`limit = 1` 即原 Upsert，`limit = N` 取代业务侧 `X = (X+1) % N` 环回拼串）。
+- `no_hero`：缺省绑定 `所用英雄(owner)`，传 `真` 时不绑英雄。
 
 ```ow
 // 1. 永久无标签句柄（单标量入池，自动抓取 最后创建的实体 + 绑定所用英雄）
@@ -88,20 +91,20 @@ Workshop 引擎采用 **N+1 协作式调度**：
 调用子程序(do_add_pool);
 
 // 2. 定时数值状态（自动 +=50 并在 3.0s 后自动 -=50）
-事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 3.0, 自定义字符串("MyBuff"), 50);
+事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 3.0, 自定义字符串("|MyBuff|"), 50);
 调用子程序(do_add_pool);
 
-// 3. 负枚举生命池 Upsert（同 tag 先同步移除旧生命池再覆写新池）
+// 3. 限层生命池（limit=1 单层覆盖 / limit=10 最多叠10层，满层自动 FIFO 淘汰最旧生命池）
 为玩家添加生命池(事件玩家, 护盾, 50, 真, 真);
-事件玩家.a_sys_pool_args = 数组(0 - 全局.t_enum_hp_pool, 6.5, 自定义字符串("Sombra Translocator"));
+事件玩家.a_sys_pool_args = 数组(全局.t_enum_hp_pool, 6.5, 自定义字符串("|DvaArmor|"), 空, 空, 10);
 调用子程序(do_add_pool);
 ```
 
 #### 刷新与删除 `do_refresh_status_pool`（子程序 3）
 
-传参 `[tag, dur, owner]`（支持单标量 `tag` 删除自身条目）：
-- `dur > 0`：将 `owner` 池中所有同 `tag` 条目的 `pool_end` 重置为 `总计消耗时间 + dur`。
-- `dur <= 0 / 空 / 省略`：同步循环查找所有同 `tag` 条目，调用 `remove_default_status` 立即清理资源并从 5 条数组移除。
+传参 `[tag, dur, owner]`（支持单标量 `tag` 删除自身条目；默认使用 `字符串包含` 匹配，`tag` 为 `空` / `0` / `""` 时忽略）：
+- `dur > 0`：将 `owner` 池中所有 `pool_tag` 包含 `tag` 的条目 `pool_end` 重置为 `总计消耗时间 + dur`。
+- `dur <= 0 / 空 / 省略`：无等待倒序遍历 `owner.pool_tag`，对所有包含 `tag` 的条目同步调用 `remove_default_status` 立即清理资源并从 5 条数组移除。
 
 #### 回收机制
 
