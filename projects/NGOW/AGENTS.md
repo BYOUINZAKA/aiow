@@ -48,4 +48,4 @@
 - [`docs/system-framework.md`](docs/system-framework.md)：七大基础设施原理与编码范式
 - [`docs/variable-reference.md`](docs/variable-reference.md)：系统级变量、枚举与子程序契约
 - [`docs/hero-dev-guide.md`](docs/hero-dev-guide.md)：新增英雄接入步骤与常见排障
-- [`docs/game-design-primer.md`](docs/game-design-primer.md)：策划视角机制空间与反例清单
+- [`docs/game-design-primer.md`](docs/game-design-primer.md)：英雄魔改核心准则、策划视角机制空间与反例清单（设计/重做英雄前必读）
