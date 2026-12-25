@@ -1,0 +1,74 @@
+// DAS2.0 真实参考样例：金驭过热阈值约束 + 表情技能（禅雅塔 / 天使 / D.Va）
+// 对照源码：projects/DAS2.0/app.ow（子程序JY + 表情技能）
+
+const playerHeroes = new Map<Player, Hero[]>(() => []);
+const playerVa = new Map<Player, number>(() => 0);
+
+function hasHero(p: Player, h: Hero): boolean {
+  return playerHeroes.get(p).contains(h);
+}
+
+// --- 金驭过热：3 条声明式 @bind（Tier 1/2 为单变量单调阈值，可合成阶梯；Tier 3 为跨变量 latch） ---
+
+@bind((self) => hasHero(self, Hero.Jinyu) && playerVa.get(self) > 60)
+function jinyuOverheatTier1(self: Player) {
+  self.disableAbility(Ability.Secondary);
+}
+
+@bind((self) => hasHero(self, Hero.Jinyu) && playerVa.get(self) > 80)
+function jinyuOverheatTier2(self: Player) {
+  self.disableAbility(Ability.Shift);
+  self.disableAbility(Ability.E);
+}
+
+@bind((self) =>
+  hasHero(self, Hero.Jinyu)
+  && latch(
+    () => playerVa.get(self) > 90 && !self.isReloading,
+    () => playerVa.get(self) <= 90,
+  )
+)
+function jinyuOverheatTier3(self: Player) {
+  self.disableAbility(Ability.Reload);
+}
+
+// --- 表情技能：按英雄独立书写，编译器自动按 self.isEmoting 合并分发并推导最小 Reeval ---
+
+@bind((self) => hasHero(self, Hero.Mercy) && self.isEmoting)
+function mercyEmote(self: Player) {
+  using fx = createEffect({
+    type: Effect.Sparkles,
+    pos: self,
+    radius: 1.0,
+    color: Color.White,
+  });
+  using _ = onExit(() => self.cancelPrimaryAction());
+}
+
+@bind((self) => hasHero(self, Hero.Zenyatta) && self.isEmoting)
+function zenyattaEmote(self: Player) {
+  using hot = healOverTime({ target: self, rate: 400 });
+  using fx = createEffect({
+    type: Effect.GoodAura,
+    pos: self,
+    radius: 0.8,
+    color: Color.White,
+  });
+  using _ = onExit(() => self.cancelPrimaryAction());
+}
+
+// 块内无 using/finally 且中止事件对齐前提：编译器可安全降级为原生 `等待(1.0, 当为"假"时中止)`
+@on(
+  rising((self) => self.isEmoting),
+  {
+    when: (self) => hasHero(self, Hero.DVa) && self.isInAltForm && self.ultCharge < 100,
+    mode: "drop",
+  },
+)
+async function dvaEmote(self: Player): Task<void> {
+  await abortWhen(falling(() => self.isEmoting), async () => {
+    smallMessage(self, "呼叫岱玹");
+    await delay(1.0);
+    self.ultCharge = 100;
+  });
+}

@@ -1,0 +1,70 @@
+// NGOW 真实参考样例：安燃 - 被动:燃尽了（纯标准 TS 子集 + 顶层注解）
+// 对照源码：projects/NGOW/app.ow (L11917–11971)
+//
+// 关键点：
+// - 用标准 Map<Player, AnranState> 表达每名玩家的业务状态（无 @player 注解）；
+// - 复用条件就是普通 function isAnran(p: Player): boolean；
+// - 定时/换英雄/上限淘汰由项目公共模块 pool_module 提供，业务侧显式 void 忽略 Task 返回值。
+
+import { addTimedHealthPool } from "./pool_module";
+
+interface AnranState {
+  heat: Countdown;
+  dmgAcc: number;
+}
+
+const anranState = new Map<Player, AnranState>(() => ({
+  heat: Countdown.zero(),
+  dmgAcc: 0,
+}));
+
+function isAnran(p: Player): boolean {
+  return p.baseHero === Hero.Anran;
+}
+
+function lifestealRate(heat: number): number {
+  return heat > 0 ? 0.08 * (heat + 1) : 0.10;
+}
+
+// anyOf 同帧去重：终极技能与 Shift/E 同帧触发时仅触发一次，优先加 6.0 秒
+@on(
+  anyOf(
+    rising((self) => self.isUsing(Ability.Ultimate)),
+    rising((self) => self.isUsing(Ability.Shift)),
+    rising((self) => self.isUsing(Ability.E)),
+  ),
+  { when: (self) => isAnran(self) },
+)
+function onAnranSkill(self: Player) {
+  const bonus = self.isUsing(Ability.Ultimate) ? 6.0 : 2.5;
+  anranState.get(self).heat.add(bonus);
+}
+
+// 若需兼容非事件来源伤害（如原生 AllDamageDealt），可改用 std/time 的增量阈值原语
+@on(dealtDamage, { when: (self) => isAnran(self) })
+function onAnranDamage(self: Player, e: DamageEvent) {
+  const st = anranState.get(self);
+  st.dmgAcc += e.amount * lifestealRate(st.heat.remaining());
+  if (st.dmgAcc < 5.0) return;
+
+  const gain = st.dmgAcc;
+  st.dmgAcc = 0;
+
+  if (self.hpRatio >= 1.0) {
+    void addTimedHealthPool({
+      target: self,
+      max: gain * 0.75,
+      duration: 6.0,
+      tag: "AnranBurnout",
+      maxInstances: 10,
+    });
+  } else {
+    self.heal({ amount: gain, healer: self });
+  }
+}
+
+@test
+function testAnranLifesteal() {
+  assertEq(lifestealRate(0), 0.10);
+  assertEq(lifestealRate(4), 0.40);
+}

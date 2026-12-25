@@ -1,0 +1,57 @@
+// 编译期原语与自动推导综合样例：@comptime、世界单例 @bind(() => true)、自动 Reeval、Map 状态、@test
+
+const MAX_LAYERS = 10;
+
+@comptime
+function buildDecayTable(n: number): number[] {
+  const out: number[] = [];
+  for (const i of range(0, n)) {
+    out.push(Math.round(100 * (0.85 ** i)));
+  }
+  return out;
+}
+
+const DECAY_TABLE = buildDecayTable(MAX_LAYERS);
+comptimeAssert(DECAY_TABLE.length === MAX_LAYERS, "衰减表长度必须等于 MAX_LAYERS");
+
+// 标准 TS interface：底层物理存储（标量 / Vec3 / 数组）由编译器自动决策
+interface PoolEntry {
+  amount: number;
+  decay: number;
+  limit: number;
+}
+
+const shieldPool = new Map<Player, PoolEntry>(() => ({
+  amount: 0,
+  decay: 0.3,
+  limit: 75,
+}));
+
+// 无 self 参数 → 确定为 World（全局）单例域，整个对局仅创建 1 份 HUD；
+// 未显式指定 reeval → 编译器自动根据模板插值 `${serverLoad()}` 推导最小掩码
+@cfg(profile === "debug")
+@bind(() => true)
+function debugLoadHud() {
+  using hud = createHud({
+    visibleTo: allPlayers(),
+    header: `Server Load: ${serverLoad()}%`,
+    location: HudLoc.Left,
+  });
+}
+
+// 玩家事件显式接 (self, e)；无 await 自动同步
+@on(dealtDamage)
+function applyShieldCap(self: Player, e: DamageEvent) {
+  const st = shieldPool.get(self);
+  st.amount = Math.min(st.amount + e.amount * 0.25, st.limit);
+}
+
+function previewCap(cur: number, dmg: number, limit: number): number {
+  return Math.min(cur + dmg * 0.25, limit);
+}
+
+@test
+function testShieldCap() {
+  assertEq(previewCap(50, 200, 75), 75);
+  assertEq(previewCap(10, 40, 75), 20);
+}

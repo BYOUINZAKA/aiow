@@ -1,0 +1,75 @@
+// 项目公共定时生命池模块（纯 OWX 协程实现；跨项目通用后可升格为 std/pool）
+// 原则：
+// - 原生 addHealthPool / removeHealthPool 仅作 1:1 最薄封装；
+// - 用普通 async function + Task<void> + never + using onExit 实现零轮询、防重入生命周期管理；
+// - 用标准 Map<Player, ...> 组织状态，零 @player / 零 timer(0.1) 扫表 / 零 @unsafeNoYield。
+
+interface TrackedPool {
+  key: number;
+  tag: string;
+  task: Task<void>;
+}
+
+let nextPoolKey = 1;
+
+@resetOn("match")
+const trackedPools = new Map<Player, TrackedPool[]>(() => []);
+
+async function managePool(
+  owner: Player,
+  key: number,
+  poolId: PoolId,
+  duration: number | null,
+  bindToHero: boolean,
+): Task<void> {
+  // 无论到期、换英雄、上限淘汰还是外部 task.cancel()，均保证且仅执行一次
+  using _ = onExit(() => {
+    trackedPools.get(owner).removeWhere(e => e.key === key);
+    removeHealthPool(poolId);
+  });
+
+  const originHero = owner.activeHero;
+  const onExpire = duration !== null && duration > 0 ? delay(duration) : never;
+  const onHeroSwap = bindToHero ? rising(() => owner.activeHero !== originHero) : never;
+  await anyOf(onExpire, onHeroSwap);
+}
+
+export function addTimedHealthPool(opts: {
+  target: Player;
+  type?: PoolType;
+  max: number;
+  duration?: number;
+  tag?: string;
+  maxInstances?: number; // 设为 1 即等同旧版 Upsert（替换同 tag 旧池）
+  bindToHero?: boolean;  // 默认 true：切英雄或回声复制切换时自动回收
+  recoverable?: boolean;
+}): Task<void> {
+  const owner = opts.target;
+  const tag = opts.tag ?? "";
+  const maxInstances = opts.maxInstances ?? 0;
+
+  if (tag !== "" && maxInstances > 0) {
+    const matching = trackedPools.get(owner).filter(e => e.tag === tag);
+    const oldest = matching.first();
+    if (matching.length >= maxInstances && oldest !== null) {
+      oldest.task.cancel(); // 立刻触发旧协程的 onExit：移除生命池并从表中摘除自身
+    }
+  }
+
+  const poolId = owner.addHealthPool({
+    type: opts.type ?? PoolType.Health,
+    max: opts.max,
+    recoverable: opts.recoverable ?? false,
+  });
+
+  const duration = opts.duration ?? null;
+  const bindToHero = opts.bindToHero ?? true;
+  const key = nextPoolKey;
+  nextPoolKey += 1;
+
+  // 即使 duration 为空且不绑英雄，也由 managePool(await anyOf(never, never)) 统一托管 poolId，
+  // 确保任何路径下均无句柄泄漏，且仍支持 maxInstances 淘汰或外部 task.cancel() 回收。
+  const task = managePool(owner, key, poolId, duration, bindToHero);
+  trackedPools.get(owner).push({ key, tag, task });
+  return task;
+}
