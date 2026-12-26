@@ -1,0 +1,17 @@
+diff --git a/projects/NGOW/app.ow b/projects/NGOW/app.ow
+index b82e6a8..22893c1 100644
+--- a/projects/NGOW/app.ow
++++ b/projects/NGOW/app.ow
+@@ -4150,9 +4150,9 @@
+ 		End;
+ 		// 盾击命中：非大招且非免控目标定身0.75s，并为8.5m存活友方回满3层多层护甲(3×15=45)
+ 		If(正在使用辅助武器(攻击方));
+-			If(!正在使用终极技能(攻击方) && 被攻击方.a_sys_user_status[全局.t_enum_status_immunity] <= 0);
+-				设置状态(被攻击方, 攻击方, 定身, 0.75);
+-			End;
++			// If(!正在使用终极技能(攻击方) && 被攻击方.a_sys_user_status[全局.t_enum_status_immunity] <= 0);
++			// 	设置状态(被攻击方, 攻击方, 定身, 0.75);
++			// End;
+ 			已过滤的数组(范围内玩家(眼睛位置(攻击方), 8.5, 所在队伍(攻击方), 表面及敌方屏障), 存活(当前数组元素)).sys_softirq[17] += 3;
+ 		End;
+ 	}
