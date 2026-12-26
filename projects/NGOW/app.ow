@@ -1823,8 +1823,15 @@
 
 			If(全局.tug_state <= 1);
 				全局.tug_diff = 全局.tug_pool1 - 全局.tug_pool2;
-				// 争夺滞回：双池>=1.2 且 |池差|<=0.9(进入)/1.4(保持)
-				全局.tug_state = 全局.tug_pool1 >= 1.2 && 全局.tug_pool2 >= 1.2 && 绝对值(全局.tug_diff) <= (全局.tug_state == 1 ? 1.4 : 0.9) ? 1 : 0;
+				// 争夺滞回：双池>=1.2 且 |池差|<=0.9(进入)/1.4(保持)；状态 0↔1 跳变时打边沿日志 T
+				If((全局.tug_pool1 >= 1.2 && 全局.tug_pool2 >= 1.2 && 绝对值(全局.tug_diff) <= (全局.tug_state == 1 ? 1.4 : 0.9)) != (全局.tug_state == 1));
+					全局.tug_state = 1 - 全局.tug_state;
+					If(全局.sys_rec);
+						启用查看器录制;
+						记入查看器(自定义字符串("[NGOW] T|{0}|{1}|{2}", 全局.tug_state, 全局.tug_pool1, 全局.tug_pool2));
+						禁用查看器录制;
+					End;
+				End;
 
 				// 加时保持：劣势方推进或争夺中平分推进方向时续到10s
 				If(比赛时间 < 10.0 && (全局.tug_score1 - 全局.tug_score2) * 全局.tug_diff <= (全局.tug_state == 1 ? 0 : -0.001));

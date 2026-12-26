@@ -2,7 +2,7 @@
 """NGOW 对局查看器日志解析器。
 
 同时兼容：
-- 新版事件流格式（[NGOW] B / F / C / U / K / M / P / H / S / S2）
+- 新版事件流格式（[NGOW] B / F / T / C / U / K / M / P / H / S / S2）
 - 过渡期快照格式（[NGOW] F / N / M / P / H / S / S2）
 - 旧版键值格式（[NGOW] MATCH / FLOW / PLAYER / HERO / STAT / STAT2）
 """
@@ -218,7 +218,20 @@ def parse_log(text: str) -> dict[str, Any]:
                 })
             continue
 
-        # --- 实时事件流（C 大招充能满 / U 开大 / K 击杀）---
+        # --- 实时事件流（T 争夺状态跳变 / C 大招充能满 / U 开大 / K 击杀）---
+        if tag == "T" and len(parts) >= 3:
+            ev = {
+                "type": "tug",
+                "state": _int(parts[0]),
+                "pool1": round(_num(parts[1]), 2),
+                "pool2": round(_num(parts[2]), 2),
+            }
+            if ts_str is not None:
+                ev["ts"] = ts_str
+                ev["_ts_sec"] = ts_sec
+            raw_events.append(ev)
+            continue
+
         if tag in ("C", "U") and len(parts) >= 2:
             ev: dict[str, Any] = {
                 "type": "ult_charged" if tag == "C" else "ult",
@@ -464,6 +477,7 @@ def parse_log(text: str) -> dict[str, Any]:
         env_deaths = sum(1 for e in events if e["type"] == "kill" and e.get("env"))
         ults = sum(1 for e in events if e["type"] == "ult")
         ult_charged = sum(1 for e in events if e["type"] == "ult_charged")
+        tug_edges = sum(1 for e in events if e["type"] == "tug")
         match["events"] = events
         summary_ev: dict[str, Any] = {
             "total": len(events),
@@ -475,6 +489,8 @@ def parse_log(text: str) -> dict[str, Any]:
             summary_ev["env_deaths"] = env_deaths
         if ult_charged:
             summary_ev["ult_charged"] = ult_charged
+        if tug_edges:
+            summary_ev["tug_edges"] = tug_edges
         match["events_summary"] = summary_ev
 
     if match["flow"]:
@@ -528,7 +544,8 @@ def format_summary(match: dict[str, Any]) -> str:
             )
         env_note = f" (含{'，'.join(note_parts)})" if note_parts else ""
         chg_note = f" | 充能满 {es['ult_charged']}" if es.get("ult_charged") else ""
-        lines.append(f"事件流: 共 {es['total']} 条 | 击杀 {es['kills']}{env_note} | 开大 {es['ults']}{chg_note}")
+        tug_note = f" | 争夺跳变 {es['tug_edges']}" if es.get("tug_edges") else ""
+        lines.append(f"事件流: 共 {es['total']} 条 | 击杀 {es['kills']}{env_note} | 开大 {es['ults']}{chg_note}{tug_note}")
     lines.append("")
     for team in (1, 2):
         lines.append(f"=== 队伍 {team} ===")
