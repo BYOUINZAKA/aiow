@@ -4178,6 +4178,9 @@
 
 			事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 1.00, 自定义字符串("|Brigitte Rally Speed|"), 数组(从数组中移除(事件玩家.buligita_players, 事件玩家), 15));
 			调用子程序(do_add_pool);
+			开始助攻(事件玩家, 事件玩家.buligita_players, 无);
+			事件玩家.a_sys_pool_args = 数组(全局.t_enum_assists, 1.5, 自定义字符串("|BrigitteQAssist|"), 空, 空, 1);
+			调用子程序(do_add_pool);
 			等待直到(!正在使用终极技能(事件玩家), 1.00);
 		End;
 		事件玩家.a_sys_pool_args = 自定义字符串("|Brigitte Rally|");
@@ -4891,6 +4894,11 @@
 		事件玩家.sombra_vars[3] = 总计消耗时间 + 6.0;
 		While(存活(事件玩家) && 总计消耗时间 < 事件玩家.sombra_vars[3]);
 			事件玩家.sombra_vars[2] = 已过滤的数组(范围内玩家(眼睛位置(事件玩家), 6.0, 所在队伍(事件玩家), 表面), 当前数组元素 != 事件玩家 && 存活(当前数组元素));
+			If(数量(事件玩家.sombra_vars[2]) > 0);
+				开始助攻(事件玩家, 事件玩家.sombra_vars[2], 无);
+				事件玩家.a_sys_pool_args = 数组(全局.t_enum_assists, 1.0, 自定义字符串("|Sombra Translocator Assist|"), 空, 空, 1);
+				调用子程序(do_add_pool);
+			End;
 			事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 0.5, 自定义字符串("|Sombra Translocator Speed|"), 数组(事件玩家.sombra_vars[2], 35));
 			调用子程序(do_add_pool);
 			等待直到(!数组包含(事件玩家.pool_tag, 自定义字符串("|Sombra Translocator Speed|")), 1.0);
@@ -10322,6 +10330,9 @@
 
 			事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 0.5, 自定义字符串("|Mauga Cardiac Overdrive|"), 数组(事件玩家.mauga_s_players, 25));
 			调用子程序(do_add_pool);
+			开始助攻(事件玩家, 事件玩家.mauga_s_players, 无);
+			事件玩家.a_sys_pool_args = 数组(全局.t_enum_assists, 1.0, 自定义字符串("|MaugaEAssist|"), 空, 空, 1);
+			调用子程序(do_add_pool);
 
 			等待直到(!数组包含(事件玩家.pool_tag, 自定义字符串("|Mauga Cardiac Overdrive|")), 0.5);
 		End;
@@ -10676,6 +10687,14 @@
 		// 每跳治疗都刷新全部加速层（对刚添加的层等于无操作，无害）
 		事件玩家.a_sys_pool_args = 数组(自定义字符串("|Moira Haste|"), 3.0);
 		调用子程序(do_refresh_status_pool);
+		If(!数组包含(事件玩家.pool_tag, 自定义字符串("|Moira Haste Assist|")));
+			开始助攻(治疗者, 事件玩家, 无);
+			事件玩家.a_sys_pool_args = 数组(全局.t_enum_assists, 3.0, 自定义字符串("|Moira Haste Assist|"));
+			调用子程序(do_add_pool);
+		Else;
+			事件玩家.a_sys_pool_args = 数组(自定义字符串("|Moira Haste Assist|"), 3.0);
+			调用子程序(do_refresh_status_pool);
+		End;
 		等待(0.025, 无视条件);
 	}
 }
@@ -11288,6 +11307,9 @@
 		调用子程序(do_add_pool);
 		创建效果(事件玩家.juno_count[0] >= 5 ? 所有玩家(所有队伍) : 空, “天使”伤害强化效果, 所在队伍(事件玩家), 事件玩家, 0, 可见，位置和半径);
 		事件玩家.a_sys_pool_args = 数组(全局.t_enum_effect, 0, 自定义字符串("|Juno Inc|"));
+		调用子程序(do_add_pool);
+		开始助攻(选择英雄的玩家(英雄(朱诺), 所在队伍(事件玩家)), 事件玩家, 无);
+		事件玩家.a_sys_pool_args = 数组(全局.t_enum_assists, 0, 自定义字符串("|Juno Inc|"));
 		调用子程序(do_add_pool);
 	}
 }
@@ -12324,6 +12346,9 @@
 				开始按下按钮(事件玩家.a_sys_robots, 按钮(技能2));
 				等待(0.25, 无视条件);
 				停止按下按钮(事件玩家.a_sys_robots, 按钮(技能2));
+				开始助攻(事件玩家, 事件玩家.jetpack_cat_args[3], 无);
+				事件玩家.a_sys_pool_args = 数组(全局.t_enum_assists, 3.0, 自定义字符串("|JCatEAssist|"), 空, 空, 1);
+				调用子程序(do_add_pool);
 			End;
 
 			开始伤害调整(所有玩家(对方队伍(所在队伍(事件玩家))), 数组(事件玩家, 事件玩家.jetpack_cat_args[3]), 125, 无);
