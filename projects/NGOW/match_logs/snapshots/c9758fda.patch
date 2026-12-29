@@ -1,0 +1,105 @@
+diff --git a/projects/NGOW/app.ow b/projects/NGOW/app.ow
+index 1554044..3907df4 100644
+--- a/projects/NGOW/app.ow
++++ b/projects/NGOW/app.ow
+@@ -5867,15 +5867,15 @@
+ 				If(事件玩家.sigma_battery_pos[3] != 空);
+ 					事件玩家.sigma_battery_pos[3].sys_softirq[15] = 真;
+ 
+-					创建光束效果(所有玩家(所有队伍), 有益光束, 首个(事件玩家.sigma_battery_pos[2]), 所选位置(事件玩家.sigma_battery_pos[3]) + 上, 所在队伍(事件玩家), 可见，位置和半径);
++					创建光束效果(所有玩家(所有队伍), 有益光束, 单次赋值(首个(事件玩家.sigma_battery_pos[2])), 所选位置(单次赋值(事件玩家.sigma_battery_pos[3])) + 上, 所在队伍(事件玩家), 可见，位置和半径);
+ 					事件玩家.a_sys_pool_args = 数组(全局.t_enum_effect, 0.2);
+ 					调用子程序(do_add_pool);
+ 
+-					创建效果(所有玩家(所有队伍), “破坏球”感应护盾目标效果, 所在队伍(事件玩家), 事件玩家.sigma_battery_pos[3], 0, 可见，位置和半径);
++					创建效果(所有玩家(所有队伍), “破坏球”感应护盾目标效果, 所在队伍(事件玩家), 事件玩家.sigma_battery_pos[3], 0, 无);
+ 					事件玩家.a_sys_pool_args = 数组(全局.t_enum_effect, 0.2);
+ 					调用子程序(do_add_pool);
+ 				End;
+-				事件玩家.sigma_battery_pos[2] = 数组片段(事件玩家.sigma_battery_pos[2], 1, 2);
++				事件玩家.sigma_battery_pos[2] = 数组分割(事件玩家.sigma_battery_pos[2], 1, 2);
+ 				If(数量(事件玩家.sigma_battery_pos[2]) > 0);
+ 					// 错开0.15s让前一个队友的sigma_has_barrier生效，避免双发生器重复锁定同一满血目标
+ 					等待(0.15, 当为“假”时中止);
+@@ -6022,16 +6022,16 @@
+ 		// 复用自动炮台：支持Q炮塔与S（动能俘获）同时独立开火，单份索敌+单份创建弹道遍历所有活跃炮口
+ 		等待(数组包含(事件玩家.pool_tag, 自定义字符串("|Sigma Q center|")) ? 0.67 : 0.15, 当为“假”时中止);
+ 		While(真);
+-			事件玩家.sigma_battery_pos[1] = 已过滤的数组(
+-				数组(
+-					(事件玩家.sigma_battery_pos[0] != 0 && 数组包含(事件玩家.pool_tag, 自定义字符串("|Sigma Q center|"))) ? 事件玩家.sigma_battery_pos[0] : 空,
+-					正在使用技能 1(事件玩家) ? (眼睛位置(事件玩家) + 上 * 0.5) : 空
+-				),
+-				当前数组元素 != 空
+-			);
+ 			事件玩家.sigma_battery_pos[4] = 0;
+ 			事件玩家.sigma_battery_pos[5] = 0;
+ 			While(事件玩家.sigma_battery_pos[4] < 2);
++				事件玩家.sigma_battery_pos[1] = 已过滤的数组(
++					数组(
++						(事件玩家.sigma_battery_pos[0] != 0 && 数组包含(事件玩家.pool_tag, 自定义字符串("|Sigma Q center|"))) ? 事件玩家.sigma_battery_pos[0] : 空,
++						(存活(事件玩家) && 正在使用技能 1(事件玩家)) ? (眼睛位置(事件玩家) + 上 * 0.5) : 空
++					),
++					当前数组元素 != 空
++				);
+ 				事件玩家.sigma_battery_pos[6] = 0;
+ 				While(事件玩家.sigma_battery_pos[6] < 数量(事件玩家.sigma_battery_pos[1]));
+ 					事件玩家.sigma_battery_target = 已排序的数组(范围内玩家(事件玩家.sigma_battery_pos[1][事件玩家.sigma_battery_pos[6]], 25, 对方队伍(所在队伍(事件玩家)), 表面), 存活(当前数组元素) && !具有状态(当前数组元素, 无敌) && !具有状态(
+@@ -6552,7 +6552,7 @@
+ 			事件玩家.cassidy_distance[5] += 1;
+ 			事件玩家.cassidy_distance[6] = 已过滤的数组(
+ 				视角中的玩家(事件玩家, 对方队伍(所在队伍(事件玩家)), 105),
+-				存活(当前数组元素) && 在视线内(眼睛位置(事件玩家), 眼睛位置(当前数组元素), 表面)
++				存活(当前数组元素) && 在视线内(眼睛位置(事件玩家), 眼睛位置(当前数组元素), 屏障不会阻挡视线)
+ 			);
+ 			事件玩家.cassidy_distance[4] = 映射的数组(
+ 				所有玩家(对方队伍(所在队伍(事件玩家))),
+@@ -6560,7 +6560,7 @@
+ 			);
+ 			If(事件玩家.cassidy_distance[5] % 5 == 0 && 数量(事件玩家.cassidy_distance[6]) > 0);
+ 				为玩家添加生命池(事件玩家, 生命值, 10 * 数量(事件玩家.cassidy_distance[6]), 假, 假);
+-				事件玩家.a_sys_pool_args = 数组(全局.t_enum_hp_pool, 3);
++				事件玩家.a_sys_pool_args = 数组(全局.t_enum_hp_pool, 3, 自定义字符串("|CassidyQ|"), 空, 空, 5);
+ 				调用子程序(do_add_pool);
+ 			End;
+ 		End;
+@@ -8361,7 +8361,7 @@
+ 		// 25m纯视线射线 + 法线区分地面/墙面或悬空（非地面沿法线退0.7m再向下15m找地）
+ 		事件玩家.symmetra_demage[6] = 射线命中位置(眼睛位置(事件玩家), 眼睛位置(事件玩家) + 面朝方向(事件玩家) * 25, 空, 空, 假);
+ 		事件玩家.symmetra_demage[7] = 射线命中法线(眼睛位置(事件玩家), 眼睛位置(事件玩家) + 面朝方向(事件玩家) * 25, 空, 空, 假);
+-		If(Y分量(事件玩家.symmetra_demage[7]) <= 0.7);
++		If(Y方向分量(事件玩家.symmetra_demage[7]) <= 0.7);
+ 			事件玩家.symmetra_demage[6] = 射线命中位置(
+ 				事件玩家.symmetra_demage[6] + 事件玩家.symmetra_demage[7] * 0.7,
+ 				事件玩家.symmetra_demage[6] + 事件玩家.symmetra_demage[7] * 0.7 + 下 * 15,
+@@ -8395,11 +8395,11 @@
+ 
+ 		// 双端队伍色圆环特效标识8m增益范围（独立标签，门消失时只清圆环不强清队友残余Buff）
+ 		创建效果(所有玩家(所有队伍), 环, 所在队伍(事件玩家), 事件玩家.symmetra_demage[4], 8.0, 无);
+-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_effect, 6.0, 自定义字符串("|SymmetraE|Ring|"));
++		事件玩家.a_sys_pool_args = 数组(全局.t_enum_effect, 10.0, 自定义字符串("|SymmetraE|Ring|"));
+ 		调用子程序(do_add_pool);
+ 
+ 		创建效果(所有玩家(所有队伍), 环, 所在队伍(事件玩家), 事件玩家.symmetra_demage[6], 8.0, 无);
+-		事件玩家.a_sys_pool_args = 数组(全局.t_enum_effect, 6.0, 自定义字符串("|SymmetraE|Ring|"));
++		事件玩家.a_sys_pool_args = 数组(全局.t_enum_effect, 10.0, 自定义字符串("|SymmetraE|Ring|"));
+ 		调用子程序(do_add_pool);
+ 
+ 		// 【调参】传送门双端8m持续光环（最长6s，门碎停刷）：移速+50%、对物攻击+25%、持续治疗30 HPS（0.5s对齐tick免入池）
+@@ -8410,13 +8410,13 @@
+ 			);
+ 			If(数量(事件玩家.symmetra_demage[5]) > 0);
+ 				开始助攻(事件玩家, 事件玩家.symmetra_demage[5], 无);
+-				事件玩家.a_sys_pool_args = 数组(全局.t_enum_assists, 1.0, 自定义字符串("|SymmetraEBuff|Assist|"), 空, 空, 1);
++				事件玩家.a_sys_pool_args = 数组(全局.t_enum_assists, 1.5, 自定义字符串("|SymmetraEBuff|Assist|"), 空, 空, 1);
+ 				调用子程序(do_add_pool);
+ 
+-				事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 1.0, 自定义字符串("|SymmetraEBuff|Spd|"), 数组(事件玩家.symmetra_demage[5], 50), 空, 1);
++				事件玩家.a_sys_pool_args = 数组(全局.t_enum_speed, 1.5, 自定义字符串("|SymmetraEBuff|Spd|"), 数组(事件玩家.symmetra_demage[5], 50), 空, 1);
+ 				调用子程序(do_add_pool);
+ 
+-				事件玩家.a_sys_pool_args = 数组(全局.t_enum_object_damage, 1.0, 自定义字符串("|SymmetraEBuff|Obj|"), 数组(事件玩家.symmetra_demage[5], 25), 空, 1);
++				事件玩家.a_sys_pool_args = 数组(全局.t_enum_object_damage, 1.5, 自定义字符串("|SymmetraEBuff|Obj|"), 数组(事件玩家.symmetra_demage[5], 25), 空, 1);
+ 				调用子程序(do_add_pool);
+ 
+ 				开始持续治疗(事件玩家.symmetra_demage[5], 事件玩家, 0.5, 30);
