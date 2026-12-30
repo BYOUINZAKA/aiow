@@ -288,6 +288,7 @@
 	10: cb_ramattra_overheal
 	11: do_genji_fan
 	12: do_jcat_find_ally
+	13: do_sigma_fire
 	20: ai_press
 }
 
@@ -5996,6 +5997,30 @@
 	}
 }
 
+规则("西格玛-炮塔单发-子程序")
+{
+	事件
+	{
+		子程序;
+		do_sigma_fire;
+	}
+
+	动作
+	{
+		// 0等待原子单发：sigma_battery_pos[1]=炮口坐标, [4]=通道(0=Q全向, 1=S前方45°半角), [6]=是否复用同波锁敌目标; [5]=是否成功发射
+		事件玩家.sigma_battery_pos[5] = 假;
+		If(!事件玩家.sigma_battery_pos[6]);
+			事件玩家.sigma_battery_target[事件玩家.sigma_battery_pos[4]] = 已排序的数组(已过滤的数组(范围内玩家(事件玩家.sigma_battery_pos[1], 24, 对方队伍(所在队伍(事件玩家)), 表面), 存活(当前数组元素) && !具有状态(当前数组元素, 无敌) && !具有状态(
+				当前数组元素, 相移) && (事件玩家.sigma_battery_pos[4] == 0 || 在视野内(事件玩家, 当前数组元素, 45))), 标准化生命值(当前数组元素) - (正在空中(当前数组元素) && !正在跳跃(当前数组元素) ? (标准化生命值(当前数组元素) >= 0.500 ? 1 : -1) : 0))[0];
+		End;
+		If(事件玩家.sigma_battery_target[事件玩家.sigma_battery_pos[4]] != 空 && 存活(事件玩家.sigma_battery_target[事件玩家.sigma_battery_pos[4]]));
+			创建弹道(西格玛超能之球, 事件玩家, 事件玩家.sigma_battery_pos[1], 方向(事件玩家.sigma_battery_pos[1], 所选位置(事件玩家.sigma_battery_target[事件玩家.sigma_battery_pos[4]]) + 上 * 随机实数(0.5, 1.0)), 至地图, 伤害, 对方队伍(所在队伍(事件玩家)),
+				60, 0.333, 2.9, 有害爆炸, 爆炸声音, 0, 50, 0.42, 0, 2, 0);
+			事件玩家.sigma_battery_pos[5] = 真;
+		End;
+	}
+}
+
 规则("西格玛-Q-炮塔攻击")
 {
 	事件
@@ -6007,43 +6032,67 @@
 
 	条件
 	{
-		((事件玩家.sigma_battery_pos[0] != 0 && 数组包含(事件玩家.pool_tag, 自定义字符串("|Sigma Q center|"))) || 正在使用技能 1(事件玩家)) == 真;
+		事件玩家.sigma_battery_pos[0] != 0;
+		数组包含(事件玩家.pool_tag, 自定义字符串("|Sigma Q center|")) == 真;
 	}
 
 	动作
 	{
-		// 复用自动炮台：支持Q炮塔与S（动能俘获）同时独立开火，单份索敌+单份创建弹道遍历所有活跃炮口
-		等待(数组包含(事件玩家.pool_tag, 自定义字符串("|Sigma Q center|")) ? 0.67 : 0.15, 当为“假”时中止);
+		// Q炮塔：全向索敌，两球间隔0.20s且锁定同一目标，轮间冷却0.55s（总周期0.75s，为左键一半）
+		等待(0.67, 当为“假”时中止);
 		While(真);
+			事件玩家.sigma_battery_pos[1] = 事件玩家.sigma_battery_pos[0];
 			事件玩家.sigma_battery_pos[4] = 0;
-			事件玩家.sigma_battery_pos[5] = 0;
-			While(事件玩家.sigma_battery_pos[4] < 2);
-				事件玩家.sigma_battery_pos[1] = 已过滤的数组(
-					数组(
-						(事件玩家.sigma_battery_pos[0] != 0 && 数组包含(事件玩家.pool_tag, 自定义字符串("|Sigma Q center|"))) ? 事件玩家.sigma_battery_pos[0] : 空,
-						(存活(事件玩家) && 正在使用技能 1(事件玩家)) ? (眼睛位置(事件玩家) + 上 * 0.5) : 空
-					),
-					当前数组元素 != 空
-				);
-				事件玩家.sigma_battery_pos[6] = 0;
-				While(事件玩家.sigma_battery_pos[6] < 数量(事件玩家.sigma_battery_pos[1]));
-					事件玩家.sigma_battery_target = 已排序的数组(范围内玩家(事件玩家.sigma_battery_pos[1][事件玩家.sigma_battery_pos[6]], 25, 对方队伍(所在队伍(事件玩家)), 表面), 存活(当前数组元素) && !具有状态(当前数组元素, 无敌) && !具有状态(
-						当前数组元素, 相移) ? 标准化生命值(当前数组元素) - (正在空中(当前数组元素) && !正在跳跃(当前数组元素) ? (标准化生命值(当前数组元素) >= 0.500 ? 1 : -1) : 0) : 9999)[0];
-					If(事件玩家.sigma_battery_target != 空 && 存活(事件玩家.sigma_battery_target));
-						创建弹道(西格玛超能之球, 事件玩家, 事件玩家.sigma_battery_pos[1][事件玩家.sigma_battery_pos[6]], 方向(事件玩家.sigma_battery_pos[1][事件玩家.sigma_battery_pos[6]], 所选位置(事件玩家.sigma_battery_target) + 上 * 随机实数(0.5, 1.0)), 至地图, 伤害, 对方队伍(所在队伍(事件玩家)),
-							60, 0.534, 3, 有害爆炸, 爆炸声音, 0, 48, 0.4583, 0, 2, 0);
-						事件玩家.sigma_battery_pos[5] = 1;
-					End;
-					事件玩家.sigma_battery_pos[6] += 1;
-				End;
-				If(事件玩家.sigma_battery_pos[5] && 事件玩家.sigma_battery_pos[4] == 0);
-					等待(0.20, 无视条件);
-					事件玩家.sigma_battery_pos[4] = 1;
-				Else;
-					事件玩家.sigma_battery_pos[4] = 2;
-				End;
+			事件玩家.sigma_battery_pos[6] = 假;
+			调用子程序(do_sigma_fire);
+			If(事件玩家.sigma_battery_pos[5]);
+				等待(0.20, 当为“假”时中止);
+				事件玩家.sigma_battery_pos[1] = 事件玩家.sigma_battery_pos[0];
+				事件玩家.sigma_battery_pos[4] = 0;
+				事件玩家.sigma_battery_pos[6] = 真;
+				调用子程序(do_sigma_fire);
+				等待(0.55, 当为“假”时中止);
+			Else;
+				等待(0.050, 当为“假”时中止);
 			End;
-			等待(事件玩家.sigma_battery_pos[5] ? 0.67 : 0.050, 当为“假”时中止);
+		End;
+	}
+}
+
+规则("西格玛-S-炮塔攻击")
+{
+	事件
+	{
+		持续 - 每名玩家;
+		双方;
+		西格玛;
+	}
+
+	条件
+	{
+		存活(事件玩家) == 真;
+		正在使用技能 1(事件玩家) == 真;
+	}
+
+	动作
+	{
+		// S（动能俘获）炮塔：仅锁前方45°半角内目标，两球间隔0.20s且打同一目标，轮间冷却1.30s（总周期1.50s，对齐官方左键）
+		等待(0.15, 当为“假”时中止);
+		While(真);
+			事件玩家.sigma_battery_pos[1] = 眼睛位置(事件玩家) + 上 * 0.5;
+			事件玩家.sigma_battery_pos[4] = 1;
+			事件玩家.sigma_battery_pos[6] = 假;
+			调用子程序(do_sigma_fire);
+			If(事件玩家.sigma_battery_pos[5]);
+				等待(0.20, 当为“假”时中止);
+				事件玩家.sigma_battery_pos[1] = 眼睛位置(事件玩家) + 上 * 0.5;
+				事件玩家.sigma_battery_pos[4] = 1;
+				事件玩家.sigma_battery_pos[6] = 真;
+				调用子程序(do_sigma_fire);
+				等待(1.30, 当为“假”时中止);
+			Else;
+				等待(0.050, 当为“假”时中止);
+			End;
 		End;
 	}
 }
