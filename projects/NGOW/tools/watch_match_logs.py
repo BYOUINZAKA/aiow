@@ -132,7 +132,7 @@ def load_existing_digests() -> set[str]:
 def _run_git(args: list[str]) -> str:
     try:
         res = subprocess.run(
-            ["git", *args],
+            ["git", "--no-optional-locks", *args],
             cwd=REPO_ROOT,
             capture_output=True,
             text=True,
@@ -181,7 +181,7 @@ def next_log_stem(map_name: str | None, now: datetime) -> str:
 
 def archive_match(
     raw_text: str,
-    build_info: dict[str, Any],
+    build_info: dict[str, Any] | None,
     seen_digests: set[str],
     now: datetime | None = None,
 ) -> tuple[Path, Path, dict[str, Any]] | None:
@@ -192,6 +192,9 @@ def archive_match(
     digest = log_digest(ngow_lines)
     if digest in seen_digests:
         return None
+
+    if build_info is None:
+        build_info = get_workspace_build_info()
 
     now = now or datetime.now()
     m_map = MAP_RE.search(raw_text)
@@ -296,7 +299,7 @@ def scan_directory(
 
         res = archive_match(
             raw_text,
-            get_workspace_build_info(),
+            None,
             seen_digests,
             now=datetime.fromtimestamp(st.st_mtime),
         )
@@ -337,7 +340,7 @@ def main() -> int:
             p = Path(args.once)
             raw = p.read_text(encoding="utf-8")
             mtime = datetime.fromtimestamp(p.stat().st_mtime)
-        res = archive_match(raw, get_workspace_build_info(), seen_digests, now=mtime)
+        res = archive_match(raw, None, seen_digests, now=mtime)
         if res is None:
             print("未检测到有效的 [NGOW] 对局日志，或该日志已归档过（去重跳过）。")
             return 1
